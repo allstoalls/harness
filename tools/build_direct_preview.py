@@ -1,0 +1,113 @@
+"""Build the direct renderer; delegate desktop packaging to PCC-GUI."""
+import argparse
+import compileall
+import hashlib
+import json
+import py_compile
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+
+DOCUMENT_APP = {
+    'name': 'Harness Direct Python',
+    'executable': 'HarnessPreview',
+    'identifier': 'org.allstoalls.harness-direct-python',
+    'buttons': ['api-key', 'back-to-login', 'save-key', 'skip-key'],
+    'password_input': 'key-input',
+    'opening_label': 'Opening welcome screen…',
+    'status': 'Welcome navigation · credential storage unavailable',
+}
+
+
+def compile_renderer(site):
+    # The launcher runs read-only. Finalize the application cache after all
+    # generated sources have been installed and before the bundle is signed.
+    package = site / 'harness' / '_translated'
+    if not (package / '__main__.py').is_file():
+        raise ValueError('Missing generated renderer entry')
+    if not compileall.compile_dir(package, quiet=1, force=True, optimize=0,
+                                  stripdir=str(site), prependdir='packages',
+                                  invalidation_mode=py_compile.PycInvalidationMode.CHECKED_HASH):
+        raise ValueError('Could not precompile the generated renderer')
+
+
+def build(args):
+    root = Path(__file__).resolve().parents[1]
+    output = args.out.absolute()
+    if output.exists():
+        raise FileExistsError(output)
+    python = Path(sys.executable).resolve()
+    if sys.version_info[:2] != (3, 15) or not python.is_file():
+        raise ValueError('Build with the Python 3.15 installation used to run the app')
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=output.parent) as work:
+        wheelhouse = args.wheels
+        if wheelhouse is None:
+            wheelhouse = Path(work) / 'wheels'
+            projects = [root, *(root.parent / name for name in
+                                ('pcc-js', 'pcc-node', 'pcc-web', 'pcc-electron')),
+                        *sorted((root / 'dependencies').glob('pcc_npm_*'))]
+            subprocess.run([str(python), '-m', 'pip', 'wheel', '--no-deps', '--wheel-dir',
+                            str(wheelhouse), *map(str, projects)], check=True)
+        wheels = sorted(wheelhouse.glob('*.whl'))
+        if not wheels:
+            raise ValueError('No renderer wheels found')
+        resources = Path(work) / 'resources'
+        resources.mkdir()
+        assets = root / 'assets/welcome'
+        catalog = assets / 'image-catalog.json'
+        for image in json.loads(catalog.read_bytes()):
+            encoded, pixels = (bytes.fromhex(image[key]) for key in ('encoded_hex', 'pixels_hex'))
+            if (len(encoded) != image['bytes'] or len(pixels) != image['width'] * image['height'] * 4
+                    or hashlib.sha256(encoded).hexdigest() != image['sha256']
+                    or hashlib.sha256(pixels).hexdigest() != image['pixels_sha256']):
+                raise ValueError(f"Invalid packaged image {image['request']}")
+        shutil.copy2(catalog, resources)
+        for font in ('montserrat-light', 'montserrat-regular', 'montserrat-medium'):
+            shutil.copy2(assets / (font + '.woff2'), resources)
+        shutil.copytree(assets / 'licenses', resources / 'licenses')
+        site = resources / 'packages'
+        subprocess.run([str(python), '-m', 'pip', 'install', '--isolated', '--no-index',
+                        '--target', str(site), '--find-links', str(wheelhouse),
+                        'pcc-harness==0.1.0'], check=True)
+        compile_renderer(site)
+        launcher = resources / 'translated-renderer'
+        launcher.write_text(f'#!{python} -I\n'
+                            'import sys\nfrom pathlib import Path\n'
+                            'sys.dont_write_bytecode = True\n'
+                            'sys.stdout.reconfigure(line_buffering=True)\n'
+                            'sys.path.insert(0, str(Path(__file__).resolve().parent / "packages"))\n'
+                            'from harness._translated.__main__ import main\n'
+                            'raise SystemExit(main())\n')
+        launcher.chmod(0o755)
+        manifest = {'schema': 'direct-welcome-preview-v1', 'interpreter': str(python),
+                    'live_frame': True, 'button_protocol': 1, 'input_protocol': 2, 'welcome_navigation': True,
+                    'form_submission': True, 'credential_storage_connected': False, 'interactive_application': False,
+                    'wheels': {w.name: hashlib.sha256(w.read_bytes()).hexdigest() for w in wheels}}
+        (resources / 'direct-preview.json').write_text(json.dumps(manifest, indent=2) + '\n')
+        if args.renderer_only:
+            resources.rename(output)
+        else:
+            config = Path(work) / 'document-app.json'
+            config.write_text(json.dumps(DOCUMENT_APP))
+            command = [str(python), str(args.pcc_gui/'tools/package_document_app.py'),
+                       '--resources', str(resources), '--config', str(config), '--out', str(output)]
+            if args.host_app:
+                command += ['--reuse-host',str(args.host_app)]
+            subprocess.run(command,check=True)
+    print(output)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    checkout_parent = Path(__file__).resolve().parents[2]
+    parser.add_argument('--host-app', type=Path, help='Optionally reuse a built PCC-GUI host')
+    parser.add_argument('--pcc-gui', type=Path, default=checkout_parent / 'pcc-gui')
+    parser.add_argument('--tag', type=Path, help=argparse.SUPPRESS)  # Compatibility with earlier build commands.
+    parser.add_argument('--wheels', type=Path, help='Use an existing matching wheelhouse')
+    parser.add_argument('--renderer-only', action='store_true', help='Build a runnable renderer directory without a desktop host')
+    parser.add_argument('--out', type=Path, required=True)
+    build(parser.parse_args())

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pcc-npm-react-dom"
+version = "18.3.1"
+description = "Python translation of react-dom for the PCC Harness renderer"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["pcc-js==0.1.0a0", "pcc-node-runtime==0.1.0a0", "pcc-npm-react==18.3.1", "pcc-npm-scheduler==0.23.2"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["pcc_npm_react_dom"]
+
+[project.urls]
+Repository = "https://github.com/allstoalls/harness"
+Issues = "https://github.com/allstoalls/harness/issues"
+
+[tool.hatch.build.targets.sdist]
+include = ["/pcc_npm_react_dom", "/README.md", "/LICENSE", "/pyproject.toml", "/upstream.json"]

@@ -1,0 +1,41 @@
+[project]
+name = "pcc-harness"
+version = "0.1.0"
+description = "Python preview of the DeepSeek Harness welcome renderer"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.15.0rc1,<3.16"
+dependencies = [
+    "pcc-electron==0.1.0a0",
+    "pcc-js==0.1.0a0",
+    "pcc-node-runtime==0.1.0a0",
+    "pcc-npm-clsx==2.1.1",
+    "pcc-npm-react-dom==18.3.1",
+    "pcc-npm-react==18.3.1",
+    "pcc-web==0.1.0a0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["harness"]
+
+[dependency-groups]
+dev = ["pytest==9.0.3", "pytest-xdist>=3.8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-x -m 'not integration'"
+markers = [
+  "integration: native application or window acceptance, explicitly selected",
+  "pcc_gate: native compiler capability gate",
+]
+
+[project.urls]
+Repository = "https://github.com/allstoalls/harness"
+Issues = "https://github.com/allstoalls/harness/issues"
+
+[tool.hatch.build.targets.sdist]
+include = ["/harness", "/README.md", "/LICENSE", "/pyproject.toml", "/tools/check_welcome_flow.py", "/tests", "/build.sh", "/bin"]

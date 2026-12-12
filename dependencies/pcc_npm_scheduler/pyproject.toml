@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pcc-npm-scheduler"
+version = "0.23.2"
+description = "Python translation of scheduler for the PCC Harness renderer"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["pcc-js==0.1.0a0", "pcc-node-runtime==0.1.0a0"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["pcc_npm_scheduler"]
+
+[project.urls]
+Repository = "https://github.com/allstoalls/harness"
+Issues = "https://github.com/allstoalls/harness/issues"
+
+[tool.hatch.build.targets.sdist]
+include = ["/pcc_npm_scheduler", "/README.md", "/LICENSE", "/pyproject.toml", "/upstream.json"]

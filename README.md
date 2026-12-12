@@ -1,0 +1,46 @@
+# PCC Harness
+
+This Python preview renders the welcome screen of
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).
+It handles navigation, masked sample input, validation and the failure shown
+when the credential service is offline. The preview does not save credentials
+or connect to a model. Use sample values only.
+
+## Try the renderer
+
+Use a clean Python 3.15 virtual environment. The distribution name is
+`pcc-harness` and the Python import is `harness`. Keep it in a separate
+environment from any other distribution that provides that import.
+
+```sh
+python3.15 -m venv .venv
+.venv/bin/python -m pip install pcc-harness==0.1.0
+.venv/bin/python -I tools/check_welcome_flow.py --save-flow
+```
+
+Run the last command from a checkout of this repository. The check starts
+the installed renderer in a temporary home and exercises eight document frames.
+To inspect the first frame directly, run
+`TAGC_PRESENTATION=1 .venv/bin/python -u -m harness._translated`.
+
+## Components
+
+The generated renderer lives in `harness/_translated/`. Its Python dependencies
+include pcc-js, pcc-node-runtime, pcc-web and pcc-electron. The four translated
+libraries in `dependencies/` build and publish independently. Installing
+pcc-harness brings in the matching releases, including Scheduler via React DOM.
+These packages run without the translation toolchain.
+
+The separate native window host belongs to [PCC-GUI](https://github.com/allstoalls/pcc-gui).
+The handwritten agent modules and the native build scripts in this repository
+are experimental. The translated renderer has its own entry point and checks.
+A complete offline coding agent and a native PCC1 build remain future work.
+
+## Attribution
+
+See the upstream license and third-party notices under `harness/_translated/licenses/`,
+the asset notices under `assets/welcome/licenses/` and the licenses in each
+dependency directory.
+
+The project's own code is available under the MIT license. Upstream components
+retain their respective licenses.
