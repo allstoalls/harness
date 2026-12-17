@@ -1,5 +1,20 @@
-"""Model provider registry, deterministic provider, and DeepSeek SSE adapter."""
+"""Model provider registry, deterministic provider, and DeepSeek SSE adapter.
 
+``LocalEngineProvider`` is the local route: an OpenAI-compatible engine on
+loopback, such as pcc-llm's engine process. Its failures are typed
+``ModelRouteError``s whose ``code`` the agent and the UI read:
+
+- ``model-unavailable``: the engine is stopped, unreachable, lost during a
+  response, or does not serve the route's model. No other route is tried.
+- ``context-exceeded``: the engine refused a prompt and budget that do not
+  fit its window. The engine counts in its own tokens; the route never
+  estimates, truncates or drops anything.
+- ``engine-changed``: a response names another engine than the one the
+  route checked.
+- ``engine-refused``: any other refusal, with the engine's error code.
+"""
+
+import hashlib
 import json
 
 
@@ -122,6 +137,8 @@ class ModelResult:
         self.input_tokens = input_tokens
         self.output_tokens = output_tokens
         self.reasoning_content = reasoning_content
+        # The identity of the local engine that produced the result, if any.
+        self.engine = None
 
 
 class ProviderRegistration:
@@ -277,6 +294,283 @@ class DeepSeekSseProvider:
             if close is not None:
                 close()
         return assemble_chunks(chunks)
+
+
+class ModelRouteError(Exception):
+    """A typed failure of a model route; ``code`` names it."""
+
+    def __init__(self, code: str, message: str) -> None:
+        super().__init__(message)
+        self.code = code
+        self.message = message
+
+
+class ModelUnavailable(ModelRouteError):
+    def __init__(self, message: str) -> None:
+        super().__init__("model-unavailable", message)
+
+
+class ContextExceeded(ModelRouteError):
+    def __init__(self, message: str) -> None:
+        super().__init__("context-exceeded", message)
+
+
+class EngineRefused(ModelRouteError):
+    """A refusal other than the window's, with the engine's own code."""
+
+    def __init__(self, status: int, engine_code: str, message: str) -> None:
+        super().__init__("engine-refused", message)
+        self.status = status
+        self.engine_code = engine_code
+
+
+class TransportUnavailable(Exception):
+    """The transport could not reach the server, or lost it before the
+    response ended."""
+
+
+class TransportStatus(Exception):
+    """A response whose status is not 200, with its body as text."""
+
+    def __init__(self, status: int, body: str) -> None:
+        super().__init__("HTTP status " + str(status))
+        self.status = status
+        self.body = body
+
+
+LOOPBACK_HOSTS = ["127.0.0.1", "localhost", "[::1]"]
+
+
+def loopback_base_url(url: str) -> str:
+    """``url`` as ``http://<loopback host>:<port>/v1``; ``ValueError`` for
+    any other URL, so a local route never reaches another machine."""
+    prefix = "http://"
+    if not url.startswith(prefix):
+        raise ValueError("a local route uses http on loopback, not " + url)
+    rest = url[len(prefix):]
+    slash = rest.find("/")
+    if slash < 0:
+        raise ValueError("a local route's base URL ends in /v1: " + url)
+    authority = rest[:slash]
+    path = rest[slash:]
+    if path != "/v1" and path != "/v1/":
+        raise ValueError("a local route's base URL ends in /v1: " + url)
+    colon = authority.rfind(":")
+    if colon <= 0:
+        raise ValueError("a local route's base URL names its port: " + url)
+    host = authority[:colon]
+    port = authority[colon + 1:]
+    if host not in LOOPBACK_HOSTS:
+        raise ValueError("a local route must be loopback, not " + host)
+    if len(port) == 0 or len(port) > 5 or not port.isdigit() or int(port) < 1 or int(port) > 65535:
+        raise ValueError("a local route's port must be 1 to 65535: " + url)
+    return prefix + authority + "/v1"
+
+
+def engine_fingerprint(model: str, tokenizer, revision: str) -> str:
+    """The SHA-256 of an engine identity's fields as a JSON list, as the
+    engine sends it in ``system_fingerprint``."""
+    text = json.dumps([model, tokenizer, revision], separators=(",", ":"))
+    return hashlib.sha256(text.encode("ascii")).hexdigest()
+
+
+class EngineLimits:
+    """What the engine reports for the route's model."""
+
+    def __init__(
+        self, model: str, context_window: int, max_output_tokens: int,
+        engine_model: str, engine_tokenizer, revision: str, owner: str,
+    ) -> None:
+        self.model = model
+        self.context_window = context_window
+        self.max_output_tokens = max_output_tokens
+        self.engine_model = engine_model
+        self.engine_tokenizer = engine_tokenizer
+        self.revision = revision
+        self.owner = owner
+        self.fingerprint = engine_fingerprint(engine_model, engine_tokenizer, revision)
+
+
+def _protocol_error(message: str) -> ModelRouteError:
+    return ModelRouteError("engine-protocol", "the local engine broke its protocol: " + message)
+
+
+def _positive(entry, name: str) -> int:
+    value = entry.get(name)
+    if not isinstance(value, int) or isinstance(value, bool) or value < 1:
+        raise _protocol_error("'" + name + "' must be a positive whole number")
+    return value
+
+
+def parse_engine_models(text: str, model: str) -> EngineLimits:
+    """The limits of ``model`` in an engine's ``/v1/models`` body."""
+    try:
+        record = json.loads(text)
+    except json.JSONDecodeError as error:
+        raise _protocol_error("/models is not JSON: " + str(error)) from None
+    if not isinstance(record, dict) or not isinstance(record.get("data"), list):
+        raise _protocol_error("/models has no 'data' list")
+    for entry in record["data"]:
+        if not isinstance(entry, dict) or entry.get("id") != model:
+            continue
+        window = _positive(entry, "context_window")
+        output = _positive(entry, "max_output_tokens")
+        engine = entry.get("engine")
+        if not isinstance(engine, dict):
+            raise _protocol_error("the model has no 'engine' identity")
+        engine_model = engine.get("model")
+        tokenizer = engine.get("tokenizer")
+        revision = engine.get("revision")
+        owner = engine.get("owner")
+        if not isinstance(engine_model, str) or not isinstance(revision, str) or not isinstance(owner, str):
+            raise _protocol_error("the engine identity needs 'model', 'revision' and 'owner'")
+        if tokenizer is not None and not isinstance(tokenizer, str):
+            raise _protocol_error("the engine identity's 'tokenizer' must be a string or null")
+        return EngineLimits(model, window, output, engine_model, tokenizer, revision, owner)
+    raise ModelUnavailable("the local engine does not serve the model " + model)
+
+
+def engine_refusal(error: TransportStatus) -> ModelRouteError:
+    """The typed error of an engine's refusal."""
+    code = ""
+    message = "the local engine refused the request with status " + str(error.status)
+    try:
+        record = json.loads(error.body)
+    except json.JSONDecodeError:
+        record = None
+    if isinstance(record, dict) and isinstance(record.get("error"), dict):
+        detail = record["error"]
+        if isinstance(detail.get("code"), str):
+            code = detail["code"]
+        if isinstance(detail.get("message"), str):
+            message = detail["message"]
+    if code == "context_length_exceeded":
+        return ContextExceeded(message)
+    if code == "model_not_found":
+        return ModelUnavailable(message)
+    return EngineRefused(error.status, code, message)
+
+
+class LocalEngineProvider:
+    """The local route: one model of an OpenAI-compatible engine on loopback.
+
+    ``connect`` reads the engine's ``/v1/models``: the window, the output
+    budget and the engine's identity, which the route reports as ``limits``.
+    The identity is kept on every result, and a response whose
+    ``system_fingerprint`` names another engine is refused.
+
+    The injected transport owns sockets and HTTP. ``get(url, headers,
+    cancellation)`` returns the text of a 200 response. ``post_sse(url,
+    headers, body, cancellation)`` returns an iterable of the text of a 200
+    response, as ``DeepSeekSseProvider`` reads it. Both raise
+    ``TransportStatus`` for another status, before any text, and
+    ``TransportUnavailable`` when the server cannot be reached or is lost
+    before the response ends. A closeable iterable is closed on success,
+    cancellation and error, which ends the engine's sequence.
+    """
+
+    def __init__(self, transport, base_url: str, model: str) -> None:
+        if model == "":
+            raise ValueError("local model id must not be empty")
+        self.transport = transport
+        self.base_url = loopback_base_url(base_url)
+        self.model = model
+        self.limits = None
+
+    def connect(self, cancellation=None) -> EngineLimits:
+        self.limits = None
+        try:
+            text = self.transport.get(
+                self.base_url + "/models", [["accept", "application/json"]], cancellation
+            )
+        except TransportUnavailable as error:
+            raise ModelUnavailable(
+                "the local engine at " + self.base_url + " is not reachable: " + str(error)
+            ) from None
+        except TransportStatus as error:
+            raise engine_refusal(error) from None
+        limits = parse_engine_models(text, self.model)
+        self.limits = limits
+        return limits
+
+    def complete(self, request: ModelRequest) -> ModelResult:
+        if request.cancellation is not None:
+            request.cancellation.require_active()
+        if request.model != self.model:
+            raise ValueError("the local route serves " + self.model + ", not " + request.model)
+        engine = self.limits
+        if engine is None:
+            engine = self.connect(request.cancellation)
+        body = encode_request(request)
+        headers = [
+            ["content-type", "application/json"],
+            ["accept", "text/event-stream"],
+        ]
+        decoder = SseDecoder()
+        chunks = []
+        done = False
+        published = 0
+        pieces = None
+        try:
+            pieces = self.transport.post_sse(
+                self.base_url + "/chat/completions", headers, body, request.cancellation
+            )
+            for piece in pieces:
+                if request.cancellation is not None:
+                    request.cancellation.require_active()
+                if not isinstance(piece, str):
+                    raise ValueError("local engine transport must yield decoded text")
+                done = self._accept(decoder.feed(piece), chunks, engine)
+                while published < len(chunks):
+                    request.publish_chunk(chunks[published])
+                    published += 1
+                if done:
+                    break
+            if request.cancellation is not None:
+                request.cancellation.require_active()
+            if not done:
+                done = self._accept(decoder.finish(), chunks, engine)
+                while published < len(chunks):
+                    request.publish_chunk(chunks[published])
+                    published += 1
+            if not done:
+                raise _protocol_error("the stream ended before [DONE]")
+        except TransportUnavailable as error:
+            self.limits = None
+            raise ModelUnavailable(
+                "the local engine at " + self.base_url + " was lost: " + str(error)
+            ) from None
+        except TransportStatus as error:
+            raise engine_refusal(error) from None
+        finally:
+            if pieces is not None:
+                close = getattr(pieces, "close", None)
+                if close is not None:
+                    close()
+        result = assemble_chunks(chunks)
+        result.engine = engine
+        return result
+
+    def _accept(self, payloads, chunks, engine: EngineLimits) -> bool:
+        i = 0
+        while i < len(payloads):
+            payload = payloads[i]
+            if payload == "[DONE]":
+                return True
+            try:
+                record = json.loads(payload)
+            except json.JSONDecodeError as error:
+                raise _protocol_error("an event is not JSON: " + str(error)) from None
+            if isinstance(record, dict) and record.get("system_fingerprint") != engine.fingerprint:
+                self.limits = None
+                raise ModelRouteError(
+                    "engine-changed",
+                    "the response names engine " + str(record.get("system_fingerprint"))
+                    + ", not " + engine.fingerprint,
+                )
+            decode_deepseek_payload(payload, chunks)
+            i += 1
+        return False
 
 
 class SseDecoder:

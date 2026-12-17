@@ -1,0 +1,1 @@
+{"object":"list","data":[{"id":"stories15M","object":"model","created":0,"owned_by":"pcc-llm","context_window":256,"max_output_tokens":255,"engine":{"model":"cd590644d963867a2b6e5a1107f51fad663c41d79c149fbecbbb1f95fa81f49a","tokenizer":"50a52ef822ee9e83de5ce9d0be0a025a773d019437f58b5ff9dcafb063ece361","revision":"pcc-llm-engine-1","owner":"pcc-inprocess"}}]}
