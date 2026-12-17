@@ -171,11 +171,6 @@ main()
 '''
 
 
-@pytest.mark.xfail(
-    strict=True,
-    reason="pcc: isinstance(x, dict) is False for a local assigned a dict on one "
-    "path and None on another, so engine_refusal loses the engine's code (pcc 8a0fdfcc)",
-)
 def test_local_route_compiled_by_pcc_matches_cpython(tmp_path):
     source = tmp_path / "route.py"
     source.write_text(PROGRAM.format(

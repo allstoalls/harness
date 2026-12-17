@@ -9,11 +9,14 @@ Apple M1 Pro). It never counts tokens or decides whether a prompt fits: each
 answer is the engine's recorded answer to the same request. Streams are sent
 with chunked transfer encoding, one event per chunk.
 
-``HostTestTransport`` speaks HTTP with CPython's ``http.client``. The
-application's transport belongs to pcc-gateway, which has no HTTP client yet.
+``HostTestTransport`` speaks HTTP with CPython's ``http.client``.
+``PySocketModel`` gives pcc-gateway's client CPython sockets with the
+platform ABI's outcomes. The application's transport is
+``harness.engine_transport``, pcc-gateway's client on the platform sockets.
 """
 
 import codecs
+import errno
 import http.client
 import select
 import socket
@@ -253,3 +256,69 @@ class _Pieces:
             self.connection.close()
             self.connection = None
             self.transport.closed += 1
+
+
+class PySocketModel:
+    """CPython sockets with the outcomes of pcc's platform socket ABI.
+
+    Test-only: it stands in for pcc-gateway's ``BlockingSocketTransport``
+    when the gateway client runs in CPython.
+    """
+
+    def __init__(self):
+        self.sockets = {}
+        self.closed = 0
+
+    def now_ms(self):
+        return int(time.monotonic() * 1000)
+
+    def connect_start(self, address, port):
+        family = socket.AF_INET6 if ":" in address else socket.AF_INET
+        sock = socket.socket(family, socket.SOCK_STREAM)
+        sock.setblocking(False)
+        error = sock.connect_ex((address, port))
+        fd = sock.fileno()
+        self.sockets[fd] = sock
+        if error == 0:
+            return 3, fd
+        if error in (errno.EINPROGRESS, errno.EWOULDBLOCK):
+            return 1, fd
+        return -error, fd
+
+    def connect_observe(self, fd):
+        sock = self.sockets[fd]
+        _, writable, _ = select.select([], [sock], [], 0)
+        if not writable:
+            return 1
+        error = sock.getsockopt(socket.SOL_SOCKET, socket.SO_ERROR)
+        return 3 if error == 0 else -error
+
+    def read(self, fd, limit):
+        try:
+            data = self.sockets[fd].recv(min(limit, 65536))
+        except BlockingIOError:
+            return 1, b""
+        except OSError as error:
+            return -error.errno, b""
+        return (0, data) if data else (2, b"")
+
+    def write(self, fd, data):
+        try:
+            count = self.sockets[fd].send(data)
+        except BlockingIOError:
+            return 1, 0
+        except OSError as error:
+            return -error.errno, 0
+        return 0, count
+
+    def wait(self, fd, events, timeout_ms):
+        sock = self.sockets[fd]
+        readers = [sock] if events & 1 else []
+        writers = [sock] if events & 4 else []
+        readable, writable, _ = select.select(readers, writers, [], timeout_ms / 1000)
+        return 1 if readable or writable else 0
+
+    def close(self, fd):
+        self.sockets.pop(fd).close()
+        self.closed += 1
+        return 0
