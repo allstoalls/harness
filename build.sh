@@ -6,8 +6,6 @@ GUI_ROOT=$(CDPATH= cd -- "${PCC_GUI_ROOT:-$PROJECT_DIR/../pcc-gui}" && pwd)
 export PCC_PACKAGE_SITE="$PROJECT_DIR:$GUI_ROOT${PCC_PACKAGE_SITE:+:$PCC_PACKAGE_SITE}"
 OUTPUT_DIR=$PROJECT_DIR/build
 OUTPUT=$OUTPUT_DIR/harness-core
-BRIDGE_SOURCE=$GUI_ROOT/pcc_gui/native/pcc_gui_metal_render_bridge.m
-BRIDGE=$OUTPUT_DIR/libpcc_gui_metal.dylib
 
 PCC1_BIN=$(command -v "${PCC1:-pcc1}") || {
     echo "pcc1 not found; install the core compiler on PATH or set PCC1" >&2
@@ -20,20 +18,11 @@ esac
 
 mkdir -p "$OUTPUT_DIR"
 
-if [ ! -f "$BRIDGE" ] || [ "$BRIDGE_SOURCE" -nt "$BRIDGE" ]; then
-    xcrun --sdk macosx clang -fobjc-arc \
-        -framework Foundation \
-        -framework Metal \
-        -framework AppKit \
-        -framework QuartzCore \
-        -dynamiclib "$BRIDGE_SOURCE" \
-        -o "$BRIDGE"
-fi
-
+# The window, event pump, Metal renderer and window text are pcc_gui modules
+# that pcc1 compiles into the executable; nothing else is built or loaded.
 cd "$GUI_ROOT"
 "$PCC1_BIN" --backend self --ir-scaffold on \
     "$PROJECT_DIR/harness/__main__.py" -o "$OUTPUT"
 
 echo "built: $OUTPUT"
 echo "compiler: $PCC1_BIN"
-echo "gui bridge: $BRIDGE"

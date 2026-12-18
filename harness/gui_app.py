@@ -478,12 +478,8 @@ def gui_self_check() -> int:
 
 
 def _run_gui(resources) -> int:
-    bridge = getenv(cstr("PCC_HARNESS_GUI_BRIDGE"))
-    if ptr_is_null(bridge):
-        print("PCC_HARNESS_GUI_BRIDGE is not set")
-        return 20
     resources.native_started = True
-    if native.init(cstr("DeepSeek Harness"), WINDOW_WIDTH, WINDOW_HEIGHT, bridge) != 0:
+    if native.init(cstr("DeepSeek Harness"), WINDOW_WIDTH, WINDOW_HEIGHT) != 0:
         print("failed to initialize PCC native GUI")
         return 21
     resources.commands_started = True

@@ -5,6 +5,7 @@ native pixels/GC. Pinned source contracts are recorded in the qualification.
 """
 
 import importlib.util
+import os
 from pathlib import Path
 import struct
 import sys
@@ -30,7 +31,7 @@ class FakeGuiABI:
         self.nodes = {}
         self.next_node = 0
         self.log = []
-        self.environment = {"PCC_HARNESS_GUI_BRIDGE": "fake-bridge"}
+        self.environment = {}
         self.clicks = []
         self.fail = {}
         self.copied_texts = []
@@ -387,7 +388,6 @@ def load_bridge():
 
     abi = FakeGuiABI()
     globals_by_name = {}
-    symbols = {}
     calls = []
 
     def define_global(name, *values):
@@ -396,52 +396,32 @@ def load_bridge():
         for index, value in enumerate(values):
             abi.store(pointer, index * 8, value)
 
-    def symbol(handle, name):
-        pointer = 10000 + len(symbols)
-        symbols[pointer] = name
-        return pointer
-
-    def call(pointer, *arguments):
-        name = symbols[pointer]
-        if name == "pcc_gui_metal_window_text":
-            params = arguments[2]
-            calls.append((name, abi.load(params, 0), arguments[1], arguments[3]))
-        else:
-            calls.append((name, *arguments))
-        failure = abi.fail.get(name)
-        if failure is not None:
-            raise failure
-        return 9000 if name == "pcc_gui_metal_window_create" else 0
-
-    def call_typed(pointer, restype, argtypes, values, result):
-        assert restype == "i64"
-        assert argtypes == ()
-        assert values == ()
-        abi.store(result, 0, call(pointer, *values))
+    def extern(name, parameters, result):
+        def invoke(*arguments):
+            assert len(arguments) == len(parameters), name
+            if name == "pcc_gui_metal_window_text":
+                params = arguments[2]
+                calls.append((name, abi.load(params, 0), arguments[1], arguments[3]))
+            else:
+                calls.append((name, *arguments))
+            failure = abi.fail.get(name)
+            if failure is not None:
+                raise failure
+            return 9000 if name == "pcc_gui_metal_window_create" else 0
+        return invoke
 
     namespace = {
-        "call_c_abi": call_typed,
-        "c_int64": object(),
+        "c_int64": "i64",
         "c_ptr": object(),
-        "extern": lambda name, *args: abi.function(name),
-        "cstr": lambda value: value,
+        "c_rawptr": "ptr",
+        "extern": extern,
         "define_global_i64_array": define_global,
-        "dynamic_library_open": lambda path: 1,
-        "dynamic_library_symbol": symbol,
         "global_addr": lambda name: globals_by_name[name],
-        "int_to_ptr": lambda value: value,
-        "ptr_to_int": lambda value: value,
         "load_i64": abi.load,
         "load_ptr": abi.load,
         "null": lambda: 0,
-        "ptr_is_null": lambda value: value == 0,
         "stack_alloc": abi.stack_alloc,
         "store_i64": abi.store,
-        "call_i64_ptr1": call,
-        "call_i64_ptr2": call,
-        "call_i64_ptr3": call,
-        "call_i64_ptr3_i64_i64_i64": call,
-        "call_ptr_i64_i64": call,
     }
     path = PROJECT / "harness" / "gui_bridge.py"
     tree = ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
@@ -455,7 +435,7 @@ def load_bridge():
 
 def test_bridge_clears_every_old_slot_when_projection_shrinks():
     bridge, abi, calls = load_bridge()
-    assert bridge.init("Harness", 1280, 800, "fake-bridge") == 0
+    assert bridge.init("Harness", 1280, 800) == 0
     records = abi.allocate(90, bridge.TEXT_RECORD_BYTES)
     for index in range(90):
         base = index * bridge.TEXT_RECORD_BYTES
@@ -477,8 +457,8 @@ def test_bridge_clears_every_old_slot_when_projection_shrinks():
 @pytest.mark.parametrize("fails", [False, True])
 def test_bridge_close_revokes_handle_once_and_reopen_starts_clean(fails):
     bridge, abi, calls = load_bridge()
-    assert bridge.init("Harness", 1280, 800, "fake-bridge") == 0
-    assert bridge.init("duplicate", 1280, 800, "fake-bridge") == -4
+    assert bridge.init("Harness", 1280, 800) == 0
+    assert bridge.init("duplicate", 1280, 800) == -4
     if fails:
         abi.fail["pcc_gui_metal_window_close"] = RuntimeError("platform close failed")
         with pytest.raises(RuntimeError, match="platform close failed"):
@@ -494,7 +474,7 @@ def test_bridge_close_revokes_handle_once_and_reopen_starts_clean(fails):
     bridge.render_scene(0, 0, 0, 0, 0)
     assert calls == []
     abi.fail.clear()
-    assert bridge.init("Harness", 1280, 800, "fake-bridge") == 0
+    assert bridge.init("Harness", 1280, 800) == 0
     assert bridge._g(bridge.TEXT_COUNT_SLOT) == 0
     assert bridge.render_ack() == -1
     bridge.close()
@@ -502,7 +482,7 @@ def test_bridge_close_revokes_handle_once_and_reopen_starts_clean(fails):
 
 def test_bridge_rejects_out_of_range_text_count_before_native_dispatch():
     bridge, abi, calls = load_bridge()
-    assert bridge.init("Harness", 1280, 800, "fake-bridge") == 0
+    assert bridge.init("Harness", 1280, 800) == 0
     calls.clear()
     for invalid in (-1, bridge.NATIVE_TEXT_CAPACITY + 1):
         with pytest.raises(ValueError, match="slot capacity"):
@@ -558,14 +538,45 @@ def test_interrupted_cleanup_still_releases_remaining_owners(monkeypatch):
     abi.assert_no_allocations()
 
 
-def test_bridge_pump_uses_declared_no_argument_c_abi():
+def _gui_root():
+    return Path(os.environ.get("PCC_GUI_ROOT") or PROJECT.parent / "pcc-gui")
+
+
+def test_bridge_declares_the_window_functions_pcc_gui_exports():
+    """Every window extern matches a pcc-Python export of pcc_gui by name and C types."""
+    import ast
+
+    def literal(node):
+        return ast.literal_eval(node)
+
+    exports = {}
+    window = ast.parse((_gui_root() / "pcc_gui" / "pcc_gui_metal_window.py").read_text(encoding="utf-8"))
+    for node in ast.walk(window):
+        if isinstance(node, ast.Call) and getattr(node.func, "id", None) == "c_abi_typed_export":
+            name, result, parameters = (literal(argument) for argument in node.args)
+            exports[name] = (tuple(parameters), result)
+    kinds = {"c_rawptr": "ptr", "c_int64": "i64"}
+    declared = {}
+    bridge = ast.parse((PROJECT / "harness" / "gui_bridge.py").read_text(encoding="utf-8"))
+    for node in ast.walk(bridge):
+        if isinstance(node, ast.Call) and getattr(node.func, "id", None) == "extern":
+            name = literal(node.args[0])
+            if name.startswith("pcc_gui_metal_"):
+                parameters = tuple(kinds[element.id] for element in node.args[1].elts)
+                declared[name] = (parameters, kinds[node.args[2].id])
+    assert set(declared) == {
+        "pcc_gui_metal_window_create", "pcc_gui_metal_window_show", "pcc_gui_metal_window_render",
+        "pcc_gui_metal_window_text", "pcc_gui_metal_run_loop_pump", "pcc_gui_metal_window_is_closed",
+        "pcc_gui_metal_window_poll_click", "pcc_gui_metal_window_capture", "pcc_gui_metal_window_close",
+    }
+    for name, signature in declared.items():
+        assert exports.get(name) == signature, name
+
+
+def test_bridge_pump_takes_no_arguments():
     bridge, abi, calls = load_bridge()
-    declaration = (
-        PROJECT.parent / "pcc-gui" / "pcc_gui" / "native" / "pcc_gui_metal_render_bridge.m"
-    ).read_text()
-    assert "int64_t pcc_gui_metal_run_loop_pump(void)" in declaration
     try:
-        assert bridge.init("Harness", 1280, 800, "fake-bridge") == 0
+        assert bridge.init("Harness", 1280, 800) == 0
         assert bridge.running() == 1
         pump_calls = [call for call in calls if call[0] == "pcc_gui_metal_run_loop_pump"]
         assert pump_calls == [

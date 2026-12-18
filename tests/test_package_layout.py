@@ -37,15 +37,12 @@ def test_native_launcher_routes_package_entry_and_rebuilds_sources(tmp_path):
     (project / "bin").mkdir(parents=True)
     (project / "harness").mkdir()
     (project / "build").mkdir()
-    (gui / "pcc_gui" / "native").mkdir(parents=True)
+    (gui / "pcc_gui").mkdir(parents=True)
     shutil.copy2(PROJECT / "bin" / "harness", project / "bin" / "harness")
     shutil.copy2(PROJECT / "build.sh", project / "build.sh")
     (project / "harness" / "__main__.py").write_text("# route fixture\n")
-    (gui / "pcc_gui" / "native" / "pcc_gui_metal_render_bridge.m").write_text("// route fixture\n")
-    bridge = project / "build" / "libpcc_gui_metal.dylib"
-    bridge.write_bytes(b"HOST ROUTING SPY: NOT A NATIVE LIBRARY")
+    (gui / "pcc_gui" / "pcc_gui_metal_window.py").write_text("# route fixture\n")
     future = time.time() + 20
-    os.utime(bridge, (future, future))
     compiler = tmp_path / "compiler-spy"
     compiler.write_text('''#!/bin/sh
 set -eu
@@ -86,9 +83,17 @@ chmod +x "$output"
     assert str(project / "harness" / "__main__.py") in argv
     assert site.read_text().strip() == str(project) + ":" + str(gui) + ":existing-source-root"
     assert count.read_text().splitlines() == ["build"]
+    # The window is pcc-Python inside the executable: no library is built.
+    assert sorted(entry.name for entry in (project / "build").iterdir()) == ["harness-core"]
     source = project / "harness" / "changed.py"
     source.write_text("# a changed package module\n")
     os.utime(source, (future, future))
     second = run()
     assert second.returncode == 0, second.stdout + second.stderr
     assert count.read_text().splitlines() == ["build", "build"]
+    window = gui / "pcc_gui" / "pcc_gui_metal_window.py"
+    later = future + 20
+    os.utime(window, (later, later))
+    third = run()
+    assert third.returncode == 0, third.stdout + third.stderr
+    assert count.read_text().splitlines() == ["build", "build", "build"]
