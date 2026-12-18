@@ -31,7 +31,7 @@ if [ ! -f "$BRIDGE" ] || [ "$BRIDGE_SOURCE" -nt "$BRIDGE" ]; then
 fi
 
 cd "$GUI_ROOT"
-"$PCC1_BIN" --backend self --python-libpython off --ir-scaffold on \
+"$PCC1_BIN" --backend self --ir-scaffold on \
     "$PROJECT_DIR/harness/__main__.py" -o "$OUTPUT"
 
 echo "built: $OUTPUT"

@@ -118,7 +118,7 @@ class FakeGuiABI:
 def load_app(monkeypatch):
     abi = FakeGuiABI()
     extern = types.ModuleType("pcc.extern")
-    for name in ("c_rawptr", "c_int32", "c_int64", "c_ptr", "c_str", "c_void"):
+    for name in ("c_rawptr", "c_int32", "c_int64", "c_ptr", "c_str", "c_uint32", "c_void"):
         setattr(extern, name, object())
     extern.extern = lambda name, *args: abi.function(name)
     extern.c_abi_typed_export = lambda *args: lambda function: function
@@ -422,6 +422,7 @@ def load_bridge():
     namespace = {
         "call_c_abi": call_typed,
         "c_int64": object(),
+        "c_ptr": object(),
         "extern": lambda name, *args: abi.function(name),
         "cstr": lambda value: value,
         "define_global_i64_array": define_global,

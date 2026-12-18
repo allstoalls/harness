@@ -80,7 +80,9 @@ chmod +x "$output"
     assert first.returncode == 0, first.stdout + first.stderr
     assert first.stdout.endswith("ROUTE_SPY hello world\n")
     argv = arguments.read_text().splitlines()
-    assert argv[:4] == ["--backend", "self", "--python-libpython", "off"]
+    # pcc1 never links libpython and no longer accepts --python-libpython.
+    assert argv[:2] == ["--backend", "self"]
+    assert "--python-libpython" not in argv
     assert str(project / "harness" / "__main__.py") in argv
     assert site.read_text().strip() == str(project) + ":" + str(gui) + ":existing-source-root"
     assert count.read_text().splitlines() == ["build"]

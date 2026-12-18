@@ -2,6 +2,7 @@
 
 from pcc.extern import (
     c_int64,
+    c_ptr,
     extern,
 )
 from pcc.unsafe import (
@@ -73,11 +74,14 @@ def _setg(offset: int, value: int) -> None:
     store_i64(global_addr("harness_gui_bridge_state"), offset, value)
 
 
-def _gp(offset: int):
+# Raw addresses are ints in an application module. A pointer argument of a
+# call_* intrinsic passes an untyped value as an object, so every address
+# that reaches one is int-typed: the address an int carries, never its box.
+def _gp(offset: int) -> int:
     return int_to_ptr(_g(offset))
 
 
-def init(title, width: int, height: int, dylib_path) -> int:
+def init(title: c_ptr, width: int, height: int, dylib_path: c_ptr) -> int:
     if _g(WINDOW_SLOT) != 0:
         return -4
     handle = dynamic_library_open(dylib_path)
@@ -124,7 +128,7 @@ def init(title, width: int, height: int, dylib_path) -> int:
     return 0
 
 
-def render_scene(rects, colors, rect_count: int, texts, text_count: int) -> None:
+def render_scene(rects: int, colors: int, rect_count: int, texts: int, text_count: int) -> None:
     if _g(WINDOW_SLOT) == 0:
         return
     if text_count < 0 or text_count > NATIVE_TEXT_CAPACITY:
@@ -176,7 +180,7 @@ def render_ack() -> int:
     return _g(RENDER_ACK_SLOT)
 
 
-def poll_click(x_out, y_out) -> int:
+def poll_click(x_out: int, y_out: int) -> int:
     if _g(WINDOW_SLOT) == 0:
         return 0
     return call_i64_ptr3(_gp(CLICK_SLOT), _gp(WINDOW_SLOT), x_out, y_out)
@@ -199,7 +203,7 @@ def sleep(milliseconds: int) -> None:
     pcc_platform_sleep_ns(milliseconds * 1000000)
 
 
-def capture(path) -> int:
+def capture(path: int) -> int:
     if _g(WINDOW_SLOT) == 0 or ptr_is_null(_gp(CAPTURE_SLOT)):
         return -1
     return call_i64_ptr2(_gp(CAPTURE_SLOT), _gp(WINDOW_SLOT), path)

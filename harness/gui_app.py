@@ -8,6 +8,7 @@ from pcc.extern import (
     c_int64,
     c_ptr,
     c_str,
+    c_uint32,
     c_void,
     extern,
 )
@@ -38,21 +39,23 @@ kit_create = extern("pcc_kit_create", (c_int64,), c_int64)
 kit_destroy = extern("pcc_kit_destroy_subtree", (c_int64,), c_int64)
 kit_rect = extern(
     "pcc_kit_rect",
-    (c_int64, c_int64, c_int64, c_int64, c_int64, c_int32),
+    (c_int64, c_int64, c_int64, c_int64, c_int64, c_uint32),
     c_void,
 )
 kit_text = extern(
     "pcc_kit_text",
-    (c_int64, c_int64, c_int64, c_ptr, c_int64, c_int64, c_int32),
+    (c_int64, c_int64, c_int64, c_ptr, c_int64, c_int64, c_uint32),
     c_void,
 )
 kit_text_copy = extern(
     "pcc_kit_text_copy",
-    (c_int64, c_int64, c_int64, c_str, c_int64, c_int64, c_int32),
+    (c_int64, c_int64, c_int64, c_str, c_int64, c_int64, c_uint32),
     c_int32,
 )
+# The render buffers are raw addresses held in untyped attributes and
+# parameters; c_rawptr passes the address an int carries, not the int object.
 kit_render = extern(
-    "pcc_kit_render", (c_int64, c_ptr, c_ptr, c_ptr, c_ptr, c_ptr), c_void
+    "pcc_kit_render", (c_int64, c_rawptr, c_rawptr, c_rawptr, c_rawptr, c_rawptr), c_void
 )
 
 commands_init = extern(
@@ -112,7 +115,7 @@ def _rect(parent: int, x: int, y: int, width: int, height: int, color: int) -> i
     return node
 
 
-def _text(parent: int, x: int, y: int, value, length: int, size: int, color: int) -> int:
+def _text(parent: int, x: int, y: int, value: c_ptr, length: int, size: int, color: int) -> int:
     node = kit_create(parent)
     if node < 0:
         raise RuntimeError("Harness scene exceeds the current kernel capacity")
