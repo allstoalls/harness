@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Python preview of the DeepSeek Harness welcome renderer"
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.15.0rc1,<3.16"
+requires-python = ">=3.15.3,<3.16"
 dependencies = [
     "pcc-electron==0.1.0a0",
     "pcc-js==0.1.0a0",
