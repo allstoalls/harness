@@ -18,9 +18,9 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__46abefd176(state):
     with state._heap.frame(state, ()) as _roots:
         try:
             try:
-                value_1 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                value_1 = state.global____locked_npm_1e2880fe9a.get()
                 value_2 = _Cell(value_1)
-                value_3 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                value_3 = state.global____locked_npm_dbfd15c1bd.get()
                 value_4 = _Cell(value_3)
                 value_5 = state.global_packages_client_ui_primitives_src_Toast__d0f1e8d6d3.get()
                 value_6 = _Cell(value_5)

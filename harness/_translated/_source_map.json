@@ -5651,7 +5651,7 @@
       "python_module": "harness._translated.units.packages.client.ui_primitives.src.icons.index_109ac31926.functions.part_8",
       "python_name": "fn_packages_client_ui_primitives_src_icons__e2afed991a",
       "source_file": "/sources/deepseek-harness/packages/client/ui-primitives/src/icons/index.tsx",
-      "symbol": "t2p_module_reference____tagcompiler_target_npm_catalog_evidence_20261017_cache_packages_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_jsx_runtime_js",
+      "symbol": "t2p_module_reference____locked_npm_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_jsx_runtime_js",
       "type_arguments": [],
       "unit": "packages_client_ui_primitives_src_icons_index_tsx"
     },
@@ -7994,7 +7994,7 @@
       "python_module": "harness._translated.units.packages.client.ui_primitives.src.Toast_0c927e93b7",
       "python_name": "fn_packages_client_ui_primitives_src_Toast__22b7eca7da",
       "source_file": "/sources/deepseek-harness/packages/client/ui-primitives/src/Toast.tsx",
-      "symbol": "t2p_module_reference____tagcompiler_target_npm_catalog_evidence_20261017_cache_packages_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_jsx_runtime_js",
+      "symbol": "t2p_module_reference____locked_npm_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_jsx_runtime_js",
       "type_arguments": [],
       "unit": "packages_client_ui_primitives_src_Toast_tsx"
     },
@@ -8005,7 +8005,7 @@
       "python_module": "harness._translated.units.packages.client.ui_primitives.src.Toast_0c927e93b7",
       "python_name": "fn_packages_client_ui_primitives_src_Toast__2cfcb7d4d9",
       "source_file": "/sources/deepseek-harness/packages/client/ui-primitives/src/Toast.tsx",
-      "symbol": "t2p_module_reference____tagcompiler_target_npm_catalog_evidence_20261017_cache_packages_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_index_js",
+      "symbol": "t2p_module_reference____locked_npm_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_index_js",
       "type_arguments": [],
       "unit": "packages_client_ui_primitives_src_Toast_tsx"
     },
@@ -8016,7 +8016,7 @@
       "python_module": "harness._translated.units.packages.client.ui_primitives.src.Toast_0c927e93b7",
       "python_name": "fn_packages_client_ui_primitives_src_Toast__e3bdacd5aa",
       "source_file": "/sources/deepseek-harness/packages/client/ui-primitives/src/Toast.tsx",
-      "symbol": "t2p_module_reference____tagcompiler_target_npm_catalog_evidence_20261017_cache_packages_e66e2740aa7ead945bd3d2cd1f9f463380714e1f76e75ff295b2886e97bb4e91b17c9fbd92fe812e42c15c88e3b296e06e720136a948db7b519d3593d2c9d423_package_index_js",
+      "symbol": "t2p_module_reference____locked_npm_e66e2740aa7ead945bd3d2cd1f9f463380714e1f76e75ff295b2886e97bb4e91b17c9fbd92fe812e42c15c88e3b296e06e720136a948db7b519d3593d2c9d423_package_index_js",
       "type_arguments": [],
       "unit": "packages_client_ui_primitives_src_Toast_tsx"
     },
@@ -8357,7 +8357,7 @@
       "python_module": "harness._translated.units.packages.client.ui_primitives.src.StateDot_948fa7521e",
       "python_name": "fn_packages_client_ui_primitives_src_StateD_1e27cfcd02",
       "source_file": "/sources/deepseek-harness/packages/client/ui-primitives/src/StateDot.tsx",
-      "symbol": "t2p_module_reference____tagcompiler_target_npm_catalog_evidence_20261017_cache_packages_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_jsx_runtime_js",
+      "symbol": "t2p_module_reference____locked_npm_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_jsx_runtime_js",
       "type_arguments": [],
       "unit": "packages_client_ui_primitives_src_StateDot_tsx"
     },
@@ -8368,7 +8368,7 @@
       "python_module": "harness._translated.units.packages.client.ui_primitives.src.StateDot_948fa7521e",
       "python_name": "fn_packages_client_ui_primitives_src_StateD_3669a64736",
       "source_file": "/sources/deepseek-harness/packages/client/ui-primitives/src/StateDot.tsx",
-      "symbol": "t2p_module_reference____tagcompiler_target_npm_catalog_evidence_20261017_cache_packages_7989b441606d52b0566561b4777f3a386030d7a67df793e2395a3607b6e35926c779d1a5e5ed1959aabae6438681448d7ac1080e407d2126d383f24af5d84264_package_dist_clsx_mjs",
+      "symbol": "t2p_module_reference____locked_npm_7989b441606d52b0566561b4777f3a386030d7a67df793e2395a3607b6e35926c779d1a5e5ed1959aabae6438681448d7ac1080e407d2126d383f24af5d84264_package_dist_clsx_mjs",
       "type_arguments": [],
       "unit": "packages_client_ui_primitives_src_StateDot_tsx"
     },
@@ -8555,7 +8555,7 @@
       "python_module": "harness._translated.units.apps.desktop.src.client.WelcomePage_884aed1ea2.functions.part_8",
       "python_name": "fn_apps_desktop_src_client_WelcomePage_tsx__409e8e65f0",
       "source_file": "/sources/deepseek-harness/apps/desktop/src/client/WelcomePage.tsx",
-      "symbol": "t2p_module_reference____tagcompiler_target_npm_catalog_evidence_20261017_cache_packages_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_jsx_runtime_js",
+      "symbol": "t2p_module_reference____locked_npm_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_jsx_runtime_js",
       "type_arguments": [],
       "unit": "apps_desktop_src_client_WelcomePage_tsx"
     },
@@ -8566,7 +8566,7 @@
       "python_module": "harness._translated.units.apps.desktop.src.client.WelcomePage_884aed1ea2.functions.part_0",
       "python_name": "fn_apps_desktop_src_client_WelcomePage_tsx__fb429e83e8",
       "source_file": "/sources/deepseek-harness/apps/desktop/src/client/WelcomePage.tsx",
-      "symbol": "t2p_module_reference____tagcompiler_target_npm_catalog_evidence_20261017_cache_packages_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_index_js",
+      "symbol": "t2p_module_reference____locked_npm_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_index_js",
       "type_arguments": [],
       "unit": "apps_desktop_src_client_WelcomePage_tsx"
     },
@@ -10744,7 +10744,7 @@
       "python_module": "harness._translated.units.apps.desktop.src.client.welcome_503b2fcb57",
       "python_name": "fn_apps_desktop_src_client_welcome_tsx_t2p__6984cbd1ca",
       "source_file": "/sources/deepseek-harness/apps/desktop/src/client/welcome.tsx",
-      "symbol": "t2p_module_reference____tagcompiler_target_npm_catalog_evidence_20261017_cache_packages_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_jsx_runtime_js",
+      "symbol": "t2p_module_reference____locked_npm_c12fa1020252851d0a844bcf240adfb8f54dd7e1f3d6dd18ea7e632eb1906e46f8bab80f13fd11bdefb590c075bffa16807826e1621c57e8bb176a53563fb689_package_jsx_runtime_js",
       "type_arguments": [],
       "unit": "apps_desktop_src_client_welcome_tsx"
     },
@@ -10755,7 +10755,7 @@
       "python_module": "harness._translated.units.apps.desktop.src.client.welcome_503b2fcb57",
       "python_name": "fn_apps_desktop_src_client_welcome_tsx_t2p__bfd2739953",
       "source_file": "/sources/deepseek-harness/apps/desktop/src/client/welcome.tsx",
-      "symbol": "t2p_module_reference____tagcompiler_target_npm_catalog_evidence_20261017_cache_packages_e66e2740aa7ead945bd3d2cd1f9f463380714e1f76e75ff295b2886e97bb4e91b17c9fbd92fe812e42c15c88e3b296e06e720136a948db7b519d3593d2c9d423_package_client_js",
+      "symbol": "t2p_module_reference____locked_npm_e66e2740aa7ead945bd3d2cd1f9f463380714e1f76e75ff295b2886e97bb4e91b17c9fbd92fe812e42c15c88e3b296e06e720136a948db7b519d3593d2c9d423_package_client_js",
       "type_arguments": [],
       "unit": "apps_desktop_src_client_welcome_tsx"
     },
@@ -10766,7 +10766,7 @@
       "python_module": "harness._translated.units.apps.desktop.src.client.welcome_503b2fcb57",
       "python_name": "fn_apps_desktop_src_client_welcome_tsx_t2p__f5eafd20ab",
       "source_file": "/sources/deepseek-harness/apps/desktop/src/client/welcome.tsx",
-      "symbol": "t2p_module_reference____tagcompiler_target_npm_catalog_evidence_20261017_cache_packages_e66e2740aa7ead945bd3d2cd1f9f463380714e1f76e75ff295b2886e97bb4e91b17c9fbd92fe812e42c15c88e3b296e06e720136a948db7b519d3593d2c9d423_package_index_js",
+      "symbol": "t2p_module_reference____locked_npm_e66e2740aa7ead945bd3d2cd1f9f463380714e1f76e75ff295b2886e97bb4e91b17c9fbd92fe812e42c15c88e3b296e06e720136a948db7b519d3593d2c9d423_package_index_js",
       "type_arguments": [],
       "unit": "apps_desktop_src_client_welcome_tsx"
     },

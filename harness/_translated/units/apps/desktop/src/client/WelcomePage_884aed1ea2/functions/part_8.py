@@ -15,7 +15,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__409e8e65f0(state):
     with state._heap.lock:
         _leaf_result = None
         try:
-            value_1 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+            value_1 = state.global____locked_npm_1e2880fe9a.get()
             _leaf_result = value_1
             return _leaf_result
         finally:

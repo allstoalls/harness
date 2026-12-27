@@ -946,7 +946,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_491 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_491 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_491)
                         value_492 = _Cell(value_491)
                         _roots.operands[-1].append(value_492)
@@ -1252,7 +1252,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_598 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_598 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_598)
                         value_599 = _Cell(value_598)
                         _roots.operands[-1].append(value_599)
@@ -1562,7 +1562,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                 _roots.operands[-1].append(value_706)
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_707 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_707 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_707)
                         value_708 = _Cell(value_707)
                         _roots.operands[-1].append(value_708)
@@ -1648,7 +1648,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                 _roots.operands[-1].append(value_751)
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_752 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_752 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_752)
                         value_753 = _Cell(value_752)
                         _roots.operands[-1].append(value_753)
@@ -1730,7 +1730,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_795 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_795 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_795)
                         value_796 = _Cell(value_795)
                         _roots.operands[-1].append(value_796)
@@ -2039,7 +2039,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                 _roots.operands[-1].append(value_902)
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_903 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_903 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_903)
                         value_904 = _Cell(value_903)
                         _roots.operands[-1].append(value_904)
@@ -2120,7 +2120,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_945 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_945 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_945)
                         value_946 = _Cell(value_945)
                         _roots.operands[-1].append(value_946)
@@ -2426,7 +2426,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1052 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1052 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1052)
                         value_1053 = _Cell(value_1052)
                         _roots.operands[-1].append(value_1053)
@@ -2732,7 +2732,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1159 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1159 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1159)
                         value_1160 = _Cell(value_1159)
                         _roots.operands[-1].append(value_1160)
@@ -3080,7 +3080,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1287 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1287 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1287)
                         value_1288 = _Cell(value_1287)
                         _roots.operands[-1].append(value_1288)
@@ -3386,7 +3386,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1394 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1394 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1394)
                         value_1395 = _Cell(value_1394)
                         _roots.operands[-1].append(value_1395)
@@ -3692,7 +3692,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1501 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1501 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1501)
                         value_1502 = _Cell(value_1501)
                         _roots.operands[-1].append(value_1502)
@@ -4002,7 +4002,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                 _roots.operands[-1].append(value_1609)
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1610 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1610 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1610)
                         value_1611 = _Cell(value_1610)
                         _roots.operands[-1].append(value_1611)
@@ -4088,7 +4088,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                 _roots.operands[-1].append(value_1654)
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1655 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1655 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1655)
                         value_1656 = _Cell(value_1655)
                         _roots.operands[-1].append(value_1656)
@@ -4174,7 +4174,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                 _roots.operands[-1].append(value_1699)
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1700 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1700 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1700)
                         value_1701 = _Cell(value_1700)
                         _roots.operands[-1].append(value_1701)
@@ -4260,7 +4260,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                 _roots.operands[-1].append(value_1744)
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1745 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1745 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1745)
                         value_1746 = _Cell(value_1745)
                         _roots.operands[-1].append(value_1746)
@@ -4345,7 +4345,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                 _roots.operands[-1].append(value_1788)
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1789 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1789 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1789)
                         value_1790 = _Cell(value_1789)
                         _roots.operands[-1].append(value_1790)
@@ -4430,7 +4430,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                 _roots.operands[-1].append(value_1832)
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1833 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1833 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1833)
                         value_1834 = _Cell(value_1833)
                         _roots.operands[-1].append(value_1834)
@@ -4512,7 +4512,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1876 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1876 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1876)
                         value_1877 = _Cell(value_1876)
                         _roots.operands[-1].append(value_1877)
@@ -4680,7 +4680,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_1967 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_1967 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_1967)
                         value_1968 = _Cell(value_1967)
                         _roots.operands[-1].append(value_1968)
@@ -4842,7 +4842,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_2055 = state.global____tagcompiler_target_npm_catalog_eviden_dbfd15c1bd.get()
+                        value_2055 = state.global____locked_npm_dbfd15c1bd.get()
                         _roots.operands[-1].append(value_2055)
                         value_2056 = _Cell(value_2055)
                         _roots.operands[-1].append(value_2056)
@@ -5362,7 +5362,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
             with _roots.heap.statement_context:
                 with _roots.heap.scope_context:
                     with _roots.heap.statement_context:
-                        value_2329 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                        value_2329 = state.global____locked_npm_1e2880fe9a.get()
                         _roots.operands[-1].append(value_2329)
                         value_2330 = _Cell(value_2329)
                         _roots.operands[-1].append(value_2330)
@@ -5374,7 +5374,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                         _roots.operands[-1].append(value_2333)
                         local_t2p_l17483_139b30ebec_2333 = _roots.bind(_Cell(value_2333))
                     with _roots.heap.statement_context:
-                        value_2335 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                        value_2335 = state.global____locked_npm_1e2880fe9a.get()
                         _roots.operands[-1].append(value_2335)
                         value_2336 = _Cell(value_2335)
                         _roots.operands[-1].append(value_2336)
@@ -5386,7 +5386,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                         _roots.operands[-1].append(value_2339)
                         local_t2p_l17484_64059f85d5_2339 = _roots.bind(_Cell(value_2339))
                     with _roots.heap.statement_context:
-                        value_2341 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                        value_2341 = state.global____locked_npm_1e2880fe9a.get()
                         _roots.operands[-1].append(value_2341)
                         value_2342 = _Cell(value_2341)
                         _roots.operands[-1].append(value_2342)
@@ -5435,7 +5435,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                             if value_2363:
                                 with _roots.heap.scope_context:
                                     with _roots.heap.statement_context:
-                                        value_2365 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_2365 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_2365)
                                         value_2366 = _Cell(value_2365)
                                         _roots.operands[-1].append(value_2366)
@@ -5447,7 +5447,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         _roots.operands[-1].append(value_2369)
                                         local_t2p_l17489_eba5d85e23_2369 = _roots.bind(_Cell(value_2369))
                                     with _roots.heap.statement_context:
-                                        value_2371 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_2371 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_2371)
                                         value_2372 = _Cell(value_2371)
                                         _roots.operands[-1].append(value_2372)
@@ -5602,7 +5602,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                         _roots.operands[-1].append(value_2446)
                         with _roots.heap.scope_context:
                             with _roots.heap.statement_context:
-                                value_2447 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                value_2447 = state.global____locked_npm_1e2880fe9a.get()
                                 _roots.operands[-1].append(value_2447)
                                 value_2448 = _Cell(value_2447)
                                 _roots.operands[-1].append(value_2448)
@@ -5614,7 +5614,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                 _roots.operands[-1].append(value_2451)
                                 local_t2p_l17495_111c2cc1b0_2451 = _roots.bind(_Cell(value_2451))
                             with _roots.heap.statement_context:
-                                value_2453 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                value_2453 = state.global____locked_npm_1e2880fe9a.get()
                                 _roots.operands[-1].append(value_2453)
                                 value_2454 = _Cell(value_2453)
                                 _roots.operands[-1].append(value_2454)
@@ -5724,7 +5724,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                         _roots.operands[-1].append(value_2507)
                         with _roots.heap.scope_context:
                             with _roots.heap.statement_context:
-                                value_2508 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                value_2508 = state.global____locked_npm_1e2880fe9a.get()
                                 _roots.operands[-1].append(value_2508)
                                 value_2509 = _Cell(value_2508)
                                 _roots.operands[-1].append(value_2509)
@@ -5736,7 +5736,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                 _roots.operands[-1].append(value_2512)
                                 local_t2p_l17501_4003e7f4ec_2512 = _roots.bind(_Cell(value_2512))
                             with _roots.heap.statement_context:
-                                value_2514 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                value_2514 = state.global____locked_npm_1e2880fe9a.get()
                                 _roots.operands[-1].append(value_2514)
                                 value_2515 = _Cell(value_2514)
                                 _roots.operands[-1].append(value_2515)
@@ -5808,7 +5808,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                 _roots.operands[-1].append(value_2548)
                                 with _roots.heap.scope_context:
                                     with _roots.heap.statement_context:
-                                        value_2549 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_2549 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_2549)
                                         value_2550 = _Cell(value_2549)
                                         _roots.operands[-1].append(value_2550)
@@ -5820,7 +5820,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         _roots.operands[-1].append(value_2553)
                                         local_t2p_l17506_1a0a59dc4c_2553 = _roots.bind(_Cell(value_2553))
                                     with _roots.heap.statement_context:
-                                        value_2555 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_2555 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_2555)
                                         value_2556 = _Cell(value_2555)
                                         _roots.operands[-1].append(value_2556)
@@ -5986,7 +5986,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                 _roots.operands[-1].append(value_2637)
                                 with _roots.heap.scope_context:
                                     with _roots.heap.statement_context:
-                                        value_2638 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_2638 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_2638)
                                         value_2639 = _Cell(value_2638)
                                         _roots.operands[-1].append(value_2639)
@@ -5998,7 +5998,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         _roots.operands[-1].append(value_2642)
                                         local_t2p_l17512_bce379c0e7_2642 = _roots.bind(_Cell(value_2642))
                                     with _roots.heap.statement_context:
-                                        value_2644 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_2644 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_2644)
                                         value_2645 = _Cell(value_2644)
                                         _roots.operands[-1].append(value_2645)
@@ -6099,7 +6099,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_2695():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_2696 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_2696 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_2696)
                                                     value_2697 = _Cell(value_2696)
                                                     _roots.operands[-1].append(value_2697)
@@ -6111,7 +6111,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_2700)
                                                     local_t2p_l17517_00d3efe0ad_2700 = _roots.bind(_Cell(value_2700))
                                                 with _roots.heap.statement_context:
-                                                    value_2702 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_2702 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_2702)
                                                     value_2703 = _Cell(value_2702)
                                                     _roots.operands[-1].append(value_2703)
@@ -6158,7 +6158,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_2723)
                                                     with _roots.heap.scope_context:
                                                         with _roots.heap.statement_context:
-                                                            value_2724 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_2724 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_2724)
                                                             value_2725 = _Cell(value_2724)
                                                             _roots.operands[-1].append(value_2725)
@@ -6170,7 +6170,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                             _roots.operands[-1].append(value_2728)
                                                             local_t2p_l17522_857ca3dc4f_2728 = _roots.bind(_Cell(value_2728))
                                                         with _roots.heap.statement_context:
-                                                            value_2730 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_2730 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_2730)
                                                             value_2731 = _Cell(value_2730)
                                                             _roots.operands[-1].append(value_2731)
@@ -6285,7 +6285,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_2782)
                                                     with _roots.heap.scope_context:
                                                         with _roots.heap.statement_context:
-                                                            value_2783 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_2783 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_2783)
                                                             value_2784 = _Cell(value_2783)
                                                             _roots.operands[-1].append(value_2784)
@@ -6297,7 +6297,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                             _roots.operands[-1].append(value_2787)
                                                             local_t2p_l17528_fc859b47c0_2787 = _roots.bind(_Cell(value_2787))
                                                         with _roots.heap.statement_context:
-                                                            value_2789 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_2789 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_2789)
                                                             value_2790 = _Cell(value_2789)
                                                             _roots.operands[-1].append(value_2790)
@@ -6412,7 +6412,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_2841)
                                                     with _roots.heap.scope_context:
                                                         with _roots.heap.statement_context:
-                                                            value_2842 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_2842 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_2842)
                                                             value_2843 = _Cell(value_2842)
                                                             _roots.operands[-1].append(value_2843)
@@ -6424,7 +6424,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                             _roots.operands[-1].append(value_2846)
                                                             local_t2p_l17534_75a5bdab9c_2846 = _roots.bind(_Cell(value_2846))
                                                         with _roots.heap.statement_context:
-                                                            value_2848 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_2848 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_2848)
                                                             value_2849 = _Cell(value_2848)
                                                             _roots.operands[-1].append(value_2849)
@@ -6606,7 +6606,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_2936():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_2937 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_2937 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_2937)
                                                     value_2938 = _Cell(value_2937)
                                                     _roots.operands[-1].append(value_2938)
@@ -6618,7 +6618,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_2941)
                                                     local_t2p_l17541_8e9141232f_2941 = _roots.bind(_Cell(value_2941))
                                                 with _roots.heap.statement_context:
-                                                    value_2943 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_2943 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_2943)
                                                     value_2944 = _Cell(value_2943)
                                                     _roots.operands[-1].append(value_2944)
@@ -6822,7 +6822,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                 _roots.operands[-1].append(value_3042)
                                 with _roots.heap.scope_context:
                                     with _roots.heap.statement_context:
-                                        value_3043 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_3043 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_3043)
                                         value_3044 = _Cell(value_3043)
                                         _roots.operands[-1].append(value_3044)
@@ -6834,7 +6834,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         _roots.operands[-1].append(value_3047)
                                         local_t2p_l17548_3dab70b15b_3047 = _roots.bind(_Cell(value_3047))
                                     with _roots.heap.statement_context:
-                                        value_3049 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_3049 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_3049)
                                         value_3050 = _Cell(value_3049)
                                         _roots.operands[-1].append(value_3050)
@@ -7007,7 +7007,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_3136():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_3137 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_3137 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_3137)
                                                     value_3138 = _Cell(value_3137)
                                                     _roots.operands[-1].append(value_3138)
@@ -7019,7 +7019,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_3141)
                                                     local_t2p_l17553_c74db7ba7f_3141 = _roots.bind(_Cell(value_3141))
                                                 with _roots.heap.statement_context:
-                                                    value_3143 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_3143 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_3143)
                                                     value_3144 = _Cell(value_3143)
                                                     _roots.operands[-1].append(value_3144)
@@ -7066,7 +7066,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_3164)
                                                     with _roots.heap.scope_context:
                                                         with _roots.heap.statement_context:
-                                                            value_3165 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_3165 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_3165)
                                                             value_3166 = _Cell(value_3165)
                                                             _roots.operands[-1].append(value_3166)
@@ -7078,7 +7078,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                             _roots.operands[-1].append(value_3169)
                                                             local_t2p_l17558_f381f11a46_3169 = _roots.bind(_Cell(value_3169))
                                                         with _roots.heap.statement_context:
-                                                            value_3171 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_3171 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_3171)
                                                             value_3172 = _Cell(value_3171)
                                                             _roots.operands[-1].append(value_3172)
@@ -7209,7 +7209,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_3231)
                                                     with _roots.heap.scope_context:
                                                         with _roots.heap.statement_context:
-                                                            value_3232 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_3232 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_3232)
                                                             value_3233 = _Cell(value_3232)
                                                             _roots.operands[-1].append(value_3233)
@@ -7221,7 +7221,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                             _roots.operands[-1].append(value_3236)
                                                             local_t2p_l17564_a2fa8082b6_3236 = _roots.bind(_Cell(value_3236))
                                                         with _roots.heap.statement_context:
-                                                            value_3238 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_3238 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_3238)
                                                             value_3239 = _Cell(value_3238)
                                                             _roots.operands[-1].append(value_3239)
@@ -7419,7 +7419,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_3334():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_3335 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_3335 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_3335)
                                                     value_3336 = _Cell(value_3335)
                                                     _roots.operands[-1].append(value_3336)
@@ -7431,7 +7431,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_3339)
                                                     local_t2p_l17571_beac22655a_3339 = _roots.bind(_Cell(value_3339))
                                                 with _roots.heap.statement_context:
-                                                    value_3341 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_3341 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_3341)
                                                     value_3342 = _Cell(value_3341)
                                                     _roots.operands[-1].append(value_3342)
@@ -7485,7 +7485,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_3366)
                                                     with _roots.heap.scope_context:
                                                         with _roots.heap.statement_context:
-                                                            value_3367 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_3367 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_3367)
                                                             value_3368 = _Cell(value_3367)
                                                             _roots.operands[-1].append(value_3368)
@@ -7497,7 +7497,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                             _roots.operands[-1].append(value_3371)
                                                             local_t2p_l17576_c469d2f803_3371 = _roots.bind(_Cell(value_3371))
                                                         with _roots.heap.statement_context:
-                                                            value_3373 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_3373 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_3373)
                                                             value_3374 = _Cell(value_3373)
                                                             _roots.operands[-1].append(value_3374)
@@ -7651,7 +7651,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_3445)
                                                     with _roots.heap.scope_context:
                                                         with _roots.heap.statement_context:
-                                                            value_3446 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_3446 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_3446)
                                                             value_3447 = _Cell(value_3446)
                                                             _roots.operands[-1].append(value_3447)
@@ -7663,7 +7663,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                             _roots.operands[-1].append(value_3450)
                                                             local_t2p_l17582_e70f5975ee_3450 = _roots.bind(_Cell(value_3450))
                                                         with _roots.heap.statement_context:
-                                                            value_3452 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_3452 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_3452)
                                                             value_3453 = _Cell(value_3452)
                                                             _roots.operands[-1].append(value_3453)
@@ -8004,7 +8004,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_3625)
                                                     with _roots.heap.scope_context:
                                                         with _roots.heap.statement_context:
-                                                            value_3626 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_3626 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_3626)
                                                             value_3627 = _Cell(value_3626)
                                                             _roots.operands[-1].append(value_3627)
@@ -8016,7 +8016,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                             _roots.operands[-1].append(value_3630)
                                                             local_t2p_l17588_8a1bf90341_3630 = _roots.bind(_Cell(value_3630))
                                                         with _roots.heap.statement_context:
-                                                            value_3632 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_3632 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_3632)
                                                             value_3633 = _Cell(value_3632)
                                                             _roots.operands[-1].append(value_3633)
@@ -8339,7 +8339,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                 _roots.operands[-1].append(value_3794)
                                 with _roots.heap.scope_context:
                                     with _roots.heap.statement_context:
-                                        value_3795 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_3795 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_3795)
                                         value_3796 = _Cell(value_3795)
                                         _roots.operands[-1].append(value_3796)
@@ -8351,7 +8351,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         _roots.operands[-1].append(value_3799)
                                         local_t2p_l17596_7c14fd604c_3799 = _roots.bind(_Cell(value_3799))
                                     with _roots.heap.statement_context:
-                                        value_3801 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_3801 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_3801)
                                         value_3802 = _Cell(value_3801)
                                         _roots.operands[-1].append(value_3802)
@@ -8506,7 +8506,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_3881():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_3882 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_3882 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_3882)
                                                     value_3883 = _Cell(value_3882)
                                                     _roots.operands[-1].append(value_3883)
@@ -8518,7 +8518,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_3886)
                                                     local_t2p_l17601_a833f65e46_3886 = _roots.bind(_Cell(value_3886))
                                                 with _roots.heap.statement_context:
-                                                    value_3888 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_3888 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_3888)
                                                     value_3889 = _Cell(value_3888)
                                                     _roots.operands[-1].append(value_3889)
@@ -8653,7 +8653,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_3951():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_3952 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_3952 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_3952)
                                                     value_3953 = _Cell(value_3952)
                                                     _roots.operands[-1].append(value_3953)
@@ -8665,7 +8665,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_3956)
                                                     local_t2p_l17607_16f6c5a054_3956 = _roots.bind(_Cell(value_3956))
                                                 with _roots.heap.statement_context:
-                                                    value_3958 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_3958 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_3958)
                                                     value_3959 = _Cell(value_3958)
                                                     _roots.operands[-1].append(value_3959)
@@ -8893,7 +8893,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_4070():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_4071 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_4071 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_4071)
                                                     value_4072 = _Cell(value_4071)
                                                     _roots.operands[-1].append(value_4072)
@@ -8905,7 +8905,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_4075)
                                                     local_t2p_l17614_28e6e5625c_4075 = _roots.bind(_Cell(value_4075))
                                                 with _roots.heap.statement_context:
-                                                    value_4077 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_4077 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_4077)
                                                     value_4078 = _Cell(value_4077)
                                                     _roots.operands[-1].append(value_4078)
@@ -9388,7 +9388,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                 _roots.operands[-1].append(value_4323)
                                 with _roots.heap.scope_context:
                                     with _roots.heap.statement_context:
-                                        value_4324 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_4324 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_4324)
                                         value_4325 = _Cell(value_4324)
                                         _roots.operands[-1].append(value_4325)
@@ -9400,7 +9400,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         _roots.operands[-1].append(value_4328)
                                         local_t2p_l17623_4850896fcf_4328 = _roots.bind(_Cell(value_4328))
                                     with _roots.heap.statement_context:
-                                        value_4330 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_4330 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_4330)
                                         value_4331 = _Cell(value_4330)
                                         _roots.operands[-1].append(value_4331)
@@ -9501,7 +9501,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_4381():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_4382 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_4382 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_4382)
                                                     value_4383 = _Cell(value_4382)
                                                     _roots.operands[-1].append(value_4383)
@@ -9513,7 +9513,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_4386)
                                                     local_t2p_l17628_43bdf8c26b_4386 = _roots.bind(_Cell(value_4386))
                                                 with _roots.heap.statement_context:
-                                                    value_4388 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_4388 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_4388)
                                                     value_4389 = _Cell(value_4388)
                                                     _roots.operands[-1].append(value_4389)
@@ -9656,7 +9656,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_4458)
                                                     with _roots.heap.scope_context:
                                                         with _roots.heap.statement_context:
-                                                            value_4459 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_4459 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_4459)
                                                             value_4460 = _Cell(value_4459)
                                                             _roots.operands[-1].append(value_4460)
@@ -9668,7 +9668,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                             _roots.operands[-1].append(value_4463)
                                                             local_t2p_l17633_a380452e14_4463 = _roots.bind(_Cell(value_4463))
                                                         with _roots.heap.statement_context:
-                                                            value_4465 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                            value_4465 = state.global____locked_npm_1e2880fe9a.get()
                                                             _roots.operands[-1].append(value_4465)
                                                             value_4466 = _Cell(value_4465)
                                                             _roots.operands[-1].append(value_4466)
@@ -9869,7 +9869,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_4566():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_4567 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_4567 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_4567)
                                                     value_4568 = _Cell(value_4567)
                                                     _roots.operands[-1].append(value_4568)
@@ -9881,7 +9881,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_4571)
                                                     local_t2p_l17640_ab98d895af_4571 = _roots.bind(_Cell(value_4571))
                                                 with _roots.heap.statement_context:
-                                                    value_4573 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_4573 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_4573)
                                                     value_4574 = _Cell(value_4573)
                                                     _roots.operands[-1].append(value_4574)
@@ -10127,7 +10127,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_4694():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_4695 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_4695 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_4695)
                                                     value_4696 = _Cell(value_4695)
                                                     _roots.operands[-1].append(value_4696)
@@ -10139,7 +10139,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_4699)
                                                     local_t2p_l17646_e2d445e632_4699 = _roots.bind(_Cell(value_4699))
                                                 with _roots.heap.statement_context:
-                                                    value_4701 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_4701 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_4701)
                                                     value_4702 = _Cell(value_4701)
                                                     _roots.operands[-1].append(value_4702)
@@ -10385,7 +10385,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_4822():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_4823 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_4823 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_4823)
                                                     value_4824 = _Cell(value_4823)
                                                     _roots.operands[-1].append(value_4824)
@@ -10397,7 +10397,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_4827)
                                                     local_t2p_l17652_2b3537ed36_4827 = _roots.bind(_Cell(value_4827))
                                                 with _roots.heap.statement_context:
-                                                    value_4829 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_4829 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_4829)
                                                     value_4830 = _Cell(value_4829)
                                                     _roots.operands[-1].append(value_4830)
@@ -10879,7 +10879,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                 _roots.operands[-1].append(value_5071)
                                 with _roots.heap.scope_context:
                                     with _roots.heap.statement_context:
-                                        value_5072 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_5072 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_5072)
                                         value_5073 = _Cell(value_5072)
                                         _roots.operands[-1].append(value_5073)
@@ -10891,7 +10891,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         _roots.operands[-1].append(value_5076)
                                         local_t2p_l17664_192bb07b87_5076 = _roots.bind(_Cell(value_5076))
                                     with _roots.heap.statement_context:
-                                        value_5078 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_5078 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_5078)
                                         value_5079 = _Cell(value_5078)
                                         _roots.operands[-1].append(value_5079)
@@ -10992,7 +10992,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_5129():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_5130 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_5130 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_5130)
                                                     value_5131 = _Cell(value_5130)
                                                     _roots.operands[-1].append(value_5131)
@@ -11004,7 +11004,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_5134)
                                                     local_t2p_l17669_d219755730_5134 = _roots.bind(_Cell(value_5134))
                                                 with _roots.heap.statement_context:
-                                                    value_5136 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_5136 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_5136)
                                                     value_5137 = _Cell(value_5136)
                                                     _roots.operands[-1].append(value_5137)
@@ -11225,7 +11225,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_5243():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_5244 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_5244 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_5244)
                                                     value_5245 = _Cell(value_5244)
                                                     _roots.operands[-1].append(value_5245)
@@ -11237,7 +11237,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_5248)
                                                     local_t2p_l17675_3bc25e334b_5248 = _roots.bind(_Cell(value_5248))
                                                 with _roots.heap.statement_context:
-                                                    value_5250 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_5250 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_5250)
                                                     value_5251 = _Cell(value_5250)
                                                     _roots.operands[-1].append(value_5251)
@@ -11539,7 +11539,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                 _roots.operands[-1].append(value_5399)
                                 with _roots.heap.scope_context:
                                     with _roots.heap.statement_context:
-                                        value_5400 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_5400 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_5400)
                                         value_5401 = _Cell(value_5400)
                                         _roots.operands[-1].append(value_5401)
@@ -11551,7 +11551,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         _roots.operands[-1].append(value_5404)
                                         local_t2p_l17682_d019ba53c1_5404 = _roots.bind(_Cell(value_5404))
                                     with _roots.heap.statement_context:
-                                        value_5406 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                        value_5406 = state.global____locked_npm_1e2880fe9a.get()
                                         _roots.operands[-1].append(value_5406)
                                         value_5407 = _Cell(value_5406)
                                         _roots.operands[-1].append(value_5407)
@@ -11652,7 +11652,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_5457():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_5458 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_5458 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_5458)
                                                     value_5459 = _Cell(value_5458)
                                                     _roots.operands[-1].append(value_5459)
@@ -11664,7 +11664,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_5462)
                                                     local_t2p_l17687_01252d1ca0_5462 = _roots.bind(_Cell(value_5462))
                                                 with _roots.heap.statement_context:
-                                                    value_5464 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_5464 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_5464)
                                                     value_5465 = _Cell(value_5464)
                                                     _roots.operands[-1].append(value_5465)
@@ -11972,7 +11972,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_5615():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_5616 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_5616 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_5616)
                                                     value_5617 = _Cell(value_5616)
                                                     _roots.operands[-1].append(value_5617)
@@ -11984,7 +11984,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_5620)
                                                     local_t2p_l17698_18cc325431_5620 = _roots.bind(_Cell(value_5620))
                                                 with _roots.heap.statement_context:
-                                                    value_5622 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_5622 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_5622)
                                                     value_5623 = _Cell(value_5622)
                                                     _roots.operands[-1].append(value_5623)
@@ -12214,7 +12214,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                         def value_5732():
                                             with _roots.heap.scope_context:
                                                 with _roots.heap.statement_context:
-                                                    value_5733 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_5733 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_5733)
                                                     value_5734 = _Cell(value_5733)
                                                     _roots.operands[-1].append(value_5734)
@@ -12226,7 +12226,7 @@ def fn_apps_desktop_src_client_WelcomePage_tsx__8e44bf90d4(state, local_t2p_l172
                                                     _roots.operands[-1].append(value_5737)
                                                     local_t2p_l17704_eb32dc4b39_5737 = _roots.bind(_Cell(value_5737))
                                                 with _roots.heap.statement_context:
-                                                    value_5739 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                                                    value_5739 = state.global____locked_npm_1e2880fe9a.get()
                                                     _roots.operands[-1].append(value_5739)
                                                     value_5740 = _Cell(value_5739)
                                                     _roots.operands[-1].append(value_5740)

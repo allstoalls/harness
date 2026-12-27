@@ -5,11 +5,11 @@ import sys
 
 from pcc_npm_react._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from pcc_npm_react import _values as _storage
-_linked_fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d = False
-def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l43472_66b84bb969_0) -> None:
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d, unit_075e3de9b61f, unit_09eb61e0a42c, unit_1457432df676, unit_16b0b8b12fbf, unit_1d87337c8e7c, unit_232313f05355, unit_265324e68b36, unit_33546270c355, unit_423c4fb4930d, unit_483f83436fb0, unit_51fda80c043a, unit_53b79606af6e, unit_768e921ebb42, unit_80ec6f87fd76, unit_851cbb19034b, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_a476e6428dc0, unit_b937c6a42e19, unit_be1e21d1ef0d, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_ee2d27e671a4, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563, unit_fd4c3d38e002
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d:
+_linked_fn____locked_npm_f457a29b8d = False
+def fn____locked_npm_f457a29b8d(state, local_t2p_l43472_66b84bb969_0) -> None:
+    "Generated function: fn____locked_npm_f457a29b8d"
+    global _linked_fn____locked_npm_f457a29b8d, unit_075e3de9b61f, unit_09eb61e0a42c, unit_1457432df676, unit_16b0b8b12fbf, unit_1d87337c8e7c, unit_232313f05355, unit_265324e68b36, unit_33546270c355, unit_423c4fb4930d, unit_483f83436fb0, unit_51fda80c043a, unit_53b79606af6e, unit_768e921ebb42, unit_80ec6f87fd76, unit_851cbb19034b, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_a476e6428dc0, unit_b937c6a42e19, unit_be1e21d1ef0d, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_ee2d27e671a4, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563, unit_fd4c3d38e002
+    if not _linked_fn____locked_npm_f457a29b8d:
         from pcc_npm_react.units.cjs.react_production_min_75ce561e04.functions import part_7 as unit_075e3de9b61f
         from pcc_npm_react.units.cjs.react_production_min_75ce561e04.functions import part_b as unit_09eb61e0a42c
         from pcc_npm_react.units.cjs.react_production_min_75ce561e04.functions import part_2 as unit_1457432df676
@@ -40,7 +40,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         from pcc_node_runtime.runtime.units.runtime_source import commonjs_843e2d6de5 as unit_fd4c3d38e002
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d = True
+        _linked_fn____locked_npm_f457a29b8d = True
     with state._heap.frame(state, (local_t2p_l43472_66b84bb969_0,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -768,12 +768,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_362)
                 def value_363(capture0):
                     def invoke(argument1, argument2, argument3, argument4):
-                        return unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_e1e77f70f0(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                        return unit_483f83436fb0.fn____locked_npm_e1e77f70f0(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                     def clone():
                         value_364 = capture0.get()
                         value_365 = _Cell(value_364)
                         return value_363(value_365)
-                    return _Function(unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_e1e77f70f0, invoke, clone, state._function_code(unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_e1e77f70f0), (state, capture0,))
+                    return _Function(unit_483f83436fb0.fn____locked_npm_e1e77f70f0, invoke, clone, state._function_code(unit_483f83436fb0.fn____locked_npm_e1e77f70f0), (state, capture0,))
                 value_366 = _roots.keep(value_363(value_362))
                 value_367 = _Cell(value_366)
                 _roots.operands[-1].append(value_367)
@@ -807,14 +807,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_381)
                 def value_382(capture0, capture1):
                     def invoke(argument2, argument3, argument4, argument5):
-                        return unit_ee2d27e671a4.fn____tagcompiler_target_npm_catalog_eviden_5bfaabe985(state, capture0, capture1, _Cell(argument2), _Cell(argument3), _Cell(argument4), _Cell(argument5))
+                        return unit_ee2d27e671a4.fn____locked_npm_5bfaabe985(state, capture0, capture1, _Cell(argument2), _Cell(argument3), _Cell(argument4), _Cell(argument5))
                     def clone():
                         value_383 = capture0.get()
                         value_384 = _Cell(value_383)
                         value_385 = capture1.get()
                         value_386 = _Cell(value_385)
                         return value_382(value_384, value_386)
-                    return _Function(unit_ee2d27e671a4.fn____tagcompiler_target_npm_catalog_eviden_5bfaabe985, invoke, clone, state._function_code(unit_ee2d27e671a4.fn____tagcompiler_target_npm_catalog_eviden_5bfaabe985), (state, capture0, capture1,))
+                    return _Function(unit_ee2d27e671a4.fn____locked_npm_5bfaabe985, invoke, clone, state._function_code(unit_ee2d27e671a4.fn____locked_npm_5bfaabe985), (state, capture0, capture1,))
                 value_387 = _roots.keep(value_382(value_379, value_381))
                 value_388 = _Cell(value_387)
                 _roots.operands[-1].append(value_388)
@@ -840,10 +840,10 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_398)
                 def value_399():
                     def invoke(argument0, argument1, argument2, argument3):
-                        return fn____tagcompiler_target_npm_catalog_eviden_650caa74e3(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                        return fn____locked_npm_650caa74e3(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                     def clone():
                         return value_399()
-                    return _Function(fn____tagcompiler_target_npm_catalog_eviden_650caa74e3, invoke, clone, state._function_code(fn____tagcompiler_target_npm_catalog_eviden_650caa74e3), (state, ))
+                    return _Function(fn____locked_npm_650caa74e3, invoke, clone, state._function_code(fn____locked_npm_650caa74e3), (state, ))
                 value_400 = _roots.keep(value_399())
                 value_401 = _Cell(value_400)
                 _roots.operands[-1].append(value_401)
@@ -877,14 +877,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_415)
                 def value_416(capture0, capture1):
                     def invoke(argument2, argument3, argument4, argument5):
-                        return unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_77a7a6e428(state, capture0, capture1, _Cell(argument2), _Cell(argument3), _Cell(argument4), _Cell(argument5))
+                        return unit_09eb61e0a42c.fn____locked_npm_77a7a6e428(state, capture0, capture1, _Cell(argument2), _Cell(argument3), _Cell(argument4), _Cell(argument5))
                     def clone():
                         value_417 = capture0.get()
                         value_418 = _Cell(value_417)
                         value_419 = capture1.get()
                         value_420 = _Cell(value_419)
                         return value_416(value_418, value_420)
-                    return _Function(unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_77a7a6e428, invoke, clone, state._function_code(unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_77a7a6e428), (state, capture0, capture1,))
+                    return _Function(unit_09eb61e0a42c.fn____locked_npm_77a7a6e428, invoke, clone, state._function_code(unit_09eb61e0a42c.fn____locked_npm_77a7a6e428), (state, capture0, capture1,))
                 value_421 = _roots.keep(value_416(value_413, value_415))
                 value_422 = _Cell(value_421)
                 _roots.operands[-1].append(value_422)
@@ -926,7 +926,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_440)
                 def value_441(capture0, capture1, capture2, capture3):
                     def invoke(argument4, argument5, argument6, argument7):
-                        return unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_d3adeb8bdf(state, capture0, capture1, capture2, capture3, _Cell(argument4), _Cell(argument5), _Cell(argument6), _Cell(argument7))
+                        return unit_a476e6428dc0.fn____locked_npm_d3adeb8bdf(state, capture0, capture1, capture2, capture3, _Cell(argument4), _Cell(argument5), _Cell(argument6), _Cell(argument7))
                     def clone():
                         value_442 = capture0.get()
                         value_443 = _Cell(value_442)
@@ -937,7 +937,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                         value_448 = capture3.get()
                         value_449 = _Cell(value_448)
                         return value_441(value_443, value_445, value_447, value_449)
-                    return _Function(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_d3adeb8bdf, invoke, clone, state._function_code(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_d3adeb8bdf), (state, capture0, capture1, capture2, capture3,))
+                    return _Function(unit_a476e6428dc0.fn____locked_npm_d3adeb8bdf, invoke, clone, state._function_code(unit_a476e6428dc0.fn____locked_npm_d3adeb8bdf), (state, capture0, capture1, capture2, capture3,))
                 value_450 = _roots.keep(value_441(value_434, value_436, value_438, value_440))
                 value_451 = _Cell(value_450)
                 _roots.operands[-1].append(value_451)
@@ -967,12 +967,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_463)
                 def value_464(capture0):
                     def invoke(argument1, argument2, argument3, argument4):
-                        return unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_0f239b7818(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                        return unit_a476e6428dc0.fn____locked_npm_0f239b7818(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                     def clone():
                         value_465 = capture0.get()
                         value_466 = _Cell(value_465)
                         return value_464(value_466)
-                    return _Function(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_0f239b7818, invoke, clone, state._function_code(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_0f239b7818), (state, capture0,))
+                    return _Function(unit_a476e6428dc0.fn____locked_npm_0f239b7818, invoke, clone, state._function_code(unit_a476e6428dc0.fn____locked_npm_0f239b7818), (state, capture0,))
                 value_467 = _roots.keep(value_464(value_463))
                 value_468 = _Cell(value_467)
                 _roots.operands[-1].append(value_468)
@@ -1002,12 +1002,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_480)
                 def value_481(capture0):
                     def invoke(argument1, argument2, argument3, argument4):
-                        return unit_b937c6a42e19.fn____tagcompiler_target_npm_catalog_eviden_4489ef4924(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                        return unit_b937c6a42e19.fn____locked_npm_4489ef4924(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                     def clone():
                         value_482 = capture0.get()
                         value_483 = _Cell(value_482)
                         return value_481(value_483)
-                    return _Function(unit_b937c6a42e19.fn____tagcompiler_target_npm_catalog_eviden_4489ef4924, invoke, clone, state._function_code(unit_b937c6a42e19.fn____tagcompiler_target_npm_catalog_eviden_4489ef4924), (state, capture0,))
+                    return _Function(unit_b937c6a42e19.fn____locked_npm_4489ef4924, invoke, clone, state._function_code(unit_b937c6a42e19.fn____locked_npm_4489ef4924), (state, capture0,))
                 value_484 = _roots.keep(value_481(value_480))
                 value_485 = _Cell(value_484)
                 _roots.operands[-1].append(value_485)
@@ -1033,10 +1033,10 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_495)
                 def value_496():
                     def invoke(argument0, argument1, argument2, argument3):
-                        return fn____tagcompiler_target_npm_catalog_eviden_ee9b5f7ece(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                        return fn____locked_npm_ee9b5f7ece(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                     def clone():
                         return value_496()
-                    return _Function(fn____tagcompiler_target_npm_catalog_eviden_ee9b5f7ece, invoke, clone, state._function_code(fn____tagcompiler_target_npm_catalog_eviden_ee9b5f7ece), (state, ))
+                    return _Function(fn____locked_npm_ee9b5f7ece, invoke, clone, state._function_code(fn____locked_npm_ee9b5f7ece), (state, ))
                 value_497 = _roots.keep(value_496())
                 value_498 = _Cell(value_497)
                 _roots.operands[-1].append(value_498)
@@ -1066,12 +1066,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_510)
                 def value_511(capture0):
                     def invoke(argument1, argument2, argument3, argument4):
-                        return unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_bf79d1eb5b(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                        return unit_483f83436fb0.fn____locked_npm_bf79d1eb5b(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                     def clone():
                         value_512 = capture0.get()
                         value_513 = _Cell(value_512)
                         return value_511(value_513)
-                    return _Function(unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_bf79d1eb5b, invoke, clone, state._function_code(unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_bf79d1eb5b), (state, capture0,))
+                    return _Function(unit_483f83436fb0.fn____locked_npm_bf79d1eb5b, invoke, clone, state._function_code(unit_483f83436fb0.fn____locked_npm_bf79d1eb5b), (state, capture0,))
                 value_514 = _roots.keep(value_511(value_510))
                 value_515 = _Cell(value_514)
                 _roots.operands[-1].append(value_515)
@@ -1133,7 +1133,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_543)
                 def value_544(capture0, capture1, capture2, capture3, capture4, capture5, capture6, capture7, capture8):
                     def invoke(argument9, argument10, argument11, argument12):
-                        return unit_16b0b8b12fbf.fn____tagcompiler_target_npm_catalog_eviden_529a4a2a1f(state, capture0, capture1, capture2, capture3, capture4, capture5, capture6, capture7, capture8, _Cell(argument9), _Cell(argument10), _Cell(argument11), _Cell(argument12))
+                        return unit_16b0b8b12fbf.fn____locked_npm_529a4a2a1f(state, capture0, capture1, capture2, capture3, capture4, capture5, capture6, capture7, capture8, _Cell(argument9), _Cell(argument10), _Cell(argument11), _Cell(argument12))
                     def clone():
                         value_545 = capture0.get()
                         value_546 = _Cell(value_545)
@@ -1154,7 +1154,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                         value_561 = capture8.get()
                         value_562 = _Cell(value_561)
                         return value_544(value_546, value_548, value_550, value_552, value_554, value_556, value_558, value_560, value_562)
-                    return _Function(unit_16b0b8b12fbf.fn____tagcompiler_target_npm_catalog_eviden_529a4a2a1f, invoke, clone, state._function_code(unit_16b0b8b12fbf.fn____tagcompiler_target_npm_catalog_eviden_529a4a2a1f), (state, capture0, capture1, capture2, capture3, capture4, capture5, capture6, capture7, capture8,))
+                    return _Function(unit_16b0b8b12fbf.fn____locked_npm_529a4a2a1f, invoke, clone, state._function_code(unit_16b0b8b12fbf.fn____locked_npm_529a4a2a1f), (state, capture0, capture1, capture2, capture3, capture4, capture5, capture6, capture7, capture8,))
                 value_563 = _roots.keep(value_544(value_527, value_529, value_531, value_533, value_535, value_537, value_539, value_541, value_543))
                 value_564 = _Cell(value_563)
                 _roots.operands[-1].append(value_564)
@@ -1184,12 +1184,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_576)
                 def value_577(capture0):
                     def invoke(argument1, argument2, argument3, argument4):
-                        return unit_768e921ebb42.fn____tagcompiler_target_npm_catalog_eviden_678b562aa8(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                        return unit_768e921ebb42.fn____locked_npm_678b562aa8(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                     def clone():
                         value_578 = capture0.get()
                         value_579 = _Cell(value_578)
                         return value_577(value_579)
-                    return _Function(unit_768e921ebb42.fn____tagcompiler_target_npm_catalog_eviden_678b562aa8, invoke, clone, state._function_code(unit_768e921ebb42.fn____tagcompiler_target_npm_catalog_eviden_678b562aa8), (state, capture0,))
+                    return _Function(unit_768e921ebb42.fn____locked_npm_678b562aa8, invoke, clone, state._function_code(unit_768e921ebb42.fn____locked_npm_678b562aa8), (state, capture0,))
                 value_580 = _roots.keep(value_577(value_576))
                 value_581 = _Cell(value_580)
                 _roots.operands[-1].append(value_581)
@@ -1215,10 +1215,10 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_591)
                 def value_592():
                     def invoke(argument0, argument1, argument2, argument3):
-                        return unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_6552a4fa91(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                        return unit_a476e6428dc0.fn____locked_npm_6552a4fa91(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                     def clone():
                         return value_592()
-                    return _Function(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_6552a4fa91, invoke, clone, state._function_code(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_6552a4fa91), (state, ))
+                    return _Function(unit_a476e6428dc0.fn____locked_npm_6552a4fa91, invoke, clone, state._function_code(unit_a476e6428dc0.fn____locked_npm_6552a4fa91), (state, ))
                 value_593 = _roots.keep(value_592())
                 value_594 = _Cell(value_593)
                 _roots.operands[-1].append(value_594)
@@ -1244,10 +1244,10 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                 _roots.operands[-1].append(value_604)
                 def value_605():
                     def invoke(argument0, argument1, argument2, argument3):
-                        return unit_768e921ebb42.fn____tagcompiler_target_npm_catalog_eviden_a6d8cfd821(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                        return unit_768e921ebb42.fn____locked_npm_a6d8cfd821(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                     def clone():
                         return value_605()
-                    return _Function(unit_768e921ebb42.fn____tagcompiler_target_npm_catalog_eviden_a6d8cfd821, invoke, clone, state._function_code(unit_768e921ebb42.fn____tagcompiler_target_npm_catalog_eviden_a6d8cfd821), (state, ))
+                    return _Function(unit_768e921ebb42.fn____locked_npm_a6d8cfd821, invoke, clone, state._function_code(unit_768e921ebb42.fn____locked_npm_a6d8cfd821), (state, ))
                 value_606 = _roots.keep(value_605())
                 value_607 = _Cell(value_606)
                 _roots.operands[-1].append(value_607)
@@ -2209,10 +2209,10 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                         _roots.operands[-1].append(value_1106)
                         def value_1107():
                             def invoke(argument0, argument1, argument2, argument3):
-                                return unit_53b79606af6e.fn____tagcompiler_target_npm_catalog_eviden_cc5be592ac(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                                return unit_53b79606af6e.fn____locked_npm_cc5be592ac(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                             def clone():
                                 return value_1107()
-                            return _Function(unit_53b79606af6e.fn____tagcompiler_target_npm_catalog_eviden_cc5be592ac, invoke, clone, state._function_code(unit_53b79606af6e.fn____tagcompiler_target_npm_catalog_eviden_cc5be592ac), (state, ))
+                            return _Function(unit_53b79606af6e.fn____locked_npm_cc5be592ac, invoke, clone, state._function_code(unit_53b79606af6e.fn____locked_npm_cc5be592ac), (state, ))
                         value_1108 = _roots.keep(value_1107())
                         value_1109 = _Cell(value_1108)
                         _roots.operands[-1].append(value_1109)
@@ -2242,10 +2242,10 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                         _roots.operands[-1].append(value_1121)
                         def value_1122():
                             def invoke(argument0, argument1, argument2, argument3):
-                                return unit_423c4fb4930d.fn____tagcompiler_target_npm_catalog_eviden_0480ed045f(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                                return unit_423c4fb4930d.fn____locked_npm_0480ed045f(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                             def clone():
                                 return value_1122()
-                            return _Function(unit_423c4fb4930d.fn____tagcompiler_target_npm_catalog_eviden_0480ed045f, invoke, clone, state._function_code(unit_423c4fb4930d.fn____tagcompiler_target_npm_catalog_eviden_0480ed045f), (state, ))
+                            return _Function(unit_423c4fb4930d.fn____locked_npm_0480ed045f, invoke, clone, state._function_code(unit_423c4fb4930d.fn____locked_npm_0480ed045f), (state, ))
                         value_1123 = _roots.keep(value_1122())
                         value_1124 = _Cell(value_1123)
                         _roots.operands[-1].append(value_1124)
@@ -2275,10 +2275,10 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                         _roots.operands[-1].append(value_1136)
                         def value_1137():
                             def invoke(argument0, argument1, argument2, argument3):
-                                return unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_1b4601d9d2(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                                return unit_09eb61e0a42c.fn____locked_npm_1b4601d9d2(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                             def clone():
                                 return value_1137()
-                            return _Function(unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_1b4601d9d2, invoke, clone, state._function_code(unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_1b4601d9d2), (state, ))
+                            return _Function(unit_09eb61e0a42c.fn____locked_npm_1b4601d9d2, invoke, clone, state._function_code(unit_09eb61e0a42c.fn____locked_npm_1b4601d9d2), (state, ))
                         value_1138 = _roots.keep(value_1137())
                         value_1139 = _Cell(value_1138)
                         _roots.operands[-1].append(value_1139)
@@ -2308,10 +2308,10 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                         _roots.operands[-1].append(value_1151)
                         def value_1152():
                             def invoke(argument0, argument1, argument2, argument3):
-                                return unit_265324e68b36.fn____tagcompiler_target_npm_catalog_eviden_ff406492d2(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                                return unit_265324e68b36.fn____locked_npm_ff406492d2(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                             def clone():
                                 return value_1152()
-                            return _Function(unit_265324e68b36.fn____tagcompiler_target_npm_catalog_eviden_ff406492d2, invoke, clone, state._function_code(unit_265324e68b36.fn____tagcompiler_target_npm_catalog_eviden_ff406492d2), (state, ))
+                            return _Function(unit_265324e68b36.fn____locked_npm_ff406492d2, invoke, clone, state._function_code(unit_265324e68b36.fn____locked_npm_ff406492d2), (state, ))
                         value_1153 = _roots.keep(value_1152())
                         value_1154 = _Cell(value_1153)
                         _roots.operands[-1].append(value_1154)
@@ -2469,10 +2469,10 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_1229)
                             def value_1230():
                                 def invoke(argument0, argument1, argument2, argument3):
-                                    return unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_70e8463cf2(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                                    return unit_483f83436fb0.fn____locked_npm_70e8463cf2(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                                 def clone():
                                     return value_1230()
-                                return _Function(unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_70e8463cf2, invoke, clone, state._function_code(unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_70e8463cf2), (state, ))
+                                return _Function(unit_483f83436fb0.fn____locked_npm_70e8463cf2, invoke, clone, state._function_code(unit_483f83436fb0.fn____locked_npm_70e8463cf2), (state, ))
                             value_1231 = _roots.keep(value_1230())
                             value_1232 = _Cell(value_1231)
                             _roots.operands[-1].append(value_1232)
@@ -2545,10 +2545,10 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_1265)
                             def value_1266():
                                 def invoke(argument0, argument1, argument2, argument3):
-                                    return unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_3a4cc5237b(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                                    return unit_09eb61e0a42c.fn____locked_npm_3a4cc5237b(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                                 def clone():
                                     return value_1266()
-                                return _Function(unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_3a4cc5237b, invoke, clone, state._function_code(unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_3a4cc5237b), (state, ))
+                                return _Function(unit_09eb61e0a42c.fn____locked_npm_3a4cc5237b, invoke, clone, state._function_code(unit_09eb61e0a42c.fn____locked_npm_3a4cc5237b), (state, ))
                             value_1267 = _roots.keep(value_1266())
                             value_1268 = _Cell(value_1267)
                             _roots.operands[-1].append(value_1268)
@@ -3303,12 +3303,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                                     _roots.operands[-1].append(value_1650)
                                     def value_1651(capture0):
                                         def invoke(argument1, argument2, argument3, argument4):
-                                            return unit_80ec6f87fd76.fn____tagcompiler_target_npm_catalog_eviden_434fefdc4e(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                            return unit_80ec6f87fd76.fn____locked_npm_434fefdc4e(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                         def clone():
                                             value_1652 = capture0.get()
                                             value_1653 = _Cell(value_1652)
                                             return value_1651(value_1653)
-                                        return _Function(unit_80ec6f87fd76.fn____tagcompiler_target_npm_catalog_eviden_434fefdc4e, invoke, clone, state._function_code(unit_80ec6f87fd76.fn____tagcompiler_target_npm_catalog_eviden_434fefdc4e), (state, capture0,))
+                                        return _Function(unit_80ec6f87fd76.fn____locked_npm_434fefdc4e, invoke, clone, state._function_code(unit_80ec6f87fd76.fn____locked_npm_434fefdc4e), (state, capture0,))
                                     value_1654 = _roots.keep(value_1651(value_1650))
                                     value_1655 = _Cell(value_1654)
                                     _roots.operands[-1].append(value_1655)
@@ -3342,12 +3342,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                                     _roots.operands[-1].append(value_1669)
                                     def value_1670(capture0):
                                         def invoke(argument1, argument2, argument3, argument4):
-                                            return unit_768e921ebb42.fn____tagcompiler_target_npm_catalog_eviden_706014ea8e(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                            return unit_768e921ebb42.fn____locked_npm_706014ea8e(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                         def clone():
                                             value_1671 = capture0.get()
                                             value_1672 = _Cell(value_1671)
                                             return value_1670(value_1672)
-                                        return _Function(unit_768e921ebb42.fn____tagcompiler_target_npm_catalog_eviden_706014ea8e, invoke, clone, state._function_code(unit_768e921ebb42.fn____tagcompiler_target_npm_catalog_eviden_706014ea8e), (state, capture0,))
+                                        return _Function(unit_768e921ebb42.fn____locked_npm_706014ea8e, invoke, clone, state._function_code(unit_768e921ebb42.fn____locked_npm_706014ea8e), (state, capture0,))
                                     value_1673 = _roots.keep(value_1670(value_1669))
                                     value_1674 = _Cell(value_1673)
                                     _roots.operands[-1].append(value_1674)
@@ -3381,12 +3381,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                                     _roots.operands[-1].append(value_1688)
                                     def value_1689(capture0):
                                         def invoke(argument1, argument2, argument3, argument4):
-                                            return unit_265324e68b36.fn____tagcompiler_target_npm_catalog_eviden_26fd1fc161(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                            return unit_265324e68b36.fn____locked_npm_26fd1fc161(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                         def clone():
                                             value_1690 = capture0.get()
                                             value_1691 = _Cell(value_1690)
                                             return value_1689(value_1691)
-                                        return _Function(unit_265324e68b36.fn____tagcompiler_target_npm_catalog_eviden_26fd1fc161, invoke, clone, state._function_code(unit_265324e68b36.fn____tagcompiler_target_npm_catalog_eviden_26fd1fc161), (state, capture0,))
+                                        return _Function(unit_265324e68b36.fn____locked_npm_26fd1fc161, invoke, clone, state._function_code(unit_265324e68b36.fn____locked_npm_26fd1fc161), (state, capture0,))
                                     value_1692 = _roots.keep(value_1689(value_1688))
                                     value_1693 = _Cell(value_1692)
                                     _roots.operands[-1].append(value_1693)
@@ -3420,12 +3420,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                                     _roots.operands[-1].append(value_1707)
                                     def value_1708(capture0):
                                         def invoke(argument1, argument2, argument3, argument4):
-                                            return unit_768e921ebb42.fn____tagcompiler_target_npm_catalog_eviden_06dc34c903(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                            return unit_768e921ebb42.fn____locked_npm_06dc34c903(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                         def clone():
                                             value_1709 = capture0.get()
                                             value_1710 = _Cell(value_1709)
                                             return value_1708(value_1710)
-                                        return _Function(unit_768e921ebb42.fn____tagcompiler_target_npm_catalog_eviden_06dc34c903, invoke, clone, state._function_code(unit_768e921ebb42.fn____tagcompiler_target_npm_catalog_eviden_06dc34c903), (state, capture0,))
+                                        return _Function(unit_768e921ebb42.fn____locked_npm_06dc34c903, invoke, clone, state._function_code(unit_768e921ebb42.fn____locked_npm_06dc34c903), (state, capture0,))
                                     value_1711 = _roots.keep(value_1708(value_1707))
                                     value_1712 = _Cell(value_1711)
                                     _roots.operands[-1].append(value_1712)
@@ -3976,7 +3976,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_1981)
                             def value_1982(capture0, capture1, capture2, capture3, capture4):
                                 def invoke(argument5, argument6, argument7, argument8):
-                                    return unit_075e3de9b61f.fn____tagcompiler_target_npm_catalog_eviden_2436d7d3a2(state, capture0, capture1, capture2, capture3, capture4, _Cell(argument5), _Cell(argument6), _Cell(argument7), _Cell(argument8))
+                                    return unit_075e3de9b61f.fn____locked_npm_2436d7d3a2(state, capture0, capture1, capture2, capture3, capture4, _Cell(argument5), _Cell(argument6), _Cell(argument7), _Cell(argument8))
                                 def clone():
                                     value_1983 = capture0.get()
                                     value_1984 = _Cell(value_1983)
@@ -3989,7 +3989,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                                     value_1991 = capture4.get()
                                     value_1992 = _Cell(value_1991)
                                     return value_1982(value_1984, value_1986, value_1988, value_1990, value_1992)
-                                return _Function(unit_075e3de9b61f.fn____tagcompiler_target_npm_catalog_eviden_2436d7d3a2, invoke, clone, state._function_code(unit_075e3de9b61f.fn____tagcompiler_target_npm_catalog_eviden_2436d7d3a2), (state, capture0, capture1, capture2, capture3, capture4,))
+                                return _Function(unit_075e3de9b61f.fn____locked_npm_2436d7d3a2, invoke, clone, state._function_code(unit_075e3de9b61f.fn____locked_npm_2436d7d3a2), (state, capture0, capture1, capture2, capture3, capture4,))
                             value_1993 = _roots.keep(value_1982(value_1973, value_1975, value_1977, value_1979, value_1981))
                             value_1994 = _Cell(value_1993)
                             _roots.operands[-1].append(value_1994)
@@ -4064,14 +4064,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2028)
                             def value_2029(capture0, capture1):
                                 def invoke(argument2, argument3, argument4, argument5):
-                                    return unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_e38db2bf02(state, capture0, capture1, _Cell(argument2), _Cell(argument3), _Cell(argument4), _Cell(argument5))
+                                    return unit_a476e6428dc0.fn____locked_npm_e38db2bf02(state, capture0, capture1, _Cell(argument2), _Cell(argument3), _Cell(argument4), _Cell(argument5))
                                 def clone():
                                     value_2030 = capture0.get()
                                     value_2031 = _Cell(value_2030)
                                     value_2032 = capture1.get()
                                     value_2033 = _Cell(value_2032)
                                     return value_2029(value_2031, value_2033)
-                                return _Function(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_e38db2bf02, invoke, clone, state._function_code(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_e38db2bf02), (state, capture0, capture1,))
+                                return _Function(unit_a476e6428dc0.fn____locked_npm_e38db2bf02, invoke, clone, state._function_code(unit_a476e6428dc0.fn____locked_npm_e38db2bf02), (state, capture0, capture1,))
                             value_2034 = _roots.keep(value_2029(value_2026, value_2028))
                             value_2035 = _Cell(value_2034)
                             _roots.operands[-1].append(value_2035)
@@ -4199,12 +4199,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2095)
                             def value_2096(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_075e3de9b61f.fn____tagcompiler_target_npm_catalog_eviden_575b5d5f3a(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_075e3de9b61f.fn____locked_npm_575b5d5f3a(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2097 = capture0.get()
                                     value_2098 = _Cell(value_2097)
                                     return value_2096(value_2098)
-                                return _Function(unit_075e3de9b61f.fn____tagcompiler_target_npm_catalog_eviden_575b5d5f3a, invoke, clone, state._function_code(unit_075e3de9b61f.fn____tagcompiler_target_npm_catalog_eviden_575b5d5f3a), (state, capture0,))
+                                return _Function(unit_075e3de9b61f.fn____locked_npm_575b5d5f3a, invoke, clone, state._function_code(unit_075e3de9b61f.fn____locked_npm_575b5d5f3a), (state, capture0,))
                             value_2099 = _roots.keep(value_2096(value_2095))
                             value_2100 = _Cell(value_2099)
                             _roots.operands[-1].append(value_2100)
@@ -4271,10 +4271,10 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2130)
                             def value_2131():
                                 def invoke(argument0, argument1, argument2, argument3):
-                                    return unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_60879c37d7(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                                    return unit_483f83436fb0.fn____locked_npm_60879c37d7(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                                 def clone():
                                     return value_2131()
-                                return _Function(unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_60879c37d7, invoke, clone, state._function_code(unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_60879c37d7), (state, ))
+                                return _Function(unit_483f83436fb0.fn____locked_npm_60879c37d7, invoke, clone, state._function_code(unit_483f83436fb0.fn____locked_npm_60879c37d7), (state, ))
                             value_2132 = _roots.keep(value_2131())
                             value_2133 = _Cell(value_2132)
                             _roots.operands[-1].append(value_2133)
@@ -4345,12 +4345,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2165)
                             def value_2166(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_1db14551f8(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_483f83436fb0.fn____locked_npm_1db14551f8(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2167 = capture0.get()
                                     value_2168 = _Cell(value_2167)
                                     return value_2166(value_2168)
-                                return _Function(unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_1db14551f8, invoke, clone, state._function_code(unit_483f83436fb0.fn____tagcompiler_target_npm_catalog_eviden_1db14551f8), (state, capture0,))
+                                return _Function(unit_483f83436fb0.fn____locked_npm_1db14551f8, invoke, clone, state._function_code(unit_483f83436fb0.fn____locked_npm_1db14551f8), (state, capture0,))
                             value_2169 = _roots.keep(value_2166(value_2165))
                             value_2170 = _Cell(value_2169)
                             _roots.operands[-1].append(value_2170)
@@ -4482,14 +4482,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2232)
                             def value_2233(capture0, capture1):
                                 def invoke(argument2, argument3, argument4, argument5):
-                                    return unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_4ef5e15cc1(state, capture0, capture1, _Cell(argument2), _Cell(argument3), _Cell(argument4), _Cell(argument5))
+                                    return unit_a476e6428dc0.fn____locked_npm_4ef5e15cc1(state, capture0, capture1, _Cell(argument2), _Cell(argument3), _Cell(argument4), _Cell(argument5))
                                 def clone():
                                     value_2234 = capture0.get()
                                     value_2235 = _Cell(value_2234)
                                     value_2236 = capture1.get()
                                     value_2237 = _Cell(value_2236)
                                     return value_2233(value_2235, value_2237)
-                                return _Function(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_4ef5e15cc1, invoke, clone, state._function_code(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_4ef5e15cc1), (state, capture0, capture1,))
+                                return _Function(unit_a476e6428dc0.fn____locked_npm_4ef5e15cc1, invoke, clone, state._function_code(unit_a476e6428dc0.fn____locked_npm_4ef5e15cc1), (state, capture0, capture1,))
                             value_2238 = _roots.keep(value_2233(value_2230, value_2232))
                             value_2239 = _Cell(value_2238)
                             _roots.operands[-1].append(value_2239)
@@ -4560,12 +4560,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2271)
                             def value_2272(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_33546270c355.fn____tagcompiler_target_npm_catalog_eviden_6f83861611(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_33546270c355.fn____locked_npm_6f83861611(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2273 = capture0.get()
                                     value_2274 = _Cell(value_2273)
                                     return value_2272(value_2274)
-                                return _Function(unit_33546270c355.fn____tagcompiler_target_npm_catalog_eviden_6f83861611, invoke, clone, state._function_code(unit_33546270c355.fn____tagcompiler_target_npm_catalog_eviden_6f83861611), (state, capture0,))
+                                return _Function(unit_33546270c355.fn____locked_npm_6f83861611, invoke, clone, state._function_code(unit_33546270c355.fn____locked_npm_6f83861611), (state, capture0,))
                             value_2275 = _roots.keep(value_2272(value_2271))
                             value_2276 = _Cell(value_2275)
                             _roots.operands[-1].append(value_2276)
@@ -4636,12 +4636,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2308)
                             def value_2309(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_265324e68b36.fn____tagcompiler_target_npm_catalog_eviden_45f5665821(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_265324e68b36.fn____locked_npm_45f5665821(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2310 = capture0.get()
                                     value_2311 = _Cell(value_2310)
                                     return value_2309(value_2311)
-                                return _Function(unit_265324e68b36.fn____tagcompiler_target_npm_catalog_eviden_45f5665821, invoke, clone, state._function_code(unit_265324e68b36.fn____tagcompiler_target_npm_catalog_eviden_45f5665821), (state, capture0,))
+                                return _Function(unit_265324e68b36.fn____locked_npm_45f5665821, invoke, clone, state._function_code(unit_265324e68b36.fn____locked_npm_45f5665821), (state, capture0,))
                             value_2312 = _roots.keep(value_2309(value_2308))
                             value_2313 = _Cell(value_2312)
                             _roots.operands[-1].append(value_2313)
@@ -4769,12 +4769,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2373)
                             def value_2374(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_ee2d27e671a4.fn____tagcompiler_target_npm_catalog_eviden_a225f2ae0b(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_ee2d27e671a4.fn____locked_npm_a225f2ae0b(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2375 = capture0.get()
                                     value_2376 = _Cell(value_2375)
                                     return value_2374(value_2376)
-                                return _Function(unit_ee2d27e671a4.fn____tagcompiler_target_npm_catalog_eviden_a225f2ae0b, invoke, clone, state._function_code(unit_ee2d27e671a4.fn____tagcompiler_target_npm_catalog_eviden_a225f2ae0b), (state, capture0,))
+                                return _Function(unit_ee2d27e671a4.fn____locked_npm_a225f2ae0b, invoke, clone, state._function_code(unit_ee2d27e671a4.fn____locked_npm_a225f2ae0b), (state, capture0,))
                             value_2377 = _roots.keep(value_2374(value_2373))
                             value_2378 = _Cell(value_2377)
                             _roots.operands[-1].append(value_2378)
@@ -4845,12 +4845,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2410)
                             def value_2411(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_1457432df676.fn____tagcompiler_target_npm_catalog_eviden_14090610e5(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_1457432df676.fn____locked_npm_14090610e5(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2412 = capture0.get()
                                     value_2413 = _Cell(value_2412)
                                     return value_2411(value_2413)
-                                return _Function(unit_1457432df676.fn____tagcompiler_target_npm_catalog_eviden_14090610e5, invoke, clone, state._function_code(unit_1457432df676.fn____tagcompiler_target_npm_catalog_eviden_14090610e5), (state, capture0,))
+                                return _Function(unit_1457432df676.fn____locked_npm_14090610e5, invoke, clone, state._function_code(unit_1457432df676.fn____locked_npm_14090610e5), (state, capture0,))
                             value_2414 = _roots.keep(value_2411(value_2410))
                             value_2415 = _Cell(value_2414)
                             _roots.operands[-1].append(value_2415)
@@ -4917,10 +4917,10 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2445)
                             def value_2446():
                                 def invoke(argument0, argument1, argument2, argument3):
-                                    return unit_16b0b8b12fbf.fn____tagcompiler_target_npm_catalog_eviden_d21bde4e48(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                                    return unit_16b0b8b12fbf.fn____locked_npm_d21bde4e48(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                                 def clone():
                                     return value_2446()
-                                return _Function(unit_16b0b8b12fbf.fn____tagcompiler_target_npm_catalog_eviden_d21bde4e48, invoke, clone, state._function_code(unit_16b0b8b12fbf.fn____tagcompiler_target_npm_catalog_eviden_d21bde4e48), (state, ))
+                                return _Function(unit_16b0b8b12fbf.fn____locked_npm_d21bde4e48, invoke, clone, state._function_code(unit_16b0b8b12fbf.fn____locked_npm_d21bde4e48), (state, ))
                             value_2447 = _roots.keep(value_2446())
                             value_2448 = _Cell(value_2447)
                             _roots.operands[-1].append(value_2448)
@@ -4991,12 +4991,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2480)
                             def value_2481(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_b937c6a42e19.fn____tagcompiler_target_npm_catalog_eviden_e11a6dfaed(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_b937c6a42e19.fn____locked_npm_e11a6dfaed(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2482 = capture0.get()
                                     value_2483 = _Cell(value_2482)
                                     return value_2481(value_2483)
-                                return _Function(unit_b937c6a42e19.fn____tagcompiler_target_npm_catalog_eviden_e11a6dfaed, invoke, clone, state._function_code(unit_b937c6a42e19.fn____tagcompiler_target_npm_catalog_eviden_e11a6dfaed), (state, capture0,))
+                                return _Function(unit_b937c6a42e19.fn____locked_npm_e11a6dfaed, invoke, clone, state._function_code(unit_b937c6a42e19.fn____locked_npm_e11a6dfaed), (state, capture0,))
                             value_2484 = _roots.keep(value_2481(value_2480))
                             value_2485 = _Cell(value_2484)
                             _roots.operands[-1].append(value_2485)
@@ -5067,12 +5067,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2517)
                             def value_2518(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_e4cd692d13(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_09eb61e0a42c.fn____locked_npm_e4cd692d13(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2519 = capture0.get()
                                     value_2520 = _Cell(value_2519)
                                     return value_2518(value_2520)
-                                return _Function(unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_e4cd692d13, invoke, clone, state._function_code(unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_e4cd692d13), (state, capture0,))
+                                return _Function(unit_09eb61e0a42c.fn____locked_npm_e4cd692d13, invoke, clone, state._function_code(unit_09eb61e0a42c.fn____locked_npm_e4cd692d13), (state, capture0,))
                             value_2521 = _roots.keep(value_2518(value_2517))
                             value_2522 = _Cell(value_2521)
                             _roots.operands[-1].append(value_2522)
@@ -5143,12 +5143,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2554)
                             def value_2555(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_16b0b8b12fbf.fn____tagcompiler_target_npm_catalog_eviden_1957f14694(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_16b0b8b12fbf.fn____locked_npm_1957f14694(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2556 = capture0.get()
                                     value_2557 = _Cell(value_2556)
                                     return value_2555(value_2557)
-                                return _Function(unit_16b0b8b12fbf.fn____tagcompiler_target_npm_catalog_eviden_1957f14694, invoke, clone, state._function_code(unit_16b0b8b12fbf.fn____tagcompiler_target_npm_catalog_eviden_1957f14694), (state, capture0,))
+                                return _Function(unit_16b0b8b12fbf.fn____locked_npm_1957f14694, invoke, clone, state._function_code(unit_16b0b8b12fbf.fn____locked_npm_1957f14694), (state, capture0,))
                             value_2558 = _roots.keep(value_2555(value_2554))
                             value_2559 = _Cell(value_2558)
                             _roots.operands[-1].append(value_2559)
@@ -5219,12 +5219,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2591)
                             def value_2592(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_80ec6f87fd76.fn____tagcompiler_target_npm_catalog_eviden_819e4d8fd3(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_80ec6f87fd76.fn____locked_npm_819e4d8fd3(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2593 = capture0.get()
                                     value_2594 = _Cell(value_2593)
                                     return value_2592(value_2594)
-                                return _Function(unit_80ec6f87fd76.fn____tagcompiler_target_npm_catalog_eviden_819e4d8fd3, invoke, clone, state._function_code(unit_80ec6f87fd76.fn____tagcompiler_target_npm_catalog_eviden_819e4d8fd3), (state, capture0,))
+                                return _Function(unit_80ec6f87fd76.fn____locked_npm_819e4d8fd3, invoke, clone, state._function_code(unit_80ec6f87fd76.fn____locked_npm_819e4d8fd3), (state, capture0,))
                             value_2595 = _roots.keep(value_2592(value_2591))
                             value_2596 = _Cell(value_2595)
                             _roots.operands[-1].append(value_2596)
@@ -5295,12 +5295,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2628)
                             def value_2629(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_2c0b905521(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_09eb61e0a42c.fn____locked_npm_2c0b905521(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2630 = capture0.get()
                                     value_2631 = _Cell(value_2630)
                                     return value_2629(value_2631)
-                                return _Function(unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_2c0b905521, invoke, clone, state._function_code(unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_2c0b905521), (state, capture0,))
+                                return _Function(unit_09eb61e0a42c.fn____locked_npm_2c0b905521, invoke, clone, state._function_code(unit_09eb61e0a42c.fn____locked_npm_2c0b905521), (state, capture0,))
                             value_2632 = _roots.keep(value_2629(value_2628))
                             value_2633 = _Cell(value_2632)
                             _roots.operands[-1].append(value_2633)
@@ -5371,12 +5371,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2665)
                             def value_2666(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_1d87337c8e7c.fn____tagcompiler_target_npm_catalog_eviden_2094feaf42(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_1d87337c8e7c.fn____locked_npm_2094feaf42(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2667 = capture0.get()
                                     value_2668 = _Cell(value_2667)
                                     return value_2666(value_2668)
-                                return _Function(unit_1d87337c8e7c.fn____tagcompiler_target_npm_catalog_eviden_2094feaf42, invoke, clone, state._function_code(unit_1d87337c8e7c.fn____tagcompiler_target_npm_catalog_eviden_2094feaf42), (state, capture0,))
+                                return _Function(unit_1d87337c8e7c.fn____locked_npm_2094feaf42, invoke, clone, state._function_code(unit_1d87337c8e7c.fn____locked_npm_2094feaf42), (state, capture0,))
                             value_2669 = _roots.keep(value_2666(value_2665))
                             value_2670 = _Cell(value_2669)
                             _roots.operands[-1].append(value_2670)
@@ -5447,12 +5447,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2702)
                             def value_2703(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_8195fccdea(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_a476e6428dc0.fn____locked_npm_8195fccdea(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2704 = capture0.get()
                                     value_2705 = _Cell(value_2704)
                                     return value_2703(value_2705)
-                                return _Function(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_8195fccdea, invoke, clone, state._function_code(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_8195fccdea), (state, capture0,))
+                                return _Function(unit_a476e6428dc0.fn____locked_npm_8195fccdea, invoke, clone, state._function_code(unit_a476e6428dc0.fn____locked_npm_8195fccdea), (state, capture0,))
                             value_2706 = _roots.keep(value_2703(value_2702))
                             value_2707 = _Cell(value_2706)
                             _roots.operands[-1].append(value_2707)
@@ -5523,12 +5523,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2739)
                             def value_2740(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_046a6204d0(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_a476e6428dc0.fn____locked_npm_046a6204d0(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2741 = capture0.get()
                                     value_2742 = _Cell(value_2741)
                                     return value_2740(value_2742)
-                                return _Function(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_046a6204d0, invoke, clone, state._function_code(unit_a476e6428dc0.fn____tagcompiler_target_npm_catalog_eviden_046a6204d0), (state, capture0,))
+                                return _Function(unit_a476e6428dc0.fn____locked_npm_046a6204d0, invoke, clone, state._function_code(unit_a476e6428dc0.fn____locked_npm_046a6204d0), (state, capture0,))
                             value_2743 = _roots.keep(value_2740(value_2739))
                             value_2744 = _Cell(value_2743)
                             _roots.operands[-1].append(value_2744)
@@ -5599,12 +5599,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2776)
                             def value_2777(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_5a0b69af2c(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_09eb61e0a42c.fn____locked_npm_5a0b69af2c(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2778 = capture0.get()
                                     value_2779 = _Cell(value_2778)
                                     return value_2777(value_2779)
-                                return _Function(unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_5a0b69af2c, invoke, clone, state._function_code(unit_09eb61e0a42c.fn____tagcompiler_target_npm_catalog_eviden_5a0b69af2c), (state, capture0,))
+                                return _Function(unit_09eb61e0a42c.fn____locked_npm_5a0b69af2c, invoke, clone, state._function_code(unit_09eb61e0a42c.fn____locked_npm_5a0b69af2c), (state, capture0,))
                             value_2780 = _roots.keep(value_2777(value_2776))
                             value_2781 = _Cell(value_2780)
                             _roots.operands[-1].append(value_2781)
@@ -5675,12 +5675,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2813)
                             def value_2814(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_33546270c355.fn____tagcompiler_target_npm_catalog_eviden_0e13e6a659(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_33546270c355.fn____locked_npm_0e13e6a659(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2815 = capture0.get()
                                     value_2816 = _Cell(value_2815)
                                     return value_2814(value_2816)
-                                return _Function(unit_33546270c355.fn____tagcompiler_target_npm_catalog_eviden_0e13e6a659, invoke, clone, state._function_code(unit_33546270c355.fn____tagcompiler_target_npm_catalog_eviden_0e13e6a659), (state, capture0,))
+                                return _Function(unit_33546270c355.fn____locked_npm_0e13e6a659, invoke, clone, state._function_code(unit_33546270c355.fn____locked_npm_0e13e6a659), (state, capture0,))
                             value_2817 = _roots.keep(value_2814(value_2813))
                             value_2818 = _Cell(value_2817)
                             _roots.operands[-1].append(value_2818)
@@ -5751,12 +5751,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2850)
                             def value_2851(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return fn____tagcompiler_target_npm_catalog_eviden_1b363593d1(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return fn____locked_npm_1b363593d1(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2852 = capture0.get()
                                     value_2853 = _Cell(value_2852)
                                     return value_2851(value_2853)
-                                return _Function(fn____tagcompiler_target_npm_catalog_eviden_1b363593d1, invoke, clone, state._function_code(fn____tagcompiler_target_npm_catalog_eviden_1b363593d1), (state, capture0,))
+                                return _Function(fn____locked_npm_1b363593d1, invoke, clone, state._function_code(fn____locked_npm_1b363593d1), (state, capture0,))
                             value_2854 = _roots.keep(value_2851(value_2850))
                             value_2855 = _Cell(value_2854)
                             _roots.operands[-1].append(value_2855)
@@ -5827,12 +5827,12 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
                             _roots.operands[-1].append(value_2887)
                             def value_2888(capture0):
                                 def invoke(argument1, argument2, argument3, argument4):
-                                    return unit_075e3de9b61f.fn____tagcompiler_target_npm_catalog_eviden_d3eda3b25d(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
+                                    return unit_075e3de9b61f.fn____locked_npm_d3eda3b25d(state, capture0, _Cell(argument1), _Cell(argument2), _Cell(argument3), _Cell(argument4))
                                 def clone():
                                     value_2889 = capture0.get()
                                     value_2890 = _Cell(value_2889)
                                     return value_2888(value_2890)
-                                return _Function(unit_075e3de9b61f.fn____tagcompiler_target_npm_catalog_eviden_d3eda3b25d, invoke, clone, state._function_code(unit_075e3de9b61f.fn____tagcompiler_target_npm_catalog_eviden_d3eda3b25d), (state, capture0,))
+                                return _Function(unit_075e3de9b61f.fn____locked_npm_d3eda3b25d, invoke, clone, state._function_code(unit_075e3de9b61f.fn____locked_npm_d3eda3b25d), (state, capture0,))
                             value_2891 = _roots.keep(value_2888(value_2887))
                             value_2892 = _Cell(value_2891)
                             _roots.operands[-1].append(value_2892)
@@ -5924,13 +5924,13 @@ def fn____tagcompiler_target_npm_catalog_eviden_f457a29b8d(state, local_t2p_l434
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_af883ea3b3 = False
-def fn____tagcompiler_target_npm_catalog_eviden_af883ea3b3(state, local_t2p_l43698_f2ce9afd23_0):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_af883ea3b3"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_af883ea3b3, unit_fd4c3d38e002
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_af883ea3b3:
+_linked_fn____locked_npm_af883ea3b3 = False
+def fn____locked_npm_af883ea3b3(state, local_t2p_l43698_f2ce9afd23_0):
+    "Generated function: fn____locked_npm_af883ea3b3"
+    global _linked_fn____locked_npm_af883ea3b3, unit_fd4c3d38e002
+    if not _linked_fn____locked_npm_af883ea3b3:
         from pcc_node_runtime.runtime.units.runtime_source import commonjs_843e2d6de5 as unit_fd4c3d38e002
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_af883ea3b3 = True
+        _linked_fn____locked_npm_af883ea3b3 = True
     with state._heap.frame(state, (local_t2p_l43698_f2ce9afd23_0,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -5945,13 +5945,13 @@ def fn____tagcompiler_target_npm_catalog_eviden_af883ea3b3(state, local_t2p_l436
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_650caa74e3 = False
-def fn____tagcompiler_target_npm_catalog_eviden_650caa74e3(state, local_t2p_l43757_b2538c2e59_0, local_t2p_l43758_66231ac7aa_1, local_t2p_l43759_daa406203d_2, local_t2p_l43760_8133cb3294_3):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_650caa74e3"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_650caa74e3, unit_423c4fb4930d
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_650caa74e3:
+_linked_fn____locked_npm_650caa74e3 = False
+def fn____locked_npm_650caa74e3(state, local_t2p_l43757_b2538c2e59_0, local_t2p_l43758_66231ac7aa_1, local_t2p_l43759_daa406203d_2, local_t2p_l43760_8133cb3294_3):
+    "Generated function: fn____locked_npm_650caa74e3"
+    global _linked_fn____locked_npm_650caa74e3, unit_423c4fb4930d
+    if not _linked_fn____locked_npm_650caa74e3:
         from pcc_npm_react.units.cjs.react_production_min_75ce561e04.functions import part_1 as unit_423c4fb4930d
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_650caa74e3 = True
+        _linked_fn____locked_npm_650caa74e3 = True
     with state._heap.frame(state, (local_t2p_l43757_b2538c2e59_0, local_t2p_l43758_66231ac7aa_1, local_t2p_l43759_daa406203d_2, local_t2p_l43760_8133cb3294_3,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -5977,7 +5977,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_650caa74e3(state, local_t2p_l437
                 _roots.operands[-1].append(value_14)
                 value_15 = _Cell(value_14)
                 _roots.operands[-1].append(value_15)
-                value_16 = unit_423c4fb4930d.fn____tagcompiler_target_npm_catalog_eviden_82221ca6fa(state, value_6, value_9, value_12, value_15)
+                value_16 = unit_423c4fb4930d.fn____locked_npm_82221ca6fa(state, value_6, value_9, value_12, value_15)
                 _roots.operands[-1].append(value_16)
                 _roots.operands[0].append(value_16)
                 return value_16
@@ -5985,14 +5985,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_650caa74e3(state, local_t2p_l437
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_ee9b5f7ece = False
-def fn____tagcompiler_target_npm_catalog_eviden_ee9b5f7ece(state, local_t2p_l43925_f31b8a5b0a_0, local_t2p_l43926_213542fbed_1, local_t2p_l43927_9eceb8dfec_2, local_t2p_l43928_47a9ddb006_3):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_ee9b5f7ece"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_ee9b5f7ece, unit_53b79606af6e, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_ee9b5f7ece:
+_linked_fn____locked_npm_ee9b5f7ece = False
+def fn____locked_npm_ee9b5f7ece(state, local_t2p_l43925_f31b8a5b0a_0, local_t2p_l43926_213542fbed_1, local_t2p_l43927_9eceb8dfec_2, local_t2p_l43928_47a9ddb006_3):
+    "Generated function: fn____locked_npm_ee9b5f7ece"
+    global _linked_fn____locked_npm_ee9b5f7ece, unit_53b79606af6e, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_ee9b5f7ece:
         from pcc_npm_react.units.cjs.react_production_min_75ce561e04.functions import part_a as unit_53b79606af6e
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_ee9b5f7ece = True
+        _linked_fn____locked_npm_ee9b5f7ece = True
     with state._heap.frame(state, (local_t2p_l43925_f31b8a5b0a_0, local_t2p_l43926_213542fbed_1, local_t2p_l43927_9eceb8dfec_2, local_t2p_l43928_47a9ddb006_3,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -6028,7 +6028,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_ee9b5f7ece(state, local_t2p_l439
                 _roots.operands[-1].append(value_19)
                 value_20 = _Cell(value_19)
                 _roots.operands[-1].append(value_20)
-                value_21 = unit_53b79606af6e.fn____tagcompiler_target_npm_catalog_eviden_60ee27e7a1(state, value_6, value_9, value_12, value_15, value_20)
+                value_21 = unit_53b79606af6e.fn____locked_npm_60ee27e7a1(state, value_6, value_9, value_12, value_15, value_20)
                 _roots.operands[-1].append(value_21)
                 _roots.operands[0].append(value_21)
                 return value_21
@@ -6036,14 +6036,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_ee9b5f7ece(state, local_t2p_l439
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_1de7b418e7 = False
-def fn____tagcompiler_target_npm_catalog_eviden_1de7b418e7(state, local_t2p_l44171_1fd949b336_0, local_t2p_l44172_3286e6a623_1, local_t2p_l44173_dab1b91f78_2, local_t2p_l44174_cc85c34522_3, local_t2p_l44175_5469ccfa78_4):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_1de7b418e7"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_1de7b418e7, unit_53b79606af6e, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_1de7b418e7:
+_linked_fn____locked_npm_1de7b418e7 = False
+def fn____locked_npm_1de7b418e7(state, local_t2p_l44171_1fd949b336_0, local_t2p_l44172_3286e6a623_1, local_t2p_l44173_dab1b91f78_2, local_t2p_l44174_cc85c34522_3, local_t2p_l44175_5469ccfa78_4):
+    "Generated function: fn____locked_npm_1de7b418e7"
+    global _linked_fn____locked_npm_1de7b418e7, unit_53b79606af6e, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_1de7b418e7:
         from pcc_npm_react.units.cjs.react_production_min_75ce561e04.functions import part_a as unit_53b79606af6e
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_1de7b418e7 = True
+        _linked_fn____locked_npm_1de7b418e7 = True
     with state._heap.frame(state, (local_t2p_l44171_1fd949b336_0, local_t2p_l44172_3286e6a623_1, local_t2p_l44173_dab1b91f78_2, local_t2p_l44174_cc85c34522_3, local_t2p_l44175_5469ccfa78_4,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -6083,7 +6083,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_1de7b418e7(state, local_t2p_l441
                 _roots.operands[-1].append(value_22)
                 value_23 = _Cell(value_22)
                 _roots.operands[-1].append(value_23)
-                value_24 = unit_53b79606af6e.fn____tagcompiler_target_npm_catalog_eviden_9dc1f611b0(state, value_7, value_9, value_12, value_15, value_18, value_23)
+                value_24 = unit_53b79606af6e.fn____locked_npm_9dc1f611b0(state, value_7, value_9, value_12, value_15, value_18, value_23)
                 _roots.operands[-1].append(value_24)
                 _roots.operands[0].append(value_24)
                 return value_24
@@ -6091,14 +6091,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_1de7b418e7(state, local_t2p_l441
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_1b363593d1 = False
-def fn____tagcompiler_target_npm_catalog_eviden_1b363593d1(state, local_t2p_l44862_2fdca03303_0, local_t2p_l44863_7bff53e53d_1, local_t2p_l44864_1df4009fb2_2, local_t2p_l44865_bf13be4ec7_3, local_t2p_l44866_8e22fc36de_4):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_1b363593d1"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_1b363593d1, unit_1d87337c8e7c, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_1b363593d1:
+_linked_fn____locked_npm_1b363593d1 = False
+def fn____locked_npm_1b363593d1(state, local_t2p_l44862_2fdca03303_0, local_t2p_l44863_7bff53e53d_1, local_t2p_l44864_1df4009fb2_2, local_t2p_l44865_bf13be4ec7_3, local_t2p_l44866_8e22fc36de_4):
+    "Generated function: fn____locked_npm_1b363593d1"
+    global _linked_fn____locked_npm_1b363593d1, unit_1d87337c8e7c, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_1b363593d1:
         from pcc_npm_react.units.cjs.react_production_min_75ce561e04.functions import part_6 as unit_1d87337c8e7c
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_1b363593d1 = True
+        _linked_fn____locked_npm_1b363593d1 = True
     with state._heap.frame(state, (local_t2p_l44862_2fdca03303_0, local_t2p_l44863_7bff53e53d_1, local_t2p_l44864_1df4009fb2_2, local_t2p_l44865_bf13be4ec7_3, local_t2p_l44866_8e22fc36de_4,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -6158,7 +6158,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_1b363593d1(state, local_t2p_l448
                 _roots.operands[-1].append(value_32)
                 value_33 = _Cell(value_32)
                 _roots.operands[-1].append(value_33)
-                value_34 = unit_1d87337c8e7c.fn____tagcompiler_target_npm_catalog_eviden_d2311b24a2(state, value_7, value_9, value_12, value_15, value_18, value_23, value_28, value_33)
+                value_34 = unit_1d87337c8e7c.fn____locked_npm_d2311b24a2(state, value_7, value_9, value_12, value_15, value_18, value_23, value_28, value_33)
                 _roots.operands[-1].append(value_34)
                 _roots.operands[0].append(value_34)
                 return value_34

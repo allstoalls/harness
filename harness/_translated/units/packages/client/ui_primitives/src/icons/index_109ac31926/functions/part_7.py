@@ -487,7 +487,7 @@ def fn_packages_client_ui_primitives_src_icons__b4d7ec916d(state):
     with state._heap.frame(state, ()) as _roots:
         try:
             try:
-                value_1 = state.global____tagcompiler_target_npm_catalog_eviden_1e2880fe9a.get()
+                value_1 = state.global____locked_npm_1e2880fe9a.get()
                 value_2 = _Cell(value_1)
                 value_3 = state.global_packages_client_ui_primitives_src_icons__7aa78f62d5.get()
                 value_4 = _Cell(value_3)

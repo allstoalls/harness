@@ -5,14 +5,14 @@ import sys
 
 from pcc_npm_react_dom._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from pcc_npm_react_dom import _values as _storage
-_linked_fn____tagcompiler_target_npm_catalog_eviden_e03b33e3f9 = False
-def fn____tagcompiler_target_npm_catalog_eviden_e03b33e3f9(state, local_t2p_l23843_575717caa7_0, local_t2p_l23844_d84b17d4d3_1, local_t2p_l23845_a134c0ae01_2, local_t2p_l23846_55479c7c6a_3):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_e03b33e3f9"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_e03b33e3f9, unit_7fda1c59aaba, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_e03b33e3f9:
+_linked_fn____locked_npm_e03b33e3f9 = False
+def fn____locked_npm_e03b33e3f9(state, local_t2p_l23843_575717caa7_0, local_t2p_l23844_d84b17d4d3_1, local_t2p_l23845_a134c0ae01_2, local_t2p_l23846_55479c7c6a_3):
+    "Generated function: fn____locked_npm_e03b33e3f9"
+    global _linked_fn____locked_npm_e03b33e3f9, unit_7fda1c59aaba, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_e03b33e3f9:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_c as unit_7fda1c59aaba
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_e03b33e3f9 = True
+        _linked_fn____locked_npm_e03b33e3f9 = True
     with state._heap.frame(state, (local_t2p_l23843_575717caa7_0, local_t2p_l23844_d84b17d4d3_1, local_t2p_l23845_a134c0ae01_2, local_t2p_l23846_55479c7c6a_3,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -108,7 +108,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_e03b33e3f9(state, local_t2p_l238
                 _roots.operands[-1].append(value_49)
                 value_50 = _Cell(value_49)
                 _roots.operands[-1].append(value_50)
-                value_51 = unit_7fda1c59aaba.fn____tagcompiler_target_npm_catalog_eviden_ba0523796f(state, value_6, value_9, value_12, value_15, value_20, value_25, value_30, value_35, value_40, value_45, value_50)
+                value_51 = unit_7fda1c59aaba.fn____locked_npm_ba0523796f(state, value_6, value_9, value_12, value_15, value_20, value_25, value_30, value_35, value_40, value_45, value_50)
                 _roots.operands[-1].append(value_51)
                 _roots.operands[0].append(value_51)
                 return value_51
@@ -116,11 +116,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_e03b33e3f9(state, local_t2p_l238
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_2257573147 = False
-def fn____tagcompiler_target_npm_catalog_eviden_2257573147(state, local_t2p_l23863_f0a7e57ccf_0, local_t2p_l23864_601e8de583_1, local_t2p_l23865_79c0eb06b2_2, local_t2p_l23866_da5619a77e_3, local_t2p_l23867_a817472e4a_4, local_t2p_l23868_d6ad0abe21_5, local_t2p_l23869_731b79d179_6, local_t2p_l23870_6021694a30_7, local_t2p_l23871_85db1315e5_8, local_t2p_l23872_1431ee0609_9, local_t2p_l23873_e0010e3979_10):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_2257573147"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_2257573147, unit_232313f05355, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_a3f5c78ce292, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_2257573147:
+_linked_fn____locked_npm_2257573147 = False
+def fn____locked_npm_2257573147(state, local_t2p_l23863_f0a7e57ccf_0, local_t2p_l23864_601e8de583_1, local_t2p_l23865_79c0eb06b2_2, local_t2p_l23866_da5619a77e_3, local_t2p_l23867_a817472e4a_4, local_t2p_l23868_d6ad0abe21_5, local_t2p_l23869_731b79d179_6, local_t2p_l23870_6021694a30_7, local_t2p_l23871_85db1315e5_8, local_t2p_l23872_1431ee0609_9, local_t2p_l23873_e0010e3979_10):
+    "Generated function: fn____locked_npm_2257573147"
+    global _linked_fn____locked_npm_2257573147, unit_232313f05355, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_a3f5c78ce292, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_2257573147:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
@@ -133,7 +133,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_2257573147(state, local_t2p_l238
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_2257573147 = True
+        _linked_fn____locked_npm_2257573147 = True
     with state._heap.frame(state, (local_t2p_l23863_f0a7e57ccf_0, local_t2p_l23864_601e8de583_1, local_t2p_l23865_79c0eb06b2_2, local_t2p_l23866_da5619a77e_3, local_t2p_l23867_a817472e4a_4, local_t2p_l23868_d6ad0abe21_5, local_t2p_l23869_731b79d179_6, local_t2p_l23870_6021694a30_7, local_t2p_l23871_85db1315e5_8, local_t2p_l23872_1431ee0609_9, local_t2p_l23873_e0010e3979_10,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -1914,14 +1914,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_2257573147(state, local_t2p_l238
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_141cd32c6a = False
-def fn____tagcompiler_target_npm_catalog_eviden_141cd32c6a(state, local_t2p_l24300_55fcfd24d1_0, local_t2p_l24301_259fbc7df2_1, local_t2p_l24302_4a33c49e48_2, local_t2p_l24303_9ff82fa891_3, local_t2p_l24304_2ef9539fa9_4, local_t2p_l24305_80187a08da_5):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_141cd32c6a"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_141cd32c6a, unit_978244ecfe9e, unit_a91e4a904987
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_141cd32c6a:
+_linked_fn____locked_npm_141cd32c6a = False
+def fn____locked_npm_141cd32c6a(state, local_t2p_l24300_55fcfd24d1_0, local_t2p_l24301_259fbc7df2_1, local_t2p_l24302_4a33c49e48_2, local_t2p_l24303_9ff82fa891_3, local_t2p_l24304_2ef9539fa9_4, local_t2p_l24305_80187a08da_5):
+    "Generated function: fn____locked_npm_141cd32c6a"
+    global _linked_fn____locked_npm_141cd32c6a, unit_978244ecfe9e, unit_a91e4a904987
+    if not _linked_fn____locked_npm_141cd32c6a:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_a as unit_a91e4a904987
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_141cd32c6a = True
+        _linked_fn____locked_npm_141cd32c6a = True
     with state._heap.frame(state, (local_t2p_l24300_55fcfd24d1_0, local_t2p_l24301_259fbc7df2_1, local_t2p_l24302_4a33c49e48_2, local_t2p_l24303_9ff82fa891_3, local_t2p_l24304_2ef9539fa9_4, local_t2p_l24305_80187a08da_5,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -1965,7 +1965,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_141cd32c6a(state, local_t2p_l243
                 _roots.operands[-1].append(value_25)
                 value_26 = _Cell(value_25)
                 _roots.operands[-1].append(value_26)
-                value_27 = unit_a91e4a904987.fn____tagcompiler_target_npm_catalog_eviden_b207814ef3(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26)
+                value_27 = unit_a91e4a904987.fn____locked_npm_b207814ef3(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26)
                 _roots.operands[-1].append(value_27)
                 _roots.operands[0].append(value_27)
                 return value_27
@@ -1973,14 +1973,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_141cd32c6a(state, local_t2p_l243
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_68a862f9af = False
-def fn____tagcompiler_target_npm_catalog_eviden_68a862f9af(state, local_t2p_l24844_2dcd6edb3e_0, local_t2p_l24845_1b1d6bb6c1_1, local_t2p_l24846_7f9a0434ba_2, local_t2p_l24847_d5fd071d50_3):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_68a862f9af"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_68a862f9af, unit_5cec98078cd3, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_68a862f9af:
+_linked_fn____locked_npm_68a862f9af = False
+def fn____locked_npm_68a862f9af(state, local_t2p_l24844_2dcd6edb3e_0, local_t2p_l24845_1b1d6bb6c1_1, local_t2p_l24846_7f9a0434ba_2, local_t2p_l24847_d5fd071d50_3):
+    "Generated function: fn____locked_npm_68a862f9af"
+    global _linked_fn____locked_npm_68a862f9af, unit_5cec98078cd3, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_68a862f9af:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_4 as unit_5cec98078cd3
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_68a862f9af = True
+        _linked_fn____locked_npm_68a862f9af = True
     with state._heap.frame(state, (local_t2p_l24844_2dcd6edb3e_0, local_t2p_l24845_1b1d6bb6c1_1, local_t2p_l24846_7f9a0434ba_2, local_t2p_l24847_d5fd071d50_3,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -2016,7 +2016,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_68a862f9af(state, local_t2p_l248
                 _roots.operands[-1].append(value_19)
                 value_20 = _Cell(value_19)
                 _roots.operands[-1].append(value_20)
-                value_21 = unit_5cec98078cd3.fn____tagcompiler_target_npm_catalog_eviden_d0c2721744(state, value_6, value_9, value_12, value_15, value_20)
+                value_21 = unit_5cec98078cd3.fn____locked_npm_d0c2721744(state, value_6, value_9, value_12, value_15, value_20)
                 _roots.operands[-1].append(value_21)
                 _roots.operands[0].append(value_21)
                 return value_21
@@ -2024,14 +2024,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_68a862f9af(state, local_t2p_l248
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_3b7b8ad26a = False
-def fn____tagcompiler_target_npm_catalog_eviden_3b7b8ad26a(state, local_t2p_l24886_35821d2c07_0, local_t2p_l24887_12f3177cdd_1, local_t2p_l24888_525bedd9de_2, local_t2p_l24889_4a068e9581_3):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_3b7b8ad26a"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_3b7b8ad26a, unit_6b31374088f4, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_3b7b8ad26a:
+_linked_fn____locked_npm_3b7b8ad26a = False
+def fn____locked_npm_3b7b8ad26a(state, local_t2p_l24886_35821d2c07_0, local_t2p_l24887_12f3177cdd_1, local_t2p_l24888_525bedd9de_2, local_t2p_l24889_4a068e9581_3):
+    "Generated function: fn____locked_npm_3b7b8ad26a"
+    global _linked_fn____locked_npm_3b7b8ad26a, unit_6b31374088f4, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_3b7b8ad26a:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_f as unit_6b31374088f4
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_3b7b8ad26a = True
+        _linked_fn____locked_npm_3b7b8ad26a = True
     with state._heap.frame(state, (local_t2p_l24886_35821d2c07_0, local_t2p_l24887_12f3177cdd_1, local_t2p_l24888_525bedd9de_2, local_t2p_l24889_4a068e9581_3,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -2077,7 +2077,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_3b7b8ad26a(state, local_t2p_l248
                 _roots.operands[-1].append(value_24)
                 value_25 = _Cell(value_24)
                 _roots.operands[-1].append(value_25)
-                value_26 = unit_6b31374088f4.fn____tagcompiler_target_npm_catalog_eviden_0b18d38930(state, value_6, value_9, value_12, value_15, value_20, value_25)
+                value_26 = unit_6b31374088f4.fn____locked_npm_0b18d38930(state, value_6, value_9, value_12, value_15, value_20, value_25)
                 _roots.operands[-1].append(value_26)
                 _roots.operands[0].append(value_26)
                 return value_26
@@ -2085,14 +2085,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_3b7b8ad26a(state, local_t2p_l248
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_6c5aa315d4 = False
-def fn____tagcompiler_target_npm_catalog_eviden_6c5aa315d4(state, local_t2p_l26194_b62f173a7c_0, local_t2p_l26195_5d32dd1720_1, local_t2p_l26196_9b5690c9ad_2, local_t2p_l26197_c1fca4215a_3, local_t2p_l26198_746de762bf_4, local_t2p_l26199_464a9812db_5, local_t2p_l26200_0a81162ba3_6):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_6c5aa315d4"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_6c5aa315d4, unit_19c6be3025eb, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_6c5aa315d4:
+_linked_fn____locked_npm_6c5aa315d4 = False
+def fn____locked_npm_6c5aa315d4(state, local_t2p_l26194_b62f173a7c_0, local_t2p_l26195_5d32dd1720_1, local_t2p_l26196_9b5690c9ad_2, local_t2p_l26197_c1fca4215a_3, local_t2p_l26198_746de762bf_4, local_t2p_l26199_464a9812db_5, local_t2p_l26200_0a81162ba3_6):
+    "Generated function: fn____locked_npm_6c5aa315d4"
+    global _linked_fn____locked_npm_6c5aa315d4, unit_19c6be3025eb, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_6c5aa315d4:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_d as unit_19c6be3025eb
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_6c5aa315d4 = True
+        _linked_fn____locked_npm_6c5aa315d4 = True
     with state._heap.frame(state, (local_t2p_l26194_b62f173a7c_0, local_t2p_l26195_5d32dd1720_1, local_t2p_l26196_9b5690c9ad_2, local_t2p_l26197_c1fca4215a_3, local_t2p_l26198_746de762bf_4, local_t2p_l26199_464a9812db_5, local_t2p_l26200_0a81162ba3_6,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -2150,7 +2150,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_6c5aa315d4(state, local_t2p_l261
                 _roots.operands[-1].append(value_33)
                 value_34 = _Cell(value_33)
                 _roots.operands[-1].append(value_34)
-                value_35 = unit_19c6be3025eb.fn____tagcompiler_target_npm_catalog_eviden_1818df5846(state, value_9, value_11, value_13, value_15, value_18, value_21, value_24, value_29, value_34)
+                value_35 = unit_19c6be3025eb.fn____locked_npm_1818df5846(state, value_9, value_11, value_13, value_15, value_18, value_21, value_24, value_29, value_34)
                 _roots.operands[-1].append(value_35)
                 _roots.operands[0].append(value_35)
                 return value_35
@@ -2158,17 +2158,17 @@ def fn____tagcompiler_target_npm_catalog_eviden_6c5aa315d4(state, local_t2p_l261
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_724ab6df33 = False
-def fn____tagcompiler_target_npm_catalog_eviden_724ab6df33(state, local_t2p_l26288_feb890ff98_0, local_t2p_l26289_07703a80ee_1, local_t2p_l26290_f0d5c49bd8_2, local_t2p_l26291_b4b8b50829_3, local_t2p_l26292_a9bb232e53_4, local_t2p_l26293_a4a92f3bf6_5, local_t2p_l26294_b2e65f7da0_6, local_t2p_l26295_da098b7723_7, local_t2p_l26296_f068b4e996_8, local_t2p_l26297_d5038e8911_9, local_t2p_l26298_eba160839a_10):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_724ab6df33"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_724ab6df33, unit_8bbb157562b1, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_724ab6df33:
+_linked_fn____locked_npm_724ab6df33 = False
+def fn____locked_npm_724ab6df33(state, local_t2p_l26288_feb890ff98_0, local_t2p_l26289_07703a80ee_1, local_t2p_l26290_f0d5c49bd8_2, local_t2p_l26291_b4b8b50829_3, local_t2p_l26292_a9bb232e53_4, local_t2p_l26293_a4a92f3bf6_5, local_t2p_l26294_b2e65f7da0_6, local_t2p_l26295_da098b7723_7, local_t2p_l26296_f068b4e996_8, local_t2p_l26297_d5038e8911_9, local_t2p_l26298_eba160839a_10):
+    "Generated function: fn____locked_npm_724ab6df33"
+    global _linked_fn____locked_npm_724ab6df33, unit_8bbb157562b1, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_724ab6df33:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_724ab6df33 = True
+        _linked_fn____locked_npm_724ab6df33 = True
     with state._heap.frame(state, (local_t2p_l26288_feb890ff98_0, local_t2p_l26289_07703a80ee_1, local_t2p_l26290_f0d5c49bd8_2, local_t2p_l26291_b4b8b50829_3, local_t2p_l26292_a9bb232e53_4, local_t2p_l26293_a4a92f3bf6_5, local_t2p_l26294_b2e65f7da0_6, local_t2p_l26295_da098b7723_7, local_t2p_l26296_f068b4e996_8, local_t2p_l26297_d5038e8911_9, local_t2p_l26298_eba160839a_10,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -2637,11 +2637,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_724ab6df33(state, local_t2p_l262
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_7d9de06854 = False
-def fn____tagcompiler_target_npm_catalog_eviden_7d9de06854(state, local_t2p_l26499_04b4a76fdd_0, local_t2p_l26500_6f7ad77d12_1, local_t2p_l26501_0accf456f1_2, local_t2p_l26502_b97ac3094d_3, local_t2p_l26503_45c281ba03_4, local_t2p_l26504_118bb8c79d_5, local_t2p_l26505_71da6b776e_6):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_7d9de06854"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_7d9de06854, unit_232313f05355, unit_51fda80c043a, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_7d9de06854:
+_linked_fn____locked_npm_7d9de06854 = False
+def fn____locked_npm_7d9de06854(state, local_t2p_l26499_04b4a76fdd_0, local_t2p_l26500_6f7ad77d12_1, local_t2p_l26501_0accf456f1_2, local_t2p_l26502_b97ac3094d_3, local_t2p_l26503_45c281ba03_4, local_t2p_l26504_118bb8c79d_5, local_t2p_l26505_71da6b776e_6):
+    "Generated function: fn____locked_npm_7d9de06854"
+    global _linked_fn____locked_npm_7d9de06854, unit_232313f05355, unit_51fda80c043a, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6768f26563
+    if not _linked_fn____locked_npm_7d9de06854:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
@@ -2653,7 +2653,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_7d9de06854(state, local_t2p_l264
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_7d9de06854 = True
+        _linked_fn____locked_npm_7d9de06854 = True
     with state._heap.frame(state, (local_t2p_l26499_04b4a76fdd_0, local_t2p_l26500_6f7ad77d12_1, local_t2p_l26501_0accf456f1_2, local_t2p_l26502_b97ac3094d_3, local_t2p_l26503_45c281ba03_4, local_t2p_l26504_118bb8c79d_5, local_t2p_l26505_71da6b776e_6,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -3533,14 +3533,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_7d9de06854(state, local_t2p_l264
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_c1f336beed = False
-def fn____tagcompiler_target_npm_catalog_eviden_c1f336beed(state, local_t2p_l26566_b0f215154c_0, local_t2p_l26567_66f2d7cff4_1, local_t2p_l26568_224e98cfad_2, local_t2p_l26569_e27c2131e9_3):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_c1f336beed"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_c1f336beed, unit_978244ecfe9e, unit_d79bc5f7d0bd
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_c1f336beed:
+_linked_fn____locked_npm_c1f336beed = False
+def fn____locked_npm_c1f336beed(state, local_t2p_l26566_b0f215154c_0, local_t2p_l26567_66f2d7cff4_1, local_t2p_l26568_224e98cfad_2, local_t2p_l26569_e27c2131e9_3):
+    "Generated function: fn____locked_npm_c1f336beed"
+    global _linked_fn____locked_npm_c1f336beed, unit_978244ecfe9e, unit_d79bc5f7d0bd
+    if not _linked_fn____locked_npm_c1f336beed:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_c1f336beed = True
+        _linked_fn____locked_npm_c1f336beed = True
     with state._heap.frame(state, (local_t2p_l26566_b0f215154c_0, local_t2p_l26567_66f2d7cff4_1, local_t2p_l26568_224e98cfad_2, local_t2p_l26569_e27c2131e9_3,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -3566,13 +3566,13 @@ def fn____tagcompiler_target_npm_catalog_eviden_c1f336beed(state, local_t2p_l265
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_cc28929bb6 = False
-def fn____tagcompiler_target_npm_catalog_eviden_cc28929bb6(state, local_t2p_l26749_40b17e04d3_0, local_t2p_l26750_f25ff63e9f_1, local_t2p_l26751_b1854d7a92_2, local_t2p_l26752_19aee0e7fe_3, local_t2p_l26753_8a999f9845_4):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_cc28929bb6"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_cc28929bb6, unit_6b31374088f4
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_cc28929bb6:
+_linked_fn____locked_npm_cc28929bb6 = False
+def fn____locked_npm_cc28929bb6(state, local_t2p_l26749_40b17e04d3_0, local_t2p_l26750_f25ff63e9f_1, local_t2p_l26751_b1854d7a92_2, local_t2p_l26752_19aee0e7fe_3, local_t2p_l26753_8a999f9845_4):
+    "Generated function: fn____locked_npm_cc28929bb6"
+    global _linked_fn____locked_npm_cc28929bb6, unit_6b31374088f4
+    if not _linked_fn____locked_npm_cc28929bb6:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_f as unit_6b31374088f4
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_cc28929bb6 = True
+        _linked_fn____locked_npm_cc28929bb6 = True
     with state._heap.frame(state, (local_t2p_l26749_40b17e04d3_0, local_t2p_l26750_f25ff63e9f_1, local_t2p_l26751_b1854d7a92_2, local_t2p_l26752_19aee0e7fe_3, local_t2p_l26753_8a999f9845_4,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -3602,7 +3602,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_cc28929bb6(state, local_t2p_l267
                 _roots.operands[-1].append(value_17)
                 value_18 = _Cell(value_17)
                 _roots.operands[-1].append(value_18)
-                value_19 = unit_6b31374088f4.fn____tagcompiler_target_npm_catalog_eviden_c1e527320b(state, value_7, value_9, value_12, value_15, value_18)
+                value_19 = unit_6b31374088f4.fn____locked_npm_c1e527320b(state, value_7, value_9, value_12, value_15, value_18)
                 _roots.operands[-1].append(value_19)
                 _roots.operands[0].append(value_19)
                 return value_19
@@ -3610,11 +3610,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_cc28929bb6(state, local_t2p_l267
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_1d3bcf4e5a = False
-def fn____tagcompiler_target_npm_catalog_eviden_1d3bcf4e5a(state, local_t2p_l27247_f01e88edf3_0, local_t2p_l27248_3e4486fa61_1, local_t2p_l27249_b376612693_2, local_t2p_l27250_7d3816d57c_3, local_t2p_l27251_08721c190c_4):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_1d3bcf4e5a"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_1d3bcf4e5a, unit_232313f05355, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_ac2a4879f67a, unit_be1e21d1ef0d, unit_d79bc5f7d0bd, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_1d3bcf4e5a:
+_linked_fn____locked_npm_1d3bcf4e5a = False
+def fn____locked_npm_1d3bcf4e5a(state, local_t2p_l27247_f01e88edf3_0, local_t2p_l27248_3e4486fa61_1, local_t2p_l27249_b376612693_2, local_t2p_l27250_7d3816d57c_3, local_t2p_l27251_08721c190c_4):
+    "Generated function: fn____locked_npm_1d3bcf4e5a"
+    global _linked_fn____locked_npm_1d3bcf4e5a, unit_232313f05355, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_ac2a4879f67a, unit_be1e21d1ef0d, unit_d79bc5f7d0bd, unit_fa6768f26563
+    if not _linked_fn____locked_npm_1d3bcf4e5a:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
@@ -3624,7 +3624,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_1d3bcf4e5a(state, local_t2p_l272
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_be1e21d1ef0d
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_1d3bcf4e5a = True
+        _linked_fn____locked_npm_1d3bcf4e5a = True
     with state._heap.frame(state, (local_t2p_l27247_f01e88edf3_0, local_t2p_l27248_3e4486fa61_1, local_t2p_l27249_b376612693_2, local_t2p_l27250_7d3816d57c_3, local_t2p_l27251_08721c190c_4,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -4037,14 +4037,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_1d3bcf4e5a(state, local_t2p_l272
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_a974db2cd5 = False
-def fn____tagcompiler_target_npm_catalog_eviden_a974db2cd5(state, local_t2p_l27580_f0edcddd72_0, local_t2p_l27581_3bc3d5b753_1, local_t2p_l27582_93b12e7a6b_2, local_t2p_l27583_f064c78d57_3, local_t2p_l27584_38ec4d99d6_4, local_t2p_l27585_72e95cbdd6_5):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_a974db2cd5"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_a974db2cd5, unit_76ef3f72b927, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_a974db2cd5:
+_linked_fn____locked_npm_a974db2cd5 = False
+def fn____locked_npm_a974db2cd5(state, local_t2p_l27580_f0edcddd72_0, local_t2p_l27581_3bc3d5b753_1, local_t2p_l27582_93b12e7a6b_2, local_t2p_l27583_f064c78d57_3, local_t2p_l27584_38ec4d99d6_4, local_t2p_l27585_72e95cbdd6_5):
+    "Generated function: fn____locked_npm_a974db2cd5"
+    global _linked_fn____locked_npm_a974db2cd5, unit_76ef3f72b927, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_a974db2cd5:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_5 as unit_76ef3f72b927
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_a974db2cd5 = True
+        _linked_fn____locked_npm_a974db2cd5 = True
     with state._heap.frame(state, (local_t2p_l27580_f0edcddd72_0, local_t2p_l27581_3bc3d5b753_1, local_t2p_l27582_93b12e7a6b_2, local_t2p_l27583_f064c78d57_3, local_t2p_l27584_38ec4d99d6_4, local_t2p_l27585_72e95cbdd6_5,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -4098,7 +4098,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_a974db2cd5(state, local_t2p_l275
                 _roots.operands[-1].append(value_30)
                 value_31 = _Cell(value_30)
                 _roots.operands[-1].append(value_31)
-                value_32 = unit_76ef3f72b927.fn____tagcompiler_target_npm_catalog_eviden_2e74628e52(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26, value_31)
+                value_32 = unit_76ef3f72b927.fn____locked_npm_2e74628e52(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26, value_31)
                 _roots.operands[-1].append(value_32)
                 _roots.operands[0].append(value_32)
                 return value_32
@@ -4106,17 +4106,17 @@ def fn____tagcompiler_target_npm_catalog_eviden_a974db2cd5(state, local_t2p_l275
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_73e579f861 = False
-def fn____tagcompiler_target_npm_catalog_eviden_73e579f861(state, local_t2p_l28823_05ae7b849a_0, local_t2p_l28824_566e9763fc_1, local_t2p_l28825_d63c8a86a4_2, local_t2p_l28826_7e950b7e6d_3, local_t2p_l28827_9666e07703_4, local_t2p_l28828_e87677d191_5):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_73e579f861"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_73e579f861, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_73e579f861:
+_linked_fn____locked_npm_73e579f861 = False
+def fn____locked_npm_73e579f861(state, local_t2p_l28823_05ae7b849a_0, local_t2p_l28824_566e9763fc_1, local_t2p_l28825_d63c8a86a4_2, local_t2p_l28826_7e950b7e6d_3, local_t2p_l28827_9666e07703_4, local_t2p_l28828_e87677d191_5):
+    "Generated function: fn____locked_npm_73e579f861"
+    global _linked_fn____locked_npm_73e579f861, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_fa6768f26563
+    if not _linked_fn____locked_npm_73e579f861:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_73e579f861 = True
+        _linked_fn____locked_npm_73e579f861 = True
     with state._heap.frame(state, (local_t2p_l28823_05ae7b849a_0, local_t2p_l28824_566e9763fc_1, local_t2p_l28825_d63c8a86a4_2, local_t2p_l28826_7e950b7e6d_3, local_t2p_l28827_9666e07703_4, local_t2p_l28828_e87677d191_5,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -4205,13 +4205,13 @@ def fn____tagcompiler_target_npm_catalog_eviden_73e579f861(state, local_t2p_l288
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_f6d094ce35 = False
-def fn____tagcompiler_target_npm_catalog_eviden_f6d094ce35(state, local_t2p_l28833_049de6ff45_0, local_t2p_l28834_7dfde1b1a5_1, local_t2p_l28835_55ef739e0d_2, local_t2p_l28836_7e0124a41a_3, local_t2p_l28837_7488dfba6c_4):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_f6d094ce35"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_f6d094ce35, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_f6d094ce35:
+_linked_fn____locked_npm_f6d094ce35 = False
+def fn____locked_npm_f6d094ce35(state, local_t2p_l28833_049de6ff45_0, local_t2p_l28834_7dfde1b1a5_1, local_t2p_l28835_55ef739e0d_2, local_t2p_l28836_7e0124a41a_3, local_t2p_l28837_7488dfba6c_4):
+    "Generated function: fn____locked_npm_f6d094ce35"
+    global _linked_fn____locked_npm_f6d094ce35, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_f6d094ce35:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_f6d094ce35 = True
+        _linked_fn____locked_npm_f6d094ce35 = True
     with state._heap.frame(state, (local_t2p_l28833_049de6ff45_0, local_t2p_l28834_7dfde1b1a5_1, local_t2p_l28835_55ef739e0d_2, local_t2p_l28836_7e0124a41a_3, local_t2p_l28837_7488dfba6c_4,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -4251,7 +4251,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_f6d094ce35(state, local_t2p_l288
                 _roots.operands[-1].append(value_22)
                 value_23 = _Cell(value_22)
                 _roots.operands[-1].append(value_23)
-                value_24 = fn____tagcompiler_target_npm_catalog_eviden_73e579f861(state, value_7, value_9, value_12, value_15, value_18, value_23)
+                value_24 = fn____locked_npm_73e579f861(state, value_7, value_9, value_12, value_15, value_18, value_23)
                 _roots.operands[-1].append(value_24)
                 _roots.operands[0].append(value_24)
                 return value_24
@@ -4259,14 +4259,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_f6d094ce35(state, local_t2p_l288
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_c00df153e5 = False
-def fn____tagcompiler_target_npm_catalog_eviden_c00df153e5(state, local_t2p_l28896_20f48e444c_0, local_t2p_l28897_04f9ecb4cc_1, local_t2p_l28898_07ac2cfd44_2, local_t2p_l28899_901335a982_3, local_t2p_l28900_6a257136b4_4, local_t2p_l28901_6bb6eddb0a_5):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_c00df153e5"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_c00df153e5, unit_1f144cb8432a, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_c00df153e5:
+_linked_fn____locked_npm_c00df153e5 = False
+def fn____locked_npm_c00df153e5(state, local_t2p_l28896_20f48e444c_0, local_t2p_l28897_04f9ecb4cc_1, local_t2p_l28898_07ac2cfd44_2, local_t2p_l28899_901335a982_3, local_t2p_l28900_6a257136b4_4, local_t2p_l28901_6bb6eddb0a_5):
+    "Generated function: fn____locked_npm_c00df153e5"
+    global _linked_fn____locked_npm_c00df153e5, unit_1f144cb8432a, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_c00df153e5:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_2 as unit_1f144cb8432a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_c00df153e5 = True
+        _linked_fn____locked_npm_c00df153e5 = True
     with state._heap.frame(state, (local_t2p_l28896_20f48e444c_0, local_t2p_l28897_04f9ecb4cc_1, local_t2p_l28898_07ac2cfd44_2, local_t2p_l28899_901335a982_3, local_t2p_l28900_6a257136b4_4, local_t2p_l28901_6bb6eddb0a_5,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -4320,7 +4320,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_c00df153e5(state, local_t2p_l288
                 _roots.operands[-1].append(value_30)
                 value_31 = _Cell(value_30)
                 _roots.operands[-1].append(value_31)
-                value_32 = unit_1f144cb8432a.fn____tagcompiler_target_npm_catalog_eviden_78821b81ac(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26, value_31)
+                value_32 = unit_1f144cb8432a.fn____locked_npm_78821b81ac(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26, value_31)
                 _roots.operands[-1].append(value_32)
                 _roots.operands[0].append(value_32)
                 return value_32
@@ -4328,14 +4328,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_c00df153e5(state, local_t2p_l288
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_99f2141a81 = False
-def fn____tagcompiler_target_npm_catalog_eviden_99f2141a81(state, local_t2p_l29139_f30c716aca_0, local_t2p_l29140_c65d738d8d_1, local_t2p_l29141_6a800539c6_2, local_t2p_l29142_ccd38bd19f_3, local_t2p_l29143_8f607b80f4_4, local_t2p_l29144_3029fd5c26_5):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_99f2141a81"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_99f2141a81, unit_76ef3f72b927, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_99f2141a81:
+_linked_fn____locked_npm_99f2141a81 = False
+def fn____locked_npm_99f2141a81(state, local_t2p_l29139_f30c716aca_0, local_t2p_l29140_c65d738d8d_1, local_t2p_l29141_6a800539c6_2, local_t2p_l29142_ccd38bd19f_3, local_t2p_l29143_8f607b80f4_4, local_t2p_l29144_3029fd5c26_5):
+    "Generated function: fn____locked_npm_99f2141a81"
+    global _linked_fn____locked_npm_99f2141a81, unit_76ef3f72b927, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_99f2141a81:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_5 as unit_76ef3f72b927
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_99f2141a81 = True
+        _linked_fn____locked_npm_99f2141a81 = True
     with state._heap.frame(state, (local_t2p_l29139_f30c716aca_0, local_t2p_l29140_c65d738d8d_1, local_t2p_l29141_6a800539c6_2, local_t2p_l29142_ccd38bd19f_3, local_t2p_l29143_8f607b80f4_4, local_t2p_l29144_3029fd5c26_5,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -4379,7 +4379,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_99f2141a81(state, local_t2p_l291
                 _roots.operands[-1].append(value_25)
                 value_26 = _Cell(value_25)
                 _roots.operands[-1].append(value_26)
-                value_27 = unit_76ef3f72b927.fn____tagcompiler_target_npm_catalog_eviden_b8765a74a2(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26)
+                value_27 = unit_76ef3f72b927.fn____locked_npm_b8765a74a2(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26)
                 _roots.operands[-1].append(value_27)
                 _roots.operands[0].append(value_27)
                 return value_27
@@ -4387,14 +4387,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_99f2141a81(state, local_t2p_l291
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_877698e188 = False
-def fn____tagcompiler_target_npm_catalog_eviden_877698e188(state, local_t2p_l29571_fffcbaf620_0, local_t2p_l29572_9771baaa75_1, local_t2p_l29573_bb36a7723b_2, local_t2p_l29574_9bbfeba0fe_3, local_t2p_l29575_90fb21e5ee_4):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_877698e188"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_877698e188, unit_6b31374088f4, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_877698e188:
+_linked_fn____locked_npm_877698e188 = False
+def fn____locked_npm_877698e188(state, local_t2p_l29571_fffcbaf620_0, local_t2p_l29572_9771baaa75_1, local_t2p_l29573_bb36a7723b_2, local_t2p_l29574_9bbfeba0fe_3, local_t2p_l29575_90fb21e5ee_4):
+    "Generated function: fn____locked_npm_877698e188"
+    global _linked_fn____locked_npm_877698e188, unit_6b31374088f4, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_877698e188:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_f as unit_6b31374088f4
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_877698e188 = True
+        _linked_fn____locked_npm_877698e188 = True
     with state._heap.frame(state, (local_t2p_l29571_fffcbaf620_0, local_t2p_l29572_9771baaa75_1, local_t2p_l29573_bb36a7723b_2, local_t2p_l29574_9bbfeba0fe_3, local_t2p_l29575_90fb21e5ee_4,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -4434,7 +4434,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_877698e188(state, local_t2p_l295
                 _roots.operands[-1].append(value_22)
                 value_23 = _Cell(value_22)
                 _roots.operands[-1].append(value_23)
-                value_24 = unit_6b31374088f4.fn____tagcompiler_target_npm_catalog_eviden_1dde2d3073(state, value_7, value_9, value_12, value_15, value_18, value_23)
+                value_24 = unit_6b31374088f4.fn____locked_npm_1dde2d3073(state, value_7, value_9, value_12, value_15, value_18, value_23)
                 _roots.operands[-1].append(value_24)
                 _roots.operands[0].append(value_24)
                 return value_24
@@ -4442,11 +4442,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_877698e188(state, local_t2p_l295
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_5de60a5e48 = False
-def fn____tagcompiler_target_npm_catalog_eviden_5de60a5e48(state, local_t2p_l29812_476940f19b_0, local_t2p_l29813_22082e65ba_1, local_t2p_l29814_b42834c28f_2, local_t2p_l29815_02154c0a15_3, local_t2p_l29816_951f276978_4, local_t2p_l29817_398dfd69ec_5, local_t2p_l29818_3094c83037_6):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_5de60a5e48"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_5de60a5e48, unit_232313f05355, unit_58f9b655bc45, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_5de60a5e48:
+_linked_fn____locked_npm_5de60a5e48 = False
+def fn____locked_npm_5de60a5e48(state, local_t2p_l29812_476940f19b_0, local_t2p_l29813_22082e65ba_1, local_t2p_l29814_b42834c28f_2, local_t2p_l29815_02154c0a15_3, local_t2p_l29816_951f276978_4, local_t2p_l29817_398dfd69ec_5, local_t2p_l29818_3094c83037_6):
+    "Generated function: fn____locked_npm_5de60a5e48"
+    global _linked_fn____locked_npm_5de60a5e48, unit_232313f05355, unit_58f9b655bc45, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_5de60a5e48:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source import bitwise_5023304fae as unit_58f9b655bc45
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
@@ -4460,7 +4460,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_5de60a5e48(state, local_t2p_l298
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_5de60a5e48 = True
+        _linked_fn____locked_npm_5de60a5e48 = True
     with state._heap.frame(state, (local_t2p_l29812_476940f19b_0, local_t2p_l29813_22082e65ba_1, local_t2p_l29814_b42834c28f_2, local_t2p_l29815_02154c0a15_3, local_t2p_l29816_951f276978_4, local_t2p_l29817_398dfd69ec_5, local_t2p_l29818_3094c83037_6,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -4851,14 +4851,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_5de60a5e48(state, local_t2p_l298
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_5f239b921f = False
-def fn____tagcompiler_target_npm_catalog_eviden_5f239b921f(state, local_t2p_l30459_88905b0723_0, local_t2p_l30460_3fc89c2660_1, local_t2p_l30461_2d1c55975d_2, local_t2p_l30462_927396ffab_3, local_t2p_l30463_b56ff6b4bc_4, local_t2p_l30464_8f9019c38b_5, local_t2p_l30465_6e540a3390_6, local_t2p_l30466_e59979585c_7, local_t2p_l30467_2d422fbe08_8, local_t2p_l30468_78832d7115_9, local_t2p_l30469_1e6abdada2_10, local_t2p_l30470_498e830612_11, local_t2p_l30471_b4fdeeee5b_12, local_t2p_l30472_884202951d_13):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_5f239b921f"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_5f239b921f, unit_76ef3f72b927, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_5f239b921f:
+_linked_fn____locked_npm_5f239b921f = False
+def fn____locked_npm_5f239b921f(state, local_t2p_l30459_88905b0723_0, local_t2p_l30460_3fc89c2660_1, local_t2p_l30461_2d1c55975d_2, local_t2p_l30462_927396ffab_3, local_t2p_l30463_b56ff6b4bc_4, local_t2p_l30464_8f9019c38b_5, local_t2p_l30465_6e540a3390_6, local_t2p_l30466_e59979585c_7, local_t2p_l30467_2d422fbe08_8, local_t2p_l30468_78832d7115_9, local_t2p_l30469_1e6abdada2_10, local_t2p_l30470_498e830612_11, local_t2p_l30471_b4fdeeee5b_12, local_t2p_l30472_884202951d_13):
+    "Generated function: fn____locked_npm_5f239b921f"
+    global _linked_fn____locked_npm_5f239b921f, unit_76ef3f72b927, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_5f239b921f:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_5 as unit_76ef3f72b927
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_5f239b921f = True
+        _linked_fn____locked_npm_5f239b921f = True
     with state._heap.frame(state, (local_t2p_l30459_88905b0723_0, local_t2p_l30460_3fc89c2660_1, local_t2p_l30461_2d1c55975d_2, local_t2p_l30462_927396ffab_3, local_t2p_l30463_b56ff6b4bc_4, local_t2p_l30464_8f9019c38b_5, local_t2p_l30465_6e540a3390_6, local_t2p_l30466_e59979585c_7, local_t2p_l30467_2d422fbe08_8, local_t2p_l30468_78832d7115_9, local_t2p_l30469_1e6abdada2_10, local_t2p_l30470_498e830612_11, local_t2p_l30471_b4fdeeee5b_12, local_t2p_l30472_884202951d_13,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -4964,7 +4964,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_5f239b921f(state, local_t2p_l304
                 _roots.operands[-1].append(value_64)
                 value_65 = _Cell(value_64)
                 _roots.operands[-1].append(value_65)
-                value_66 = unit_76ef3f72b927.fn____tagcompiler_target_npm_catalog_eviden_57b2e95111(state, value_16, value_18, value_20, value_22, value_24, value_26, value_28, value_30, value_32, value_34, value_36, value_39, value_42, value_45, value_50, value_55, value_60, value_65)
+                value_66 = unit_76ef3f72b927.fn____locked_npm_57b2e95111(state, value_16, value_18, value_20, value_22, value_24, value_26, value_28, value_30, value_32, value_34, value_36, value_39, value_42, value_45, value_50, value_55, value_60, value_65)
                 _roots.operands[-1].append(value_66)
                 _roots.operands[0].append(value_66)
                 return value_66
@@ -4972,14 +4972,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_5f239b921f(state, local_t2p_l304
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_7573641531 = False
-def fn____tagcompiler_target_npm_catalog_eviden_7573641531(state, local_t2p_l30619_5b32515b7d_0, local_t2p_l30620_2213a00249_1, local_t2p_l30621_cec15cbfc0_2, local_t2p_l30622_89e98222de_3, local_t2p_l30623_1ab6e2f422_4, local_t2p_l30624_848c9941e6_5, local_t2p_l30625_9f444e0b61_6, local_t2p_l30626_2b78b691ef_7, local_t2p_l30627_0b9261cbf7_8, local_t2p_l30628_2d35e981fc_9, local_t2p_l30629_6b48cc14d7_10, local_t2p_l30630_4ad9bdd38d_11, local_t2p_l30631_d2efbf0d77_12, local_t2p_l30632_c3923e10ac_13, local_t2p_l30633_ef9e001296_14, local_t2p_l30634_d722a5f68e_15):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_7573641531"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_7573641531, unit_09da12e6361a, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_7573641531:
+_linked_fn____locked_npm_7573641531 = False
+def fn____locked_npm_7573641531(state, local_t2p_l30619_5b32515b7d_0, local_t2p_l30620_2213a00249_1, local_t2p_l30621_cec15cbfc0_2, local_t2p_l30622_89e98222de_3, local_t2p_l30623_1ab6e2f422_4, local_t2p_l30624_848c9941e6_5, local_t2p_l30625_9f444e0b61_6, local_t2p_l30626_2b78b691ef_7, local_t2p_l30627_0b9261cbf7_8, local_t2p_l30628_2d35e981fc_9, local_t2p_l30629_6b48cc14d7_10, local_t2p_l30630_4ad9bdd38d_11, local_t2p_l30631_d2efbf0d77_12, local_t2p_l30632_c3923e10ac_13, local_t2p_l30633_ef9e001296_14, local_t2p_l30634_d722a5f68e_15):
+    "Generated function: fn____locked_npm_7573641531"
+    global _linked_fn____locked_npm_7573641531, unit_09da12e6361a, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_7573641531:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_8 as unit_09da12e6361a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_7573641531 = True
+        _linked_fn____locked_npm_7573641531 = True
     with state._heap.frame(state, (local_t2p_l30619_5b32515b7d_0, local_t2p_l30620_2213a00249_1, local_t2p_l30621_cec15cbfc0_2, local_t2p_l30622_89e98222de_3, local_t2p_l30623_1ab6e2f422_4, local_t2p_l30624_848c9941e6_5, local_t2p_l30625_9f444e0b61_6, local_t2p_l30626_2b78b691ef_7, local_t2p_l30627_0b9261cbf7_8, local_t2p_l30628_2d35e981fc_9, local_t2p_l30629_6b48cc14d7_10, local_t2p_l30630_4ad9bdd38d_11, local_t2p_l30631_d2efbf0d77_12, local_t2p_l30632_c3923e10ac_13, local_t2p_l30633_ef9e001296_14, local_t2p_l30634_d722a5f68e_15,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -5093,7 +5093,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_7573641531(state, local_t2p_l306
                 _roots.operands[-1].append(value_70)
                 value_71 = _Cell(value_70)
                 _roots.operands[-1].append(value_71)
-                value_72 = unit_09da12e6361a.fn____tagcompiler_target_npm_catalog_eviden_acb0145b5e(state, value_18, value_20, value_22, value_24, value_26, value_28, value_30, value_32, value_34, value_36, value_38, value_40, value_42, value_45, value_48, value_51, value_56, value_61, value_66, value_71)
+                value_72 = unit_09da12e6361a.fn____locked_npm_acb0145b5e(state, value_18, value_20, value_22, value_24, value_26, value_28, value_30, value_32, value_34, value_36, value_38, value_40, value_42, value_45, value_48, value_51, value_56, value_61, value_66, value_71)
                 _roots.operands[-1].append(value_72)
                 _roots.operands[0].append(value_72)
                 return value_72
@@ -5101,14 +5101,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_7573641531(state, local_t2p_l306
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_bcf49ac6ae = False
-def fn____tagcompiler_target_npm_catalog_eviden_bcf49ac6ae(state, local_t2p_l30841_286df831c6_0, local_t2p_l30842_cedc07ef43_1, local_t2p_l30843_b6887ed520_2, local_t2p_l30844_ce64fde1b5_3, local_t2p_l30845_bebbb7c333_4, local_t2p_l30846_0e8295b380_5, local_t2p_l30847_2568c9ad13_6, local_t2p_l30848_9be49b259c_7, local_t2p_l30849_70e88e7583_8, local_t2p_l30850_b6e322d6af_9, local_t2p_l30851_53c4dd0264_10, local_t2p_l30852_b7ea518ff9_11, local_t2p_l30853_3f03e08fd0_12, local_t2p_l30854_e211fc8fae_13, local_t2p_l30855_9614798ad7_14, local_t2p_l30856_a8f6ed634c_15, local_t2p_l30857_c7ac0cda60_16, local_t2p_l30858_1631375fc7_17, local_t2p_l30859_879e7c7744_18, local_t2p_l30860_94407b8962_19, local_t2p_l30861_5e4da30f85_20):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_bcf49ac6ae"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_bcf49ac6ae, unit_978244ecfe9e, unit_be11a0592531
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_bcf49ac6ae:
+_linked_fn____locked_npm_bcf49ac6ae = False
+def fn____locked_npm_bcf49ac6ae(state, local_t2p_l30841_286df831c6_0, local_t2p_l30842_cedc07ef43_1, local_t2p_l30843_b6887ed520_2, local_t2p_l30844_ce64fde1b5_3, local_t2p_l30845_bebbb7c333_4, local_t2p_l30846_0e8295b380_5, local_t2p_l30847_2568c9ad13_6, local_t2p_l30848_9be49b259c_7, local_t2p_l30849_70e88e7583_8, local_t2p_l30850_b6e322d6af_9, local_t2p_l30851_53c4dd0264_10, local_t2p_l30852_b7ea518ff9_11, local_t2p_l30853_3f03e08fd0_12, local_t2p_l30854_e211fc8fae_13, local_t2p_l30855_9614798ad7_14, local_t2p_l30856_a8f6ed634c_15, local_t2p_l30857_c7ac0cda60_16, local_t2p_l30858_1631375fc7_17, local_t2p_l30859_879e7c7744_18, local_t2p_l30860_94407b8962_19, local_t2p_l30861_5e4da30f85_20):
+    "Generated function: fn____locked_npm_bcf49ac6ae"
+    global _linked_fn____locked_npm_bcf49ac6ae, unit_978244ecfe9e, unit_be11a0592531
+    if not _linked_fn____locked_npm_bcf49ac6ae:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_3 as unit_be11a0592531
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_bcf49ac6ae = True
+        _linked_fn____locked_npm_bcf49ac6ae = True
     with state._heap.frame(state, (local_t2p_l30841_286df831c6_0, local_t2p_l30842_cedc07ef43_1, local_t2p_l30843_b6887ed520_2, local_t2p_l30844_ce64fde1b5_3, local_t2p_l30845_bebbb7c333_4, local_t2p_l30846_0e8295b380_5, local_t2p_l30847_2568c9ad13_6, local_t2p_l30848_9be49b259c_7, local_t2p_l30849_70e88e7583_8, local_t2p_l30850_b6e322d6af_9, local_t2p_l30851_53c4dd0264_10, local_t2p_l30852_b7ea518ff9_11, local_t2p_l30853_3f03e08fd0_12, local_t2p_l30854_e211fc8fae_13, local_t2p_l30855_9614798ad7_14, local_t2p_l30856_a8f6ed634c_15, local_t2p_l30857_c7ac0cda60_16, local_t2p_l30858_1631375fc7_17, local_t2p_l30859_879e7c7744_18, local_t2p_l30860_94407b8962_19, local_t2p_l30861_5e4da30f85_20,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -5212,7 +5212,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_bcf49ac6ae(state, local_t2p_l308
                 _roots.operands[-1].append(value_70)
                 value_71 = _Cell(value_70)
                 _roots.operands[-1].append(value_71)
-                value_72 = unit_be11a0592531.fn____tagcompiler_target_npm_catalog_eviden_e778c88b4e(state, value_23, value_25, value_27, value_29, value_31, value_33, value_35, value_37, value_39, value_41, value_43, value_45, value_47, value_49, value_51, value_53, value_55, value_57, value_60, value_63, value_66, value_71)
+                value_72 = unit_be11a0592531.fn____locked_npm_e778c88b4e(state, value_23, value_25, value_27, value_29, value_31, value_33, value_35, value_37, value_39, value_41, value_43, value_45, value_47, value_49, value_51, value_53, value_55, value_57, value_60, value_63, value_66, value_71)
                 _roots.operands[-1].append(value_72)
                 _roots.operands[0].append(value_72)
                 return value_72
@@ -5220,11 +5220,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_bcf49ac6ae(state, local_t2p_l308
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_570b783aeb = False
-def fn____tagcompiler_target_npm_catalog_eviden_570b783aeb(state, local_t2p_l31149_b7c00e73ce_0, local_t2p_l31150_542c657d9e_1, local_t2p_l31151_f3de1cc794_2, local_t2p_l31152_f2eea6e243_3, local_t2p_l31153_b38dbeedc9_4, local_t2p_l31154_afa46c0a78_5, local_t2p_l31155_b565ed3382_6, local_t2p_l31156_024974e0bd_7, local_t2p_l31157_967248126f_8, local_t2p_l31158_cd09b5ca9b_9):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_570b783aeb"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_570b783aeb, unit_58f9b655bc45, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_570b783aeb:
+_linked_fn____locked_npm_570b783aeb = False
+def fn____locked_npm_570b783aeb(state, local_t2p_l31149_b7c00e73ce_0, local_t2p_l31150_542c657d9e_1, local_t2p_l31151_f3de1cc794_2, local_t2p_l31152_f2eea6e243_3, local_t2p_l31153_b38dbeedc9_4, local_t2p_l31154_afa46c0a78_5, local_t2p_l31155_b565ed3382_6, local_t2p_l31156_024974e0bd_7, local_t2p_l31157_967248126f_8, local_t2p_l31158_cd09b5ca9b_9):
+    "Generated function: fn____locked_npm_570b783aeb"
+    global _linked_fn____locked_npm_570b783aeb, unit_58f9b655bc45, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_570b783aeb:
         from pcc_js.runtime.units.runtime_source import bitwise_5023304fae as unit_58f9b655bc45
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
@@ -5233,7 +5233,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_570b783aeb(state, local_t2p_l311
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_570b783aeb = True
+        _linked_fn____locked_npm_570b783aeb = True
     with state._heap.frame(state, (local_t2p_l31149_b7c00e73ce_0, local_t2p_l31150_542c657d9e_1, local_t2p_l31151_f3de1cc794_2, local_t2p_l31152_f2eea6e243_3, local_t2p_l31153_b38dbeedc9_4, local_t2p_l31154_afa46c0a78_5, local_t2p_l31155_b565ed3382_6, local_t2p_l31156_024974e0bd_7, local_t2p_l31157_967248126f_8, local_t2p_l31158_cd09b5ca9b_9,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -6223,14 +6223,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_570b783aeb(state, local_t2p_l311
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_d057b2cf3d = False
-def fn____tagcompiler_target_npm_catalog_eviden_d057b2cf3d(state, local_t2p_l31447_29d2b9b321_0, local_t2p_l31448_a499498969_1, local_t2p_l31449_70852c1217_2, local_t2p_l31450_3ce0e286ec_3, local_t2p_l31451_2f4617d061_4, local_t2p_l31452_e3312c8286_5, local_t2p_l31453_d55905386f_6):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_d057b2cf3d"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_d057b2cf3d, unit_195b27400923, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_d057b2cf3d:
+_linked_fn____locked_npm_d057b2cf3d = False
+def fn____locked_npm_d057b2cf3d(state, local_t2p_l31447_29d2b9b321_0, local_t2p_l31448_a499498969_1, local_t2p_l31449_70852c1217_2, local_t2p_l31450_3ce0e286ec_3, local_t2p_l31451_2f4617d061_4, local_t2p_l31452_e3312c8286_5, local_t2p_l31453_d55905386f_6):
+    "Generated function: fn____locked_npm_d057b2cf3d"
+    global _linked_fn____locked_npm_d057b2cf3d, unit_195b27400923, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_d057b2cf3d:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_6 as unit_195b27400923
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_d057b2cf3d = True
+        _linked_fn____locked_npm_d057b2cf3d = True
     with state._heap.frame(state, (local_t2p_l31447_29d2b9b321_0, local_t2p_l31448_a499498969_1, local_t2p_l31449_70852c1217_2, local_t2p_l31450_3ce0e286ec_3, local_t2p_l31451_2f4617d061_4, local_t2p_l31452_e3312c8286_5, local_t2p_l31453_d55905386f_6,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -6308,7 +6308,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_d057b2cf3d(state, local_t2p_l314
                 _roots.operands[-1].append(value_43)
                 value_44 = _Cell(value_43)
                 _roots.operands[-1].append(value_44)
-                value_45 = unit_195b27400923.fn____tagcompiler_target_npm_catalog_eviden_26e481bcb0(state, value_9, value_11, value_13, value_15, value_18, value_21, value_24, value_29, value_34, value_39, value_44)
+                value_45 = unit_195b27400923.fn____locked_npm_26e481bcb0(state, value_9, value_11, value_13, value_15, value_18, value_21, value_24, value_29, value_34, value_39, value_44)
                 _roots.operands[-1].append(value_45)
                 _roots.operands[0].append(value_45)
                 return value_45
@@ -6316,11 +6316,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_d057b2cf3d(state, local_t2p_l314
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_3f97523123 = False
-def fn____tagcompiler_target_npm_catalog_eviden_3f97523123(state, local_t2p_l31658_fcbab51d9e_0, local_t2p_l31659_e8728bf394_1, local_t2p_l31660_5d78813bfa_2, local_t2p_l31661_b33aa48328_3, local_t2p_l31662_458d7e4359_4):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_3f97523123"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_3f97523123, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_3f97523123:
+_linked_fn____locked_npm_3f97523123 = False
+def fn____locked_npm_3f97523123(state, local_t2p_l31658_fcbab51d9e_0, local_t2p_l31659_e8728bf394_1, local_t2p_l31660_5d78813bfa_2, local_t2p_l31661_b33aa48328_3, local_t2p_l31662_458d7e4359_4):
+    "Generated function: fn____locked_npm_3f97523123"
+    global _linked_fn____locked_npm_3f97523123, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_3f97523123:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
@@ -6329,7 +6329,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_3f97523123(state, local_t2p_l316
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_3f97523123 = True
+        _linked_fn____locked_npm_3f97523123 = True
     with state._heap.frame(state, (local_t2p_l31658_fcbab51d9e_0, local_t2p_l31659_e8728bf394_1, local_t2p_l31660_5d78813bfa_2, local_t2p_l31661_b33aa48328_3, local_t2p_l31662_458d7e4359_4,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -6582,15 +6582,15 @@ def fn____tagcompiler_target_npm_catalog_eviden_3f97523123(state, local_t2p_l316
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_a194483d48 = False
-def fn____tagcompiler_target_npm_catalog_eviden_a194483d48(state, local_t2p_l32574_e565d26718_0, local_t2p_l32575_a5f4e0e8ac_1, local_t2p_l32576_36c6af8a22_2, local_t2p_l32577_bb50357677_3, local_t2p_l32578_01069d097c_4):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_a194483d48"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_a194483d48, unit_8bbb157562b1, unit_d79bc5f7d0bd, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_a194483d48:
+_linked_fn____locked_npm_a194483d48 = False
+def fn____locked_npm_a194483d48(state, local_t2p_l32574_e565d26718_0, local_t2p_l32575_a5f4e0e8ac_1, local_t2p_l32576_36c6af8a22_2, local_t2p_l32577_bb50357677_3, local_t2p_l32578_01069d097c_4):
+    "Generated function: fn____locked_npm_a194483d48"
+    global _linked_fn____locked_npm_a194483d48, unit_8bbb157562b1, unit_d79bc5f7d0bd, unit_fa6768f26563
+    if not _linked_fn____locked_npm_a194483d48:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_a194483d48 = True
+        _linked_fn____locked_npm_a194483d48 = True
     with state._heap.frame(state, (local_t2p_l32574_e565d26718_0, local_t2p_l32575_a5f4e0e8ac_1, local_t2p_l32576_36c6af8a22_2, local_t2p_l32577_bb50357677_3, local_t2p_l32578_01069d097c_4,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -6636,14 +6636,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_a194483d48(state, local_t2p_l325
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_0991549263 = False
-def fn____tagcompiler_target_npm_catalog_eviden_0991549263(state, local_t2p_l32690_73d7fe4fa6_0, local_t2p_l32691_01944b80dd_1, local_t2p_l32692_02882d8d9f_2, local_t2p_l32693_f1d99b0ef1_3, local_t2p_l32694_31ed260b37_4, local_t2p_l32695_dfc27271dd_5):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_0991549263"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_0991549263, unit_978244ecfe9e, unit_fb8586224891
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_0991549263:
+_linked_fn____locked_npm_0991549263 = False
+def fn____locked_npm_0991549263(state, local_t2p_l32690_73d7fe4fa6_0, local_t2p_l32691_01944b80dd_1, local_t2p_l32692_02882d8d9f_2, local_t2p_l32693_f1d99b0ef1_3, local_t2p_l32694_31ed260b37_4, local_t2p_l32695_dfc27271dd_5):
+    "Generated function: fn____locked_npm_0991549263"
+    global _linked_fn____locked_npm_0991549263, unit_978244ecfe9e, unit_fb8586224891
+    if not _linked_fn____locked_npm_0991549263:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_b as unit_fb8586224891
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_0991549263 = True
+        _linked_fn____locked_npm_0991549263 = True
     with state._heap.frame(state, (local_t2p_l32690_73d7fe4fa6_0, local_t2p_l32691_01944b80dd_1, local_t2p_l32692_02882d8d9f_2, local_t2p_l32693_f1d99b0ef1_3, local_t2p_l32694_31ed260b37_4, local_t2p_l32695_dfc27271dd_5,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -6697,7 +6697,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_0991549263(state, local_t2p_l326
                 _roots.operands[-1].append(value_30)
                 value_31 = _Cell(value_30)
                 _roots.operands[-1].append(value_31)
-                value_32 = unit_fb8586224891.fn____tagcompiler_target_npm_catalog_eviden_141e7e59f3(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26, value_31)
+                value_32 = unit_fb8586224891.fn____locked_npm_141e7e59f3(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26, value_31)
                 _roots.operands[-1].append(value_32)
                 _roots.operands[0].append(value_32)
                 return value_32
@@ -6705,14 +6705,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_0991549263(state, local_t2p_l326
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_9b3ab289a1 = False
-def fn____tagcompiler_target_npm_catalog_eviden_9b3ab289a1(state, local_t2p_l32803_c0c1457f0f_0, local_t2p_l32804_388d6bec59_1, local_t2p_l32805_f052805c10_2, local_t2p_l32806_2327215fac_3, local_t2p_l32807_71fd24b7be_4, local_t2p_l32808_ce41bfef69_5):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_9b3ab289a1"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_9b3ab289a1, unit_76ef3f72b927, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_9b3ab289a1:
+_linked_fn____locked_npm_9b3ab289a1 = False
+def fn____locked_npm_9b3ab289a1(state, local_t2p_l32803_c0c1457f0f_0, local_t2p_l32804_388d6bec59_1, local_t2p_l32805_f052805c10_2, local_t2p_l32806_2327215fac_3, local_t2p_l32807_71fd24b7be_4, local_t2p_l32808_ce41bfef69_5):
+    "Generated function: fn____locked_npm_9b3ab289a1"
+    global _linked_fn____locked_npm_9b3ab289a1, unit_76ef3f72b927, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_9b3ab289a1:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_5 as unit_76ef3f72b927
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_9b3ab289a1 = True
+        _linked_fn____locked_npm_9b3ab289a1 = True
     with state._heap.frame(state, (local_t2p_l32803_c0c1457f0f_0, local_t2p_l32804_388d6bec59_1, local_t2p_l32805_f052805c10_2, local_t2p_l32806_2327215fac_3, local_t2p_l32807_71fd24b7be_4, local_t2p_l32808_ce41bfef69_5,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -6766,7 +6766,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_9b3ab289a1(state, local_t2p_l328
                 _roots.operands[-1].append(value_30)
                 value_31 = _Cell(value_30)
                 _roots.operands[-1].append(value_31)
-                value_32 = unit_76ef3f72b927.fn____tagcompiler_target_npm_catalog_eviden_f6a7487fe8(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26, value_31)
+                value_32 = unit_76ef3f72b927.fn____locked_npm_f6a7487fe8(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26, value_31)
                 _roots.operands[-1].append(value_32)
                 _roots.operands[0].append(value_32)
                 return value_32
@@ -6774,13 +6774,13 @@ def fn____tagcompiler_target_npm_catalog_eviden_9b3ab289a1(state, local_t2p_l328
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_6fbc4f319e = False
-def fn____tagcompiler_target_npm_catalog_eviden_6fbc4f319e(state, local_t2p_l33406_ac1021410d_0, local_t2p_l33407_ac69ba25b9_1, local_t2p_l33408_6cc5665acf_2, local_t2p_l33409_f14cb90955_3, local_t2p_l33410_b7e83e6dd7_4, local_t2p_l33411_fb09a9f42e_5, local_t2p_l33412_120db48b7b_6, local_t2p_l33413_419ccb8e8c_7, local_t2p_l33414_1242931f2c_8, local_t2p_l33415_13e2443b4c_9):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_6fbc4f319e"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_6fbc4f319e, unit_76ef3f72b927
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_6fbc4f319e:
+_linked_fn____locked_npm_6fbc4f319e = False
+def fn____locked_npm_6fbc4f319e(state, local_t2p_l33406_ac1021410d_0, local_t2p_l33407_ac69ba25b9_1, local_t2p_l33408_6cc5665acf_2, local_t2p_l33409_f14cb90955_3, local_t2p_l33410_b7e83e6dd7_4, local_t2p_l33411_fb09a9f42e_5, local_t2p_l33412_120db48b7b_6, local_t2p_l33413_419ccb8e8c_7, local_t2p_l33414_1242931f2c_8, local_t2p_l33415_13e2443b4c_9):
+    "Generated function: fn____locked_npm_6fbc4f319e"
+    global _linked_fn____locked_npm_6fbc4f319e, unit_76ef3f72b927
+    if not _linked_fn____locked_npm_6fbc4f319e:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_5 as unit_76ef3f72b927
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_6fbc4f319e = True
+        _linked_fn____locked_npm_6fbc4f319e = True
     with state._heap.frame(state, (local_t2p_l33406_ac1021410d_0, local_t2p_l33407_ac69ba25b9_1, local_t2p_l33408_6cc5665acf_2, local_t2p_l33409_f14cb90955_3, local_t2p_l33410_b7e83e6dd7_4, local_t2p_l33411_fb09a9f42e_5, local_t2p_l33412_120db48b7b_6, local_t2p_l33413_419ccb8e8c_7, local_t2p_l33414_1242931f2c_8, local_t2p_l33415_13e2443b4c_9,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -6830,7 +6830,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_6fbc4f319e(state, local_t2p_l334
                 _roots.operands[-1].append(value_32)
                 value_33 = _Cell(value_32)
                 _roots.operands[-1].append(value_33)
-                value_34 = unit_76ef3f72b927.fn____tagcompiler_target_npm_catalog_eviden_de1467f917(state, value_12, value_14, value_16, value_18, value_20, value_22, value_24, value_27, value_30, value_33)
+                value_34 = unit_76ef3f72b927.fn____locked_npm_de1467f917(state, value_12, value_14, value_16, value_18, value_20, value_22, value_24, value_27, value_30, value_33)
                 _roots.operands[-1].append(value_34)
                 _roots.operands[0].append(value_34)
                 return value_34
@@ -6838,14 +6838,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_6fbc4f319e(state, local_t2p_l334
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_911fce6673 = False
-def fn____tagcompiler_target_npm_catalog_eviden_911fce6673(state, local_t2p_l33723_c0325f4f9f_0, local_t2p_l33724_b20a89c93a_1, local_t2p_l33725_9511c64c70_2, local_t2p_l33726_4aeba148e3_3, local_t2p_l33727_9a4b221486_4, local_t2p_l33728_a15a8e7cd0_5):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_911fce6673"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_911fce6673, unit_978244ecfe9e, unit_be11a0592531
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_911fce6673:
+_linked_fn____locked_npm_911fce6673 = False
+def fn____locked_npm_911fce6673(state, local_t2p_l33723_c0325f4f9f_0, local_t2p_l33724_b20a89c93a_1, local_t2p_l33725_9511c64c70_2, local_t2p_l33726_4aeba148e3_3, local_t2p_l33727_9a4b221486_4, local_t2p_l33728_a15a8e7cd0_5):
+    "Generated function: fn____locked_npm_911fce6673"
+    global _linked_fn____locked_npm_911fce6673, unit_978244ecfe9e, unit_be11a0592531
+    if not _linked_fn____locked_npm_911fce6673:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_3 as unit_be11a0592531
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_911fce6673 = True
+        _linked_fn____locked_npm_911fce6673 = True
     with state._heap.frame(state, (local_t2p_l33723_c0325f4f9f_0, local_t2p_l33724_b20a89c93a_1, local_t2p_l33725_9511c64c70_2, local_t2p_l33726_4aeba148e3_3, local_t2p_l33727_9a4b221486_4, local_t2p_l33728_a15a8e7cd0_5,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -6919,7 +6919,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_911fce6673(state, local_t2p_l337
                 _roots.operands[-1].append(value_40)
                 value_41 = _Cell(value_40)
                 _roots.operands[-1].append(value_41)
-                value_42 = unit_be11a0592531.fn____tagcompiler_target_npm_catalog_eviden_0f60ed5497(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26, value_31, value_36, value_41)
+                value_42 = unit_be11a0592531.fn____locked_npm_0f60ed5497(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26, value_31, value_36, value_41)
                 _roots.operands[-1].append(value_42)
                 _roots.operands[0].append(value_42)
                 return value_42
@@ -6927,11 +6927,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_911fce6673(state, local_t2p_l337
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_abd0b3b3e9 = False
-def fn____tagcompiler_target_npm_catalog_eviden_abd0b3b3e9(state, local_t2p_l34436_8c71fe111e_0, local_t2p_l34437_0dd0c81978_1, local_t2p_l34438_3568c8204a_2, local_t2p_l34439_c02423ca89_3, local_t2p_l34440_eef2a9851c_4, local_t2p_l34441_3c99100256_5, local_t2p_l34442_01bc37e74f_6, local_t2p_l34443_40e3bf0176_7, local_t2p_l34444_3d6207fd6c_8, local_t2p_l34445_42c3b11302_9, local_t2p_l34446_5ddaf15b91_10, local_t2p_l34447_31ce2bd71b_11):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_abd0b3b3e9"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_abd0b3b3e9, unit_58f9b655bc45, unit_8bbb157562b1, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_abd0b3b3e9:
+_linked_fn____locked_npm_abd0b3b3e9 = False
+def fn____locked_npm_abd0b3b3e9(state, local_t2p_l34436_8c71fe111e_0, local_t2p_l34437_0dd0c81978_1, local_t2p_l34438_3568c8204a_2, local_t2p_l34439_c02423ca89_3, local_t2p_l34440_eef2a9851c_4, local_t2p_l34441_3c99100256_5, local_t2p_l34442_01bc37e74f_6, local_t2p_l34443_40e3bf0176_7, local_t2p_l34444_3d6207fd6c_8, local_t2p_l34445_42c3b11302_9, local_t2p_l34446_5ddaf15b91_10, local_t2p_l34447_31ce2bd71b_11):
+    "Generated function: fn____locked_npm_abd0b3b3e9"
+    global _linked_fn____locked_npm_abd0b3b3e9, unit_58f9b655bc45, unit_8bbb157562b1, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_abd0b3b3e9:
         from pcc_js.runtime.units.runtime_source import bitwise_5023304fae as unit_58f9b655bc45
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
@@ -6939,7 +6939,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_abd0b3b3e9(state, local_t2p_l344
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_abd0b3b3e9 = True
+        _linked_fn____locked_npm_abd0b3b3e9 = True
     with state._heap.frame(state, (local_t2p_l34436_8c71fe111e_0, local_t2p_l34437_0dd0c81978_1, local_t2p_l34438_3568c8204a_2, local_t2p_l34439_c02423ca89_3, local_t2p_l34440_eef2a9851c_4, local_t2p_l34441_3c99100256_5, local_t2p_l34442_01bc37e74f_6, local_t2p_l34443_40e3bf0176_7, local_t2p_l34444_3d6207fd6c_8, local_t2p_l34445_42c3b11302_9, local_t2p_l34446_5ddaf15b91_10, local_t2p_l34447_31ce2bd71b_11,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -7338,14 +7338,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_abd0b3b3e9(state, local_t2p_l344
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_ba35c77337 = False
-def fn____tagcompiler_target_npm_catalog_eviden_ba35c77337(state, local_t2p_l35015_2a12ab8929_0, local_t2p_l35016_e199611827_1, local_t2p_l35017_418a0ade9f_2, local_t2p_l35018_fc20869aaf_3):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_ba35c77337"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_ba35c77337, unit_17dd21e4f616, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_ba35c77337:
+_linked_fn____locked_npm_ba35c77337 = False
+def fn____locked_npm_ba35c77337(state, local_t2p_l35015_2a12ab8929_0, local_t2p_l35016_e199611827_1, local_t2p_l35017_418a0ade9f_2, local_t2p_l35018_fc20869aaf_3):
+    "Generated function: fn____locked_npm_ba35c77337"
+    global _linked_fn____locked_npm_ba35c77337, unit_17dd21e4f616, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_ba35c77337:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_e as unit_17dd21e4f616
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_ba35c77337 = True
+        _linked_fn____locked_npm_ba35c77337 = True
     with state._heap.frame(state, (local_t2p_l35015_2a12ab8929_0, local_t2p_l35016_e199611827_1, local_t2p_l35017_418a0ade9f_2, local_t2p_l35018_fc20869aaf_3,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -7421,7 +7421,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_ba35c77337(state, local_t2p_l350
                 _roots.operands[-1].append(value_39)
                 value_40 = _Cell(value_39)
                 _roots.operands[-1].append(value_40)
-                value_41 = unit_17dd21e4f616.fn____tagcompiler_target_npm_catalog_eviden_b58067f84e(state, value_6, value_9, value_12, value_15, value_20, value_25, value_30, value_35, value_40)
+                value_41 = unit_17dd21e4f616.fn____locked_npm_b58067f84e(state, value_6, value_9, value_12, value_15, value_20, value_25, value_30, value_35, value_40)
                 _roots.operands[-1].append(value_41)
                 _roots.operands[0].append(value_41)
                 return value_41
@@ -7429,11 +7429,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_ba35c77337(state, local_t2p_l350
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f = False
-def fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f(state, local_t2p_l36263_ab13bf677c_0, local_t2p_l36264_5c35f0de83_1, local_t2p_l36265_c9e7720dc0_2, local_t2p_l36266_225612c6db_3, local_t2p_l36267_d710c9cb47_4, local_t2p_l36268_0fd71c8b16_5, local_t2p_l36269_f790ec15b2_6, local_t2p_l36270_2a64fef18c_7, local_t2p_l36271_11d3a753d4_8, local_t2p_l36272_b4a6dfa851_9, local_t2p_l36273_e26a128aae_10, local_t2p_l36274_c1ad86d6db_11, local_t2p_l36275_ac2cd2b70e_12, local_t2p_l36276_0b06b0520c_13, local_t2p_l36277_b3f961560f_14, local_t2p_l36278_7ee55c4dc8_15):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f, unit_232313f05355, unit_51fda80c043a, unit_58f9b655bc45, unit_7b3fe7ddb961, unit_86c4d471a373, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_a3f5c78ce292, unit_be1e21d1ef0d, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f:
+_linked_fn____locked_npm_9062c22e2f = False
+def fn____locked_npm_9062c22e2f(state, local_t2p_l36263_ab13bf677c_0, local_t2p_l36264_5c35f0de83_1, local_t2p_l36265_c9e7720dc0_2, local_t2p_l36266_225612c6db_3, local_t2p_l36267_d710c9cb47_4, local_t2p_l36268_0fd71c8b16_5, local_t2p_l36269_f790ec15b2_6, local_t2p_l36270_2a64fef18c_7, local_t2p_l36271_11d3a753d4_8, local_t2p_l36272_b4a6dfa851_9, local_t2p_l36273_e26a128aae_10, local_t2p_l36274_c1ad86d6db_11, local_t2p_l36275_ac2cd2b70e_12, local_t2p_l36276_0b06b0520c_13, local_t2p_l36277_b3f961560f_14, local_t2p_l36278_7ee55c4dc8_15):
+    "Generated function: fn____locked_npm_9062c22e2f"
+    global _linked_fn____locked_npm_9062c22e2f, unit_232313f05355, unit_51fda80c043a, unit_58f9b655bc45, unit_7b3fe7ddb961, unit_86c4d471a373, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_a3f5c78ce292, unit_be1e21d1ef0d, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_9062c22e2f:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
         from pcc_js.runtime.units.runtime_source import bitwise_5023304fae as unit_58f9b655bc45
@@ -7451,7 +7451,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f(state, local_t2p_l362
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f = True
+        _linked_fn____locked_npm_9062c22e2f = True
     with state._heap.frame(state, (local_t2p_l36263_ab13bf677c_0, local_t2p_l36264_5c35f0de83_1, local_t2p_l36265_c9e7720dc0_2, local_t2p_l36266_225612c6db_3, local_t2p_l36267_d710c9cb47_4, local_t2p_l36268_0fd71c8b16_5, local_t2p_l36269_f790ec15b2_6, local_t2p_l36270_2a64fef18c_7, local_t2p_l36271_11d3a753d4_8, local_t2p_l36272_b4a6dfa851_9, local_t2p_l36273_e26a128aae_10, local_t2p_l36274_c1ad86d6db_11, local_t2p_l36275_ac2cd2b70e_12, local_t2p_l36276_0b06b0520c_13, local_t2p_l36277_b3f961560f_14, local_t2p_l36278_7ee55c4dc8_15,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -8546,7 +8546,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f(state, local_t2p_l362
                                                                                     value_581 = _roots.keep(value_569())
                                                                                     value_582 = _roots.keep(value_581)
                                                                             with _roots.heap.statement_context:
-                                                                                value_583 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_fd520ec096._empty_0
+                                                                                value_583 = unit_86c4d471a373.Type____locked_npm_fd520ec096._empty_0
                                                                                 _roots.operands[-1].append(value_583)
                                                                                 raise _Thrown("_exception_02492cdf14b1a1", value_583, True)
                                                                     else:
@@ -9322,7 +9322,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f(state, local_t2p_l362
                                                                                                                         value_960 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_104426____c20df3ab1c(state, value_959)
                                                                                                                         if value_960:
                                                                                                                             with _roots.heap.statement_context:
-                                                                                                                                value_961 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_343d64fe05._empty_0
+                                                                                                                                value_961 = unit_86c4d471a373.Type____locked_npm_343d64fe05._empty_0
                                                                                                                                 _roots.operands[-1].append(value_961)
                                                                                                                                 raise _Thrown("_exception_70250248d8a974", value_961, True)
                                                                                                                         else:
@@ -10951,7 +10951,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f(state, local_t2p_l362
                                                                                                         value_1717 = value_1716 <= 2
                                                                                                         if value_1717:
                                                                                                             with _roots.heap.statement_context:
-                                                                                                                value_1718 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4a35ab0247._empty_0
+                                                                                                                value_1718 = unit_86c4d471a373.Type____locked_npm_4a35ab0247._empty_0
                                                                                                                 _roots.operands[-1].append(value_1718)
                                                                                                                 raise _Thrown("_exception_d46d67512ec96b", value_1718, True)
                                                                                                         else:
@@ -11306,7 +11306,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f(state, local_t2p_l362
                                                                                                                 else:
                                                                                                                     pass
                                                                                                             with _roots.heap.statement_context:
-                                                                                                                value_1896 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4a35ab0247._empty_0
+                                                                                                                value_1896 = unit_86c4d471a373.Type____locked_npm_4a35ab0247._empty_0
                                                                                                                 _roots.operands[-1].append(value_1896)
                                                                                                                 raise _Thrown("_exception_d46d67512ec96b", value_1896, True)
                                                                                                         else:
@@ -11593,7 +11593,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f(state, local_t2p_l362
                                                                                                                         value_2039 = _roots.keep(value_1991)
                                                                                                                     value_1929 = value_2039
                                                                                                             with _roots.heap.statement_context:
-                                                                                                                value_2040 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4a35ab0247._empty_0
+                                                                                                                value_2040 = unit_86c4d471a373.Type____locked_npm_4a35ab0247._empty_0
                                                                                                                 _roots.operands[-1].append(value_2040)
                                                                                                                 raise _Thrown("_exception_d46d67512ec96b", value_2040, True)
                                                                                                         else:
@@ -11624,7 +11624,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f(state, local_t2p_l362
                                                                                                         value_2048 = value_2047 <= 8
                                                                                                         if value_2048:
                                                                                                             with _roots.heap.statement_context:
-                                                                                                                value_2049 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4a35ab0247._empty_0
+                                                                                                                value_2049 = unit_86c4d471a373.Type____locked_npm_4a35ab0247._empty_0
                                                                                                                 _roots.operands[-1].append(value_2049)
                                                                                                                 raise _Thrown("_exception_d46d67512ec96b", value_2049, True)
                                                                                                         else:
@@ -12093,14 +12093,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_9062c22e2f(state, local_t2p_l362
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_960252d0fb = False
-def fn____tagcompiler_target_npm_catalog_eviden_960252d0fb(state, local_t2p_l36825_883862164b_0, local_t2p_l36826_b26cc6ea97_1, local_t2p_l36827_28abd4dfb7_2, local_t2p_l36828_cca741b448_3, local_t2p_l36829_1291a970c3_4, local_t2p_l36830_54029d5b8b_5, local_t2p_l36831_477140fcd4_6, local_t2p_l36832_66ee94ff00_7, local_t2p_l36833_898554a201_8, local_t2p_l36834_46160ac0ff_9, local_t2p_l36835_cd120d9ec4_10, local_t2p_l36836_7f35feeef0_11, local_t2p_l36837_66733e0f36_12, local_t2p_l36838_1c35c611c5_13, local_t2p_l36839_b39aba37b4_14):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_960252d0fb"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_960252d0fb, unit_38f037725b2a, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_960252d0fb:
+_linked_fn____locked_npm_960252d0fb = False
+def fn____locked_npm_960252d0fb(state, local_t2p_l36825_883862164b_0, local_t2p_l36826_b26cc6ea97_1, local_t2p_l36827_28abd4dfb7_2, local_t2p_l36828_cca741b448_3, local_t2p_l36829_1291a970c3_4, local_t2p_l36830_54029d5b8b_5, local_t2p_l36831_477140fcd4_6, local_t2p_l36832_66ee94ff00_7, local_t2p_l36833_898554a201_8, local_t2p_l36834_46160ac0ff_9, local_t2p_l36835_cd120d9ec4_10, local_t2p_l36836_7f35feeef0_11, local_t2p_l36837_66733e0f36_12, local_t2p_l36838_1c35c611c5_13, local_t2p_l36839_b39aba37b4_14):
+    "Generated function: fn____locked_npm_960252d0fb"
+    global _linked_fn____locked_npm_960252d0fb, unit_38f037725b2a, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_960252d0fb:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_1 as unit_38f037725b2a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_960252d0fb = True
+        _linked_fn____locked_npm_960252d0fb = True
     with state._heap.frame(state, (local_t2p_l36825_883862164b_0, local_t2p_l36826_b26cc6ea97_1, local_t2p_l36827_28abd4dfb7_2, local_t2p_l36828_cca741b448_3, local_t2p_l36829_1291a970c3_4, local_t2p_l36830_54029d5b8b_5, local_t2p_l36831_477140fcd4_6, local_t2p_l36832_66ee94ff00_7, local_t2p_l36833_898554a201_8, local_t2p_l36834_46160ac0ff_9, local_t2p_l36835_cd120d9ec4_10, local_t2p_l36836_7f35feeef0_11, local_t2p_l36837_66733e0f36_12, local_t2p_l36838_1c35c611c5_13, local_t2p_l36839_b39aba37b4_14,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -12200,7 +12200,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_960252d0fb(state, local_t2p_l368
                 _roots.operands[-1].append(value_62)
                 value_63 = _Cell(value_62)
                 _roots.operands[-1].append(value_63)
-                value_64 = unit_38f037725b2a.fn____tagcompiler_target_npm_catalog_eviden_b3415b5393(state, value_17, value_19, value_21, value_23, value_25, value_27, value_29, value_31, value_33, value_35, value_37, value_39, value_42, value_45, value_48, value_53, value_58, value_63)
+                value_64 = unit_38f037725b2a.fn____locked_npm_b3415b5393(state, value_17, value_19, value_21, value_23, value_25, value_27, value_29, value_31, value_33, value_35, value_37, value_39, value_42, value_45, value_48, value_53, value_58, value_63)
                 _roots.operands[-1].append(value_64)
                 _roots.operands[0].append(value_64)
                 return value_64
@@ -12208,13 +12208,13 @@ def fn____tagcompiler_target_npm_catalog_eviden_960252d0fb(state, local_t2p_l368
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_ae17e01c15 = False
-def fn____tagcompiler_target_npm_catalog_eviden_ae17e01c15(state, local_t2p_l37585_dd13299740_0, local_t2p_l37586_5879f8163d_1, local_t2p_l37587_201d111976_2, local_t2p_l37588_cb49739cbd_3, local_t2p_l37589_cb20254d8b_4, local_t2p_l37590_e609f61612_5, local_t2p_l37591_2e845eb903_6):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_ae17e01c15"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_ae17e01c15, unit_19c6be3025eb
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_ae17e01c15:
+_linked_fn____locked_npm_ae17e01c15 = False
+def fn____locked_npm_ae17e01c15(state, local_t2p_l37585_dd13299740_0, local_t2p_l37586_5879f8163d_1, local_t2p_l37587_201d111976_2, local_t2p_l37588_cb49739cbd_3, local_t2p_l37589_cb20254d8b_4, local_t2p_l37590_e609f61612_5, local_t2p_l37591_2e845eb903_6):
+    "Generated function: fn____locked_npm_ae17e01c15"
+    global _linked_fn____locked_npm_ae17e01c15, unit_19c6be3025eb
+    if not _linked_fn____locked_npm_ae17e01c15:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_d as unit_19c6be3025eb
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_ae17e01c15 = True
+        _linked_fn____locked_npm_ae17e01c15 = True
     with state._heap.frame(state, (local_t2p_l37585_dd13299740_0, local_t2p_l37586_5879f8163d_1, local_t2p_l37587_201d111976_2, local_t2p_l37588_cb49739cbd_3, local_t2p_l37589_cb20254d8b_4, local_t2p_l37590_e609f61612_5, local_t2p_l37591_2e845eb903_6,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -12252,7 +12252,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_ae17e01c15(state, local_t2p_l375
                 _roots.operands[-1].append(value_23)
                 value_24 = _Cell(value_23)
                 _roots.operands[-1].append(value_24)
-                value_25 = unit_19c6be3025eb.fn____tagcompiler_target_npm_catalog_eviden_c6cacbff49(state, value_9, value_11, value_13, value_15, value_18, value_21, value_24)
+                value_25 = unit_19c6be3025eb.fn____locked_npm_c6cacbff49(state, value_9, value_11, value_13, value_15, value_18, value_21, value_24)
                 _roots.operands[-1].append(value_25)
                 _roots.operands[0].append(value_25)
                 return value_25
@@ -12260,18 +12260,18 @@ def fn____tagcompiler_target_npm_catalog_eviden_ae17e01c15(state, local_t2p_l375
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_7030fd502b = False
-def fn____tagcompiler_target_npm_catalog_eviden_7030fd502b(state, local_t2p_l37694_52a6ef7d6a_0, local_t2p_l37695_1d452d5a33_1, local_t2p_l37696_327a222f4e_2, local_t2p_l37697_cfe9a4ee01_3, local_t2p_l37698_1984b6e2da_4, local_t2p_l37699_4274468814_5):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_7030fd502b"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_7030fd502b, unit_58f9b655bc45, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_d79bc5f7d0bd, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_7030fd502b:
+_linked_fn____locked_npm_7030fd502b = False
+def fn____locked_npm_7030fd502b(state, local_t2p_l37694_52a6ef7d6a_0, local_t2p_l37695_1d452d5a33_1, local_t2p_l37696_327a222f4e_2, local_t2p_l37697_cfe9a4ee01_3, local_t2p_l37698_1984b6e2da_4, local_t2p_l37699_4274468814_5):
+    "Generated function: fn____locked_npm_7030fd502b"
+    global _linked_fn____locked_npm_7030fd502b, unit_58f9b655bc45, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_d79bc5f7d0bd, unit_fa6768f26563
+    if not _linked_fn____locked_npm_7030fd502b:
         from pcc_js.runtime.units.runtime_source import bitwise_5023304fae as unit_58f9b655bc45
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_7030fd502b = True
+        _linked_fn____locked_npm_7030fd502b = True
     with state._heap.frame(state, (local_t2p_l37694_52a6ef7d6a_0, local_t2p_l37695_1d452d5a33_1, local_t2p_l37696_327a222f4e_2, local_t2p_l37697_cfe9a4ee01_3, local_t2p_l37698_1984b6e2da_4, local_t2p_l37699_4274468814_5,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -12362,11 +12362,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_7030fd502b(state, local_t2p_l376
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_88c67b3a7c = False
-def fn____tagcompiler_target_npm_catalog_eviden_88c67b3a7c(state, local_t2p_l38024_dea86bbe83_0, local_t2p_l38025_103b8b7178_1, local_t2p_l38026_63dfdb4827_2, local_t2p_l38027_1d0bdbc228_3, local_t2p_l38028_059d3dd48c_4, local_t2p_l38029_cce6a3e909_5, local_t2p_l38030_080d588eb8_6, local_t2p_l38031_7ae8a7bfdd_7, local_t2p_l38032_deb94a95ac_8, local_t2p_l38033_bd51b6339d_9, local_t2p_l38034_6633eead6a_10):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_88c67b3a7c"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_88c67b3a7c, unit_58f9b655bc45, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_88c67b3a7c:
+_linked_fn____locked_npm_88c67b3a7c = False
+def fn____locked_npm_88c67b3a7c(state, local_t2p_l38024_dea86bbe83_0, local_t2p_l38025_103b8b7178_1, local_t2p_l38026_63dfdb4827_2, local_t2p_l38027_1d0bdbc228_3, local_t2p_l38028_059d3dd48c_4, local_t2p_l38029_cce6a3e909_5, local_t2p_l38030_080d588eb8_6, local_t2p_l38031_7ae8a7bfdd_7, local_t2p_l38032_deb94a95ac_8, local_t2p_l38033_bd51b6339d_9, local_t2p_l38034_6633eead6a_10):
+    "Generated function: fn____locked_npm_88c67b3a7c"
+    global _linked_fn____locked_npm_88c67b3a7c, unit_58f9b655bc45, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_88c67b3a7c:
         from pcc_js.runtime.units.runtime_source import bitwise_5023304fae as unit_58f9b655bc45
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
@@ -12376,7 +12376,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_88c67b3a7c(state, local_t2p_l380
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_88c67b3a7c = True
+        _linked_fn____locked_npm_88c67b3a7c = True
     with state._heap.frame(state, (local_t2p_l38024_dea86bbe83_0, local_t2p_l38025_103b8b7178_1, local_t2p_l38026_63dfdb4827_2, local_t2p_l38027_1d0bdbc228_3, local_t2p_l38028_059d3dd48c_4, local_t2p_l38029_cce6a3e909_5, local_t2p_l38030_080d588eb8_6, local_t2p_l38031_7ae8a7bfdd_7, local_t2p_l38032_deb94a95ac_8, local_t2p_l38033_bd51b6339d_9, local_t2p_l38034_6633eead6a_10,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -12910,11 +12910,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_88c67b3a7c(state, local_t2p_l380
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_14e29db299 = False
-def fn____tagcompiler_target_npm_catalog_eviden_14e29db299(state, local_t2p_l38332_fde758a5ee_0, local_t2p_l38333_254beb8ed9_1, local_t2p_l38334_00a2ca432f_2, local_t2p_l38335_677a5f3280_3, local_t2p_l38336_6251297124_4, local_t2p_l38337_569184cce6_5, local_t2p_l38338_35876837fd_6, local_t2p_l38339_c3329ca696_7, local_t2p_l38340_5a870cec5d_8, local_t2p_l38341_dfbb6388f4_9, local_t2p_l38342_f0c3297ebc_10, local_t2p_l38343_7e0371b16c_11, local_t2p_l38344_9c6fba96d6_12, local_t2p_l38345_ddb29ca250_13, local_t2p_l38346_9d07efacff_14, local_t2p_l38347_bccdf05d61_15, local_t2p_l38348_d5cc635ca6_16, local_t2p_l38349_039db66d6e_17, local_t2p_l38350_1cc1f80d34_18, local_t2p_l38351_c2ab5c3967_19, local_t2p_l38352_00b60873b6_20, local_t2p_l38353_cbb33a12a4_21, local_t2p_l38354_baa4371db7_22, local_t2p_l38355_cfbd0dd9b3_23, local_t2p_l38356_87f19350e4_24, local_t2p_l38357_07fcf9b604_25, local_t2p_l38358_5e084d3976_26, local_t2p_l38359_78abc3e278_27, local_t2p_l38360_9cf2664e24_28, local_t2p_l38361_ad113f7b56_29, local_t2p_l38362_a1f6d6a550_30):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_14e29db299"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_14e29db299, unit_7b3fe7ddb961, unit_86c4d471a373, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_14e29db299:
+_linked_fn____locked_npm_14e29db299 = False
+def fn____locked_npm_14e29db299(state, local_t2p_l38332_fde758a5ee_0, local_t2p_l38333_254beb8ed9_1, local_t2p_l38334_00a2ca432f_2, local_t2p_l38335_677a5f3280_3, local_t2p_l38336_6251297124_4, local_t2p_l38337_569184cce6_5, local_t2p_l38338_35876837fd_6, local_t2p_l38339_c3329ca696_7, local_t2p_l38340_5a870cec5d_8, local_t2p_l38341_dfbb6388f4_9, local_t2p_l38342_f0c3297ebc_10, local_t2p_l38343_7e0371b16c_11, local_t2p_l38344_9c6fba96d6_12, local_t2p_l38345_ddb29ca250_13, local_t2p_l38346_9d07efacff_14, local_t2p_l38347_bccdf05d61_15, local_t2p_l38348_d5cc635ca6_16, local_t2p_l38349_039db66d6e_17, local_t2p_l38350_1cc1f80d34_18, local_t2p_l38351_c2ab5c3967_19, local_t2p_l38352_00b60873b6_20, local_t2p_l38353_cbb33a12a4_21, local_t2p_l38354_baa4371db7_22, local_t2p_l38355_cfbd0dd9b3_23, local_t2p_l38356_87f19350e4_24, local_t2p_l38357_07fcf9b604_25, local_t2p_l38358_5e084d3976_26, local_t2p_l38359_78abc3e278_27, local_t2p_l38360_9cf2664e24_28, local_t2p_l38361_ad113f7b56_29, local_t2p_l38362_a1f6d6a550_30):
+    "Generated function: fn____locked_npm_14e29db299"
+    global _linked_fn____locked_npm_14e29db299, unit_7b3fe7ddb961, unit_86c4d471a373, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_14e29db299:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e import types as unit_86c4d471a373
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
@@ -12924,7 +12924,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_14e29db299(state, local_t2p_l383
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_14e29db299 = True
+        _linked_fn____locked_npm_14e29db299 = True
     with state._heap.frame(state, (local_t2p_l38332_fde758a5ee_0, local_t2p_l38333_254beb8ed9_1, local_t2p_l38334_00a2ca432f_2, local_t2p_l38335_677a5f3280_3, local_t2p_l38336_6251297124_4, local_t2p_l38337_569184cce6_5, local_t2p_l38338_35876837fd_6, local_t2p_l38339_c3329ca696_7, local_t2p_l38340_5a870cec5d_8, local_t2p_l38341_dfbb6388f4_9, local_t2p_l38342_f0c3297ebc_10, local_t2p_l38343_7e0371b16c_11, local_t2p_l38344_9c6fba96d6_12, local_t2p_l38345_ddb29ca250_13, local_t2p_l38346_9d07efacff_14, local_t2p_l38347_bccdf05d61_15, local_t2p_l38348_d5cc635ca6_16, local_t2p_l38349_039db66d6e_17, local_t2p_l38350_1cc1f80d34_18, local_t2p_l38351_c2ab5c3967_19, local_t2p_l38352_00b60873b6_20, local_t2p_l38353_cbb33a12a4_21, local_t2p_l38354_baa4371db7_22, local_t2p_l38355_cfbd0dd9b3_23, local_t2p_l38356_87f19350e4_24, local_t2p_l38357_07fcf9b604_25, local_t2p_l38358_5e084d3976_26, local_t2p_l38359_78abc3e278_27, local_t2p_l38360_9cf2664e24_28, local_t2p_l38361_ad113f7b56_29, local_t2p_l38362_a1f6d6a550_30,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -13881,7 +13881,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_14e29db299(state, local_t2p_l383
                                                                                 value_494 = value_511
                                                                             value_512 = _roots.keep(value_494)
                                                                     with _roots.heap.statement_context:
-                                                                        value_513 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_23e4f068fd._empty_0
+                                                                        value_513 = unit_86c4d471a373.Type____locked_npm_23e4f068fd._empty_0
                                                                         _roots.operands[-1].append(value_513)
                                                                         raise _Thrown("_exception_4db3099a59f879", value_513, True)
                                                                 else:
@@ -14031,7 +14031,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_14e29db299(state, local_t2p_l383
                                                                         value_585 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsCallSource_73343____a4d2a5f4f9(state, value_575, value_577, value_582, value_583, value_584)
                                                                         _roots.operands[-1].append(value_585)
                                                                     with _roots.heap.statement_context:
-                                                                        value_586 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_23e4f068fd._empty_0
+                                                                        value_586 = unit_86c4d471a373.Type____locked_npm_23e4f068fd._empty_0
                                                                         _roots.operands[-1].append(value_586)
                                                                         raise _Thrown("_exception_4db3099a59f879", value_586, True)
                                                                 else:
@@ -14080,7 +14080,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_14e29db299(state, local_t2p_l383
                                                                         value_608 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsCallSource_73343____a4d2a5f4f9(state, value_593, value_595, value_605, value_606, value_607)
                                                                         _roots.operands[-1].append(value_608)
                                                                     with _roots.heap.statement_context:
-                                                                        value_609 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_23e4f068fd._empty_0
+                                                                        value_609 = unit_86c4d471a373.Type____locked_npm_23e4f068fd._empty_0
                                                                         _roots.operands[-1].append(value_609)
                                                                         raise _Thrown("_exception_4db3099a59f879", value_609, True)
                                                                 else:
@@ -14121,7 +14121,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_14e29db299(state, local_t2p_l383
                                                                         value_626 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsCallSource_73343____a4d2a5f4f9(state, value_616, value_618, value_623, value_624, value_625)
                                                                         _roots.operands[-1].append(value_626)
                                                                     with _roots.heap.statement_context:
-                                                                        value_627 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_23e4f068fd._empty_0
+                                                                        value_627 = unit_86c4d471a373.Type____locked_npm_23e4f068fd._empty_0
                                                                         _roots.operands[-1].append(value_627)
                                                                         raise _Thrown("_exception_4db3099a59f879", value_627, True)
                                                                 else:
@@ -14170,7 +14170,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_14e29db299(state, local_t2p_l383
                                                                         value_649 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsCallSource_73343____a4d2a5f4f9(state, value_634, value_636, value_646, value_647, value_648)
                                                                         _roots.operands[-1].append(value_649)
                                                                     with _roots.heap.statement_context:
-                                                                        value_650 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_23e4f068fd._empty_0
+                                                                        value_650 = unit_86c4d471a373.Type____locked_npm_23e4f068fd._empty_0
                                                                         _roots.operands[-1].append(value_650)
                                                                         raise _Thrown("_exception_4db3099a59f879", value_650, True)
                                                                 else:
@@ -14219,7 +14219,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_14e29db299(state, local_t2p_l383
                                                                         value_672 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsCallSource_73343____a4d2a5f4f9(state, value_657, value_659, value_669, value_670, value_671)
                                                                         _roots.operands[-1].append(value_672)
                                                                     with _roots.heap.statement_context:
-                                                                        value_673 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_23e4f068fd._empty_0
+                                                                        value_673 = unit_86c4d471a373.Type____locked_npm_23e4f068fd._empty_0
                                                                         _roots.operands[-1].append(value_673)
                                                                         raise _Thrown("_exception_4db3099a59f879", value_673, True)
                                                                 else:
@@ -14280,7 +14280,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_14e29db299(state, local_t2p_l383
                                                                         value_701 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsCallSource_73343____a4d2a5f4f9(state, value_680, value_682, value_698, value_699, value_700)
                                                                         _roots.operands[-1].append(value_701)
                                                                     with _roots.heap.statement_context:
-                                                                        value_702 = unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_23e4f068fd._empty_0
+                                                                        value_702 = unit_86c4d471a373.Type____locked_npm_23e4f068fd._empty_0
                                                                         _roots.operands[-1].append(value_702)
                                                                         raise _Thrown("_exception_4db3099a59f879", value_702, True)
                                                                 else:
@@ -15375,14 +15375,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_14e29db299(state, local_t2p_l383
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_71b17c4942 = False
-def fn____tagcompiler_target_npm_catalog_eviden_71b17c4942(state, local_t2p_l38666_67f16168dc_0, local_t2p_l38667_7580809471_1, local_t2p_l38668_03f7c8acfe_2, local_t2p_l38669_32310d076f_3, local_t2p_l38670_8b6d1d4bb5_4, local_t2p_l38671_2b50af0244_5, local_t2p_l38672_5827480ed3_6, local_t2p_l38673_1fc96081a3_7, local_t2p_l38674_44ef89f261_8, local_t2p_l38675_0612a440c9_9, local_t2p_l38676_a967f840f8_10, local_t2p_l38677_459ce2a2c1_11, local_t2p_l38678_a1cadeb429_12, local_t2p_l38679_af3d5f744f_13, local_t2p_l38680_585f4c1f57_14, local_t2p_l38681_9e3dd260ad_15, local_t2p_l38682_902e011e5a_16, local_t2p_l38683_550462e8f6_17, local_t2p_l38684_84d4009a8c_18, local_t2p_l38685_9adfdc49ef_19, local_t2p_l38686_b9854fdde6_20, local_t2p_l38687_789d0b63ec_21, local_t2p_l38688_70c944cc48_22, local_t2p_l38689_328f5488b8_23, local_t2p_l38690_e9e041602e_24, local_t2p_l38691_d351e28885_25, local_t2p_l38692_b3f723de1e_26, local_t2p_l38693_4c14cb8775_27, local_t2p_l38694_9d88feec59_28, local_t2p_l38695_0ca90df606_29, local_t2p_l38696_c4b686976f_30, local_t2p_l38697_99ab1dcdee_31, local_t2p_l38698_fa009fefd5_32):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_71b17c4942"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_71b17c4942, unit_978244ecfe9e, unit_a91e4a904987
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_71b17c4942:
+_linked_fn____locked_npm_71b17c4942 = False
+def fn____locked_npm_71b17c4942(state, local_t2p_l38666_67f16168dc_0, local_t2p_l38667_7580809471_1, local_t2p_l38668_03f7c8acfe_2, local_t2p_l38669_32310d076f_3, local_t2p_l38670_8b6d1d4bb5_4, local_t2p_l38671_2b50af0244_5, local_t2p_l38672_5827480ed3_6, local_t2p_l38673_1fc96081a3_7, local_t2p_l38674_44ef89f261_8, local_t2p_l38675_0612a440c9_9, local_t2p_l38676_a967f840f8_10, local_t2p_l38677_459ce2a2c1_11, local_t2p_l38678_a1cadeb429_12, local_t2p_l38679_af3d5f744f_13, local_t2p_l38680_585f4c1f57_14, local_t2p_l38681_9e3dd260ad_15, local_t2p_l38682_902e011e5a_16, local_t2p_l38683_550462e8f6_17, local_t2p_l38684_84d4009a8c_18, local_t2p_l38685_9adfdc49ef_19, local_t2p_l38686_b9854fdde6_20, local_t2p_l38687_789d0b63ec_21, local_t2p_l38688_70c944cc48_22, local_t2p_l38689_328f5488b8_23, local_t2p_l38690_e9e041602e_24, local_t2p_l38691_d351e28885_25, local_t2p_l38692_b3f723de1e_26, local_t2p_l38693_4c14cb8775_27, local_t2p_l38694_9d88feec59_28, local_t2p_l38695_0ca90df606_29, local_t2p_l38696_c4b686976f_30, local_t2p_l38697_99ab1dcdee_31, local_t2p_l38698_fa009fefd5_32):
+    "Generated function: fn____locked_npm_71b17c4942"
+    global _linked_fn____locked_npm_71b17c4942, unit_978244ecfe9e, unit_a91e4a904987
+    if not _linked_fn____locked_npm_71b17c4942:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_a as unit_a91e4a904987
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_71b17c4942 = True
+        _linked_fn____locked_npm_71b17c4942 = True
     with state._heap.frame(state, (local_t2p_l38666_67f16168dc_0, local_t2p_l38667_7580809471_1, local_t2p_l38668_03f7c8acfe_2, local_t2p_l38669_32310d076f_3, local_t2p_l38670_8b6d1d4bb5_4, local_t2p_l38671_2b50af0244_5, local_t2p_l38672_5827480ed3_6, local_t2p_l38673_1fc96081a3_7, local_t2p_l38674_44ef89f261_8, local_t2p_l38675_0612a440c9_9, local_t2p_l38676_a967f840f8_10, local_t2p_l38677_459ce2a2c1_11, local_t2p_l38678_a1cadeb429_12, local_t2p_l38679_af3d5f744f_13, local_t2p_l38680_585f4c1f57_14, local_t2p_l38681_9e3dd260ad_15, local_t2p_l38682_902e011e5a_16, local_t2p_l38683_550462e8f6_17, local_t2p_l38684_84d4009a8c_18, local_t2p_l38685_9adfdc49ef_19, local_t2p_l38686_b9854fdde6_20, local_t2p_l38687_789d0b63ec_21, local_t2p_l38688_70c944cc48_22, local_t2p_l38689_328f5488b8_23, local_t2p_l38690_e9e041602e_24, local_t2p_l38691_d351e28885_25, local_t2p_l38692_b3f723de1e_26, local_t2p_l38693_4c14cb8775_27, local_t2p_l38694_9d88feec59_28, local_t2p_l38695_0ca90df606_29, local_t2p_l38696_c4b686976f_30, local_t2p_l38697_99ab1dcdee_31, local_t2p_l38698_fa009fefd5_32,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -15544,7 +15544,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_71b17c4942(state, local_t2p_l386
                 _roots.operands[-1].append(value_111)
                 value_112 = _Cell(value_111)
                 _roots.operands[-1].append(value_112)
-                value_113 = unit_a91e4a904987.fn____tagcompiler_target_npm_catalog_eviden_05e552a01e(state, value_35, value_37, value_39, value_41, value_43, value_45, value_47, value_49, value_51, value_53, value_55, value_57, value_59, value_61, value_63, value_65, value_67, value_69, value_71, value_73, value_75, value_77, value_79, value_81, value_83, value_85, value_87, value_89, value_91, value_93, value_96, value_99, value_102, value_107, value_112)
+                value_113 = unit_a91e4a904987.fn____locked_npm_05e552a01e(state, value_35, value_37, value_39, value_41, value_43, value_45, value_47, value_49, value_51, value_53, value_55, value_57, value_59, value_61, value_63, value_65, value_67, value_69, value_71, value_73, value_75, value_77, value_79, value_81, value_83, value_85, value_87, value_89, value_91, value_93, value_96, value_99, value_102, value_107, value_112)
                 _roots.operands[-1].append(value_113)
                 _roots.operands[0].append(value_113)
                 return value_113
@@ -15552,11 +15552,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_71b17c4942(state, local_t2p_l386
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_922a3a2d13 = False
-def fn____tagcompiler_target_npm_catalog_eviden_922a3a2d13(state, local_t2p_l38717_8045f7a54a_0, local_t2p_l38718_c4fa6aaa59_1, local_t2p_l38719_79794fc4eb_2, local_t2p_l38720_0f2d75383a_3, local_t2p_l38721_6a79672ef0_4, local_t2p_l38722_4494ee7764_5, local_t2p_l38723_3c3e0f6eda_6, local_t2p_l38724_7f36bd7ecc_7, local_t2p_l38725_f2e1d9c8aa_8, local_t2p_l38726_8b5737823a_9):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_922a3a2d13"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_922a3a2d13, unit_58f9b655bc45, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_922a3a2d13:
+_linked_fn____locked_npm_922a3a2d13 = False
+def fn____locked_npm_922a3a2d13(state, local_t2p_l38717_8045f7a54a_0, local_t2p_l38718_c4fa6aaa59_1, local_t2p_l38719_79794fc4eb_2, local_t2p_l38720_0f2d75383a_3, local_t2p_l38721_6a79672ef0_4, local_t2p_l38722_4494ee7764_5, local_t2p_l38723_3c3e0f6eda_6, local_t2p_l38724_7f36bd7ecc_7, local_t2p_l38725_f2e1d9c8aa_8, local_t2p_l38726_8b5737823a_9):
+    "Generated function: fn____locked_npm_922a3a2d13"
+    global _linked_fn____locked_npm_922a3a2d13, unit_58f9b655bc45, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_fa6768f26563
+    if not _linked_fn____locked_npm_922a3a2d13:
         from pcc_js.runtime.units.runtime_source import bitwise_5023304fae as unit_58f9b655bc45
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
@@ -15564,7 +15564,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_922a3a2d13(state, local_t2p_l387
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_922a3a2d13 = True
+        _linked_fn____locked_npm_922a3a2d13 = True
     with state._heap.frame(state, (local_t2p_l38717_8045f7a54a_0, local_t2p_l38718_c4fa6aaa59_1, local_t2p_l38719_79794fc4eb_2, local_t2p_l38720_0f2d75383a_3, local_t2p_l38721_6a79672ef0_4, local_t2p_l38722_4494ee7764_5, local_t2p_l38723_3c3e0f6eda_6, local_t2p_l38724_7f36bd7ecc_7, local_t2p_l38725_f2e1d9c8aa_8, local_t2p_l38726_8b5737823a_9,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -15886,14 +15886,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_922a3a2d13(state, local_t2p_l387
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_8474ea0822 = False
-def fn____tagcompiler_target_npm_catalog_eviden_8474ea0822(state, local_t2p_l38953_8bb1bc1743_0, local_t2p_l38954_3b4b3afaac_1, local_t2p_l38955_9e9166f37f_2, local_t2p_l38956_26ae6bcd02_3, local_t2p_l38957_f75bf43fbe_4, local_t2p_l38958_da8773b211_5, local_t2p_l38959_c00af78de8_6):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_8474ea0822"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_8474ea0822, unit_7f88be3e649d, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_8474ea0822:
+_linked_fn____locked_npm_8474ea0822 = False
+def fn____locked_npm_8474ea0822(state, local_t2p_l38953_8bb1bc1743_0, local_t2p_l38954_3b4b3afaac_1, local_t2p_l38955_9e9166f37f_2, local_t2p_l38956_26ae6bcd02_3, local_t2p_l38957_f75bf43fbe_4, local_t2p_l38958_da8773b211_5, local_t2p_l38959_c00af78de8_6):
+    "Generated function: fn____locked_npm_8474ea0822"
+    global _linked_fn____locked_npm_8474ea0822, unit_7f88be3e649d, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_8474ea0822:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_7 as unit_7f88be3e649d
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_8474ea0822 = True
+        _linked_fn____locked_npm_8474ea0822 = True
     with state._heap.frame(state, (local_t2p_l38953_8bb1bc1743_0, local_t2p_l38954_3b4b3afaac_1, local_t2p_l38955_9e9166f37f_2, local_t2p_l38956_26ae6bcd02_3, local_t2p_l38957_f75bf43fbe_4, local_t2p_l38958_da8773b211_5, local_t2p_l38959_c00af78de8_6,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -15961,7 +15961,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_8474ea0822(state, local_t2p_l389
                 _roots.operands[-1].append(value_38)
                 value_39 = _Cell(value_38)
                 _roots.operands[-1].append(value_39)
-                value_40 = unit_7f88be3e649d.fn____tagcompiler_target_npm_catalog_eviden_c94b938d65(state, value_9, value_11, value_13, value_15, value_18, value_21, value_24, value_29, value_34, value_39)
+                value_40 = unit_7f88be3e649d.fn____locked_npm_c94b938d65(state, value_9, value_11, value_13, value_15, value_18, value_21, value_24, value_29, value_34, value_39)
                 _roots.operands[-1].append(value_40)
                 _roots.operands[0].append(value_40)
                 return value_40
@@ -15969,14 +15969,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_8474ea0822(state, local_t2p_l389
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_127f0fe59c = False
-def fn____tagcompiler_target_npm_catalog_eviden_127f0fe59c(state, local_t2p_l39333_c8f614d6e1_0, local_t2p_l39334_bb74728293_1, local_t2p_l39335_f8d462c480_2, local_t2p_l39336_340e617e7a_3, local_t2p_l39337_811213daf5_4, local_t2p_l39338_32bda56261_5, local_t2p_l39339_cc407791db_6, local_t2p_l39340_a46d81bde2_7, local_t2p_l39341_12abe42739_8, local_t2p_l39342_146d4b92c2_9):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_127f0fe59c"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_127f0fe59c, unit_6b31374088f4, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_127f0fe59c:
+_linked_fn____locked_npm_127f0fe59c = False
+def fn____locked_npm_127f0fe59c(state, local_t2p_l39333_c8f614d6e1_0, local_t2p_l39334_bb74728293_1, local_t2p_l39335_f8d462c480_2, local_t2p_l39336_340e617e7a_3, local_t2p_l39337_811213daf5_4, local_t2p_l39338_32bda56261_5, local_t2p_l39339_cc407791db_6, local_t2p_l39340_a46d81bde2_7, local_t2p_l39341_12abe42739_8, local_t2p_l39342_146d4b92c2_9):
+    "Generated function: fn____locked_npm_127f0fe59c"
+    global _linked_fn____locked_npm_127f0fe59c, unit_6b31374088f4, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_127f0fe59c:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_f as unit_6b31374088f4
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_127f0fe59c = True
+        _linked_fn____locked_npm_127f0fe59c = True
     with state._heap.frame(state, (local_t2p_l39333_c8f614d6e1_0, local_t2p_l39334_bb74728293_1, local_t2p_l39335_f8d462c480_2, local_t2p_l39336_340e617e7a_3, local_t2p_l39337_811213daf5_4, local_t2p_l39338_32bda56261_5, local_t2p_l39339_cc407791db_6, local_t2p_l39340_a46d81bde2_7, local_t2p_l39341_12abe42739_8, local_t2p_l39342_146d4b92c2_9,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -16056,7 +16056,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_127f0fe59c(state, local_t2p_l393
                 _roots.operands[-1].append(value_47)
                 value_48 = _Cell(value_47)
                 _roots.operands[-1].append(value_48)
-                value_49 = unit_6b31374088f4.fn____tagcompiler_target_npm_catalog_eviden_a651690917(state, value_12, value_14, value_16, value_18, value_20, value_22, value_24, value_27, value_30, value_33, value_38, value_43, value_48)
+                value_49 = unit_6b31374088f4.fn____locked_npm_a651690917(state, value_12, value_14, value_16, value_18, value_20, value_22, value_24, value_27, value_30, value_33, value_38, value_43, value_48)
                 _roots.operands[-1].append(value_49)
                 _roots.operands[0].append(value_49)
                 return value_49
@@ -16064,14 +16064,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_127f0fe59c(state, local_t2p_l393
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_95bd2998c6 = False
-def fn____tagcompiler_target_npm_catalog_eviden_95bd2998c6(state, local_t2p_l39922_6b4b3a7f61_0, local_t2p_l39923_813f198bc7_1, local_t2p_l39924_8acd6c9517_2, local_t2p_l39925_38816222ae_3, local_t2p_l39926_8844f36a0c_4):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_95bd2998c6"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_95bd2998c6, unit_19c6be3025eb, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_95bd2998c6:
+_linked_fn____locked_npm_95bd2998c6 = False
+def fn____locked_npm_95bd2998c6(state, local_t2p_l39922_6b4b3a7f61_0, local_t2p_l39923_813f198bc7_1, local_t2p_l39924_8acd6c9517_2, local_t2p_l39925_38816222ae_3, local_t2p_l39926_8844f36a0c_4):
+    "Generated function: fn____locked_npm_95bd2998c6"
+    global _linked_fn____locked_npm_95bd2998c6, unit_19c6be3025eb, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_95bd2998c6:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_d as unit_19c6be3025eb
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_95bd2998c6 = True
+        _linked_fn____locked_npm_95bd2998c6 = True
     with state._heap.frame(state, (local_t2p_l39922_6b4b3a7f61_0, local_t2p_l39923_813f198bc7_1, local_t2p_l39924_8acd6c9517_2, local_t2p_l39925_38816222ae_3, local_t2p_l39926_8844f36a0c_4,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -16141,7 +16141,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_95bd2998c6(state, local_t2p_l399
                 _roots.operands[-1].append(value_37)
                 value_38 = _Cell(value_37)
                 _roots.operands[-1].append(value_38)
-                value_39 = unit_19c6be3025eb.fn____tagcompiler_target_npm_catalog_eviden_2d5dc9f749(state, value_7, value_9, value_12, value_15, value_18, value_23, value_28, value_33, value_38)
+                value_39 = unit_19c6be3025eb.fn____locked_npm_2d5dc9f749(state, value_7, value_9, value_12, value_15, value_18, value_23, value_28, value_33, value_38)
                 _roots.operands[-1].append(value_39)
                 _roots.operands[0].append(value_39)
                 return value_39
@@ -16149,11 +16149,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_95bd2998c6(state, local_t2p_l399
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_9b4164dea9 = False
-def fn____tagcompiler_target_npm_catalog_eviden_9b4164dea9(state, local_t2p_l39984_d493173b8c_0, local_t2p_l39985_fd672f320b_1, local_t2p_l39986_7c92b21fe0_2, local_t2p_l39987_33993c55d2_3, local_t2p_l39988_977a87df5b_4, local_t2p_l39989_9049b5f8d5_5, local_t2p_l39990_28c2b59017_6, local_t2p_l39991_9ab71c01ca_7):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_9b4164dea9"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_9b4164dea9, unit_51fda80c043a, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_9b4164dea9:
+_linked_fn____locked_npm_9b4164dea9 = False
+def fn____locked_npm_9b4164dea9(state, local_t2p_l39984_d493173b8c_0, local_t2p_l39985_fd672f320b_1, local_t2p_l39986_7c92b21fe0_2, local_t2p_l39987_33993c55d2_3, local_t2p_l39988_977a87df5b_4, local_t2p_l39989_9049b5f8d5_5, local_t2p_l39990_28c2b59017_6, local_t2p_l39991_9ab71c01ca_7):
+    "Generated function: fn____locked_npm_9b4164dea9"
+    global _linked_fn____locked_npm_9b4164dea9, unit_51fda80c043a, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_9b4164dea9:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
@@ -16163,7 +16163,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_9b4164dea9(state, local_t2p_l399
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_9b4164dea9 = True
+        _linked_fn____locked_npm_9b4164dea9 = True
     with state._heap.frame(state, (local_t2p_l39984_d493173b8c_0, local_t2p_l39985_fd672f320b_1, local_t2p_l39986_7c92b21fe0_2, local_t2p_l39987_33993c55d2_3, local_t2p_l39988_977a87df5b_4, local_t2p_l39989_9049b5f8d5_5, local_t2p_l39990_28c2b59017_6, local_t2p_l39991_9ab71c01ca_7,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -16604,11 +16604,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_9b4164dea9(state, local_t2p_l399
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_8f0347fc1d = False
-def fn____tagcompiler_target_npm_catalog_eviden_8f0347fc1d(state, local_t2p_l40493_fd1e5c7819_0, local_t2p_l40494_c8bdf38ff8_1, local_t2p_l40495_b30fdba916_2, local_t2p_l40496_a4df9e96c6_3, local_t2p_l40497_07185d40f1_4, local_t2p_l40498_4e9b67f82e_5, local_t2p_l40499_69f54eb242_6):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_8f0347fc1d"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_8f0347fc1d, unit_232313f05355, unit_8bbb157562b1, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_8f0347fc1d:
+_linked_fn____locked_npm_8f0347fc1d = False
+def fn____locked_npm_8f0347fc1d(state, local_t2p_l40493_fd1e5c7819_0, local_t2p_l40494_c8bdf38ff8_1, local_t2p_l40495_b30fdba916_2, local_t2p_l40496_a4df9e96c6_3, local_t2p_l40497_07185d40f1_4, local_t2p_l40498_4e9b67f82e_5, local_t2p_l40499_69f54eb242_6):
+    "Generated function: fn____locked_npm_8f0347fc1d"
+    global _linked_fn____locked_npm_8f0347fc1d, unit_232313f05355, unit_8bbb157562b1, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6768f26563
+    if not _linked_fn____locked_npm_8f0347fc1d:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
@@ -16616,7 +16616,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_8f0347fc1d(state, local_t2p_l404
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_8f0347fc1d = True
+        _linked_fn____locked_npm_8f0347fc1d = True
     with state._heap.frame(state, (local_t2p_l40493_fd1e5c7819_0, local_t2p_l40494_c8bdf38ff8_1, local_t2p_l40495_b30fdba916_2, local_t2p_l40496_a4df9e96c6_3, local_t2p_l40497_07185d40f1_4, local_t2p_l40498_4e9b67f82e_5, local_t2p_l40499_69f54eb242_6,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -16775,15 +16775,15 @@ def fn____tagcompiler_target_npm_catalog_eviden_8f0347fc1d(state, local_t2p_l404
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_09881258bc = False
-def fn____tagcompiler_target_npm_catalog_eviden_09881258bc(state, local_t2p_l40537_c1627655a8_0, local_t2p_l40538_ff51bd38b1_1, local_t2p_l40539_593bd3126b_2, local_t2p_l40540_59b32a40bc_3, local_t2p_l40541_3d6a133428_4, local_t2p_l40542_e638445d72_5, local_t2p_l40543_de40a2c543_6, local_t2p_l40544_2ad88fff01_7, local_t2p_l40545_5e0fd206a9_8):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_09881258bc"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_09881258bc, unit_8bbb157562b1, unit_d79bc5f7d0bd, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_09881258bc:
+_linked_fn____locked_npm_09881258bc = False
+def fn____locked_npm_09881258bc(state, local_t2p_l40537_c1627655a8_0, local_t2p_l40538_ff51bd38b1_1, local_t2p_l40539_593bd3126b_2, local_t2p_l40540_59b32a40bc_3, local_t2p_l40541_3d6a133428_4, local_t2p_l40542_e638445d72_5, local_t2p_l40543_de40a2c543_6, local_t2p_l40544_2ad88fff01_7, local_t2p_l40545_5e0fd206a9_8):
+    "Generated function: fn____locked_npm_09881258bc"
+    global _linked_fn____locked_npm_09881258bc, unit_8bbb157562b1, unit_d79bc5f7d0bd, unit_fa6768f26563
+    if not _linked_fn____locked_npm_09881258bc:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_09881258bc = True
+        _linked_fn____locked_npm_09881258bc = True
     with state._heap.frame(state, (local_t2p_l40537_c1627655a8_0, local_t2p_l40538_ff51bd38b1_1, local_t2p_l40539_593bd3126b_2, local_t2p_l40540_59b32a40bc_3, local_t2p_l40541_3d6a133428_4, local_t2p_l40542_e638445d72_5, local_t2p_l40543_de40a2c543_6, local_t2p_l40544_2ad88fff01_7, local_t2p_l40545_5e0fd206a9_8,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -16865,14 +16865,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_09881258bc(state, local_t2p_l405
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_8400bdb6f2 = False
-def fn____tagcompiler_target_npm_catalog_eviden_8400bdb6f2(state, local_t2p_l40611_afedacb9e1_0, local_t2p_l40612_46cc9aa3aa_1, local_t2p_l40613_e1296c9df9_2, local_t2p_l40614_d957ccdbe3_3, local_t2p_l40615_2a1d949a16_4, local_t2p_l40616_02bd179793_5, local_t2p_l40617_606855e479_6, local_t2p_l40618_00248980ec_7, local_t2p_l40619_7f74342466_8, local_t2p_l40620_fc42415bfb_9, local_t2p_l40621_2e6db8a3ce_10, local_t2p_l40622_13b59ae832_11):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_8400bdb6f2"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_8400bdb6f2, unit_7fda1c59aaba, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_8400bdb6f2:
+_linked_fn____locked_npm_8400bdb6f2 = False
+def fn____locked_npm_8400bdb6f2(state, local_t2p_l40611_afedacb9e1_0, local_t2p_l40612_46cc9aa3aa_1, local_t2p_l40613_e1296c9df9_2, local_t2p_l40614_d957ccdbe3_3, local_t2p_l40615_2a1d949a16_4, local_t2p_l40616_02bd179793_5, local_t2p_l40617_606855e479_6, local_t2p_l40618_00248980ec_7, local_t2p_l40619_7f74342466_8, local_t2p_l40620_fc42415bfb_9, local_t2p_l40621_2e6db8a3ce_10, local_t2p_l40622_13b59ae832_11):
+    "Generated function: fn____locked_npm_8400bdb6f2"
+    global _linked_fn____locked_npm_8400bdb6f2, unit_7fda1c59aaba, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_8400bdb6f2:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_c as unit_7fda1c59aaba
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_8400bdb6f2 = True
+        _linked_fn____locked_npm_8400bdb6f2 = True
     with state._heap.frame(state, (local_t2p_l40611_afedacb9e1_0, local_t2p_l40612_46cc9aa3aa_1, local_t2p_l40613_e1296c9df9_2, local_t2p_l40614_d957ccdbe3_3, local_t2p_l40615_2a1d949a16_4, local_t2p_l40616_02bd179793_5, local_t2p_l40617_606855e479_6, local_t2p_l40618_00248980ec_7, local_t2p_l40619_7f74342466_8, local_t2p_l40620_fc42415bfb_9, local_t2p_l40621_2e6db8a3ce_10, local_t2p_l40622_13b59ae832_11,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -16980,7 +16980,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_8400bdb6f2(state, local_t2p_l406
                 _roots.operands[-1].append(value_63)
                 value_64 = _Cell(value_63)
                 _roots.operands[-1].append(value_64)
-                value_65 = unit_7fda1c59aaba.fn____tagcompiler_target_npm_catalog_eviden_f4884aaa08(state, value_14, value_16, value_18, value_20, value_22, value_24, value_26, value_28, value_30, value_33, value_36, value_39, value_44, value_49, value_54, value_59, value_64)
+                value_65 = unit_7fda1c59aaba.fn____locked_npm_f4884aaa08(state, value_14, value_16, value_18, value_20, value_22, value_24, value_26, value_28, value_30, value_33, value_36, value_39, value_44, value_49, value_54, value_59, value_64)
                 _roots.operands[-1].append(value_65)
                 _roots.operands[0].append(value_65)
                 return value_65
@@ -16988,13 +16988,13 @@ def fn____tagcompiler_target_npm_catalog_eviden_8400bdb6f2(state, local_t2p_l406
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_65b2a759b7 = False
-def fn____tagcompiler_target_npm_catalog_eviden_65b2a759b7(state, local_t2p_l41019_71aabdbccd_0, local_t2p_l41020_076b9f3207_1, local_t2p_l41021_78d5ae8f81_2, local_t2p_l41022_390a39fb5a_3, local_t2p_l41023_bd0e016040_4, local_t2p_l41024_d7b2f424ff_5, local_t2p_l41025_b51a87a020_6, local_t2p_l41026_236170faba_7, local_t2p_l41027_b312385fb8_8):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_65b2a759b7"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_65b2a759b7, unit_5cec98078cd3
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_65b2a759b7:
+_linked_fn____locked_npm_65b2a759b7 = False
+def fn____locked_npm_65b2a759b7(state, local_t2p_l41019_71aabdbccd_0, local_t2p_l41020_076b9f3207_1, local_t2p_l41021_78d5ae8f81_2, local_t2p_l41022_390a39fb5a_3, local_t2p_l41023_bd0e016040_4, local_t2p_l41024_d7b2f424ff_5, local_t2p_l41025_b51a87a020_6, local_t2p_l41026_236170faba_7, local_t2p_l41027_b312385fb8_8):
+    "Generated function: fn____locked_npm_65b2a759b7"
+    global _linked_fn____locked_npm_65b2a759b7, unit_5cec98078cd3
+    if not _linked_fn____locked_npm_65b2a759b7:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_4 as unit_5cec98078cd3
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_65b2a759b7 = True
+        _linked_fn____locked_npm_65b2a759b7 = True
     with state._heap.frame(state, (local_t2p_l41019_71aabdbccd_0, local_t2p_l41020_076b9f3207_1, local_t2p_l41021_78d5ae8f81_2, local_t2p_l41022_390a39fb5a_3, local_t2p_l41023_bd0e016040_4, local_t2p_l41024_d7b2f424ff_5, local_t2p_l41025_b51a87a020_6, local_t2p_l41026_236170faba_7, local_t2p_l41027_b312385fb8_8,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -17040,7 +17040,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_65b2a759b7(state, local_t2p_l410
                 _roots.operands[-1].append(value_29)
                 value_30 = _Cell(value_29)
                 _roots.operands[-1].append(value_30)
-                value_31 = unit_5cec98078cd3.fn____tagcompiler_target_npm_catalog_eviden_1f4208e152(state, value_11, value_13, value_15, value_17, value_19, value_21, value_24, value_27, value_30)
+                value_31 = unit_5cec98078cd3.fn____locked_npm_1f4208e152(state, value_11, value_13, value_15, value_17, value_19, value_21, value_24, value_27, value_30)
                 _roots.operands[-1].append(value_31)
                 _roots.operands[0].append(value_31)
                 return value_31
@@ -17048,11 +17048,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_65b2a759b7(state, local_t2p_l410
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_8712983db6 = False
-def fn____tagcompiler_target_npm_catalog_eviden_8712983db6(state, local_t2p_l41111_7f8229be9c_0, local_t2p_l41112_296d4c3ed0_1, local_t2p_l41113_a950819e8e_2, local_t2p_l41114_ed3a775817_3, local_t2p_l41115_f396a44926_4, local_t2p_l41116_60407e91da_5, local_t2p_l41117_06e855521e_6):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_8712983db6"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_8712983db6, unit_232313f05355, unit_a28d0c353178, unit_a3f5c78ce292, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_8712983db6:
+_linked_fn____locked_npm_8712983db6 = False
+def fn____locked_npm_8712983db6(state, local_t2p_l41111_7f8229be9c_0, local_t2p_l41112_296d4c3ed0_1, local_t2p_l41113_a950819e8e_2, local_t2p_l41114_ed3a775817_3, local_t2p_l41115_f396a44926_4, local_t2p_l41116_60407e91da_5, local_t2p_l41117_06e855521e_6):
+    "Generated function: fn____locked_npm_8712983db6"
+    global _linked_fn____locked_npm_8712983db6, unit_232313f05355, unit_a28d0c353178, unit_a3f5c78ce292, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_8712983db6:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
@@ -17062,7 +17062,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_8712983db6(state, local_t2p_l411
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_8712983db6 = True
+        _linked_fn____locked_npm_8712983db6 = True
     with state._heap.frame(state, (local_t2p_l41111_7f8229be9c_0, local_t2p_l41112_296d4c3ed0_1, local_t2p_l41113_a950819e8e_2, local_t2p_l41114_ed3a775817_3, local_t2p_l41115_f396a44926_4, local_t2p_l41116_60407e91da_5, local_t2p_l41117_06e855521e_6,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -17443,11 +17443,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_8712983db6(state, local_t2p_l411
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_1e0c0b9fbb = False
-def fn____tagcompiler_target_npm_catalog_eviden_1e0c0b9fbb(state, local_t2p_l41143_5f368996c8_0, local_t2p_l41144_371a8d003c_1, local_t2p_l41145_e6bacd3287_2, local_t2p_l41146_c6a995c104_3, local_t2p_l41147_51c4a8e0b9_4, local_t2p_l41148_0e8fa26258_5, local_t2p_l41149_6121871dd8_6):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_1e0c0b9fbb"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_1e0c0b9fbb, unit_17dd21e4f616, unit_232313f05355, unit_8bbb157562b1, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_1e0c0b9fbb:
+_linked_fn____locked_npm_1e0c0b9fbb = False
+def fn____locked_npm_1e0c0b9fbb(state, local_t2p_l41143_5f368996c8_0, local_t2p_l41144_371a8d003c_1, local_t2p_l41145_e6bacd3287_2, local_t2p_l41146_c6a995c104_3, local_t2p_l41147_51c4a8e0b9_4, local_t2p_l41148_0e8fa26258_5, local_t2p_l41149_6121871dd8_6):
+    "Generated function: fn____locked_npm_1e0c0b9fbb"
+    global _linked_fn____locked_npm_1e0c0b9fbb, unit_17dd21e4f616, unit_232313f05355, unit_8bbb157562b1, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6768f26563
+    if not _linked_fn____locked_npm_1e0c0b9fbb:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_e as unit_17dd21e4f616
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
@@ -17456,7 +17456,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_1e0c0b9fbb(state, local_t2p_l411
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_1e0c0b9fbb = True
+        _linked_fn____locked_npm_1e0c0b9fbb = True
     with state._heap.frame(state, (local_t2p_l41143_5f368996c8_0, local_t2p_l41144_371a8d003c_1, local_t2p_l41145_e6bacd3287_2, local_t2p_l41146_c6a995c104_3, local_t2p_l41147_51c4a8e0b9_4, local_t2p_l41148_0e8fa26258_5, local_t2p_l41149_6121871dd8_6,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -17572,14 +17572,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_1e0c0b9fbb(state, local_t2p_l411
                             _roots.operands[-1].append(value_83)
                             def value_84(capture0, capture1):
                                 def invoke(argument2, argument3, argument4, argument5):
-                                    return unit_17dd21e4f616.fn____tagcompiler_target_npm_catalog_eviden_ea6a51c95f(state, capture0, capture1, _Cell(argument2), _Cell(argument3), _Cell(argument4), _Cell(argument5))
+                                    return unit_17dd21e4f616.fn____locked_npm_ea6a51c95f(state, capture0, capture1, _Cell(argument2), _Cell(argument3), _Cell(argument4), _Cell(argument5))
                                 def clone():
                                     value_85 = capture0.get()
                                     value_86 = _Cell(value_85)
                                     value_87 = capture1.get()
                                     value_88 = _Cell(value_87)
                                     return value_84(value_86, value_88)
-                                return _Function(unit_17dd21e4f616.fn____tagcompiler_target_npm_catalog_eviden_ea6a51c95f, invoke, clone, state._function_code(unit_17dd21e4f616.fn____tagcompiler_target_npm_catalog_eviden_ea6a51c95f), (state, capture0, capture1,))
+                                return _Function(unit_17dd21e4f616.fn____locked_npm_ea6a51c95f, invoke, clone, state._function_code(unit_17dd21e4f616.fn____locked_npm_ea6a51c95f), (state, capture0, capture1,))
                             value_89 = _roots.keep(value_84(value_81, value_83))
                             value_90 = _Cell(value_89)
                             _roots.operands[-1].append(value_90)
@@ -17606,13 +17606,13 @@ def fn____tagcompiler_target_npm_catalog_eviden_1e0c0b9fbb(state, local_t2p_l411
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_249ecc6ca5 = False
-def fn____tagcompiler_target_npm_catalog_eviden_249ecc6ca5(state, local_t2p_l41157_c855571b24_0, local_t2p_l41158_f86d421246_1, local_t2p_l41159_bfb8ad48bf_2, local_t2p_l41160_32d3b51187_3, local_t2p_l41161_75d4a12979_4, local_t2p_l41162_0ba976196f_5):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_249ecc6ca5"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_249ecc6ca5, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_249ecc6ca5:
+_linked_fn____locked_npm_249ecc6ca5 = False
+def fn____locked_npm_249ecc6ca5(state, local_t2p_l41157_c855571b24_0, local_t2p_l41158_f86d421246_1, local_t2p_l41159_bfb8ad48bf_2, local_t2p_l41160_32d3b51187_3, local_t2p_l41161_75d4a12979_4, local_t2p_l41162_0ba976196f_5):
+    "Generated function: fn____locked_npm_249ecc6ca5"
+    global _linked_fn____locked_npm_249ecc6ca5, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_249ecc6ca5:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_249ecc6ca5 = True
+        _linked_fn____locked_npm_249ecc6ca5 = True
     with state._heap.frame(state, (local_t2p_l41157_c855571b24_0, local_t2p_l41158_f86d421246_1, local_t2p_l41159_bfb8ad48bf_2, local_t2p_l41160_32d3b51187_3, local_t2p_l41161_75d4a12979_4, local_t2p_l41162_0ba976196f_5,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -17656,7 +17656,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_249ecc6ca5(state, local_t2p_l411
                 _roots.operands[-1].append(value_25)
                 value_26 = _Cell(value_25)
                 _roots.operands[-1].append(value_26)
-                value_27 = fn____tagcompiler_target_npm_catalog_eviden_1e0c0b9fbb(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26)
+                value_27 = fn____locked_npm_1e0c0b9fbb(state, value_8, value_10, value_12, value_15, value_18, value_21, value_26)
                 _roots.operands[-1].append(value_27)
                 _roots.operands[0].append(value_27)
                 return value_27
@@ -17664,14 +17664,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_249ecc6ca5(state, local_t2p_l411
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_55e45fab3f = False
-def fn____tagcompiler_target_npm_catalog_eviden_55e45fab3f(state, local_t2p_l41219_c9dd2984cc_0, local_t2p_l41220_9afc9a24d9_1, local_t2p_l41221_e699da29ed_2, local_t2p_l41222_9dfc8f613a_3):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_55e45fab3f"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_55e45fab3f, unit_7fda1c59aaba, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_55e45fab3f:
+_linked_fn____locked_npm_55e45fab3f = False
+def fn____locked_npm_55e45fab3f(state, local_t2p_l41219_c9dd2984cc_0, local_t2p_l41220_9afc9a24d9_1, local_t2p_l41221_e699da29ed_2, local_t2p_l41222_9dfc8f613a_3):
+    "Generated function: fn____locked_npm_55e45fab3f"
+    global _linked_fn____locked_npm_55e45fab3f, unit_7fda1c59aaba, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_55e45fab3f:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_c as unit_7fda1c59aaba
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_55e45fab3f = True
+        _linked_fn____locked_npm_55e45fab3f = True
     with state._heap.frame(state, (local_t2p_l41219_c9dd2984cc_0, local_t2p_l41220_9afc9a24d9_1, local_t2p_l41221_e699da29ed_2, local_t2p_l41222_9dfc8f613a_3,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -17707,7 +17707,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_55e45fab3f(state, local_t2p_l412
                 _roots.operands[-1].append(value_19)
                 value_20 = _Cell(value_19)
                 _roots.operands[-1].append(value_20)
-                value_21 = unit_7fda1c59aaba.fn____tagcompiler_target_npm_catalog_eviden_0979cb87a1(state, value_6, value_9, value_12, value_15, value_20)
+                value_21 = unit_7fda1c59aaba.fn____locked_npm_0979cb87a1(state, value_6, value_9, value_12, value_15, value_20)
                 _roots.operands[-1].append(value_21)
                 _roots.operands[0].append(value_21)
                 return value_21
@@ -17715,14 +17715,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_55e45fab3f(state, local_t2p_l412
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_558f3efa42 = False
-def fn____tagcompiler_target_npm_catalog_eviden_558f3efa42(state, local_t2p_l41590_8081e669eb_0, local_t2p_l41591_d781917aa2_1, local_t2p_l41592_92df57cdce_2, local_t2p_l41593_78daeeafd4_3, local_t2p_l41594_759ca8f729_4):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_558f3efa42"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_558f3efa42, unit_978244ecfe9e, unit_fb8586224891
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_558f3efa42:
+_linked_fn____locked_npm_558f3efa42 = False
+def fn____locked_npm_558f3efa42(state, local_t2p_l41590_8081e669eb_0, local_t2p_l41591_d781917aa2_1, local_t2p_l41592_92df57cdce_2, local_t2p_l41593_78daeeafd4_3, local_t2p_l41594_759ca8f729_4):
+    "Generated function: fn____locked_npm_558f3efa42"
+    global _linked_fn____locked_npm_558f3efa42, unit_978244ecfe9e, unit_fb8586224891
+    if not _linked_fn____locked_npm_558f3efa42:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_b as unit_fb8586224891
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_558f3efa42 = True
+        _linked_fn____locked_npm_558f3efa42 = True
     with state._heap.frame(state, (local_t2p_l41590_8081e669eb_0, local_t2p_l41591_d781917aa2_1, local_t2p_l41592_92df57cdce_2, local_t2p_l41593_78daeeafd4_3, local_t2p_l41594_759ca8f729_4,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -17762,7 +17762,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_558f3efa42(state, local_t2p_l415
                 _roots.operands[-1].append(value_22)
                 value_23 = _Cell(value_22)
                 _roots.operands[-1].append(value_23)
-                value_24 = unit_fb8586224891.fn____tagcompiler_target_npm_catalog_eviden_e2f2989c93(state, value_7, value_9, value_12, value_15, value_18, value_23)
+                value_24 = unit_fb8586224891.fn____locked_npm_e2f2989c93(state, value_7, value_9, value_12, value_15, value_18, value_23)
                 _roots.operands[-1].append(value_24)
                 _roots.operands[0].append(value_24)
                 return value_24
@@ -17770,18 +17770,18 @@ def fn____tagcompiler_target_npm_catalog_eviden_558f3efa42(state, local_t2p_l415
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_1634b52e2a = False
-def fn____tagcompiler_target_npm_catalog_eviden_1634b52e2a(state, local_t2p_l41865_e489fe284a_0, local_t2p_l41866_cd17569c50_1, local_t2p_l41867_b58396258f_2, local_t2p_l41868_de6a4190c0_3, local_t2p_l41869_f16dba60aa_4, local_t2p_l41870_8ff4b23844_5, local_t2p_l41871_e8a0258f1f_6):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_1634b52e2a"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_1634b52e2a, unit_8bbb157562b1, unit_a28d0c353178, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_de618a50001c, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_1634b52e2a:
+_linked_fn____locked_npm_1634b52e2a = False
+def fn____locked_npm_1634b52e2a(state, local_t2p_l41865_e489fe284a_0, local_t2p_l41866_cd17569c50_1, local_t2p_l41867_b58396258f_2, local_t2p_l41868_de6a4190c0_3, local_t2p_l41869_f16dba60aa_4, local_t2p_l41870_8ff4b23844_5, local_t2p_l41871_e8a0258f1f_6):
+    "Generated function: fn____locked_npm_1634b52e2a"
+    global _linked_fn____locked_npm_1634b52e2a, unit_8bbb157562b1, unit_a28d0c353178, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_de618a50001c, unit_fa6768f26563
+    if not _linked_fn____locked_npm_1634b52e2a:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_1634b52e2a = True
+        _linked_fn____locked_npm_1634b52e2a = True
     with state._heap.frame(state, (local_t2p_l41865_e489fe284a_0, local_t2p_l41866_cd17569c50_1, local_t2p_l41867_b58396258f_2, local_t2p_l41868_de6a4190c0_3, local_t2p_l41869_f16dba60aa_4, local_t2p_l41870_8ff4b23844_5, local_t2p_l41871_e8a0258f1f_6,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -17962,11 +17962,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_1634b52e2a(state, local_t2p_l418
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_3b25922a4d = False
-def fn____tagcompiler_target_npm_catalog_eviden_3b25922a4d(state, local_t2p_l42001_cc6969cd7d_0, local_t2p_l42002_94932c7760_1, local_t2p_l42003_9256b60eed_2, local_t2p_l42004_ce9fc7ac69_3, local_t2p_l42005_8068a9df3d_4, local_t2p_l42006_90e57e8577_5, local_t2p_l42007_056fa4dc54_6, local_t2p_l42008_bc9d608a4d_7, local_t2p_l42009_7cb810b968_8, local_t2p_l42010_6466e8d416_9, local_t2p_l42011_76dcbde345_10, local_t2p_l42012_0ad70f6656_11):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_3b25922a4d"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_3b25922a4d, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_3b25922a4d:
+_linked_fn____locked_npm_3b25922a4d = False
+def fn____locked_npm_3b25922a4d(state, local_t2p_l42001_cc6969cd7d_0, local_t2p_l42002_94932c7760_1, local_t2p_l42003_9256b60eed_2, local_t2p_l42004_ce9fc7ac69_3, local_t2p_l42005_8068a9df3d_4, local_t2p_l42006_90e57e8577_5, local_t2p_l42007_056fa4dc54_6, local_t2p_l42008_bc9d608a4d_7, local_t2p_l42009_7cb810b968_8, local_t2p_l42010_6466e8d416_9, local_t2p_l42011_76dcbde345_10, local_t2p_l42012_0ad70f6656_11):
+    "Generated function: fn____locked_npm_3b25922a4d"
+    global _linked_fn____locked_npm_3b25922a4d, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_3b25922a4d:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
@@ -17974,7 +17974,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_3b25922a4d(state, local_t2p_l420
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_3b25922a4d = True
+        _linked_fn____locked_npm_3b25922a4d = True
     with state._heap.frame(state, (local_t2p_l42001_cc6969cd7d_0, local_t2p_l42002_94932c7760_1, local_t2p_l42003_9256b60eed_2, local_t2p_l42004_ce9fc7ac69_3, local_t2p_l42005_8068a9df3d_4, local_t2p_l42006_90e57e8577_5, local_t2p_l42007_056fa4dc54_6, local_t2p_l42008_bc9d608a4d_7, local_t2p_l42009_7cb810b968_8, local_t2p_l42010_6466e8d416_9, local_t2p_l42011_76dcbde345_10, local_t2p_l42012_0ad70f6656_11,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -18720,14 +18720,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_3b25922a4d(state, local_t2p_l420
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_90d7759f1b = False
-def fn____tagcompiler_target_npm_catalog_eviden_90d7759f1b(state, local_t2p_l42329_26a12747db_0, local_t2p_l42330_eebc0b65fc_1, local_t2p_l42331_a58a689528_2, local_t2p_l42332_8009fafa10_3):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_90d7759f1b"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_90d7759f1b, unit_978244ecfe9e, unit_be11a0592531
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_90d7759f1b:
+_linked_fn____locked_npm_90d7759f1b = False
+def fn____locked_npm_90d7759f1b(state, local_t2p_l42329_26a12747db_0, local_t2p_l42330_eebc0b65fc_1, local_t2p_l42331_a58a689528_2, local_t2p_l42332_8009fafa10_3):
+    "Generated function: fn____locked_npm_90d7759f1b"
+    global _linked_fn____locked_npm_90d7759f1b, unit_978244ecfe9e, unit_be11a0592531
+    if not _linked_fn____locked_npm_90d7759f1b:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_3 as unit_be11a0592531
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_90d7759f1b = True
+        _linked_fn____locked_npm_90d7759f1b = True
     with state._heap.frame(state, (local_t2p_l42329_26a12747db_0, local_t2p_l42330_eebc0b65fc_1, local_t2p_l42331_a58a689528_2, local_t2p_l42332_8009fafa10_3,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -18793,7 +18793,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_90d7759f1b(state, local_t2p_l423
                 _roots.operands[-1].append(value_34)
                 value_35 = _Cell(value_34)
                 _roots.operands[-1].append(value_35)
-                value_36 = unit_be11a0592531.fn____tagcompiler_target_npm_catalog_eviden_705bbd243c(state, value_6, value_9, value_12, value_15, value_20, value_25, value_30, value_35)
+                value_36 = unit_be11a0592531.fn____locked_npm_705bbd243c(state, value_6, value_9, value_12, value_15, value_20, value_25, value_30, value_35)
                 _roots.operands[-1].append(value_36)
                 _roots.operands[0].append(value_36)
                 return value_36
@@ -18801,14 +18801,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_90d7759f1b(state, local_t2p_l423
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_2d9b0dc6b4 = False
-def fn____tagcompiler_target_npm_catalog_eviden_2d9b0dc6b4(state, local_t2p_l43017_1e60968f25_0, local_t2p_l43018_22680164ff_1, local_t2p_l43019_7a758b2844_2, local_t2p_l43020_9e45c2315b_3, local_t2p_l43021_7e2c8c6a79_4, local_t2p_l43022_6365016f7b_5, local_t2p_l43023_e22c150a9e_6, local_t2p_l43024_b53667fcf2_7, local_t2p_l43025_de76f36476_8):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_2d9b0dc6b4"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_2d9b0dc6b4, unit_5cec98078cd3, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_2d9b0dc6b4:
+_linked_fn____locked_npm_2d9b0dc6b4 = False
+def fn____locked_npm_2d9b0dc6b4(state, local_t2p_l43017_1e60968f25_0, local_t2p_l43018_22680164ff_1, local_t2p_l43019_7a758b2844_2, local_t2p_l43020_9e45c2315b_3, local_t2p_l43021_7e2c8c6a79_4, local_t2p_l43022_6365016f7b_5, local_t2p_l43023_e22c150a9e_6, local_t2p_l43024_b53667fcf2_7, local_t2p_l43025_de76f36476_8):
+    "Generated function: fn____locked_npm_2d9b0dc6b4"
+    global _linked_fn____locked_npm_2d9b0dc6b4, unit_5cec98078cd3, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_2d9b0dc6b4:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_4 as unit_5cec98078cd3
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_2d9b0dc6b4 = True
+        _linked_fn____locked_npm_2d9b0dc6b4 = True
     with state._heap.frame(state, (local_t2p_l43017_1e60968f25_0, local_t2p_l43018_22680164ff_1, local_t2p_l43019_7a758b2844_2, local_t2p_l43020_9e45c2315b_3, local_t2p_l43021_7e2c8c6a79_4, local_t2p_l43022_6365016f7b_5, local_t2p_l43023_e22c150a9e_6, local_t2p_l43024_b53667fcf2_7, local_t2p_l43025_de76f36476_8,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -18864,7 +18864,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_2d9b0dc6b4(state, local_t2p_l430
                 _roots.operands[-1].append(value_34)
                 value_35 = _Cell(value_34)
                 _roots.operands[-1].append(value_35)
-                value_36 = unit_5cec98078cd3.fn____tagcompiler_target_npm_catalog_eviden_9619e1d65d(state, value_11, value_13, value_15, value_17, value_19, value_21, value_24, value_27, value_30, value_35)
+                value_36 = unit_5cec98078cd3.fn____locked_npm_9619e1d65d(state, value_11, value_13, value_15, value_17, value_19, value_21, value_24, value_27, value_30, value_35)
                 _roots.operands[-1].append(value_36)
                 _roots.operands[0].append(value_36)
                 return value_36
@@ -18872,14 +18872,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_2d9b0dc6b4(state, local_t2p_l430
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_59c683711c = False
-def fn____tagcompiler_target_npm_catalog_eviden_59c683711c(state, local_t2p_l43108_c0af5dce65_0, local_t2p_l43109_5831dadc1a_1, local_t2p_l43110_ab3326499f_2, local_t2p_l43111_4fb61b1a15_3, local_t2p_l43112_ef2821d98b_4, local_t2p_l43113_630c13471a_5, local_t2p_l43114_0b4805dfba_6, local_t2p_l43115_0885330a13_7, local_t2p_l43116_c81975fe76_8, local_t2p_l43117_dca0e0cced_9):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_59c683711c"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_59c683711c, unit_978244ecfe9e, unit_a91e4a904987
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_59c683711c:
+_linked_fn____locked_npm_59c683711c = False
+def fn____locked_npm_59c683711c(state, local_t2p_l43108_c0af5dce65_0, local_t2p_l43109_5831dadc1a_1, local_t2p_l43110_ab3326499f_2, local_t2p_l43111_4fb61b1a15_3, local_t2p_l43112_ef2821d98b_4, local_t2p_l43113_630c13471a_5, local_t2p_l43114_0b4805dfba_6, local_t2p_l43115_0885330a13_7, local_t2p_l43116_c81975fe76_8, local_t2p_l43117_dca0e0cced_9):
+    "Generated function: fn____locked_npm_59c683711c"
+    global _linked_fn____locked_npm_59c683711c, unit_978244ecfe9e, unit_a91e4a904987
+    if not _linked_fn____locked_npm_59c683711c:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_a as unit_a91e4a904987
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_59c683711c = True
+        _linked_fn____locked_npm_59c683711c = True
     with state._heap.frame(state, (local_t2p_l43108_c0af5dce65_0, local_t2p_l43109_5831dadc1a_1, local_t2p_l43110_ab3326499f_2, local_t2p_l43111_4fb61b1a15_3, local_t2p_l43112_ef2821d98b_4, local_t2p_l43113_630c13471a_5, local_t2p_l43114_0b4805dfba_6, local_t2p_l43115_0885330a13_7, local_t2p_l43116_c81975fe76_8, local_t2p_l43117_dca0e0cced_9,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -18959,7 +18959,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_59c683711c(state, local_t2p_l431
                 _roots.operands[-1].append(value_47)
                 value_48 = _Cell(value_47)
                 _roots.operands[-1].append(value_48)
-                value_49 = unit_a91e4a904987.fn____tagcompiler_target_npm_catalog_eviden_bc15cacd2d(state, value_12, value_14, value_16, value_18, value_20, value_22, value_24, value_27, value_30, value_33, value_38, value_43, value_48)
+                value_49 = unit_a91e4a904987.fn____locked_npm_bc15cacd2d(state, value_12, value_14, value_16, value_18, value_20, value_22, value_24, value_27, value_30, value_33, value_38, value_43, value_48)
                 _roots.operands[-1].append(value_49)
                 _roots.operands[0].append(value_49)
                 return value_49
@@ -18967,14 +18967,14 @@ def fn____tagcompiler_target_npm_catalog_eviden_59c683711c(state, local_t2p_l431
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_b16ef200a3 = False
-def fn____tagcompiler_target_npm_catalog_eviden_b16ef200a3(state, local_t2p_l43198_8123327045_0, local_t2p_l43199_2233910d10_1, local_t2p_l43200_f8a22348a5_2, local_t2p_l43201_041bc29966_3, local_t2p_l43202_96e06028ef_4, local_t2p_l43203_88ba5eb00b_5, local_t2p_l43204_1513b39fb6_6, local_t2p_l43205_a1cf76f5e2_7, local_t2p_l43206_5ad70708a0_8, local_t2p_l43207_b504c46992_9, local_t2p_l43208_7e4daf0bd4_10):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_b16ef200a3"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_b16ef200a3, unit_3352b0febd81, unit_978244ecfe9e
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_b16ef200a3:
+_linked_fn____locked_npm_b16ef200a3 = False
+def fn____locked_npm_b16ef200a3(state, local_t2p_l43198_8123327045_0, local_t2p_l43199_2233910d10_1, local_t2p_l43200_f8a22348a5_2, local_t2p_l43201_041bc29966_3, local_t2p_l43202_96e06028ef_4, local_t2p_l43203_88ba5eb00b_5, local_t2p_l43204_1513b39fb6_6, local_t2p_l43205_a1cf76f5e2_7, local_t2p_l43206_5ad70708a0_8, local_t2p_l43207_b504c46992_9, local_t2p_l43208_7e4daf0bd4_10):
+    "Generated function: fn____locked_npm_b16ef200a3"
+    global _linked_fn____locked_npm_b16ef200a3, unit_3352b0febd81, unit_978244ecfe9e
+    if not _linked_fn____locked_npm_b16ef200a3:
         from pcc_npm_react_dom.units.cjs.react_dom_production_min_1ee9c7518e.functions import part_9 as unit_3352b0febd81
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_b16ef200a3 = True
+        _linked_fn____locked_npm_b16ef200a3 = True
     with state._heap.frame(state, (local_t2p_l43198_8123327045_0, local_t2p_l43199_2233910d10_1, local_t2p_l43200_f8a22348a5_2, local_t2p_l43201_041bc29966_3, local_t2p_l43202_96e06028ef_4, local_t2p_l43203_88ba5eb00b_5, local_t2p_l43204_1513b39fb6_6, local_t2p_l43205_a1cf76f5e2_7, local_t2p_l43206_5ad70708a0_8, local_t2p_l43207_b504c46992_9, local_t2p_l43208_7e4daf0bd4_10,)) as _roots:
         try:
             with _roots.heap.statement_context:
@@ -19048,7 +19048,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_b16ef200a3(state, local_t2p_l431
                 _roots.operands[-1].append(value_45)
                 value_46 = _Cell(value_45)
                 _roots.operands[-1].append(value_46)
-                value_47 = unit_3352b0febd81.fn____tagcompiler_target_npm_catalog_eviden_71d96f2846(state, value_13, value_15, value_17, value_19, value_21, value_23, value_25, value_27, value_30, value_33, value_36, value_41, value_46)
+                value_47 = unit_3352b0febd81.fn____locked_npm_71d96f2846(state, value_13, value_15, value_17, value_19, value_21, value_23, value_25, value_27, value_30, value_33, value_36, value_41, value_46)
                 _roots.operands[-1].append(value_47)
                 _roots.operands[0].append(value_47)
                 return value_47
@@ -19056,11 +19056,11 @@ def fn____tagcompiler_target_npm_catalog_eviden_b16ef200a3(state, local_t2p_l431
         except _Return as returned:
             return returned.value
 
-_linked_fn____tagcompiler_target_npm_catalog_eviden_0d58a00648 = False
-def fn____tagcompiler_target_npm_catalog_eviden_0d58a00648(state, local_t2p_l43441_3bb1df6d5e_0, local_t2p_l43442_06c57f7139_1, local_t2p_l43443_a03df289e7_2, local_t2p_l43444_1483ffb44d_3, local_t2p_l43445_e71cf09d91_4, local_t2p_l43446_cac75a74a7_5, local_t2p_l43447_a63f33eabe_6, local_t2p_l43448_01061933f3_7, local_t2p_l43449_93989ba82f_8, local_t2p_l43450_ea332fadfe_9, local_t2p_l43451_437529c6f2_10):
-    "Generated function: fn____tagcompiler_target_npm_catalog_eviden_0d58a00648"
-    global _linked_fn____tagcompiler_target_npm_catalog_eviden_0d58a00648, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_be1e21d1ef0d, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn____tagcompiler_target_npm_catalog_eviden_0d58a00648:
+_linked_fn____locked_npm_0d58a00648 = False
+def fn____locked_npm_0d58a00648(state, local_t2p_l43441_3bb1df6d5e_0, local_t2p_l43442_06c57f7139_1, local_t2p_l43443_a03df289e7_2, local_t2p_l43444_1483ffb44d_3, local_t2p_l43445_e71cf09d91_4, local_t2p_l43446_cac75a74a7_5, local_t2p_l43447_a63f33eabe_6, local_t2p_l43448_01061933f3_7, local_t2p_l43449_93989ba82f_8, local_t2p_l43450_ea332fadfe_9, local_t2p_l43451_437529c6f2_10):
+    "Generated function: fn____locked_npm_0d58a00648"
+    global _linked_fn____locked_npm_0d58a00648, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_be1e21d1ef0d, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn____locked_npm_0d58a00648:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
@@ -19069,7 +19069,7 @@ def fn____tagcompiler_target_npm_catalog_eviden_0d58a00648(state, local_t2p_l434
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn____tagcompiler_target_npm_catalog_eviden_0d58a00648 = True
+        _linked_fn____locked_npm_0d58a00648 = True
     with state._heap.frame(state, (local_t2p_l43441_3bb1df6d5e_0, local_t2p_l43442_06c57f7139_1, local_t2p_l43443_a03df289e7_2, local_t2p_l43444_1483ffb44d_3, local_t2p_l43445_e71cf09d91_4, local_t2p_l43446_cac75a74a7_5, local_t2p_l43447_a63f33eabe_6, local_t2p_l43448_01061933f3_7, local_t2p_l43449_93989ba82f_8, local_t2p_l43450_ea332fadfe_9, local_t2p_l43451_437529c6f2_10,)) as _roots:
         try:
             with _roots.heap.statement_context:

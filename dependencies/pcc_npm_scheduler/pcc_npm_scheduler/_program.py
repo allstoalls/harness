@@ -14,17 +14,17 @@ def _initialize_globals(state):
     with state._heap.frame(state, ()) as _roots:
         pass
         value_1 = _roots.keep(None)
-        state.global____tagcompiler_target_npm_catalog_eviden_bd9b3f0889 = _Cell(value_1, True)
-        state._global_roots.append(state.global____tagcompiler_target_npm_catalog_eviden_bd9b3f0889)
+        state.global____locked_npm_bd9b3f0889 = _Cell(value_1, True)
+        state._global_roots.append(state.global____locked_npm_bd9b3f0889)
         value_2 = _roots.keep(None)
-        state.global____tagcompiler_target_npm_catalog_eviden_cbc7fbb80d = _Cell(value_2, True)
-        state._global_roots.append(state.global____tagcompiler_target_npm_catalog_eviden_cbc7fbb80d)
-        value_3 = unit_ff006f3c205c.fn____tagcompiler_target_npm_catalog_eviden_2e432f5c46(state)
+        state.global____locked_npm_cbc7fbb80d = _Cell(value_2, True)
+        state._global_roots.append(state.global____locked_npm_cbc7fbb80d)
+        value_3 = unit_ff006f3c205c.fn____locked_npm_2e432f5c46(state)
         _roots.operands[-1].append(value_3)
-        state.global____tagcompiler_target_npm_catalog_eviden_bd9b3f0889.value = value_3
-        value_4 = unit_d7d74690eefc.fn____tagcompiler_target_npm_catalog_eviden_7b957c0232(state)
+        state.global____locked_npm_bd9b3f0889.value = value_3
+        value_4 = unit_d7d74690eefc.fn____locked_npm_7b957c0232(state)
         _roots.operands[-1].append(value_4)
-        state.global____tagcompiler_target_npm_catalog_eviden_cbc7fbb80d.value = value_4
+        state.global____locked_npm_cbc7fbb80d.value = value_4
 
 def _initialize(state):
     with state._lock:

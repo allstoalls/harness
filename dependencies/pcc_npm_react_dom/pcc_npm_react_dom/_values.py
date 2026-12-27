@@ -43,16 +43,16 @@ def _equal_062cc0f1afef0c(left, right):
     return left == right
 
 def _zero_138cee5de985a3():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_d322259f85._empty_0
+    return unit_86c4d471a373.Type____locked_npm_d322259f85._empty_0
 
 def _copy_138cee5de985a3(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_d322259f85(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_d322259f85(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_d322259f85(0, [])
+        return unit_86c4d471a373.Type____locked_npm_d322259f85(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_138cee5de985a3(value, operands):
@@ -80,7 +80,7 @@ def _read_tag_138cee5de985a3(value, operands):
     return tag
 
 def _store_138cee5de985a3(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_d322259f85) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_d322259f85) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -92,16 +92,16 @@ def _equal_138cee5de985a3(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_e53d7f215ba40e():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_3e396165be._empty_0
+    return unit_86c4d471a373.Type____locked_npm_3e396165be._empty_0
 
 def _copy_e53d7f215ba40e(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_3e396165be(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_3e396165be(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_3e396165be(0, [])
+        return unit_86c4d471a373.Type____locked_npm_3e396165be(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_e53d7f215ba40e(value, operands):
@@ -129,7 +129,7 @@ def _read_tag_e53d7f215ba40e(value, operands):
     return tag
 
 def _store_e53d7f215ba40e(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_3e396165be) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_3e396165be) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -141,16 +141,16 @@ def _equal_e53d7f215ba40e(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_810907cf54a739():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7c9ebc22db._empty_0
+    return unit_86c4d471a373.Type____locked_npm_7c9ebc22db._empty_0
 
 def _copy_810907cf54a739(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7c9ebc22db(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_7c9ebc22db(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7c9ebc22db(0, [])
+        return unit_86c4d471a373.Type____locked_npm_7c9ebc22db(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_810907cf54a739(value, operands):
@@ -178,7 +178,7 @@ def _read_tag_810907cf54a739(value, operands):
     return tag
 
 def _store_810907cf54a739(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7c9ebc22db) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_7c9ebc22db) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -190,16 +190,16 @@ def _equal_810907cf54a739(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_72eb984c2d968e():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_be5a9e2320._empty_0
+    return unit_86c4d471a373.Type____locked_npm_be5a9e2320._empty_0
 
 def _copy_72eb984c2d968e(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_be5a9e2320(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_be5a9e2320(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_be5a9e2320(0, [])
+        return unit_86c4d471a373.Type____locked_npm_be5a9e2320(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_72eb984c2d968e(value, operands):
@@ -227,7 +227,7 @@ def _read_tag_72eb984c2d968e(value, operands):
     return tag
 
 def _store_72eb984c2d968e(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_be5a9e2320) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_be5a9e2320) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -239,16 +239,16 @@ def _equal_72eb984c2d968e(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_dfacf5a4c32283():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f85d39df7f._empty_0
+    return unit_86c4d471a373.Type____locked_npm_f85d39df7f._empty_0
 
 def _copy_dfacf5a4c32283(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f85d39df7f(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_f85d39df7f(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f85d39df7f(0, [])
+        return unit_86c4d471a373.Type____locked_npm_f85d39df7f(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_dfacf5a4c32283(value, operands):
@@ -276,7 +276,7 @@ def _read_tag_dfacf5a4c32283(value, operands):
     return tag
 
 def _store_dfacf5a4c32283(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f85d39df7f) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_f85d39df7f) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -288,16 +288,16 @@ def _equal_dfacf5a4c32283(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_2c5997c4305bfa():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9ab6cd628e._empty_0
+    return unit_86c4d471a373.Type____locked_npm_9ab6cd628e._empty_0
 
 def _copy_2c5997c4305bfa(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9ab6cd628e(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_9ab6cd628e(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9ab6cd628e(0, [])
+        return unit_86c4d471a373.Type____locked_npm_9ab6cd628e(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_2c5997c4305bfa(value, operands):
@@ -325,7 +325,7 @@ def _read_tag_2c5997c4305bfa(value, operands):
     return tag
 
 def _store_2c5997c4305bfa(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9ab6cd628e) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_9ab6cd628e) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -337,16 +337,16 @@ def _equal_2c5997c4305bfa(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_8d73d4f45f789e():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9fb2fa5324._empty_0
+    return unit_86c4d471a373.Type____locked_npm_9fb2fa5324._empty_0
 
 def _copy_8d73d4f45f789e(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9fb2fa5324(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_9fb2fa5324(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9fb2fa5324(0, [])
+        return unit_86c4d471a373.Type____locked_npm_9fb2fa5324(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_8d73d4f45f789e(value, operands):
@@ -374,7 +374,7 @@ def _read_tag_8d73d4f45f789e(value, operands):
     return tag
 
 def _store_8d73d4f45f789e(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9fb2fa5324) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_9fb2fa5324) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -386,16 +386,16 @@ def _equal_8d73d4f45f789e(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_d894fc936b90ff():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0a53f64521._empty_0
+    return unit_86c4d471a373.Type____locked_npm_0a53f64521._empty_0
 
 def _copy_d894fc936b90ff(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0a53f64521(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_0a53f64521(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0a53f64521(0, [])
+        return unit_86c4d471a373.Type____locked_npm_0a53f64521(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_d894fc936b90ff(value, operands):
@@ -423,7 +423,7 @@ def _read_tag_d894fc936b90ff(value, operands):
     return tag
 
 def _store_d894fc936b90ff(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0a53f64521) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_0a53f64521) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -435,16 +435,16 @@ def _equal_d894fc936b90ff(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_a0c6a9af859579():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4b984010fd._empty_0
+    return unit_86c4d471a373.Type____locked_npm_4b984010fd._empty_0
 
 def _copy_a0c6a9af859579(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4b984010fd(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_4b984010fd(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4b984010fd(0, [])
+        return unit_86c4d471a373.Type____locked_npm_4b984010fd(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_a0c6a9af859579(value, operands):
@@ -472,7 +472,7 @@ def _read_tag_a0c6a9af859579(value, operands):
     return tag
 
 def _store_a0c6a9af859579(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4b984010fd) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_4b984010fd) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -484,16 +484,16 @@ def _equal_a0c6a9af859579(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_eb5eec3701c53b():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_eccc9a2cd9._empty_0
+    return unit_86c4d471a373.Type____locked_npm_eccc9a2cd9._empty_0
 
 def _copy_eb5eec3701c53b(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_eccc9a2cd9(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_eccc9a2cd9(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_eccc9a2cd9(0, [])
+        return unit_86c4d471a373.Type____locked_npm_eccc9a2cd9(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_eb5eec3701c53b(value, operands):
@@ -521,7 +521,7 @@ def _read_tag_eb5eec3701c53b(value, operands):
     return tag
 
 def _store_eb5eec3701c53b(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_eccc9a2cd9) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_eccc9a2cd9) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -533,16 +533,16 @@ def _equal_eb5eec3701c53b(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_7897c5384017a6():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_edfa83e094._empty_0
+    return unit_86c4d471a373.Type____locked_npm_edfa83e094._empty_0
 
 def _copy_7897c5384017a6(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_edfa83e094(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_edfa83e094(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_edfa83e094(0, [])
+        return unit_86c4d471a373.Type____locked_npm_edfa83e094(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_7897c5384017a6(value, operands):
@@ -570,7 +570,7 @@ def _read_tag_7897c5384017a6(value, operands):
     return tag
 
 def _store_7897c5384017a6(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_edfa83e094) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_edfa83e094) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -582,16 +582,16 @@ def _equal_7897c5384017a6(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_e0e0a254a66aec():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_dabb208f42._empty_0
+    return unit_86c4d471a373.Type____locked_npm_dabb208f42._empty_0
 
 def _copy_e0e0a254a66aec(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_dabb208f42(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_dabb208f42(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_dabb208f42(0, [])
+        return unit_86c4d471a373.Type____locked_npm_dabb208f42(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_e0e0a254a66aec(value, operands):
@@ -619,7 +619,7 @@ def _read_tag_e0e0a254a66aec(value, operands):
     return tag
 
 def _store_e0e0a254a66aec(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_dabb208f42) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_dabb208f42) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -631,16 +631,16 @@ def _equal_e0e0a254a66aec(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_4570477fa84bc8():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_bc6aa83c9a._empty_0
+    return unit_86c4d471a373.Type____locked_npm_bc6aa83c9a._empty_0
 
 def _copy_4570477fa84bc8(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_bc6aa83c9a(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_bc6aa83c9a(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_bc6aa83c9a(0, [])
+        return unit_86c4d471a373.Type____locked_npm_bc6aa83c9a(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_4570477fa84bc8(value, operands):
@@ -668,7 +668,7 @@ def _read_tag_4570477fa84bc8(value, operands):
     return tag
 
 def _store_4570477fa84bc8(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_bc6aa83c9a) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_bc6aa83c9a) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -680,16 +680,16 @@ def _equal_4570477fa84bc8(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_6753a11d2585ec():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_beec2aa8a2._empty_0
+    return unit_86c4d471a373.Type____locked_npm_beec2aa8a2._empty_0
 
 def _copy_6753a11d2585ec(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_beec2aa8a2(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_beec2aa8a2(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_beec2aa8a2(0, [])
+        return unit_86c4d471a373.Type____locked_npm_beec2aa8a2(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_6753a11d2585ec(value, operands):
@@ -717,7 +717,7 @@ def _read_tag_6753a11d2585ec(value, operands):
     return tag
 
 def _store_6753a11d2585ec(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_beec2aa8a2) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_beec2aa8a2) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -729,16 +729,16 @@ def _equal_6753a11d2585ec(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_6d014b1dd2171d():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_2e6303a483._empty_0
+    return unit_86c4d471a373.Type____locked_npm_2e6303a483._empty_0
 
 def _copy_6d014b1dd2171d(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_2e6303a483(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_2e6303a483(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_2e6303a483(0, [])
+        return unit_86c4d471a373.Type____locked_npm_2e6303a483(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_6d014b1dd2171d(value, operands):
@@ -766,7 +766,7 @@ def _read_tag_6d014b1dd2171d(value, operands):
     return tag
 
 def _store_6d014b1dd2171d(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_2e6303a483) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_2e6303a483) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -778,16 +778,16 @@ def _equal_6d014b1dd2171d(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_8460849844490f():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f63c1daf88._empty_0
+    return unit_86c4d471a373.Type____locked_npm_f63c1daf88._empty_0
 
 def _copy_8460849844490f(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f63c1daf88(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_f63c1daf88(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f63c1daf88(0, [])
+        return unit_86c4d471a373.Type____locked_npm_f63c1daf88(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_8460849844490f(value, operands):
@@ -815,7 +815,7 @@ def _read_tag_8460849844490f(value, operands):
     return tag
 
 def _store_8460849844490f(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f63c1daf88) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_f63c1daf88) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -827,16 +827,16 @@ def _equal_8460849844490f(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_7f61c430d620cf():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_972ab5c8b0._empty_0
+    return unit_86c4d471a373.Type____locked_npm_972ab5c8b0._empty_0
 
 def _copy_7f61c430d620cf(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_972ab5c8b0(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_972ab5c8b0(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_972ab5c8b0(0, [])
+        return unit_86c4d471a373.Type____locked_npm_972ab5c8b0(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_7f61c430d620cf(value, operands):
@@ -864,7 +864,7 @@ def _read_tag_7f61c430d620cf(value, operands):
     return tag
 
 def _store_7f61c430d620cf(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_972ab5c8b0) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_972ab5c8b0) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -876,16 +876,16 @@ def _equal_7f61c430d620cf(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_ec8c7f6fc04891():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_2550824805._empty_0
+    return unit_86c4d471a373.Type____locked_npm_2550824805._empty_0
 
 def _copy_ec8c7f6fc04891(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_2550824805(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_2550824805(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_2550824805(0, [])
+        return unit_86c4d471a373.Type____locked_npm_2550824805(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_ec8c7f6fc04891(value, operands):
@@ -913,7 +913,7 @@ def _read_tag_ec8c7f6fc04891(value, operands):
     return tag
 
 def _store_ec8c7f6fc04891(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_2550824805) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_2550824805) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -925,16 +925,16 @@ def _equal_ec8c7f6fc04891(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_9473a98a6200c5():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1277640c14._empty_0
+    return unit_86c4d471a373.Type____locked_npm_1277640c14._empty_0
 
 def _copy_9473a98a6200c5(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1277640c14(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_1277640c14(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1277640c14(0, [])
+        return unit_86c4d471a373.Type____locked_npm_1277640c14(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_9473a98a6200c5(value, operands):
@@ -962,7 +962,7 @@ def _read_tag_9473a98a6200c5(value, operands):
     return tag
 
 def _store_9473a98a6200c5(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1277640c14) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_1277640c14) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -974,16 +974,16 @@ def _equal_9473a98a6200c5(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_43e6c6f4e83fff():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b6fc8f73dd._empty_0
+    return unit_86c4d471a373.Type____locked_npm_b6fc8f73dd._empty_0
 
 def _copy_43e6c6f4e83fff(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b6fc8f73dd(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_b6fc8f73dd(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b6fc8f73dd(0, [])
+        return unit_86c4d471a373.Type____locked_npm_b6fc8f73dd(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_43e6c6f4e83fff(value, operands):
@@ -1011,7 +1011,7 @@ def _read_tag_43e6c6f4e83fff(value, operands):
     return tag
 
 def _store_43e6c6f4e83fff(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b6fc8f73dd) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_b6fc8f73dd) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1023,16 +1023,16 @@ def _equal_43e6c6f4e83fff(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_83b79fb5985964():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_a36c4f21aa._empty_0
+    return unit_86c4d471a373.Type____locked_npm_a36c4f21aa._empty_0
 
 def _copy_83b79fb5985964(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_a36c4f21aa(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_a36c4f21aa(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_a36c4f21aa(0, [])
+        return unit_86c4d471a373.Type____locked_npm_a36c4f21aa(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_83b79fb5985964(value, operands):
@@ -1060,7 +1060,7 @@ def _read_tag_83b79fb5985964(value, operands):
     return tag
 
 def _store_83b79fb5985964(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_a36c4f21aa) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_a36c4f21aa) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1072,16 +1072,16 @@ def _equal_83b79fb5985964(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_8ed63b2bfa2b71():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_94f98ed7a2._empty_0
+    return unit_86c4d471a373.Type____locked_npm_94f98ed7a2._empty_0
 
 def _copy_8ed63b2bfa2b71(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_94f98ed7a2(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_94f98ed7a2(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_94f98ed7a2(0, [])
+        return unit_86c4d471a373.Type____locked_npm_94f98ed7a2(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_8ed63b2bfa2b71(value, operands):
@@ -1109,7 +1109,7 @@ def _read_tag_8ed63b2bfa2b71(value, operands):
     return tag
 
 def _store_8ed63b2bfa2b71(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_94f98ed7a2) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_94f98ed7a2) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1121,16 +1121,16 @@ def _equal_8ed63b2bfa2b71(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_319abcdd4aa06c():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9446e748f6._empty_0
+    return unit_86c4d471a373.Type____locked_npm_9446e748f6._empty_0
 
 def _copy_319abcdd4aa06c(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9446e748f6(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_9446e748f6(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9446e748f6(0, [])
+        return unit_86c4d471a373.Type____locked_npm_9446e748f6(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_319abcdd4aa06c(value, operands):
@@ -1158,7 +1158,7 @@ def _read_tag_319abcdd4aa06c(value, operands):
     return tag
 
 def _store_319abcdd4aa06c(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9446e748f6) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_9446e748f6) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1170,16 +1170,16 @@ def _equal_319abcdd4aa06c(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_a5ce93eb3e5d4a():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_67ec393da0._empty_0
+    return unit_86c4d471a373.Type____locked_npm_67ec393da0._empty_0
 
 def _copy_a5ce93eb3e5d4a(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_67ec393da0(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_67ec393da0(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_67ec393da0(0, [])
+        return unit_86c4d471a373.Type____locked_npm_67ec393da0(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_a5ce93eb3e5d4a(value, operands):
@@ -1207,7 +1207,7 @@ def _read_tag_a5ce93eb3e5d4a(value, operands):
     return tag
 
 def _store_a5ce93eb3e5d4a(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_67ec393da0) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_67ec393da0) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1219,16 +1219,16 @@ def _equal_a5ce93eb3e5d4a(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_e86657072e73d5():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_84cbb339e3._empty_0
+    return unit_86c4d471a373.Type____locked_npm_84cbb339e3._empty_0
 
 def _copy_e86657072e73d5(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_84cbb339e3(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_84cbb339e3(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_84cbb339e3(0, [])
+        return unit_86c4d471a373.Type____locked_npm_84cbb339e3(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_e86657072e73d5(value, operands):
@@ -1256,7 +1256,7 @@ def _read_tag_e86657072e73d5(value, operands):
     return tag
 
 def _store_e86657072e73d5(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_84cbb339e3) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_84cbb339e3) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1268,16 +1268,16 @@ def _equal_e86657072e73d5(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_a3bc5824123440():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_2d6346b652._empty_0
+    return unit_86c4d471a373.Type____locked_npm_2d6346b652._empty_0
 
 def _copy_a3bc5824123440(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_2d6346b652(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_2d6346b652(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_2d6346b652(0, [])
+        return unit_86c4d471a373.Type____locked_npm_2d6346b652(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_a3bc5824123440(value, operands):
@@ -1305,7 +1305,7 @@ def _read_tag_a3bc5824123440(value, operands):
     return tag
 
 def _store_a3bc5824123440(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_2d6346b652) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_2d6346b652) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1317,16 +1317,16 @@ def _equal_a3bc5824123440(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_02492cdf14b1a1():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_fd520ec096._empty_0
+    return unit_86c4d471a373.Type____locked_npm_fd520ec096._empty_0
 
 def _copy_02492cdf14b1a1(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_fd520ec096(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_fd520ec096(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_fd520ec096(0, [])
+        return unit_86c4d471a373.Type____locked_npm_fd520ec096(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_02492cdf14b1a1(value, operands):
@@ -1354,7 +1354,7 @@ def _read_tag_02492cdf14b1a1(value, operands):
     return tag
 
 def _store_02492cdf14b1a1(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_fd520ec096) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_fd520ec096) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1366,16 +1366,16 @@ def _equal_02492cdf14b1a1(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_70250248d8a974():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_343d64fe05._empty_0
+    return unit_86c4d471a373.Type____locked_npm_343d64fe05._empty_0
 
 def _copy_70250248d8a974(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_343d64fe05(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_343d64fe05(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_343d64fe05(0, [])
+        return unit_86c4d471a373.Type____locked_npm_343d64fe05(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_70250248d8a974(value, operands):
@@ -1403,7 +1403,7 @@ def _read_tag_70250248d8a974(value, operands):
     return tag
 
 def _store_70250248d8a974(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_343d64fe05) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_343d64fe05) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1415,16 +1415,16 @@ def _equal_70250248d8a974(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_81235bbe8d4cde():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b805f163fe._empty_0
+    return unit_86c4d471a373.Type____locked_npm_b805f163fe._empty_0
 
 def _copy_81235bbe8d4cde(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b805f163fe(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_b805f163fe(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b805f163fe(0, [])
+        return unit_86c4d471a373.Type____locked_npm_b805f163fe(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_81235bbe8d4cde(value, operands):
@@ -1452,7 +1452,7 @@ def _read_tag_81235bbe8d4cde(value, operands):
     return tag
 
 def _store_81235bbe8d4cde(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b805f163fe) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_b805f163fe) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1464,16 +1464,16 @@ def _equal_81235bbe8d4cde(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_42bf3fbae217d6():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_a61e41af57._empty_0
+    return unit_86c4d471a373.Type____locked_npm_a61e41af57._empty_0
 
 def _copy_42bf3fbae217d6(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_a61e41af57(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_a61e41af57(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_a61e41af57(0, [])
+        return unit_86c4d471a373.Type____locked_npm_a61e41af57(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_42bf3fbae217d6(value, operands):
@@ -1501,7 +1501,7 @@ def _read_tag_42bf3fbae217d6(value, operands):
     return tag
 
 def _store_42bf3fbae217d6(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_a61e41af57) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_a61e41af57) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1513,16 +1513,16 @@ def _equal_42bf3fbae217d6(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_eeb3a8e7864bf9():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1ca5c0641d._empty_0
+    return unit_86c4d471a373.Type____locked_npm_1ca5c0641d._empty_0
 
 def _copy_eeb3a8e7864bf9(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1ca5c0641d(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_1ca5c0641d(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1ca5c0641d(0, [])
+        return unit_86c4d471a373.Type____locked_npm_1ca5c0641d(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_eeb3a8e7864bf9(value, operands):
@@ -1550,7 +1550,7 @@ def _read_tag_eeb3a8e7864bf9(value, operands):
     return tag
 
 def _store_eeb3a8e7864bf9(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1ca5c0641d) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_1ca5c0641d) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1562,16 +1562,16 @@ def _equal_eeb3a8e7864bf9(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_3e87d75206f7ad():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_baebe9bd95._empty_0
+    return unit_86c4d471a373.Type____locked_npm_baebe9bd95._empty_0
 
 def _copy_3e87d75206f7ad(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_baebe9bd95(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_baebe9bd95(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_baebe9bd95(0, [])
+        return unit_86c4d471a373.Type____locked_npm_baebe9bd95(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_3e87d75206f7ad(value, operands):
@@ -1599,7 +1599,7 @@ def _read_tag_3e87d75206f7ad(value, operands):
     return tag
 
 def _store_3e87d75206f7ad(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_baebe9bd95) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_baebe9bd95) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1611,16 +1611,16 @@ def _equal_3e87d75206f7ad(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_e657ead1857cf7():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4b6c5578a1._empty_0
+    return unit_86c4d471a373.Type____locked_npm_4b6c5578a1._empty_0
 
 def _copy_e657ead1857cf7(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4b6c5578a1(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_4b6c5578a1(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4b6c5578a1(0, [])
+        return unit_86c4d471a373.Type____locked_npm_4b6c5578a1(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_e657ead1857cf7(value, operands):
@@ -1648,7 +1648,7 @@ def _read_tag_e657ead1857cf7(value, operands):
     return tag
 
 def _store_e657ead1857cf7(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4b6c5578a1) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_4b6c5578a1) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1660,16 +1660,16 @@ def _equal_e657ead1857cf7(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_708fff2fb590d1():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_89dec76e05._empty_0
+    return unit_86c4d471a373.Type____locked_npm_89dec76e05._empty_0
 
 def _copy_708fff2fb590d1(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_89dec76e05(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_89dec76e05(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_89dec76e05(0, [])
+        return unit_86c4d471a373.Type____locked_npm_89dec76e05(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_708fff2fb590d1(value, operands):
@@ -1697,7 +1697,7 @@ def _read_tag_708fff2fb590d1(value, operands):
     return tag
 
 def _store_708fff2fb590d1(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_89dec76e05) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_89dec76e05) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1709,16 +1709,16 @@ def _equal_708fff2fb590d1(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_de2c301f33da73():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4ef4e9658e._empty_0
+    return unit_86c4d471a373.Type____locked_npm_4ef4e9658e._empty_0
 
 def _copy_de2c301f33da73(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4ef4e9658e(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_4ef4e9658e(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4ef4e9658e(0, [])
+        return unit_86c4d471a373.Type____locked_npm_4ef4e9658e(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_de2c301f33da73(value, operands):
@@ -1746,7 +1746,7 @@ def _read_tag_de2c301f33da73(value, operands):
     return tag
 
 def _store_de2c301f33da73(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4ef4e9658e) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_4ef4e9658e) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1758,16 +1758,16 @@ def _equal_de2c301f33da73(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_4dd6e69e8496a4():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_009cfd271b._empty_0
+    return unit_86c4d471a373.Type____locked_npm_009cfd271b._empty_0
 
 def _copy_4dd6e69e8496a4(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_009cfd271b(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_009cfd271b(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_009cfd271b(0, [])
+        return unit_86c4d471a373.Type____locked_npm_009cfd271b(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_4dd6e69e8496a4(value, operands):
@@ -1795,7 +1795,7 @@ def _read_tag_4dd6e69e8496a4(value, operands):
     return tag
 
 def _store_4dd6e69e8496a4(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_009cfd271b) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_009cfd271b) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1807,16 +1807,16 @@ def _equal_4dd6e69e8496a4(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_1db9f5e0f320a8():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_8589f5eb22._empty_0
+    return unit_86c4d471a373.Type____locked_npm_8589f5eb22._empty_0
 
 def _copy_1db9f5e0f320a8(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_8589f5eb22(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_8589f5eb22(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_8589f5eb22(0, [])
+        return unit_86c4d471a373.Type____locked_npm_8589f5eb22(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_1db9f5e0f320a8(value, operands):
@@ -1844,7 +1844,7 @@ def _read_tag_1db9f5e0f320a8(value, operands):
     return tag
 
 def _store_1db9f5e0f320a8(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_8589f5eb22) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_8589f5eb22) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1856,16 +1856,16 @@ def _equal_1db9f5e0f320a8(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_fbed7b3c7d5814():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_d2a61509a7._empty_0
+    return unit_86c4d471a373.Type____locked_npm_d2a61509a7._empty_0
 
 def _copy_fbed7b3c7d5814(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_d2a61509a7(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_d2a61509a7(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_d2a61509a7(0, [])
+        return unit_86c4d471a373.Type____locked_npm_d2a61509a7(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_fbed7b3c7d5814(value, operands):
@@ -1893,7 +1893,7 @@ def _read_tag_fbed7b3c7d5814(value, operands):
     return tag
 
 def _store_fbed7b3c7d5814(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_d2a61509a7) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_d2a61509a7) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1905,16 +1905,16 @@ def _equal_fbed7b3c7d5814(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_1079df901f50ed():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_5a6d81060a._empty_0
+    return unit_86c4d471a373.Type____locked_npm_5a6d81060a._empty_0
 
 def _copy_1079df901f50ed(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_5a6d81060a(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_5a6d81060a(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_5a6d81060a(0, [])
+        return unit_86c4d471a373.Type____locked_npm_5a6d81060a(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_1079df901f50ed(value, operands):
@@ -1942,7 +1942,7 @@ def _read_tag_1079df901f50ed(value, operands):
     return tag
 
 def _store_1079df901f50ed(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_5a6d81060a) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_5a6d81060a) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -1954,16 +1954,16 @@ def _equal_1079df901f50ed(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_4608ef95da5d07():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_16558ca78c._empty_0
+    return unit_86c4d471a373.Type____locked_npm_16558ca78c._empty_0
 
 def _copy_4608ef95da5d07(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_16558ca78c(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_16558ca78c(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_16558ca78c(0, [])
+        return unit_86c4d471a373.Type____locked_npm_16558ca78c(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_4608ef95da5d07(value, operands):
@@ -1991,7 +1991,7 @@ def _read_tag_4608ef95da5d07(value, operands):
     return tag
 
 def _store_4608ef95da5d07(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_16558ca78c) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_16558ca78c) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2003,16 +2003,16 @@ def _equal_4608ef95da5d07(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_8a06632af82a02():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_703d980d31._empty_0
+    return unit_86c4d471a373.Type____locked_npm_703d980d31._empty_0
 
 def _copy_8a06632af82a02(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_703d980d31(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_703d980d31(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_703d980d31(0, [])
+        return unit_86c4d471a373.Type____locked_npm_703d980d31(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_8a06632af82a02(value, operands):
@@ -2040,7 +2040,7 @@ def _read_tag_8a06632af82a02(value, operands):
     return tag
 
 def _store_8a06632af82a02(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_703d980d31) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_703d980d31) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2052,16 +2052,16 @@ def _equal_8a06632af82a02(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_c9846057876bfd():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7f00a5b30b._empty_0
+    return unit_86c4d471a373.Type____locked_npm_7f00a5b30b._empty_0
 
 def _copy_c9846057876bfd(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7f00a5b30b(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_7f00a5b30b(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7f00a5b30b(0, [])
+        return unit_86c4d471a373.Type____locked_npm_7f00a5b30b(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_c9846057876bfd(value, operands):
@@ -2089,7 +2089,7 @@ def _read_tag_c9846057876bfd(value, operands):
     return tag
 
 def _store_c9846057876bfd(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7f00a5b30b) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_7f00a5b30b) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2101,16 +2101,16 @@ def _equal_c9846057876bfd(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_10e27565004110():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_64e9be956f._empty_0
+    return unit_86c4d471a373.Type____locked_npm_64e9be956f._empty_0
 
 def _copy_10e27565004110(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_64e9be956f(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_64e9be956f(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_64e9be956f(0, [])
+        return unit_86c4d471a373.Type____locked_npm_64e9be956f(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_10e27565004110(value, operands):
@@ -2138,7 +2138,7 @@ def _read_tag_10e27565004110(value, operands):
     return tag
 
 def _store_10e27565004110(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_64e9be956f) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_64e9be956f) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2150,16 +2150,16 @@ def _equal_10e27565004110(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_c6183ba44fb634():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_67a1cbe8c6._empty_0
+    return unit_86c4d471a373.Type____locked_npm_67a1cbe8c6._empty_0
 
 def _copy_c6183ba44fb634(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_67a1cbe8c6(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_67a1cbe8c6(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_67a1cbe8c6(0, [])
+        return unit_86c4d471a373.Type____locked_npm_67a1cbe8c6(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_c6183ba44fb634(value, operands):
@@ -2187,7 +2187,7 @@ def _read_tag_c6183ba44fb634(value, operands):
     return tag
 
 def _store_c6183ba44fb634(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_67a1cbe8c6) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_67a1cbe8c6) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2199,16 +2199,16 @@ def _equal_c6183ba44fb634(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_e8867c79f0b3f9():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_02f08a0b5f._empty_0
+    return unit_86c4d471a373.Type____locked_npm_02f08a0b5f._empty_0
 
 def _copy_e8867c79f0b3f9(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_02f08a0b5f(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_02f08a0b5f(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_02f08a0b5f(0, [])
+        return unit_86c4d471a373.Type____locked_npm_02f08a0b5f(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_e8867c79f0b3f9(value, operands):
@@ -2236,7 +2236,7 @@ def _read_tag_e8867c79f0b3f9(value, operands):
     return tag
 
 def _store_e8867c79f0b3f9(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_02f08a0b5f) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_02f08a0b5f) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2248,16 +2248,16 @@ def _equal_e8867c79f0b3f9(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_c0cd36a0750ad0():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_adcc327b9d._empty_0
+    return unit_86c4d471a373.Type____locked_npm_adcc327b9d._empty_0
 
 def _copy_c0cd36a0750ad0(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_adcc327b9d(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_adcc327b9d(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_adcc327b9d(0, [])
+        return unit_86c4d471a373.Type____locked_npm_adcc327b9d(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_c0cd36a0750ad0(value, operands):
@@ -2285,7 +2285,7 @@ def _read_tag_c0cd36a0750ad0(value, operands):
     return tag
 
 def _store_c0cd36a0750ad0(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_adcc327b9d) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_adcc327b9d) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2297,16 +2297,16 @@ def _equal_c0cd36a0750ad0(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_9decb3fb528fdf():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7e21bdfc5e._empty_0
+    return unit_86c4d471a373.Type____locked_npm_7e21bdfc5e._empty_0
 
 def _copy_9decb3fb528fdf(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7e21bdfc5e(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_7e21bdfc5e(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7e21bdfc5e(0, [])
+        return unit_86c4d471a373.Type____locked_npm_7e21bdfc5e(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_9decb3fb528fdf(value, operands):
@@ -2334,7 +2334,7 @@ def _read_tag_9decb3fb528fdf(value, operands):
     return tag
 
 def _store_9decb3fb528fdf(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7e21bdfc5e) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_7e21bdfc5e) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2346,16 +2346,16 @@ def _equal_9decb3fb528fdf(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_036e006d49889c():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0cfaf9c8b3._empty_0
+    return unit_86c4d471a373.Type____locked_npm_0cfaf9c8b3._empty_0
 
 def _copy_036e006d49889c(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0cfaf9c8b3(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_0cfaf9c8b3(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0cfaf9c8b3(0, [])
+        return unit_86c4d471a373.Type____locked_npm_0cfaf9c8b3(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_036e006d49889c(value, operands):
@@ -2383,7 +2383,7 @@ def _read_tag_036e006d49889c(value, operands):
     return tag
 
 def _store_036e006d49889c(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0cfaf9c8b3) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_0cfaf9c8b3) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2395,16 +2395,16 @@ def _equal_036e006d49889c(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_4db3099a59f879():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_23e4f068fd._empty_0
+    return unit_86c4d471a373.Type____locked_npm_23e4f068fd._empty_0
 
 def _copy_4db3099a59f879(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_23e4f068fd(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_23e4f068fd(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_23e4f068fd(0, [])
+        return unit_86c4d471a373.Type____locked_npm_23e4f068fd(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_4db3099a59f879(value, operands):
@@ -2432,7 +2432,7 @@ def _read_tag_4db3099a59f879(value, operands):
     return tag
 
 def _store_4db3099a59f879(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_23e4f068fd) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_23e4f068fd) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2444,16 +2444,16 @@ def _equal_4db3099a59f879(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_0c7e473ee99535():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f1a31bad2e._empty_0
+    return unit_86c4d471a373.Type____locked_npm_f1a31bad2e._empty_0
 
 def _copy_0c7e473ee99535(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f1a31bad2e(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_f1a31bad2e(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f1a31bad2e(0, [])
+        return unit_86c4d471a373.Type____locked_npm_f1a31bad2e(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_0c7e473ee99535(value, operands):
@@ -2481,7 +2481,7 @@ def _read_tag_0c7e473ee99535(value, operands):
     return tag
 
 def _store_0c7e473ee99535(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f1a31bad2e) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_f1a31bad2e) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2493,16 +2493,16 @@ def _equal_0c7e473ee99535(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_702cfbb52c1fde():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_cb4861880d._empty_0
+    return unit_86c4d471a373.Type____locked_npm_cb4861880d._empty_0
 
 def _copy_702cfbb52c1fde(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_cb4861880d(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_cb4861880d(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_cb4861880d(0, [])
+        return unit_86c4d471a373.Type____locked_npm_cb4861880d(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_702cfbb52c1fde(value, operands):
@@ -2530,7 +2530,7 @@ def _read_tag_702cfbb52c1fde(value, operands):
     return tag
 
 def _store_702cfbb52c1fde(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_cb4861880d) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_cb4861880d) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2542,16 +2542,16 @@ def _equal_702cfbb52c1fde(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_89b67d51818d00():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b20d4c285f._empty_0
+    return unit_86c4d471a373.Type____locked_npm_b20d4c285f._empty_0
 
 def _copy_89b67d51818d00(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b20d4c285f(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_b20d4c285f(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b20d4c285f(0, [])
+        return unit_86c4d471a373.Type____locked_npm_b20d4c285f(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_89b67d51818d00(value, operands):
@@ -2579,7 +2579,7 @@ def _read_tag_89b67d51818d00(value, operands):
     return tag
 
 def _store_89b67d51818d00(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b20d4c285f) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_b20d4c285f) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2591,16 +2591,16 @@ def _equal_89b67d51818d00(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_e5bf49c5979c00():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_87cb23602c._empty_0
+    return unit_86c4d471a373.Type____locked_npm_87cb23602c._empty_0
 
 def _copy_e5bf49c5979c00(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_87cb23602c(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_87cb23602c(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_87cb23602c(0, [])
+        return unit_86c4d471a373.Type____locked_npm_87cb23602c(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_e5bf49c5979c00(value, operands):
@@ -2628,7 +2628,7 @@ def _read_tag_e5bf49c5979c00(value, operands):
     return tag
 
 def _store_e5bf49c5979c00(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_87cb23602c) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_87cb23602c) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2640,16 +2640,16 @@ def _equal_e5bf49c5979c00(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_3f47143b097820():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_89818892ca._empty_0
+    return unit_86c4d471a373.Type____locked_npm_89818892ca._empty_0
 
 def _copy_3f47143b097820(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_89818892ca(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_89818892ca(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_89818892ca(0, [])
+        return unit_86c4d471a373.Type____locked_npm_89818892ca(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_3f47143b097820(value, operands):
@@ -2677,7 +2677,7 @@ def _read_tag_3f47143b097820(value, operands):
     return tag
 
 def _store_3f47143b097820(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_89818892ca) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_89818892ca) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2689,16 +2689,16 @@ def _equal_3f47143b097820(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_0aae798bd04f7c():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b4b854d5ef._empty_0
+    return unit_86c4d471a373.Type____locked_npm_b4b854d5ef._empty_0
 
 def _copy_0aae798bd04f7c(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b4b854d5ef(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_b4b854d5ef(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b4b854d5ef(0, [])
+        return unit_86c4d471a373.Type____locked_npm_b4b854d5ef(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_0aae798bd04f7c(value, operands):
@@ -2726,7 +2726,7 @@ def _read_tag_0aae798bd04f7c(value, operands):
     return tag
 
 def _store_0aae798bd04f7c(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b4b854d5ef) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_b4b854d5ef) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2738,16 +2738,16 @@ def _equal_0aae798bd04f7c(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_a160995eb85407():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_dee246308b._empty_0
+    return unit_86c4d471a373.Type____locked_npm_dee246308b._empty_0
 
 def _copy_a160995eb85407(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_dee246308b(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_dee246308b(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_dee246308b(0, [])
+        return unit_86c4d471a373.Type____locked_npm_dee246308b(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_a160995eb85407(value, operands):
@@ -2775,7 +2775,7 @@ def _read_tag_a160995eb85407(value, operands):
     return tag
 
 def _store_a160995eb85407(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_dee246308b) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_dee246308b) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2787,16 +2787,16 @@ def _equal_a160995eb85407(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_fb2a9daf04cb0d():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f772fc00b4._empty_0
+    return unit_86c4d471a373.Type____locked_npm_f772fc00b4._empty_0
 
 def _copy_fb2a9daf04cb0d(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f772fc00b4(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_f772fc00b4(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f772fc00b4(0, [])
+        return unit_86c4d471a373.Type____locked_npm_f772fc00b4(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_fb2a9daf04cb0d(value, operands):
@@ -2824,7 +2824,7 @@ def _read_tag_fb2a9daf04cb0d(value, operands):
     return tag
 
 def _store_fb2a9daf04cb0d(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f772fc00b4) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_f772fc00b4) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2836,16 +2836,16 @@ def _equal_fb2a9daf04cb0d(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_f9a2a5117618e2():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9a5db60ed7._empty_0
+    return unit_86c4d471a373.Type____locked_npm_9a5db60ed7._empty_0
 
 def _copy_f9a2a5117618e2(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9a5db60ed7(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_9a5db60ed7(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9a5db60ed7(0, [])
+        return unit_86c4d471a373.Type____locked_npm_9a5db60ed7(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_f9a2a5117618e2(value, operands):
@@ -2873,7 +2873,7 @@ def _read_tag_f9a2a5117618e2(value, operands):
     return tag
 
 def _store_f9a2a5117618e2(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9a5db60ed7) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_9a5db60ed7) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2885,16 +2885,16 @@ def _equal_f9a2a5117618e2(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_2bd7bb3e8146eb():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f305da8eb3._empty_0
+    return unit_86c4d471a373.Type____locked_npm_f305da8eb3._empty_0
 
 def _copy_2bd7bb3e8146eb(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f305da8eb3(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_f305da8eb3(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f305da8eb3(0, [])
+        return unit_86c4d471a373.Type____locked_npm_f305da8eb3(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_2bd7bb3e8146eb(value, operands):
@@ -2922,7 +2922,7 @@ def _read_tag_2bd7bb3e8146eb(value, operands):
     return tag
 
 def _store_2bd7bb3e8146eb(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f305da8eb3) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_f305da8eb3) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2934,16 +2934,16 @@ def _equal_2bd7bb3e8146eb(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_be69062d9ea262():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_5933dacb45._empty_0
+    return unit_86c4d471a373.Type____locked_npm_5933dacb45._empty_0
 
 def _copy_be69062d9ea262(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_5933dacb45(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_5933dacb45(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_5933dacb45(0, [])
+        return unit_86c4d471a373.Type____locked_npm_5933dacb45(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_be69062d9ea262(value, operands):
@@ -2971,7 +2971,7 @@ def _read_tag_be69062d9ea262(value, operands):
     return tag
 
 def _store_be69062d9ea262(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_5933dacb45) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_5933dacb45) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -2983,16 +2983,16 @@ def _equal_be69062d9ea262(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_e3b10b8262d5f4():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b3c8ba92db._empty_0
+    return unit_86c4d471a373.Type____locked_npm_b3c8ba92db._empty_0
 
 def _copy_e3b10b8262d5f4(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b3c8ba92db(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_b3c8ba92db(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b3c8ba92db(0, [])
+        return unit_86c4d471a373.Type____locked_npm_b3c8ba92db(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_e3b10b8262d5f4(value, operands):
@@ -3020,7 +3020,7 @@ def _read_tag_e3b10b8262d5f4(value, operands):
     return tag
 
 def _store_e3b10b8262d5f4(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_b3c8ba92db) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_b3c8ba92db) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3032,16 +3032,16 @@ def _equal_e3b10b8262d5f4(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_ab7169183a00ed():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_76f06e06fe._empty_0
+    return unit_86c4d471a373.Type____locked_npm_76f06e06fe._empty_0
 
 def _copy_ab7169183a00ed(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_76f06e06fe(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_76f06e06fe(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_76f06e06fe(0, [])
+        return unit_86c4d471a373.Type____locked_npm_76f06e06fe(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_ab7169183a00ed(value, operands):
@@ -3069,7 +3069,7 @@ def _read_tag_ab7169183a00ed(value, operands):
     return tag
 
 def _store_ab7169183a00ed(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_76f06e06fe) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_76f06e06fe) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3081,16 +3081,16 @@ def _equal_ab7169183a00ed(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_ec4d6451cb3df1():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_02069c1616._empty_0
+    return unit_86c4d471a373.Type____locked_npm_02069c1616._empty_0
 
 def _copy_ec4d6451cb3df1(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_02069c1616(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_02069c1616(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_02069c1616(0, [])
+        return unit_86c4d471a373.Type____locked_npm_02069c1616(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_ec4d6451cb3df1(value, operands):
@@ -3118,7 +3118,7 @@ def _read_tag_ec4d6451cb3df1(value, operands):
     return tag
 
 def _store_ec4d6451cb3df1(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_02069c1616) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_02069c1616) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3130,16 +3130,16 @@ def _equal_ec4d6451cb3df1(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_f34071a5046dc0():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_94cb2c846c._empty_0
+    return unit_86c4d471a373.Type____locked_npm_94cb2c846c._empty_0
 
 def _copy_f34071a5046dc0(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_94cb2c846c(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_94cb2c846c(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_94cb2c846c(0, [])
+        return unit_86c4d471a373.Type____locked_npm_94cb2c846c(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_f34071a5046dc0(value, operands):
@@ -3167,7 +3167,7 @@ def _read_tag_f34071a5046dc0(value, operands):
     return tag
 
 def _store_f34071a5046dc0(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_94cb2c846c) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_94cb2c846c) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3179,16 +3179,16 @@ def _equal_f34071a5046dc0(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_8db5c140194de7():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9b8b9cfd8a._empty_0
+    return unit_86c4d471a373.Type____locked_npm_9b8b9cfd8a._empty_0
 
 def _copy_8db5c140194de7(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9b8b9cfd8a(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_9b8b9cfd8a(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9b8b9cfd8a(0, [])
+        return unit_86c4d471a373.Type____locked_npm_9b8b9cfd8a(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_8db5c140194de7(value, operands):
@@ -3216,7 +3216,7 @@ def _read_tag_8db5c140194de7(value, operands):
     return tag
 
 def _store_8db5c140194de7(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9b8b9cfd8a) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_9b8b9cfd8a) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3228,16 +3228,16 @@ def _equal_8db5c140194de7(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_33d2d8f4f5dcb1():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_eee679aa6a._empty_0
+    return unit_86c4d471a373.Type____locked_npm_eee679aa6a._empty_0
 
 def _copy_33d2d8f4f5dcb1(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_eee679aa6a(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_eee679aa6a(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_eee679aa6a(0, [])
+        return unit_86c4d471a373.Type____locked_npm_eee679aa6a(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_33d2d8f4f5dcb1(value, operands):
@@ -3265,7 +3265,7 @@ def _read_tag_33d2d8f4f5dcb1(value, operands):
     return tag
 
 def _store_33d2d8f4f5dcb1(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_eee679aa6a) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_eee679aa6a) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3277,16 +3277,16 @@ def _equal_33d2d8f4f5dcb1(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_93921bb1f4fc11():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1467648dcd._empty_0
+    return unit_86c4d471a373.Type____locked_npm_1467648dcd._empty_0
 
 def _copy_93921bb1f4fc11(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1467648dcd(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_1467648dcd(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1467648dcd(0, [])
+        return unit_86c4d471a373.Type____locked_npm_1467648dcd(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_93921bb1f4fc11(value, operands):
@@ -3314,7 +3314,7 @@ def _read_tag_93921bb1f4fc11(value, operands):
     return tag
 
 def _store_93921bb1f4fc11(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1467648dcd) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_1467648dcd) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3326,16 +3326,16 @@ def _equal_93921bb1f4fc11(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_0d8cac8ba43c41():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_30607e7794._empty_0
+    return unit_86c4d471a373.Type____locked_npm_30607e7794._empty_0
 
 def _copy_0d8cac8ba43c41(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_30607e7794(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_30607e7794(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_30607e7794(0, [])
+        return unit_86c4d471a373.Type____locked_npm_30607e7794(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_0d8cac8ba43c41(value, operands):
@@ -3363,7 +3363,7 @@ def _read_tag_0d8cac8ba43c41(value, operands):
     return tag
 
 def _store_0d8cac8ba43c41(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_30607e7794) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_30607e7794) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3375,16 +3375,16 @@ def _equal_0d8cac8ba43c41(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_62774514fbdc49():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_645d3c9f75._empty_0
+    return unit_86c4d471a373.Type____locked_npm_645d3c9f75._empty_0
 
 def _copy_62774514fbdc49(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_645d3c9f75(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_645d3c9f75(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_645d3c9f75(0, [])
+        return unit_86c4d471a373.Type____locked_npm_645d3c9f75(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_62774514fbdc49(value, operands):
@@ -3412,7 +3412,7 @@ def _read_tag_62774514fbdc49(value, operands):
     return tag
 
 def _store_62774514fbdc49(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_645d3c9f75) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_645d3c9f75) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3424,16 +3424,16 @@ def _equal_62774514fbdc49(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_d8ef6775e22869():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_42da7bd90a._empty_0
+    return unit_86c4d471a373.Type____locked_npm_42da7bd90a._empty_0
 
 def _copy_d8ef6775e22869(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_42da7bd90a(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_42da7bd90a(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_42da7bd90a(0, [])
+        return unit_86c4d471a373.Type____locked_npm_42da7bd90a(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_d8ef6775e22869(value, operands):
@@ -3461,7 +3461,7 @@ def _read_tag_d8ef6775e22869(value, operands):
     return tag
 
 def _store_d8ef6775e22869(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_42da7bd90a) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_42da7bd90a) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3473,16 +3473,16 @@ def _equal_d8ef6775e22869(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_bb871760c26817():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_26e813fe94._empty_0
+    return unit_86c4d471a373.Type____locked_npm_26e813fe94._empty_0
 
 def _copy_bb871760c26817(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_26e813fe94(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_26e813fe94(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_26e813fe94(0, [])
+        return unit_86c4d471a373.Type____locked_npm_26e813fe94(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_bb871760c26817(value, operands):
@@ -3510,7 +3510,7 @@ def _read_tag_bb871760c26817(value, operands):
     return tag
 
 def _store_bb871760c26817(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_26e813fe94) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_26e813fe94) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3522,16 +3522,16 @@ def _equal_bb871760c26817(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_9934bf0710b917():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_c477aaaeae._empty_0
+    return unit_86c4d471a373.Type____locked_npm_c477aaaeae._empty_0
 
 def _copy_9934bf0710b917(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_c477aaaeae(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_c477aaaeae(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_c477aaaeae(0, [])
+        return unit_86c4d471a373.Type____locked_npm_c477aaaeae(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_9934bf0710b917(value, operands):
@@ -3559,7 +3559,7 @@ def _read_tag_9934bf0710b917(value, operands):
     return tag
 
 def _store_9934bf0710b917(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_c477aaaeae) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_c477aaaeae) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3571,16 +3571,16 @@ def _equal_9934bf0710b917(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_6cd329e281f3c5():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_efc9589dcb._empty_0
+    return unit_86c4d471a373.Type____locked_npm_efc9589dcb._empty_0
 
 def _copy_6cd329e281f3c5(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_efc9589dcb(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_efc9589dcb(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_efc9589dcb(0, [])
+        return unit_86c4d471a373.Type____locked_npm_efc9589dcb(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_6cd329e281f3c5(value, operands):
@@ -3608,7 +3608,7 @@ def _read_tag_6cd329e281f3c5(value, operands):
     return tag
 
 def _store_6cd329e281f3c5(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_efc9589dcb) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_efc9589dcb) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3620,16 +3620,16 @@ def _equal_6cd329e281f3c5(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_d47a8434a01a5d():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_670c19ad9c._empty_0
+    return unit_86c4d471a373.Type____locked_npm_670c19ad9c._empty_0
 
 def _copy_d47a8434a01a5d(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_670c19ad9c(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_670c19ad9c(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_670c19ad9c(0, [])
+        return unit_86c4d471a373.Type____locked_npm_670c19ad9c(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_d47a8434a01a5d(value, operands):
@@ -3657,7 +3657,7 @@ def _read_tag_d47a8434a01a5d(value, operands):
     return tag
 
 def _store_d47a8434a01a5d(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_670c19ad9c) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_670c19ad9c) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3669,16 +3669,16 @@ def _equal_d47a8434a01a5d(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_91d5a2bc49c5f8():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_34b48ef0b7._empty_0
+    return unit_86c4d471a373.Type____locked_npm_34b48ef0b7._empty_0
 
 def _copy_91d5a2bc49c5f8(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_34b48ef0b7(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_34b48ef0b7(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_34b48ef0b7(0, [])
+        return unit_86c4d471a373.Type____locked_npm_34b48ef0b7(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_91d5a2bc49c5f8(value, operands):
@@ -3706,7 +3706,7 @@ def _read_tag_91d5a2bc49c5f8(value, operands):
     return tag
 
 def _store_91d5a2bc49c5f8(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_34b48ef0b7) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_34b48ef0b7) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3718,16 +3718,16 @@ def _equal_91d5a2bc49c5f8(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_9f1f95223999be():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_559d2c1358._empty_0
+    return unit_86c4d471a373.Type____locked_npm_559d2c1358._empty_0
 
 def _copy_9f1f95223999be(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_559d2c1358(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_559d2c1358(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_559d2c1358(0, [])
+        return unit_86c4d471a373.Type____locked_npm_559d2c1358(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_9f1f95223999be(value, operands):
@@ -3755,7 +3755,7 @@ def _read_tag_9f1f95223999be(value, operands):
     return tag
 
 def _store_9f1f95223999be(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_559d2c1358) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_559d2c1358) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3767,16 +3767,16 @@ def _equal_9f1f95223999be(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_be58a0d03c75b6():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_ffaa9b682c._empty_0
+    return unit_86c4d471a373.Type____locked_npm_ffaa9b682c._empty_0
 
 def _copy_be58a0d03c75b6(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_ffaa9b682c(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_ffaa9b682c(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_ffaa9b682c(0, [])
+        return unit_86c4d471a373.Type____locked_npm_ffaa9b682c(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_be58a0d03c75b6(value, operands):
@@ -3804,7 +3804,7 @@ def _read_tag_be58a0d03c75b6(value, operands):
     return tag
 
 def _store_be58a0d03c75b6(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_ffaa9b682c) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_ffaa9b682c) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3816,16 +3816,16 @@ def _equal_be58a0d03c75b6(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_3fe2876869ef3e():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_046b1f2255._empty_0
+    return unit_86c4d471a373.Type____locked_npm_046b1f2255._empty_0
 
 def _copy_3fe2876869ef3e(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_046b1f2255(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_046b1f2255(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_046b1f2255(0, [])
+        return unit_86c4d471a373.Type____locked_npm_046b1f2255(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_3fe2876869ef3e(value, operands):
@@ -3853,7 +3853,7 @@ def _read_tag_3fe2876869ef3e(value, operands):
     return tag
 
 def _store_3fe2876869ef3e(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_046b1f2255) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_046b1f2255) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3865,16 +3865,16 @@ def _equal_3fe2876869ef3e(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_46eca14bb72d4c():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_069c5fef1b._empty_0
+    return unit_86c4d471a373.Type____locked_npm_069c5fef1b._empty_0
 
 def _copy_46eca14bb72d4c(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_069c5fef1b(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_069c5fef1b(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_069c5fef1b(0, [])
+        return unit_86c4d471a373.Type____locked_npm_069c5fef1b(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_46eca14bb72d4c(value, operands):
@@ -3902,7 +3902,7 @@ def _read_tag_46eca14bb72d4c(value, operands):
     return tag
 
 def _store_46eca14bb72d4c(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_069c5fef1b) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_069c5fef1b) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3914,16 +3914,16 @@ def _equal_46eca14bb72d4c(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_65d485869b370b():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_ab2485861e._empty_0
+    return unit_86c4d471a373.Type____locked_npm_ab2485861e._empty_0
 
 def _copy_65d485869b370b(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_ab2485861e(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_ab2485861e(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_ab2485861e(0, [])
+        return unit_86c4d471a373.Type____locked_npm_ab2485861e(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_65d485869b370b(value, operands):
@@ -3951,7 +3951,7 @@ def _read_tag_65d485869b370b(value, operands):
     return tag
 
 def _store_65d485869b370b(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_ab2485861e) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_ab2485861e) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -3963,16 +3963,16 @@ def _equal_65d485869b370b(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_fb1d1b4a0a62c3():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_49f68771fe._empty_0
+    return unit_86c4d471a373.Type____locked_npm_49f68771fe._empty_0
 
 def _copy_fb1d1b4a0a62c3(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_49f68771fe(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_49f68771fe(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_49f68771fe(0, [])
+        return unit_86c4d471a373.Type____locked_npm_49f68771fe(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_fb1d1b4a0a62c3(value, operands):
@@ -4000,7 +4000,7 @@ def _read_tag_fb1d1b4a0a62c3(value, operands):
     return tag
 
 def _store_fb1d1b4a0a62c3(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_49f68771fe) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_49f68771fe) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4012,16 +4012,16 @@ def _equal_fb1d1b4a0a62c3(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_dc30be3c5af85f():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_ee20d92e5f._empty_0
+    return unit_86c4d471a373.Type____locked_npm_ee20d92e5f._empty_0
 
 def _copy_dc30be3c5af85f(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_ee20d92e5f(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_ee20d92e5f(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_ee20d92e5f(0, [])
+        return unit_86c4d471a373.Type____locked_npm_ee20d92e5f(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_dc30be3c5af85f(value, operands):
@@ -4049,7 +4049,7 @@ def _read_tag_dc30be3c5af85f(value, operands):
     return tag
 
 def _store_dc30be3c5af85f(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_ee20d92e5f) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_ee20d92e5f) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4061,16 +4061,16 @@ def _equal_dc30be3c5af85f(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_dc98d83e323f08():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_25ed4af648._empty_0
+    return unit_86c4d471a373.Type____locked_npm_25ed4af648._empty_0
 
 def _copy_dc98d83e323f08(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_25ed4af648(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_25ed4af648(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_25ed4af648(0, [])
+        return unit_86c4d471a373.Type____locked_npm_25ed4af648(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_dc98d83e323f08(value, operands):
@@ -4098,7 +4098,7 @@ def _read_tag_dc98d83e323f08(value, operands):
     return tag
 
 def _store_dc98d83e323f08(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_25ed4af648) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_25ed4af648) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4110,16 +4110,16 @@ def _equal_dc98d83e323f08(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_e5a3efee3147f9():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1db201d26e._empty_0
+    return unit_86c4d471a373.Type____locked_npm_1db201d26e._empty_0
 
 def _copy_e5a3efee3147f9(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1db201d26e(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_1db201d26e(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1db201d26e(0, [])
+        return unit_86c4d471a373.Type____locked_npm_1db201d26e(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_e5a3efee3147f9(value, operands):
@@ -4147,7 +4147,7 @@ def _read_tag_e5a3efee3147f9(value, operands):
     return tag
 
 def _store_e5a3efee3147f9(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1db201d26e) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_1db201d26e) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4159,16 +4159,16 @@ def _equal_e5a3efee3147f9(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_c7114d9de2d0ba():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_c4c2650dd2._empty_0
+    return unit_86c4d471a373.Type____locked_npm_c4c2650dd2._empty_0
 
 def _copy_c7114d9de2d0ba(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_c4c2650dd2(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_c4c2650dd2(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_c4c2650dd2(0, [])
+        return unit_86c4d471a373.Type____locked_npm_c4c2650dd2(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_c7114d9de2d0ba(value, operands):
@@ -4196,7 +4196,7 @@ def _read_tag_c7114d9de2d0ba(value, operands):
     return tag
 
 def _store_c7114d9de2d0ba(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_c4c2650dd2) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_c4c2650dd2) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4208,16 +4208,16 @@ def _equal_c7114d9de2d0ba(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_dcca3a84fb710c():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_822cfd4571._empty_0
+    return unit_86c4d471a373.Type____locked_npm_822cfd4571._empty_0
 
 def _copy_dcca3a84fb710c(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_822cfd4571(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_822cfd4571(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_822cfd4571(0, [])
+        return unit_86c4d471a373.Type____locked_npm_822cfd4571(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_dcca3a84fb710c(value, operands):
@@ -4245,7 +4245,7 @@ def _read_tag_dcca3a84fb710c(value, operands):
     return tag
 
 def _store_dcca3a84fb710c(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_822cfd4571) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_822cfd4571) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4257,16 +4257,16 @@ def _equal_dcca3a84fb710c(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_5aaff1efbd8f1b():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9d47cad665._empty_0
+    return unit_86c4d471a373.Type____locked_npm_9d47cad665._empty_0
 
 def _copy_5aaff1efbd8f1b(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9d47cad665(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_9d47cad665(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9d47cad665(0, [])
+        return unit_86c4d471a373.Type____locked_npm_9d47cad665(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_5aaff1efbd8f1b(value, operands):
@@ -4294,7 +4294,7 @@ def _read_tag_5aaff1efbd8f1b(value, operands):
     return tag
 
 def _store_5aaff1efbd8f1b(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9d47cad665) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_9d47cad665) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4306,16 +4306,16 @@ def _equal_5aaff1efbd8f1b(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_f494527b703738():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_6f49dbcdc9._empty_0
+    return unit_86c4d471a373.Type____locked_npm_6f49dbcdc9._empty_0
 
 def _copy_f494527b703738(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_6f49dbcdc9(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_6f49dbcdc9(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_6f49dbcdc9(0, [])
+        return unit_86c4d471a373.Type____locked_npm_6f49dbcdc9(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_f494527b703738(value, operands):
@@ -4343,7 +4343,7 @@ def _read_tag_f494527b703738(value, operands):
     return tag
 
 def _store_f494527b703738(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_6f49dbcdc9) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_6f49dbcdc9) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4355,16 +4355,16 @@ def _equal_f494527b703738(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_d706737509090c():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f751020aff._empty_0
+    return unit_86c4d471a373.Type____locked_npm_f751020aff._empty_0
 
 def _copy_d706737509090c(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f751020aff(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_f751020aff(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f751020aff(0, [])
+        return unit_86c4d471a373.Type____locked_npm_f751020aff(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_d706737509090c(value, operands):
@@ -4392,7 +4392,7 @@ def _read_tag_d706737509090c(value, operands):
     return tag
 
 def _store_d706737509090c(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_f751020aff) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_f751020aff) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4404,16 +4404,16 @@ def _equal_d706737509090c(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_a9e13fb81f66ad():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_bd6a286540._empty_0
+    return unit_86c4d471a373.Type____locked_npm_bd6a286540._empty_0
 
 def _copy_a9e13fb81f66ad(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_bd6a286540(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_bd6a286540(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_bd6a286540(0, [])
+        return unit_86c4d471a373.Type____locked_npm_bd6a286540(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_a9e13fb81f66ad(value, operands):
@@ -4441,7 +4441,7 @@ def _read_tag_a9e13fb81f66ad(value, operands):
     return tag
 
 def _store_a9e13fb81f66ad(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_bd6a286540) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_bd6a286540) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4453,16 +4453,16 @@ def _equal_a9e13fb81f66ad(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_bbfc0903fff801():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_16470fd859._empty_0
+    return unit_86c4d471a373.Type____locked_npm_16470fd859._empty_0
 
 def _copy_bbfc0903fff801(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_16470fd859(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_16470fd859(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_16470fd859(0, [])
+        return unit_86c4d471a373.Type____locked_npm_16470fd859(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_bbfc0903fff801(value, operands):
@@ -4490,7 +4490,7 @@ def _read_tag_bbfc0903fff801(value, operands):
     return tag
 
 def _store_bbfc0903fff801(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_16470fd859) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_16470fd859) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4502,16 +4502,16 @@ def _equal_bbfc0903fff801(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_f1eedc32ee0dc8():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_52eeba28de._empty_0
+    return unit_86c4d471a373.Type____locked_npm_52eeba28de._empty_0
 
 def _copy_f1eedc32ee0dc8(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_52eeba28de(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_52eeba28de(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_52eeba28de(0, [])
+        return unit_86c4d471a373.Type____locked_npm_52eeba28de(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_f1eedc32ee0dc8(value, operands):
@@ -4539,7 +4539,7 @@ def _read_tag_f1eedc32ee0dc8(value, operands):
     return tag
 
 def _store_f1eedc32ee0dc8(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_52eeba28de) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_52eeba28de) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4551,16 +4551,16 @@ def _equal_f1eedc32ee0dc8(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_4b5a300b179b20():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_45a5a8abe4._empty_0
+    return unit_86c4d471a373.Type____locked_npm_45a5a8abe4._empty_0
 
 def _copy_4b5a300b179b20(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_45a5a8abe4(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_45a5a8abe4(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_45a5a8abe4(0, [])
+        return unit_86c4d471a373.Type____locked_npm_45a5a8abe4(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_4b5a300b179b20(value, operands):
@@ -4588,7 +4588,7 @@ def _read_tag_4b5a300b179b20(value, operands):
     return tag
 
 def _store_4b5a300b179b20(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_45a5a8abe4) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_45a5a8abe4) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4600,16 +4600,16 @@ def _equal_4b5a300b179b20(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_eb2d80a65e055b():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7f87211075._empty_0
+    return unit_86c4d471a373.Type____locked_npm_7f87211075._empty_0
 
 def _copy_eb2d80a65e055b(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7f87211075(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_7f87211075(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7f87211075(0, [])
+        return unit_86c4d471a373.Type____locked_npm_7f87211075(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_eb2d80a65e055b(value, operands):
@@ -4637,7 +4637,7 @@ def _read_tag_eb2d80a65e055b(value, operands):
     return tag
 
 def _store_eb2d80a65e055b(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7f87211075) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_7f87211075) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4649,16 +4649,16 @@ def _equal_eb2d80a65e055b(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_5345e17b22ffdc():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_5266bf625d._empty_0
+    return unit_86c4d471a373.Type____locked_npm_5266bf625d._empty_0
 
 def _copy_5345e17b22ffdc(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_5266bf625d(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_5266bf625d(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_5266bf625d(0, [])
+        return unit_86c4d471a373.Type____locked_npm_5266bf625d(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_5345e17b22ffdc(value, operands):
@@ -4686,7 +4686,7 @@ def _read_tag_5345e17b22ffdc(value, operands):
     return tag
 
 def _store_5345e17b22ffdc(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_5266bf625d) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_5266bf625d) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4698,16 +4698,16 @@ def _equal_5345e17b22ffdc(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_152388f588502a():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_fa8741c65b._empty_0
+    return unit_86c4d471a373.Type____locked_npm_fa8741c65b._empty_0
 
 def _copy_152388f588502a(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_fa8741c65b(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_fa8741c65b(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_fa8741c65b(0, [])
+        return unit_86c4d471a373.Type____locked_npm_fa8741c65b(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_152388f588502a(value, operands):
@@ -4735,7 +4735,7 @@ def _read_tag_152388f588502a(value, operands):
     return tag
 
 def _store_152388f588502a(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_fa8741c65b) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_fa8741c65b) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4747,16 +4747,16 @@ def _equal_152388f588502a(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_d82e51ac644201():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7f80d34284._empty_0
+    return unit_86c4d471a373.Type____locked_npm_7f80d34284._empty_0
 
 def _copy_d82e51ac644201(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7f80d34284(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_7f80d34284(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7f80d34284(0, [])
+        return unit_86c4d471a373.Type____locked_npm_7f80d34284(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_d82e51ac644201(value, operands):
@@ -4784,7 +4784,7 @@ def _read_tag_d82e51ac644201(value, operands):
     return tag
 
 def _store_d82e51ac644201(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_7f80d34284) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_7f80d34284) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4796,16 +4796,16 @@ def _equal_d82e51ac644201(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_b76c1ab353226e():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_87770f18f3._empty_0
+    return unit_86c4d471a373.Type____locked_npm_87770f18f3._empty_0
 
 def _copy_b76c1ab353226e(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_87770f18f3(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_87770f18f3(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_87770f18f3(0, [])
+        return unit_86c4d471a373.Type____locked_npm_87770f18f3(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_b76c1ab353226e(value, operands):
@@ -4833,7 +4833,7 @@ def _read_tag_b76c1ab353226e(value, operands):
     return tag
 
 def _store_b76c1ab353226e(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_87770f18f3) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_87770f18f3) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4845,16 +4845,16 @@ def _equal_b76c1ab353226e(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_c2b805337a15ef():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_cc4519ea55._empty_0
+    return unit_86c4d471a373.Type____locked_npm_cc4519ea55._empty_0
 
 def _copy_c2b805337a15ef(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_cc4519ea55(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_cc4519ea55(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_cc4519ea55(0, [])
+        return unit_86c4d471a373.Type____locked_npm_cc4519ea55(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_c2b805337a15ef(value, operands):
@@ -4882,7 +4882,7 @@ def _read_tag_c2b805337a15ef(value, operands):
     return tag
 
 def _store_c2b805337a15ef(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_cc4519ea55) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_cc4519ea55) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4894,16 +4894,16 @@ def _equal_c2b805337a15ef(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_fa0d6e61ec0cb2():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4abd082b54._empty_0
+    return unit_86c4d471a373.Type____locked_npm_4abd082b54._empty_0
 
 def _copy_fa0d6e61ec0cb2(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4abd082b54(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_4abd082b54(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4abd082b54(0, [])
+        return unit_86c4d471a373.Type____locked_npm_4abd082b54(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_fa0d6e61ec0cb2(value, operands):
@@ -4931,7 +4931,7 @@ def _read_tag_fa0d6e61ec0cb2(value, operands):
     return tag
 
 def _store_fa0d6e61ec0cb2(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4abd082b54) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_4abd082b54) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4943,16 +4943,16 @@ def _equal_fa0d6e61ec0cb2(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_e90664a7a09449():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0203df4779._empty_0
+    return unit_86c4d471a373.Type____locked_npm_0203df4779._empty_0
 
 def _copy_e90664a7a09449(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0203df4779(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_0203df4779(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0203df4779(0, [])
+        return unit_86c4d471a373.Type____locked_npm_0203df4779(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_e90664a7a09449(value, operands):
@@ -4980,7 +4980,7 @@ def _read_tag_e90664a7a09449(value, operands):
     return tag
 
 def _store_e90664a7a09449(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0203df4779) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_0203df4779) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -4992,16 +4992,16 @@ def _equal_e90664a7a09449(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_7b857e62aa041a():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9f03588ee1._empty_0
+    return unit_86c4d471a373.Type____locked_npm_9f03588ee1._empty_0
 
 def _copy_7b857e62aa041a(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9f03588ee1(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_9f03588ee1(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9f03588ee1(0, [])
+        return unit_86c4d471a373.Type____locked_npm_9f03588ee1(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_7b857e62aa041a(value, operands):
@@ -5029,7 +5029,7 @@ def _read_tag_7b857e62aa041a(value, operands):
     return tag
 
 def _store_7b857e62aa041a(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_9f03588ee1) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_9f03588ee1) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -5041,16 +5041,16 @@ def _equal_7b857e62aa041a(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_56212760ea4811():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1457bd05e3._empty_0
+    return unit_86c4d471a373.Type____locked_npm_1457bd05e3._empty_0
 
 def _copy_56212760ea4811(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1457bd05e3(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_1457bd05e3(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1457bd05e3(0, [])
+        return unit_86c4d471a373.Type____locked_npm_1457bd05e3(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_56212760ea4811(value, operands):
@@ -5078,7 +5078,7 @@ def _read_tag_56212760ea4811(value, operands):
     return tag
 
 def _store_56212760ea4811(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_1457bd05e3) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_1457bd05e3) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -5090,16 +5090,16 @@ def _equal_56212760ea4811(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_de73abe17d32e4():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4d744e8d87._empty_0
+    return unit_86c4d471a373.Type____locked_npm_4d744e8d87._empty_0
 
 def _copy_de73abe17d32e4(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4d744e8d87(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_4d744e8d87(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4d744e8d87(0, [])
+        return unit_86c4d471a373.Type____locked_npm_4d744e8d87(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_de73abe17d32e4(value, operands):
@@ -5127,7 +5127,7 @@ def _read_tag_de73abe17d32e4(value, operands):
     return tag
 
 def _store_de73abe17d32e4(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4d744e8d87) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_4d744e8d87) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -5139,16 +5139,16 @@ def _equal_de73abe17d32e4(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_f9c8472ac7f5b9():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_54c63fe8b6._empty_0
+    return unit_86c4d471a373.Type____locked_npm_54c63fe8b6._empty_0
 
 def _copy_f9c8472ac7f5b9(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_54c63fe8b6(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_54c63fe8b6(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_54c63fe8b6(0, [])
+        return unit_86c4d471a373.Type____locked_npm_54c63fe8b6(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_f9c8472ac7f5b9(value, operands):
@@ -5176,7 +5176,7 @@ def _read_tag_f9c8472ac7f5b9(value, operands):
     return tag
 
 def _store_f9c8472ac7f5b9(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_54c63fe8b6) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_54c63fe8b6) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -5188,16 +5188,16 @@ def _equal_f9c8472ac7f5b9(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_d46d67512ec96b():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4a35ab0247._empty_0
+    return unit_86c4d471a373.Type____locked_npm_4a35ab0247._empty_0
 
 def _copy_d46d67512ec96b(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4a35ab0247(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_4a35ab0247(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4a35ab0247(0, [])
+        return unit_86c4d471a373.Type____locked_npm_4a35ab0247(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_d46d67512ec96b(value, operands):
@@ -5225,7 +5225,7 @@ def _read_tag_d46d67512ec96b(value, operands):
     return tag
 
 def _store_d46d67512ec96b(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_4a35ab0247) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_4a35ab0247) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -5237,16 +5237,16 @@ def _equal_d46d67512ec96b(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_6d7b44dffe9c5d():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0ebc667abe._empty_0
+    return unit_86c4d471a373.Type____locked_npm_0ebc667abe._empty_0
 
 def _copy_6d7b44dffe9c5d(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0ebc667abe(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_0ebc667abe(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0ebc667abe(0, [])
+        return unit_86c4d471a373.Type____locked_npm_0ebc667abe(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_6d7b44dffe9c5d(value, operands):
@@ -5274,7 +5274,7 @@ def _read_tag_6d7b44dffe9c5d(value, operands):
     return tag
 
 def _store_6d7b44dffe9c5d(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_0ebc667abe) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_0ebc667abe) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
@@ -5286,16 +5286,16 @@ def _equal_6d7b44dffe9c5d(left, right):
     raise RuntimeError('invalid enumeration tag')
 
 def _zero_62ab758a2c94cd():
-    return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_95131bd8da._empty_0
+    return unit_86c4d471a373.Type____locked_npm_95131bd8da._empty_0
 
 def _copy_62ab758a2c94cd(value, deep=False):
     if not deep:
         if not 0 <= value.tag < 1:
             raise RuntimeError('invalid enumeration tag')
         snapshot = value._snapshot()
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_95131bd8da(value.tag, snapshot) if snapshot else value
+        return unit_86c4d471a373.Type____locked_npm_95131bd8da(value.tag, snapshot) if snapshot else value
     if value.tag == 0:
-        return unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_95131bd8da(0, [])
+        return unit_86c4d471a373.Type____locked_npm_95131bd8da(0, [])
     raise RuntimeError('invalid enumeration tag')
 
 def _read_tag_62ab758a2c94cd(value, operands):
@@ -5323,7 +5323,7 @@ def _read_tag_62ab758a2c94cd(value, operands):
     return tag
 
 def _store_62ab758a2c94cd(previous, value):
-    if not isinstance(previous, unit_86c4d471a373.Type____tagcompiler_target_npm_catalog_eviden_95131bd8da) or previous.tag != value.tag:
+    if not isinstance(previous, unit_86c4d471a373.Type____locked_npm_95131bd8da) or previous.tag != value.tag:
         return value
     return previous._store_payload(value)
 
