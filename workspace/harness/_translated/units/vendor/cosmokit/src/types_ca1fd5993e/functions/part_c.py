@@ -8,12 +8,13 @@ from harness._translated import _values as _storage
 _linked_fn_vendor_cosmokit_src_types_ts_isArrayBuff_82da4b9c87 = False
 def fn_vendor_cosmokit_src_types_ts_isArrayBuff_82da4b9c87(state, local_t2p_l25_e68f9c066f_0, local_t2p_l26_3953cfda15_1, local_t2p_l27_bbe1d21ecf_2, local_t2p_l28_fa5f01525c_3):
     "Generated function: fn_vendor_cosmokit_src_types_ts_isArrayBuff_82da4b9c87"
-    global _linked_fn_vendor_cosmokit_src_types_ts_isArrayBuff_82da4b9c87, unit_73e301235121, unit_7b3fe7ddb961, unit_9cf40e83cb9a, unit_a0e25d4f9ffb, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_f3e69b8f1871
+    global _linked_fn_vendor_cosmokit_src_types_ts_isArrayBuff_82da4b9c87, unit_3d0c4d3b503e, unit_73e301235121, unit_9cf40e83cb9a, unit_a0e25d4f9ffb, unit_ac2a4879f67a, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_f3e69b8f1871
     if not _linked_fn_vendor_cosmokit_src_types_ts_isArrayBuff_82da4b9c87:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_7 as unit_73e301235121
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions import part_0 as unit_a0e25d4f9ffb
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
@@ -92,7 +93,7 @@ def fn_vendor_cosmokit_src_types_ts_isArrayBuff_82da4b9c87(state, local_t2p_l25_
                     value_29 = local_t2p_l30_f4b3324412_27
                     value_30 = _Cell(value_29)
                     _stmt_stack[-1].append(value_30)
-                    value_31 = unit_73e301235121.fn_t2p_rt_core_ts_jsTruthy_130006____41f08c9c03(state, value_30)
+                    value_31 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsTruthy_130186____bef2a6bc9a(state, value_30)
                     if value_31:
                         value_33 = local_t2p_l30_f4b3324412_27
                         value_32 = value_33
@@ -128,7 +129,7 @@ def fn_vendor_cosmokit_src_types_ts_isArrayBuff_82da4b9c87(state, local_t2p_l25_
                                 _stmt_stack[-1].append(value_41)
                                 value_42 = _Cell(value_41)
                                 _stmt_stack[-1].append(value_42)
-                                value_43 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsPreparePropertyKey_1223_d42a7feef2(state, value_39, value_42)
+                                value_43 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsPreparePropertyKey_1225_dd1818e9d9(state, value_39, value_42)
                                 _stmt_stack[-1].append(value_43)
                                 local_t2p_l32_adacdc6612_43 = value_43
                                 _roots.scopes[-1].append(local_t2p_l32_adacdc6612_43)
@@ -188,7 +189,7 @@ def fn_vendor_cosmokit_src_types_ts_isArrayBuff_82da4b9c87(state, local_t2p_l25_
                                 value_62 = value_61
                             value_63 = _Cell(value_62)
                             _stmt_stack[-1].append(value_63)
-                            value_64 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsCallPropertyMember_1263_ff835f8495(state, value_52, value_54, value_56, value_63)
+                            value_64 = unit_73e301235121.fn_t2p_rt_core_ts_jsCallPropertyMember_1265_009f422039(state, value_52, value_54, value_56, value_63)
                             _stmt_stack[-1].append(value_64)
                             value_65 = value_64
                         value_32 = value_65

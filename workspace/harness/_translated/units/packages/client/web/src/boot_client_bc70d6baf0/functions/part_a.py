@@ -8,13 +8,13 @@ from harness._translated import _values as _storage
 _linked_fn_packages_client_web_src_boot_client_ts_t_c02abf8e0a = False
 def fn_packages_client_web_src_boot_client_ts_t_c02abf8e0a(state, local_t2p_l36_817f2a98e4_0) -> None:
     "Generated function: fn_packages_client_web_src_boot_client_ts_t_c02abf8e0a"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_c02abf8e0a, unit_4bfcc7e927f9, unit_9cf40e83cb9a, unit_a28d0c353178, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_f3e69b8f1871
+    global _linked_fn_packages_client_web_src_boot_client_ts_t_c02abf8e0a, unit_4bfcc7e927f9, unit_9cf40e83cb9a, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_f27a6b9cd6f7, unit_f3e69b8f1871
     if not _linked_fn_packages_client_web_src_boot_client_ts_t_c02abf8e0a:
         from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_5 as unit_4bfcc7e927f9
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         _linked_fn_packages_client_web_src_boot_client_ts_t_c02abf8e0a = True
     with state._heap.frame(state, (local_t2p_l36_817f2a98e4_0,)) as _roots:
@@ -51,7 +51,7 @@ def fn_packages_client_web_src_boot_client_ts_t_c02abf8e0a(state, local_t2p_l36_
                 _stmt_stack[-1].append(value_14)
                 value_15 = _Cell(value_14)
                 _stmt_stack[-1].append(value_15)
-                value_16 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsStrictEqual_113284____28d7d3f397(state, value_11, value_15)
+                value_16 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsStrictEqual_113464____e06c6f3cc0(state, value_11, value_15)
                 value_17 = value_16
                 value_18 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(2, (value_17,))
                 _stmt_stack[-1].append(value_18)

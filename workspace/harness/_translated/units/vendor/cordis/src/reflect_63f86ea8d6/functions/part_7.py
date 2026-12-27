@@ -379,10 +379,10 @@ def fn_vendor_cordis_src_reflect_ts_t2p_async_1_08a4a269ce(state, local_t2p_l342
 _linked_fn_vendor_cordis_src_reflect_ts_t2p_async_1_acc4c928bd = False
 def fn_vendor_cordis_src_reflect_ts_t2p_async_1_acc4c928bd(state, local_t2p_l367_14d9630820_0, local_t2p_l368_362cc58a57_1, local_t2p_l369_94f30f14f9_2, local_t2p_l370_2b87c65c33_3, local_t2p_l371_6ecd3c440e_4) -> None:
     "Generated function: fn_vendor_cordis_src_reflect_ts_t2p_async_1_acc4c928bd"
-    global _linked_fn_vendor_cordis_src_reflect_ts_t2p_async_1_acc4c928bd, unit_486a33170457, unit_73e301235121, unit_a28d0c353178
+    global _linked_fn_vendor_cordis_src_reflect_ts_t2p_async_1_acc4c928bd, unit_3d0c4d3b503e, unit_486a33170457, unit_a28d0c353178
     if not _linked_fn_vendor_cordis_src_reflect_ts_t2p_async_1_acc4c928bd:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
         from harness._translated.units.vendor.cordis.src.reflect_63f86ea8d6.functions import part_6 as unit_486a33170457
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_7 as unit_73e301235121
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         _linked_fn_vendor_cordis_src_reflect_ts_t2p_async_1_acc4c928bd = True
     with state._heap.frame(state, (local_t2p_l367_14d9630820_0, local_t2p_l368_362cc58a57_1, local_t2p_l369_94f30f14f9_2, local_t2p_l370_2b87c65c33_3, local_t2p_l371_6ecd3c440e_4,)) as _roots:
@@ -399,7 +399,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_async_1_acc4c928bd(state, local_t2p_l367
                 _stmt_stack[-1].append(value_8)
                 value_9 = _Cell(value_8)
                 _stmt_stack[-1].append(value_9)
-                value_10 = unit_73e301235121.fn_t2p_rt_core_ts_jsTruthy_130006____41f08c9c03(state, value_9)
+                value_10 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsTruthy_130186____bef2a6bc9a(state, value_9)
                 if value_10:
                     _stmt_stack.append([])
                     try:

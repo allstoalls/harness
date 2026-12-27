@@ -40,14 +40,15 @@ def fn_packages_client_web_src_boot_ts_t2p_modu_6d9692109c(state):
 _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_9f780a306a = False
 def fn_packages_client_web_src_boot_ts_t2p_asyn_9f780a306a(state, local_t2p_l15_c11a0aeb31_0, local_t2p_l16_0ee134e0ea_1) -> None:
     "Generated function: fn_packages_client_web_src_boot_ts_t2p_asyn_9f780a306a"
-    global _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_9f780a306a, unit_51fda80c043a, unit_73e301235121, unit_7b3fe7ddb961, unit_86eb62d5ffa7, unit_9cf40e83cb9a, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_f3e69b8f1871
+    global _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_9f780a306a, unit_3d0c4d3b503e, unit_51fda80c043a, unit_73e301235121, unit_86eb62d5ffa7, unit_9cf40e83cb9a, unit_a28d0c353178, unit_ac2a4879f67a, unit_d79bc5f7d0bd, unit_f3e69b8f1871
     if not _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_9f780a306a:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_7 as unit_73e301235121
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from harness._translated.units.packages.client.web.src.boot_14a7c3d731.functions import part_8 as unit_86eb62d5ffa7
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_9f780a306a = True
@@ -94,7 +95,7 @@ def fn_packages_client_web_src_boot_ts_t2p_asyn_9f780a306a(state, local_t2p_l15_
                         _stmt_stack[-1].append(value_13)
                         value_14 = _Cell(value_13)
                         _stmt_stack[-1].append(value_14)
-                        value_15 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsPreparePropertyKey_1223_d42a7feef2(state, value_11, value_14)
+                        value_15 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsPreparePropertyKey_1225_dd1818e9d9(state, value_11, value_14)
                         _stmt_stack[-1].append(value_15)
                         local_t2p_l18_8601e4b9fd_15 = value_15
                         _roots.scopes[-1].append(local_t2p_l18_8601e4b9fd_15)
@@ -166,7 +167,7 @@ def fn_packages_client_web_src_boot_ts_t2p_asyn_9f780a306a(state, local_t2p_l15_
                             _stmt_stack[-1].append(value_40)
                             value_41 = _Cell(value_40)
                             _stmt_stack[-1].append(value_41)
-                            value_42 = unit_73e301235121.fn_t2p_rt_core_ts_jsTruthy_130006____41f08c9c03(state, value_41)
+                            value_42 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsTruthy_130186____bef2a6bc9a(state, value_41)
                             if value_42:
                                 value_44 = local_t2p_l16_0ee134e0ea_1.get()
                                 _stmt_stack[-1].append(value_44)
@@ -250,7 +251,7 @@ def fn_packages_client_web_src_boot_ts_t2p_asyn_9f780a306a(state, local_t2p_l15_
                         value_74 = value_73
                     value_75 = _Cell(value_74)
                     _stmt_stack[-1].append(value_75)
-                    value_76 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsCallPropertyMember_1263_ff835f8495(state, value_24, value_26, value_28, value_75)
+                    value_76 = unit_73e301235121.fn_t2p_rt_core_ts_jsCallPropertyMember_1265_009f422039(state, value_24, value_26, value_28, value_75)
                     _stmt_stack[-1].append(value_76)
                     value_77 = value_76
             except (_Return, _Thrown) as _stmt_error:

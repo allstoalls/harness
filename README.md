@@ -24,9 +24,19 @@ python3.15 -I tools/run_workspace.py --verify
 TAGC_PRESENTATION=1 python3.15 -I tools/run_workspace.py
 ```
 
-This executes the upstream workspace entry and writes any document frames to
-standard output. The desktop preload and conversation services are still
-under development. Keep real credentials out of preview sessions.
+This executes the upstream workspace entry and writes document frames to
+standard output. On macOS, use the existing PCC-GUI document host to open
+the same generated page. Choose an output path that does not exist.
+
+```sh
+python3.15 -I tools/build_direct_preview.py --workspace --out "build/Harness Workspace.app"
+open "build/Harness Workspace.app"
+```
+
+The application currently renders the original boot failure report. The
+desktop Host still needs to inject `window.__ModuleLoader__` and supply the
+client plugin graph. The workspace has no activated application stylesheets
+or interactive conversation yet. Keep real credentials out of previews.
 
 ## Try the welcome renderer
 

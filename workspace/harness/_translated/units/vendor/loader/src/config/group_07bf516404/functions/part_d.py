@@ -55,10 +55,10 @@ def fn_vendor_loader_src_config_group_ts_t2p_me_b908c1c24c(state, local_t2p_l19_
 _linked_fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e = False
 def fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e(state, local_t2p_l38_1ba6fabe56_0, local_t2p_l39_f5e4bdac94_1) -> None:
     "Generated function: fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e"
-    global _linked_fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e, unit_259fa5880ff7, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd
+    global _linked_fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e, unit_259fa5880ff7, unit_51fda80c043a, unit_a28d0c353178, unit_d79bc5f7d0bd
     if not _linked_fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e:
         from harness._translated.units.vendor.loader.src.config.group_07bf516404.functions import part_1 as unit_259fa5880ff7
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         _linked_fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e = True
@@ -135,7 +135,7 @@ def fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e(state, local_t2p_l38_
                             _stmt_stack[-1].append(value_20)
                             value_21 = _Cell(True)
                             _stmt_stack[-1].append(value_21)
-                            value_22 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsSetKeyMode_340675____37a0a7a1ee(state, value_16, value_18, value_20, value_21)
+                            value_22 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsSetKeyMode_340855____b3916c04c8(state, value_16, value_18, value_20, value_21)
                         except (_Return, _Thrown) as _stmt_error:
                             if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                 _stmt_stack[-2].append(_stmt_error.value)

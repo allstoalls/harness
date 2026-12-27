@@ -1,5 +1,5 @@
 {
-  "abi_sha256": "4b9fa687d56546edbe07f98c56e9692b5e0d8089445f3f4635ca4701e62931d5",
+  "abi_sha256": "b264a7838f30adf0110b1ef9bb79b974340170b318197cf1cfe3759a221aa55e",
   "boxed_parameters": true,
   "conditional_roots": true,
   "package": "harness._translated",

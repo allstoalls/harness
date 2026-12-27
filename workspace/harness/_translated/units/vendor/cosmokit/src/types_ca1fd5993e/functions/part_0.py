@@ -8,8 +8,9 @@ from harness._translated import _values as _storage
 _linked_fn_vendor_cosmokit_src_types_ts_isArrayBuff_ab26625b4c = False
 def fn_vendor_cosmokit_src_types_ts_isArrayBuff_ab26625b4c(state, local_t2p_l18_8601e4b9fd_0, local_t2p_l19_4c1a73dcb3_1, local_t2p_l20_414de710bd_2, local_t2p_l21_5df930dc86_3):
     "Generated function: fn_vendor_cosmokit_src_types_ts_isArrayBuff_ab26625b4c"
-    global _linked_fn_vendor_cosmokit_src_types_ts_isArrayBuff_ab26625b4c, unit_5f3557233179, unit_73e301235121, unit_c5fed1039dd5, unit_d79bc5f7d0bd
+    global _linked_fn_vendor_cosmokit_src_types_ts_isArrayBuff_ab26625b4c, unit_3d0c4d3b503e, unit_5f3557233179, unit_73e301235121, unit_c5fed1039dd5, unit_d79bc5f7d0bd
     if not _linked_fn_vendor_cosmokit_src_types_ts_isArrayBuff_ab26625b4c:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
         from harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions import part_9 as unit_5f3557233179
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_7 as unit_73e301235121
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
@@ -92,7 +93,7 @@ def fn_vendor_cosmokit_src_types_ts_isArrayBuff_ab26625b4c(state, local_t2p_l18_
                     value_32 = local_t2p_l23_70c7383ef8_30
                     value_33 = _Cell(value_32)
                     _stmt_stack[-1].append(value_33)
-                    value_34 = unit_73e301235121.fn_t2p_rt_core_ts_jsTruthy_130006____41f08c9c03(state, value_33)
+                    value_34 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsTruthy_130186____bef2a6bc9a(state, value_33)
                     if value_34:
                         value_36 = local_t2p_l23_70c7383ef8_30
                         value_35 = value_36

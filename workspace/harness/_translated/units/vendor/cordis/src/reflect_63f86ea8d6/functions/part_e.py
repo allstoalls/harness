@@ -155,9 +155,9 @@ def fn_vendor_cordis_src_reflect_ts_t2p_call_ve_e8aea14cef(state, local_t2p_l102
 _linked_fn_vendor_cordis_src_reflect_ts_t2p_async_1_f4392ace8d = False
 def fn_vendor_cordis_src_reflect_ts_t2p_async_1_f4392ace8d(state, local_t2p_l313_f74b5ddcdd_0, local_t2p_l314_1c638b37ab_1, local_t2p_l315_124c45f2b1_2, local_t2p_l316_152145f1e3_3, local_t2p_l317_421895d534_4) -> None:
     "Generated function: fn_vendor_cordis_src_reflect_ts_t2p_async_1_f4392ace8d"
-    global _linked_fn_vendor_cordis_src_reflect_ts_t2p_async_1_f4392ace8d, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a28d0c353178, unit_bfeebae9a157, unit_d79bc5f7d0bd
+    global _linked_fn_vendor_cordis_src_reflect_ts_t2p_async_1_f4392ace8d, unit_51fda80c043a, unit_9cf40e83cb9a, unit_a28d0c353178, unit_bfeebae9a157, unit_d79bc5f7d0bd
     if not _linked_fn_vendor_cordis_src_reflect_ts_t2p_async_1_f4392ace8d:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from harness._translated.units.vendor.cordis.src.reflect_63f86ea8d6.functions import part_4 as unit_bfeebae9a157
@@ -234,7 +234,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_async_1_f4392ace8d(state, local_t2p_l313
                             _stmt_stack[-1].append(value_22)
                             value_23 = _Cell(True)
                             _stmt_stack[-1].append(value_23)
-                            value_24 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsSetKeyMode_340675____37a0a7a1ee(state, value_18, value_20, value_22, value_23)
+                            value_24 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsSetKeyMode_340855____b3916c04c8(state, value_18, value_20, value_22, value_23)
                         except (_Return, _Thrown) as _stmt_error:
                             if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                 _stmt_stack[-2].append(_stmt_error.value)

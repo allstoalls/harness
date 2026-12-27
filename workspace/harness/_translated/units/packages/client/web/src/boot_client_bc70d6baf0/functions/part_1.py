@@ -77,17 +77,17 @@ def fn_packages_client_web_src_boot_client_ts_t_7fb5b69fc9(state, local_t2p_l100
 _linked_fn_packages_client_web_src_boot_client_ts_t_ec262a6c3e = False
 def fn_packages_client_web_src_boot_client_ts_t_ec262a6c3e(state, local_t2p_l130_57da4bd172_0) -> None:
     "Generated function: fn_packages_client_web_src_boot_client_ts_t_ec262a6c3e"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_ec262a6c3e, unit_6c5cccf173a0, unit_73e301235121, unit_7b3fe7ddb961, unit_9cf40e83cb9a, unit_a28d0c353178, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_e5795a3a2abf, unit_f27a6b9cd6f7, unit_f3e69b8f1871
+    global _linked_fn_packages_client_web_src_boot_client_ts_t_ec262a6c3e, unit_6c5cccf173a0, unit_73e301235121, unit_9cf40e83cb9a, unit_a28d0c353178, unit_ac2a4879f67a, unit_ac73ed8aef22, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_e5795a3a2abf, unit_f3e69b8f1871
     if not _linked_fn_packages_client_web_src_boot_client_ts_t_ec262a6c3e:
         from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_2 as unit_6c5cccf173a0
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_7 as unit_73e301235121
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_0 as unit_e5795a3a2abf
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         _linked_fn_packages_client_web_src_boot_client_ts_t_ec262a6c3e = True
     with state._heap.frame(state, (local_t2p_l130_57da4bd172_0,)) as _roots:
@@ -168,7 +168,7 @@ def fn_packages_client_web_src_boot_client_ts_t_ec262a6c3e(state, local_t2p_l130
                         _stmt_stack[-1].append(value_30)
                         value_31 = _Cell(value_30)
                         _stmt_stack[-1].append(value_31)
-                        value_32 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsToStringChecked_129612__654ad54111(state, value_31)
+                        value_32 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsToStringChecked_129792__9c1b5a4884(state, value_31)
                         value_33 = value_32 + " "
                         value_34 = "web boot: warning: " + value_33
                         value_35 = _Cell("packages_client_web_src_boot_client_ts:6630")
@@ -243,7 +243,7 @@ def fn_packages_client_web_src_boot_client_ts_t_ec262a6c3e(state, local_t2p_l130
                         _stmt_stack[-1].append(value_63)
                         value_64 = _Cell(value_63)
                         _stmt_stack[-1].append(value_64)
-                        value_65 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsToStringChecked_129612__654ad54111(state, value_64)
+                        value_65 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsToStringChecked_129792__9c1b5a4884(state, value_64)
                         value_66 = value_65 + " did not activate\n"
                         with _roots.heap.scope_context:
                             _stmt_stack.append([])
@@ -278,7 +278,7 @@ def fn_packages_client_web_src_boot_client_ts_t_ec262a6c3e(state, local_t2p_l130
                                 _stmt_stack[-1].append(value_75)
                                 value_76 = _Cell(value_75)
                                 _stmt_stack[-1].append(value_76)
-                                value_77 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsPreparePropertyKey_1223_d42a7feef2(state, value_73, value_76)
+                                value_77 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsPreparePropertyKey_1225_dd1818e9d9(state, value_73, value_76)
                                 _stmt_stack[-1].append(value_77)
                                 local_t2p_l134_a802cd0be7_77 = value_77
                                 _roots.scopes[-1].append(local_t2p_l134_a802cd0be7_77)
@@ -339,12 +339,12 @@ def fn_packages_client_web_src_boot_client_ts_t_ec262a6c3e(state, local_t2p_l130
                                 value_97 = value_96
                             value_98 = _Cell(value_97)
                             _stmt_stack[-1].append(value_98)
-                            value_99 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsCallPropertyMember_1263_ff835f8495(state, value_86, value_88, value_90, value_98)
+                            value_99 = unit_73e301235121.fn_t2p_rt_core_ts_jsCallPropertyMember_1265_009f422039(state, value_86, value_88, value_90, value_98)
                             _stmt_stack[-1].append(value_99)
                             value_100 = value_99
                         value_101 = _Cell(value_100)
                         _stmt_stack[-1].append(value_101)
-                        value_102 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsToStringChecked_129612__654ad54111(state, value_101)
+                        value_102 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsToStringChecked_129792__9c1b5a4884(state, value_101)
                         value_103 = value_102 + ""
                         value_104 = value_66 + value_103
                         value_105 = value_34 + value_104
