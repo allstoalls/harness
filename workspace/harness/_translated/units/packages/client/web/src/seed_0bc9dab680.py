@@ -1012,9 +1012,9 @@ def fn_packages_client_web_src_seed_ts_platform_5339db6f55(state, local_t2p_l14_
 _linked_fn_packages_client_web_src_seed_ts_getStati_f7f298bbe9 = False
 def fn_packages_client_web_src_seed_ts_getStati_f7f298bbe9(state, local_t2p_l20_414de710bd_0, local_t2p_l21_5df930dc86_1, local_t2p_l22_ac72df1520_2):
     "Generated function: fn_packages_client_web_src_seed_ts_getStati_f7f298bbe9"
-    global _linked_fn_packages_client_web_src_seed_ts_getStati_f7f298bbe9, unit_1d9a8430597a, unit_4806bf2c3940, unit_51fda80c043a, unit_5f1acd6a945c, unit_73e301235121, unit_8708833b1cd3, unit_9cf40e83cb9a, unit_ac2a4879f67a, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_f3e69b8f1871
+    global _linked_fn_packages_client_web_src_seed_ts_getStati_f7f298bbe9, unit_150b0a3505e0, unit_4806bf2c3940, unit_51fda80c043a, unit_5f1acd6a945c, unit_73e301235121, unit_8708833b1cd3, unit_9cf40e83cb9a, unit_ac2a4879f67a, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_f3e69b8f1871
     if not _linked_fn_packages_client_web_src_seed_ts_getStati_f7f298bbe9:
-        from harness._translated.units.packages.client.store.src import index_6b776f1653 as unit_1d9a8430597a
+        from harness._translated.units.packages.client.store.lib import index_80d77dc70a as unit_150b0a3505e0
         from pcc_npm_zod.units import index_dbfdc28d58 as unit_4806bf2c3940
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
         from pcc_js.runtime.units.runtime_source import module_exports_bf3d6de1a5 as unit_5f1acd6a945c
@@ -1323,7 +1323,7 @@ def fn_packages_client_web_src_seed_ts_getStati_f7f298bbe9(state, local_t2p_l20_
                                             _stmt_stack[-1].append(value_112)
                                             value_113 = _Cell(value_112)
                                             _stmt_stack[-1].append(value_113)
-                                            value_114 = state.global_packages_client_store_src_index_ts_t2p_m_ca34deafe1.get()
+                                            value_114 = state.global_packages_client_store_lib_index_js_t2p_m_7d094b72ab.get()
                                             _stmt_stack[-1].append(value_114)
                                             value_115 = _Cell(value_114)
                                             _stmt_stack[-1].append(value_115)
@@ -1417,9 +1417,9 @@ def fn_packages_client_web_src_seed_ts_t2p_modu_d2b957ba97(state) -> None:
 _linked_fn_packages_client_web_src_seed_ts_t2p_modu_3dc9a372ba = False
 def fn_packages_client_web_src_seed_ts_t2p_modu_3dc9a372ba(state):
     "Generated function: fn_packages_client_web_src_seed_ts_t2p_modu_3dc9a372ba"
-    global _linked_fn_packages_client_web_src_seed_ts_t2p_modu_3dc9a372ba, unit_1d9a8430597a, unit_4806bf2c3940, unit_8708833b1cd3, unit_f0d83459cae0
+    global _linked_fn_packages_client_web_src_seed_ts_t2p_modu_3dc9a372ba, unit_150b0a3505e0, unit_4806bf2c3940, unit_8708833b1cd3, unit_f0d83459cae0
     if not _linked_fn_packages_client_web_src_seed_ts_t2p_modu_3dc9a372ba:
-        from harness._translated.units.packages.client.store.src import index_6b776f1653 as unit_1d9a8430597a
+        from harness._translated.units.packages.client.store.lib import index_80d77dc70a as unit_150b0a3505e0
         from pcc_npm_zod.units import index_dbfdc28d58 as unit_4806bf2c3940
         from harness._translated.units.vendor.cordis.src import index_f603e153a4 as unit_8708833b1cd3
         from harness._translated.units.packages.client.web.src import platform_0875dea7e8 as unit_f0d83459cae0
@@ -1433,7 +1433,7 @@ def fn_packages_client_web_src_seed_ts_t2p_modu_3dc9a372ba(state):
                 value_2 = _Cell(value_1)
                 value_3 = state.global____locked_npm_be07555c3a.get()
                 value_4 = _Cell(value_3)
-                value_5 = state.global_packages_client_store_src_index_ts_t2p_m_ca34deafe1.get()
+                value_5 = state.global_packages_client_store_lib_index_js_t2p_m_7d094b72ab.get()
                 value_6 = _Cell(value_5)
                 value_7 = state.global_packages_client_web_src_platform_ts_t2p__93f78ffba7.get()
                 value_8 = _Cell(value_7)
@@ -1673,14 +1673,14 @@ def fn_packages_client_web_src_seed_ts_t2p_modu_7385085666(state):
 _linked_fn_packages_client_web_src_seed_ts_t2p_modu_77d47c1b09 = False
 def fn_packages_client_web_src_seed_ts_t2p_modu_77d47c1b09(state):
     "Generated function: fn_packages_client_web_src_seed_ts_t2p_modu_77d47c1b09"
-    global _linked_fn_packages_client_web_src_seed_ts_t2p_modu_77d47c1b09, unit_1d9a8430597a
+    global _linked_fn_packages_client_web_src_seed_ts_t2p_modu_77d47c1b09, unit_150b0a3505e0
     if not _linked_fn_packages_client_web_src_seed_ts_t2p_modu_77d47c1b09:
-        from harness._translated.units.packages.client.store.src import index_6b776f1653 as unit_1d9a8430597a
+        from harness._translated.units.packages.client.store.lib import index_80d77dc70a as unit_150b0a3505e0
         _linked_fn_packages_client_web_src_seed_ts_t2p_modu_77d47c1b09 = True
     with state._heap.lock:
         _leaf_result = None
         try:
-            value_1 = state.global_packages_client_store_src_index_ts_t2p_m_ca34deafe1.get()
+            value_1 = state.global_packages_client_store_lib_index_js_t2p_m_7d094b72ab.get()
             _leaf_result = value_1
             return _leaf_result
         finally:
