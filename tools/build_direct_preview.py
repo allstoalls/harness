@@ -1,5 +1,8 @@
 """Build the direct renderer; delegate desktop packaging to PCC-GUI."""
 import argparse
+import base64
+import re
+import shlex
 import compileall
 import hashlib
 import json
@@ -49,6 +52,42 @@ def stage_workspace(site, libraries):
             'credential_storage_connected': False, 'interactive_application': False}
 
 
+def stage_browser_fonts(site, assets):
+    # Register exactly the embedded font files used by the author sheet.
+    css = (site / 'harness/_translated/assets/web.css').read_bytes()
+    fonts = re.findall(rb'url\(data:font/woff2;base64,([A-Za-z0-9+/=]+)\)', css)
+    embedded = {base64.b64decode(value, validate=True) for value in fonts}
+    paths = sorted(assets.glob('*.woff2'))
+    if not embedded or {p.read_bytes() for p in paths} != embedded:
+        raise ValueError('Bundled web fonts differ from the licensed assets')
+    for font in paths:
+        shutil.copy2(font, site.parent / font.name)
+    shutil.copytree(assets / 'licenses', site.parent / 'licenses')
+
+
+def write_launcher(resources, python):
+    # Store a home-relative interpreter location for local Python installs.
+    # A process launched in an isolated home can also use its Python 3.15 PATH.
+    home = Path.home().resolve()
+    interpreter = 'python3.15'
+    if python.is_relative_to(home):
+        interpreter = '"$HOME"/' + shlex.quote(str(python.relative_to(home)))
+    elif python.is_relative_to('/usr') or python.is_relative_to('/opt'):
+        interpreter = shlex.quote(str(python))
+    renderer = resources / 'renderer.py'
+    renderer.write_text('import sys\nfrom pathlib import Path\n'
+                        'sys.dont_write_bytecode = True\n'
+                        'sys.stdout.reconfigure(line_buffering=True)\n'
+                        'sys.path.insert(0, str(Path(__file__).resolve().parent / "packages"))\n'
+                        'from harness._translated.__main__ import main\n'
+                        'raise SystemExit(main())\n')
+    launcher = resources / 'translated-renderer'
+    launcher.write_text('#!/bin/sh\nset -eu\n' + f'python={interpreter}\n'
+                        'if [ ! -x "$python" ]; then python=python3.15; fi\n'
+                        'exec "$python" -I "$(dirname "$0")/renderer.py"\n')
+    launcher.chmod(0o755)
+
+
 def compile_renderer(site, *, include_libraries=False):
     # The launcher runs read-only. Finalize the application cache after all
     # generated sources have been installed and before the bundle is signed.
@@ -77,7 +116,7 @@ def build(args):
         site = resources / 'packages'
         if args.workspace:
             manifest = stage_workspace(site, args.packages)
-            manifest['interpreter'] = str(python)
+            stage_browser_fonts(site, root / 'assets/welcome')
         else:
             wheelhouse = args.wheels
             if wheelhouse is None:
@@ -105,20 +144,13 @@ def build(args):
             subprocess.run([str(python), '-m', 'pip', 'install', '--isolated', '--no-index',
                             '--target', str(site), '--find-links', str(wheelhouse),
                             'pcc-harness==0.1.0'], check=True)
-            manifest = {'schema': 'direct-welcome-preview-v1', 'interpreter': str(python),
+            manifest = {'schema': 'direct-welcome-preview-v1', 'interpreter': 'python3.15',
                         'live_frame': True, 'button_protocol': 1, 'input_protocol': 2, 'welcome_navigation': True,
                         'form_submission': True, 'credential_storage_connected': False, 'interactive_application': False,
                         'wheels': {w.name: hashlib.sha256(w.read_bytes()).hexdigest() for w in wheels}}
         compile_renderer(site, include_libraries=args.workspace)
-        launcher = resources / 'translated-renderer'
-        launcher.write_text(f'#!{python} -I\n'
-                            'import sys\nfrom pathlib import Path\n'
-                            'sys.dont_write_bytecode = True\n'
-                            'sys.stdout.reconfigure(line_buffering=True)\n'
-                            'sys.path.insert(0, str(Path(__file__).resolve().parent / "packages"))\n'
-                            'from harness._translated.__main__ import main\n'
-                            'raise SystemExit(main())\n')
-        launcher.chmod(0o755)
+        manifest['interpreter'] = 'python3.15'
+        write_launcher(resources, python)
         (resources / 'direct-preview.json').write_text(json.dumps(manifest, indent=2) + '\n')
         if args.renderer_only:
             resources.rename(output)
