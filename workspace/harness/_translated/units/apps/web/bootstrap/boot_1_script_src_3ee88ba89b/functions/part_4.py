@@ -19731,7 +19731,7 @@ def fn_boot_1_script_src_mjs_t2p_fn_76____af27d2e16b(state, local_t2p_l15708_ed7
                 with _roots.heap.scope_context:
                     _stmt_stack.append([])
                     try:
-                        value_1297 = local_t2p_l15758_df4d8169f8_373
+                        value_1297 = local_t2p_l15742_2d0502a135_269
                         value_1298 = _Cell(value_1297)
                         _stmt_stack[-1].append(value_1298)
                         value_1299 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncReadCell_5943____57f157d117(state, value_1298)
@@ -19820,7 +19820,7 @@ def fn_boot_1_script_src_mjs_t2p_fn_76____af27d2e16b(state, local_t2p_l15708_ed7
                 with _roots.heap.scope_context:
                     _stmt_stack.append([])
                     try:
-                        value_1319 = local_t2p_l15740_0885c8a158_251
+                        value_1319 = local_t2p_l15742_2d0502a135_269
                         value_1320 = _Cell(value_1319)
                         _stmt_stack[-1].append(value_1320)
                         value_1321 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncReadCell_5943____57f157d117(state, value_1320)
@@ -19909,7 +19909,7 @@ def fn_boot_1_script_src_mjs_t2p_fn_76____af27d2e16b(state, local_t2p_l15708_ed7
                 with _roots.heap.scope_context:
                     _stmt_stack.append([])
                     try:
-                        value_1341 = local_t2p_l15739_ae0d7a6108_242
+                        value_1341 = local_t2p_l15742_2d0502a135_269
                         value_1342 = _Cell(value_1341)
                         _stmt_stack[-1].append(value_1342)
                         value_1343 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncReadCell_5943____57f157d117(state, value_1342)
@@ -19998,7 +19998,7 @@ def fn_boot_1_script_src_mjs_t2p_fn_76____af27d2e16b(state, local_t2p_l15708_ed7
                 with _roots.heap.scope_context:
                     _stmt_stack.append([])
                     try:
-                        value_1363 = local_t2p_l15717_2ac09df200_44
+                        value_1363 = local_t2p_l15742_2d0502a135_269
                         value_1364 = _Cell(value_1363)
                         _stmt_stack[-1].append(value_1364)
                         value_1365 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncReadCell_5943____57f157d117(state, value_1364)
@@ -20087,7 +20087,7 @@ def fn_boot_1_script_src_mjs_t2p_fn_76____af27d2e16b(state, local_t2p_l15708_ed7
                 with _roots.heap.scope_context:
                     _stmt_stack.append([])
                     try:
-                        value_1385 = local_t2p_l15759_2ff7bcc0b1_382
+                        value_1385 = local_t2p_l15742_2d0502a135_269
                         value_1386 = _Cell(value_1385)
                         _stmt_stack[-1].append(value_1386)
                         value_1387 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncReadCell_5943____57f157d117(state, value_1386)
@@ -20176,7 +20176,7 @@ def fn_boot_1_script_src_mjs_t2p_fn_76____af27d2e16b(state, local_t2p_l15708_ed7
                 with _roots.heap.scope_context:
                     _stmt_stack.append([])
                     try:
-                        value_1407 = local_t2p_l15719_bd3054af53_62
+                        value_1407 = local_t2p_l15742_2d0502a135_269
                         value_1408 = _Cell(value_1407)
                         _stmt_stack[-1].append(value_1408)
                         value_1409 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncReadCell_5943____57f157d117(state, value_1408)
@@ -20265,7 +20265,7 @@ def fn_boot_1_script_src_mjs_t2p_fn_76____af27d2e16b(state, local_t2p_l15708_ed7
                 with _roots.heap.scope_context:
                     _stmt_stack.append([])
                     try:
-                        value_1429 = local_t2p_l15716_f55e04a587_35
+                        value_1429 = local_t2p_l15742_2d0502a135_269
                         value_1430 = _Cell(value_1429)
                         _stmt_stack[-1].append(value_1430)
                         value_1431 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncReadCell_5943____57f157d117(state, value_1430)
@@ -20354,7 +20354,7 @@ def fn_boot_1_script_src_mjs_t2p_fn_76____af27d2e16b(state, local_t2p_l15708_ed7
                 with _roots.heap.scope_context:
                     _stmt_stack.append([])
                     try:
-                        value_1451 = local_t2p_l15718_a79d583f88_53
+                        value_1451 = local_t2p_l15742_2d0502a135_269
                         value_1452 = _Cell(value_1451)
                         _stmt_stack[-1].append(value_1452)
                         value_1453 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncReadCell_5943____57f157d117(state, value_1452)
@@ -20443,7 +20443,7 @@ def fn_boot_1_script_src_mjs_t2p_fn_76____af27d2e16b(state, local_t2p_l15708_ed7
                 with _roots.heap.scope_context:
                     _stmt_stack.append([])
                     try:
-                        value_1473 = local_t2p_l15725_bf988c8ba7_116
+                        value_1473 = local_t2p_l15742_2d0502a135_269
                         value_1474 = _Cell(value_1473)
                         _stmt_stack[-1].append(value_1474)
                         value_1475 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncReadCell_5943____57f157d117(state, value_1474)
