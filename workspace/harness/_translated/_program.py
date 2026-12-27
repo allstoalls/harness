@@ -22,6 +22,7 @@ from harness._translated.units.vendor.cosmokit.src import array_0db72910a2 as un
 from harness._translated.units.apps.web.bootstrap.boot_1_script_src_3ee88ba89b.functions import part_7 as unit_2a1fc5025fbf
 from harness._translated.units.vendor.loader.src.config.entry_b2658ad0dc.functions import part_1 as unit_2ba5cc3acfc5
 from harness._translated.units.packages.client.store.lib.index_80d77dc70a.functions import part_1 as unit_36328be6458a
+from harness._translated.units.apps.web.bootstrap.resource_0_db51a99638.functions import part_1 as unit_36522bb3f655
 from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_c as unit_38893bb4b46f
 from harness._translated.units.vendor.loader.src.config.entry_b2658ad0dc.functions import part_f as unit_40369aa6799f
 from harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions import part_5 as unit_4d00454b338b
@@ -87,6 +88,7 @@ from harness._translated.units.vendor.loader.src.config.isolate_6513197081.funct
 from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_7 as unit_e1a6172a35cc
 from harness._translated.units.packages.client.web.lib import boot_page_module_cb8ed1033d as unit_e7460e670f93
 from harness._translated.units.vendor.cordis.src.utils_462e68b147.functions import part_d as unit_e747652a7159
+from harness._translated.units.apps.web.bootstrap.resource_0_db51a99638.functions import part_7 as unit_ea6b3ecffbf5
 from harness._translated.units.vendor.loader.src.config import utils_f1a458bdbd as unit_f0ba9b9a908a
 from harness._translated.units.packages.client.web.src import platform_0875dea7e8 as unit_f0d83459cae0
 from harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions import part_7 as unit_f12dc68dab1e
@@ -569,450 +571,461 @@ def _initialize_globals(state):
         state.global_boot_2_global_mjs__initialization_cell___9e236bb6c6 = _Cell(value_153, True)
         state._global_roots.append(state.global_boot_2_global_mjs__initialization_cell___9e236bb6c6)
         value_154 = _roots.keep(None)
-        state.global_apps_web_src_main_ts_desktop_389____5f6ca0c983 = _Cell(value_154, True)
-        state._global_roots.append(state.global_apps_web_src_main_ts_desktop_389____5f6ca0c983)
+        state.global_resource_0_mjs_t2p_module_record____0362386b04 = _Cell(value_154, True)
+        state._global_roots.append(state.global_resource_0_mjs_t2p_module_record____0362386b04)
         value_155 = _roots.keep(None)
-        state.global_apps_web_src_main_ts_reportFailure_454___1c95c2187f = _Cell(value_155, True)
-        state._global_roots.append(state.global_apps_web_src_main_ts_reportFailure_454___1c95c2187f)
+        state.global_resource_0_mjs__initialization_cell_____efa7661cbf = _Cell(value_155, True)
+        state._global_roots.append(state.global_resource_0_mjs__initialization_cell_____efa7661cbf)
         value_156 = _roots.keep(None)
-        state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7 = _Cell(value_156, True)
-        state._global_roots.append(state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7)
+        state.global_apps_web_src_main_ts_desktop_389____5f6ca0c983 = _Cell(value_156, True)
+        state._global_roots.append(state.global_apps_web_src_main_ts_desktop_389____5f6ca0c983)
         value_157 = _roots.keep(None)
-        state.global_apps_web_src_main_ts__initialization_cel_f4cf18fbb3 = _Cell(value_157, True)
-        state._global_roots.append(state.global_apps_web_src_main_ts__initialization_cel_f4cf18fbb3)
+        state.global_apps_web_src_main_ts_reportFailure_454___1c95c2187f = _Cell(value_157, True)
+        state._global_roots.append(state.global_apps_web_src_main_ts_reportFailure_454___1c95c2187f)
         value_158 = _roots.keep(None)
-        state.global_browser_replay_driver__startup__initiali_d7bb474231 = _Cell(value_158, True)
+        state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7 = _Cell(value_158, True)
+        state._global_roots.append(state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7)
+        value_159 = _roots.keep(None)
+        state.global_apps_web_src_main_ts__initialization_cel_f4cf18fbb3 = _Cell(value_159, True)
+        state._global_roots.append(state.global_apps_web_src_main_ts__initialization_cel_f4cf18fbb3)
+        value_160 = _roots.keep(None)
+        state.global_browser_replay_driver__startup__initiali_d7bb474231 = _Cell(value_160, True)
         state._global_roots.append(state.global_browser_replay_driver__startup__initiali_d7bb474231)
-        value_159 = unit_f498c937b6bd.fn_t2p_css_9caf24e19958dd55780a27492621eb71_38566d1f6d(state)
-        _roots.operands[-1].append(value_159)
-        state.global_t2p_css_9caf24e19958dd55780a27492621eb71_e4e8b6ad61.value = value_159
-        value_160 = unit_dbeee1d3e2c3.fn_vendor_cosmokit_src_misc_ts_t2p_module_r_0c07cd7ae9(state)
-        _roots.operands[-1].append(value_160)
-        state.global_vendor_cosmokit_src_misc_ts_t2p_module_r_efaa747062.value = value_160
-        value_161 = unit_dbeee1d3e2c3.fn_vendor_cosmokit_src_misc_ts__initializat_23298db1fc(state)
-        state.global_vendor_cosmokit_src_misc_ts__initializat_8202e62dcf.value = value_161
-        value_162 = unit_29f6652d3145.fn_vendor_cosmokit_src_array_ts_t2p_module__ccbaf39a08(state)
+        value_161 = unit_f498c937b6bd.fn_t2p_css_9caf24e19958dd55780a27492621eb71_38566d1f6d(state)
+        _roots.operands[-1].append(value_161)
+        state.global_t2p_css_9caf24e19958dd55780a27492621eb71_e4e8b6ad61.value = value_161
+        value_162 = unit_dbeee1d3e2c3.fn_vendor_cosmokit_src_misc_ts_t2p_module_r_0c07cd7ae9(state)
         _roots.operands[-1].append(value_162)
-        state.global_vendor_cosmokit_src_array_ts_t2p_module__2a183490bd.value = value_162
-        value_163 = unit_29f6652d3145.fn_vendor_cosmokit_src_array_ts__initializa_e9691d09bb(state)
-        state.global_vendor_cosmokit_src_array_ts__initializa_6230a82abf.value = value_163
-        value_164 = unit_5d9771473774.fn_vendor_cosmokit_src_volatile_ts_write_86_7461910ac5(state)
+        state.global_vendor_cosmokit_src_misc_ts_t2p_module_r_efaa747062.value = value_162
+        value_163 = unit_dbeee1d3e2c3.fn_vendor_cosmokit_src_misc_ts__initializat_23298db1fc(state)
+        state.global_vendor_cosmokit_src_misc_ts__initializat_8202e62dcf.value = value_163
+        value_164 = unit_29f6652d3145.fn_vendor_cosmokit_src_array_ts_t2p_module__ccbaf39a08(state)
         _roots.operands[-1].append(value_164)
-        state.global_vendor_cosmokit_src_volatile_ts_write_86_e79a749284.value = value_164
-        value_165 = unit_5d9771473774.fn_vendor_cosmokit_src_volatile_ts_t2p_modu_e9f5c8fc1f(state)
-        _roots.operands[-1].append(value_165)
-        state.global_vendor_cosmokit_src_volatile_ts_t2p_modu_6bd70a4137.value = value_165
-        value_166 = unit_5d9771473774.fn_vendor_cosmokit_src_volatile_ts__initial_2a303eb404(state)
-        state.global_vendor_cosmokit_src_volatile_ts__initial_a1413fc90f.value = value_166
-        value_167 = unit_968afcee9ac7.fn_vendor_cosmokit_src_types_ts_Binary_1319_5dc28b2ced(state)
+        state.global_vendor_cosmokit_src_array_ts_t2p_module__2a183490bd.value = value_164
+        value_165 = unit_29f6652d3145.fn_vendor_cosmokit_src_array_ts__initializa_e9691d09bb(state)
+        state.global_vendor_cosmokit_src_array_ts__initializa_6230a82abf.value = value_165
+        value_166 = unit_5d9771473774.fn_vendor_cosmokit_src_volatile_ts_write_86_7461910ac5(state)
+        _roots.operands[-1].append(value_166)
+        state.global_vendor_cosmokit_src_volatile_ts_write_86_e79a749284.value = value_166
+        value_167 = unit_5d9771473774.fn_vendor_cosmokit_src_volatile_ts_t2p_modu_e9f5c8fc1f(state)
         _roots.operands[-1].append(value_167)
-        state.global_vendor_cosmokit_src_types_ts_Binary_1319_f32c0eee78.value = value_167
-        value_168 = unit_cf49a410868e.fn_vendor_cosmokit_src_types_ts_base64ToArr_1cf5f95298(state)
-        _roots.operands[-1].append(value_168)
-        state.global_vendor_cosmokit_src_types_ts_base64ToArr_d3099c0403.value = value_168
-        value_169 = unit_51791948b70b.fn_vendor_cosmokit_src_types_ts_arrayBuffer_98d1072747(state)
+        state.global_vendor_cosmokit_src_volatile_ts_t2p_modu_6bd70a4137.value = value_167
+        value_168 = unit_5d9771473774.fn_vendor_cosmokit_src_volatile_ts__initial_2a303eb404(state)
+        state.global_vendor_cosmokit_src_volatile_ts__initial_a1413fc90f.value = value_168
+        value_169 = unit_968afcee9ac7.fn_vendor_cosmokit_src_types_ts_Binary_1319_5dc28b2ced(state)
         _roots.operands[-1].append(value_169)
-        state.global_vendor_cosmokit_src_types_ts_arrayBuffer_b4ee1204e4.value = value_169
-        value_170 = unit_5f3557233179.fn_vendor_cosmokit_src_types_ts_hexToArrayB_e8ac6fd140(state)
+        state.global_vendor_cosmokit_src_types_ts_Binary_1319_f32c0eee78.value = value_169
+        value_170 = unit_cf49a410868e.fn_vendor_cosmokit_src_types_ts_base64ToArr_1cf5f95298(state)
         _roots.operands[-1].append(value_170)
-        state.global_vendor_cosmokit_src_types_ts_hexToArrayB_0a8fb61ef6.value = value_170
-        value_171 = unit_5f3557233179.fn_vendor_cosmokit_src_types_ts_arrayBuffer_a55e9dc637(state)
+        state.global_vendor_cosmokit_src_types_ts_base64ToArr_d3099c0403.value = value_170
+        value_171 = unit_51791948b70b.fn_vendor_cosmokit_src_types_ts_arrayBuffer_98d1072747(state)
         _roots.operands[-1].append(value_171)
-        state.global_vendor_cosmokit_src_types_ts_arrayBuffer_96d78f8535.value = value_171
-        value_172 = unit_963808828b0a.fn_vendor_cosmokit_src_types_ts_t2p_module__dd37c65185(state)
+        state.global_vendor_cosmokit_src_types_ts_arrayBuffer_b4ee1204e4.value = value_171
+        value_172 = unit_5f3557233179.fn_vendor_cosmokit_src_types_ts_hexToArrayB_e8ac6fd140(state)
         _roots.operands[-1].append(value_172)
-        state.global_vendor_cosmokit_src_types_ts_t2p_module__99ef1c9c91.value = value_172
-        value_173 = unit_609d2319c44d.fn_vendor_cosmokit_src_types_ts__initializa_fe8c4ed293(state)
-        state.global_vendor_cosmokit_src_types_ts__initializa_e7bafaa0f8.value = value_173
-        value_174 = unit_c29ca5dca329.fn_vendor_cosmokit_src_string_ts_camelize_1_77d97d85bd(state)
+        state.global_vendor_cosmokit_src_types_ts_hexToArrayB_0a8fb61ef6.value = value_172
+        value_173 = unit_5f3557233179.fn_vendor_cosmokit_src_types_ts_arrayBuffer_a55e9dc637(state)
+        _roots.operands[-1].append(value_173)
+        state.global_vendor_cosmokit_src_types_ts_arrayBuffer_96d78f8535.value = value_173
+        value_174 = unit_963808828b0a.fn_vendor_cosmokit_src_types_ts_t2p_module__dd37c65185(state)
         _roots.operands[-1].append(value_174)
-        state.global_vendor_cosmokit_src_string_ts_camelize_1_8c52325fff.value = value_174
-        value_175 = unit_c29ca5dca329.fn_vendor_cosmokit_src_string_ts_hyphenate__6e5c3e473a(state)
-        _roots.operands[-1].append(value_175)
-        state.global_vendor_cosmokit_src_string_ts_hyphenate__23a0a28380.value = value_175
-        value_176 = unit_c29ca5dca329.fn_vendor_cosmokit_src_string_ts_t2p_module_a95db4b7a8(state)
+        state.global_vendor_cosmokit_src_types_ts_t2p_module__99ef1c9c91.value = value_174
+        value_175 = unit_609d2319c44d.fn_vendor_cosmokit_src_types_ts__initializa_fe8c4ed293(state)
+        state.global_vendor_cosmokit_src_types_ts__initializa_e7bafaa0f8.value = value_175
+        value_176 = unit_c29ca5dca329.fn_vendor_cosmokit_src_string_ts_camelize_1_77d97d85bd(state)
         _roots.operands[-1].append(value_176)
-        state.global_vendor_cosmokit_src_string_ts_t2p_module_5d1488ccc7.value = value_176
-        value_177 = unit_c29ca5dca329.fn_vendor_cosmokit_src_string_ts__initializ_4abd2c5589(state)
-        state.global_vendor_cosmokit_src_string_ts__initializ_fb378d43d1.value = value_177
-        value_178 = unit_6c5b35cf2654.fn_vendor_cosmokit_src_time_ts_Time_76___in_0e3aee2928(state)
+        state.global_vendor_cosmokit_src_string_ts_camelize_1_8c52325fff.value = value_176
+        value_177 = unit_c29ca5dca329.fn_vendor_cosmokit_src_string_ts_hyphenate__6e5c3e473a(state)
+        _roots.operands[-1].append(value_177)
+        state.global_vendor_cosmokit_src_string_ts_hyphenate__23a0a28380.value = value_177
+        value_178 = unit_c29ca5dca329.fn_vendor_cosmokit_src_string_ts_t2p_module_a95db4b7a8(state)
         _roots.operands[-1].append(value_178)
-        state.global_vendor_cosmokit_src_time_ts_Time_76____824ce94807.value = value_178
-        value_179 = unit_6c5b35cf2654.fn_vendor_cosmokit_src_time_ts_t2p_module_r_9b0efe8bfa(state)
-        _roots.operands[-1].append(value_179)
-        state.global_vendor_cosmokit_src_time_ts_t2p_module_r_5de8b3c7ad.value = value_179
-        value_180 = unit_6c5b35cf2654.fn_vendor_cosmokit_src_time_ts__initializat_226e0f0fad(state)
-        state.global_vendor_cosmokit_src_time_ts__initializat_8515b8bea4.value = value_180
-        value_181 = unit_5eff9a3dc39c.fn_vendor_cosmokit_src_index_ts_t2p_module__b3fc30ae06(state)
+        state.global_vendor_cosmokit_src_string_ts_t2p_module_5d1488ccc7.value = value_178
+        value_179 = unit_c29ca5dca329.fn_vendor_cosmokit_src_string_ts__initializ_4abd2c5589(state)
+        state.global_vendor_cosmokit_src_string_ts__initializ_fb378d43d1.value = value_179
+        value_180 = unit_6c5b35cf2654.fn_vendor_cosmokit_src_time_ts_Time_76___in_0e3aee2928(state)
+        _roots.operands[-1].append(value_180)
+        state.global_vendor_cosmokit_src_time_ts_Time_76____824ce94807.value = value_180
+        value_181 = unit_6c5b35cf2654.fn_vendor_cosmokit_src_time_ts_t2p_module_r_9b0efe8bfa(state)
         _roots.operands[-1].append(value_181)
-        state.global_vendor_cosmokit_src_index_ts_t2p_module__15ef790459.value = value_181
-        value_182 = unit_5eff9a3dc39c.fn_vendor_cosmokit_src_index_ts__initializa_53279feae0(state)
-        state.global_vendor_cosmokit_src_index_ts__initializa_bedc4a3303.value = value_182
-        value_183 = unit_ada3219970d7.fn_vendor_cordis_src_utils_ts_DisposableLis_47a7efba0b(state)
+        state.global_vendor_cosmokit_src_time_ts_t2p_module_r_5de8b3c7ad.value = value_181
+        value_182 = unit_6c5b35cf2654.fn_vendor_cosmokit_src_time_ts__initializat_226e0f0fad(state)
+        state.global_vendor_cosmokit_src_time_ts__initializat_8515b8bea4.value = value_182
+        value_183 = unit_5eff9a3dc39c.fn_vendor_cosmokit_src_index_ts_t2p_module__b3fc30ae06(state)
         _roots.operands[-1].append(value_183)
-        state.global_vendor_cordis_src_utils_ts_DisposableLis_39fe568ea7.value = value_183
-        value_184 = unit_8280125bd534.fn_vendor_cordis_src_utils_ts_symbols_1175__430d00088c(state)
-        _roots.operands[-1].append(value_184)
-        state.global_vendor_cordis_src_utils_ts_symbols_1175__e726e0ec1a.value = value_184
-        value_185 = unit_b350aa6fa179.fn_vendor_cordis_src_utils_ts_GeneratorFunc_eba954ad89(state)
+        state.global_vendor_cosmokit_src_index_ts_t2p_module__15ef790459.value = value_183
+        value_184 = unit_5eff9a3dc39c.fn_vendor_cosmokit_src_index_ts__initializa_53279feae0(state)
+        state.global_vendor_cosmokit_src_index_ts__initializa_bedc4a3303.value = value_184
+        value_185 = unit_ada3219970d7.fn_vendor_cordis_src_utils_ts_DisposableLis_47a7efba0b(state)
         _roots.operands[-1].append(value_185)
-        state.global_vendor_cordis_src_utils_ts_GeneratorFunc_9f15a4c321.value = value_185
-        value_186 = unit_e747652a7159.fn_vendor_cordis_src_utils_ts_AsyncGenerato_8056fd8a88(state)
+        state.global_vendor_cordis_src_utils_ts_DisposableLis_39fe568ea7.value = value_185
+        value_186 = unit_8280125bd534.fn_vendor_cordis_src_utils_ts_symbols_1175__430d00088c(state)
         _roots.operands[-1].append(value_186)
-        state.global_vendor_cordis_src_utils_ts_AsyncGenerato_56857a01f8.value = value_186
-        value_187 = unit_c3c968ffd7f3.fn_vendor_cordis_src_utils_ts_t2p_module_re_e1e400bdca(state)
+        state.global_vendor_cordis_src_utils_ts_symbols_1175__e726e0ec1a.value = value_186
+        value_187 = unit_b350aa6fa179.fn_vendor_cordis_src_utils_ts_GeneratorFunc_eba954ad89(state)
         _roots.operands[-1].append(value_187)
-        state.global_vendor_cordis_src_utils_ts_t2p_module_re_41c0cdd69f.value = value_187
-        value_188 = unit_80b983c76c91.fn_vendor_cordis_src_utils_ts__initializati_1b9f95ca79(state)
-        state.global_vendor_cordis_src_utils_ts__initializati_bdcbb11797.value = value_188
-        value_189 = unit_7d0fb497d195.fn_vendor_cordis_src_fiber_ts_kValidationEr_8630894ab3(state)
+        state.global_vendor_cordis_src_utils_ts_GeneratorFunc_9f15a4c321.value = value_187
+        value_188 = unit_e747652a7159.fn_vendor_cordis_src_utils_ts_AsyncGenerato_8056fd8a88(state)
+        _roots.operands[-1].append(value_188)
+        state.global_vendor_cordis_src_utils_ts_AsyncGenerato_56857a01f8.value = value_188
+        value_189 = unit_c3c968ffd7f3.fn_vendor_cordis_src_utils_ts_t2p_module_re_e1e400bdca(state)
         _roots.operands[-1].append(value_189)
-        state.global_vendor_cordis_src_fiber_ts_kValidationEr_f38983d647.value = value_189
-        value_190 = unit_514c3ba0a3be.fn_vendor_cordis_src_fiber_ts_ValidationErr_21269c1f69(state)
-        _roots.operands[-1].append(value_190)
-        state.global_vendor_cordis_src_fiber_ts_ValidationErr_64ec992c04.value = value_190
-        value_191 = unit_4d00454b338b.fn_vendor_cordis_src_fiber_ts_effectInertia_357e36415a(state)
+        state.global_vendor_cordis_src_utils_ts_t2p_module_re_41c0cdd69f.value = value_189
+        value_190 = unit_80b983c76c91.fn_vendor_cordis_src_utils_ts__initializati_1b9f95ca79(state)
+        state.global_vendor_cordis_src_utils_ts__initializati_bdcbb11797.value = value_190
+        value_191 = unit_7d0fb497d195.fn_vendor_cordis_src_fiber_ts_kValidationEr_8630894ab3(state)
         _roots.operands[-1].append(value_191)
-        state.global_vendor_cordis_src_fiber_ts_effectInertia_8a6310a0d7.value = value_191
-        value_192 = unit_5bbac5f8a3a6.fn_vendor_cordis_src_fiber_ts_CordisError_5_f77cdbbce3(state)
+        state.global_vendor_cordis_src_fiber_ts_kValidationEr_f38983d647.value = value_191
+        value_192 = unit_514c3ba0a3be.fn_vendor_cordis_src_fiber_ts_ValidationErr_21269c1f69(state)
         _roots.operands[-1].append(value_192)
-        state.global_vendor_cordis_src_fiber_ts_CordisError_5_16243523ec.value = value_192
-        value_193 = unit_cb6cd422308a.fn_vendor_cordis_src_fiber_ts_INACTIVE_6446_a7795923e2(state)
+        state.global_vendor_cordis_src_fiber_ts_ValidationErr_64ec992c04.value = value_192
+        value_193 = unit_4d00454b338b.fn_vendor_cordis_src_fiber_ts_effectInertia_357e36415a(state)
         _roots.operands[-1].append(value_193)
-        state.global_vendor_cordis_src_fiber_ts_INACTIVE_6446_4f9dc630eb.value = value_193
-        value_194 = unit_065c0f55de4e.fn_vendor_cordis_src_fiber_ts_Fiber_6691____5da144d001(state)
+        state.global_vendor_cordis_src_fiber_ts_effectInertia_8a6310a0d7.value = value_193
+        value_194 = unit_5bbac5f8a3a6.fn_vendor_cordis_src_fiber_ts_CordisError_5_f77cdbbce3(state)
         _roots.operands[-1].append(value_194)
-        state.global_vendor_cordis_src_fiber_ts_Fiber_6691____841ba73203.value = value_194
-        value_195 = unit_ce1b27041777.fn_vendor_cordis_src_fiber_ts_t2p_module_re_5282be3b31(state)
+        state.global_vendor_cordis_src_fiber_ts_CordisError_5_16243523ec.value = value_194
+        value_195 = unit_cb6cd422308a.fn_vendor_cordis_src_fiber_ts_INACTIVE_6446_a7795923e2(state)
         _roots.operands[-1].append(value_195)
-        state.global_vendor_cordis_src_fiber_ts_t2p_module_re_f7771feba9.value = value_195
-        value_196 = unit_f12dc68dab1e.fn_vendor_cordis_src_fiber_ts__initializati_07ff3ac45c(state)
-        state.global_vendor_cordis_src_fiber_ts__initializati_2a95256698.value = value_196
-        value_197 = unit_d52fb743b474.fn_vendor_cordis_src_events_ts_EventsServic_2a989cf5f1(state)
+        state.global_vendor_cordis_src_fiber_ts_INACTIVE_6446_4f9dc630eb.value = value_195
+        value_196 = unit_065c0f55de4e.fn_vendor_cordis_src_fiber_ts_Fiber_6691____5da144d001(state)
+        _roots.operands[-1].append(value_196)
+        state.global_vendor_cordis_src_fiber_ts_Fiber_6691____841ba73203.value = value_196
+        value_197 = unit_ce1b27041777.fn_vendor_cordis_src_fiber_ts_t2p_module_re_5282be3b31(state)
         _roots.operands[-1].append(value_197)
-        state.global_vendor_cordis_src_events_ts_EventsServic_830621878d.value = value_197
-        value_198 = unit_b0415463b923.fn_vendor_cordis_src_events_ts_t2p_module_r_0fd6541d4b(state)
-        _roots.operands[-1].append(value_198)
-        state.global_vendor_cordis_src_events_ts_t2p_module_r_3ff1802b16.value = value_198
-        value_199 = unit_d52fb743b474.fn_vendor_cordis_src_events_ts__initializat_b5791a9ef0(state)
-        state.global_vendor_cordis_src_events_ts__initializat_88cac98d7f.value = value_199
-        value_200 = unit_abed5a0c2429.fn_vendor_cordis_src_reflect_ts_RESERVED_WO_e3218007cc(state)
+        state.global_vendor_cordis_src_fiber_ts_t2p_module_re_f7771feba9.value = value_197
+        value_198 = unit_f12dc68dab1e.fn_vendor_cordis_src_fiber_ts__initializati_07ff3ac45c(state)
+        state.global_vendor_cordis_src_fiber_ts__initializati_2a95256698.value = value_198
+        value_199 = unit_d52fb743b474.fn_vendor_cordis_src_events_ts_EventsServic_2a989cf5f1(state)
+        _roots.operands[-1].append(value_199)
+        state.global_vendor_cordis_src_events_ts_EventsServic_830621878d.value = value_199
+        value_200 = unit_b0415463b923.fn_vendor_cordis_src_events_ts_t2p_module_r_0fd6541d4b(state)
         _roots.operands[-1].append(value_200)
-        state.global_vendor_cordis_src_reflect_ts_RESERVED_WO_67b63d6a03.value = value_200
-        value_201 = unit_7e146a847f0c.fn_vendor_cordis_src_reflect_ts_ReflectServ_8d0626c8ae(state)
-        _roots.operands[-1].append(value_201)
-        state.global_vendor_cordis_src_reflect_ts_ReflectServ_86ef75483a.value = value_201
-        value_202 = unit_0318d9b8e7b9.fn_vendor_cordis_src_reflect_ts_t2p_module__9f76f7583b(state)
+        state.global_vendor_cordis_src_events_ts_t2p_module_r_3ff1802b16.value = value_200
+        value_201 = unit_d52fb743b474.fn_vendor_cordis_src_events_ts__initializat_b5791a9ef0(state)
+        state.global_vendor_cordis_src_events_ts__initializat_88cac98d7f.value = value_201
+        value_202 = unit_abed5a0c2429.fn_vendor_cordis_src_reflect_ts_RESERVED_WO_e3218007cc(state)
         _roots.operands[-1].append(value_202)
-        state.global_vendor_cordis_src_reflect_ts_t2p_module__b1f2e03062.value = value_202
-        value_203 = unit_7e146a847f0c.fn_vendor_cordis_src_reflect_ts__initializa_1a8aa3ea50(state)
-        state.global_vendor_cordis_src_reflect_ts__initializa_d20aa8458b.value = value_203
-        value_204 = unit_129ce135bd01.fn_vendor_cordis_src_service_ts_Service_476_2cd5f4ed72(state)
+        state.global_vendor_cordis_src_reflect_ts_RESERVED_WO_67b63d6a03.value = value_202
+        value_203 = unit_7e146a847f0c.fn_vendor_cordis_src_reflect_ts_ReflectServ_8d0626c8ae(state)
+        _roots.operands[-1].append(value_203)
+        state.global_vendor_cordis_src_reflect_ts_ReflectServ_86ef75483a.value = value_203
+        value_204 = unit_0318d9b8e7b9.fn_vendor_cordis_src_reflect_ts_t2p_module__9f76f7583b(state)
         _roots.operands[-1].append(value_204)
-        state.global_vendor_cordis_src_service_ts_Service_476_c22f589115.value = value_204
-        value_205 = unit_129ce135bd01.fn_vendor_cordis_src_service_ts_t2p_module__f2f4dc818c(state)
-        _roots.operands[-1].append(value_205)
-        state.global_vendor_cordis_src_service_ts_t2p_module__959d936dbe.value = value_205
-        value_206 = unit_129ce135bd01.fn_vendor_cordis_src_service_ts__initializa_c33ef41d54(state)
-        state.global_vendor_cordis_src_service_ts__initializa_cc8ae6aa57.value = value_206
-        value_207 = unit_218395ffc2aa.fn_vendor_cordis_src_logger_ts_defaultForma_6309a3e230(state)
+        state.global_vendor_cordis_src_reflect_ts_t2p_module__b1f2e03062.value = value_204
+        value_205 = unit_7e146a847f0c.fn_vendor_cordis_src_reflect_ts__initializa_1a8aa3ea50(state)
+        state.global_vendor_cordis_src_reflect_ts__initializa_d20aa8458b.value = value_205
+        value_206 = unit_129ce135bd01.fn_vendor_cordis_src_service_ts_Service_476_2cd5f4ed72(state)
+        _roots.operands[-1].append(value_206)
+        state.global_vendor_cordis_src_service_ts_Service_476_c22f589115.value = value_206
+        value_207 = unit_129ce135bd01.fn_vendor_cordis_src_service_ts_t2p_module__f2f4dc818c(state)
         _roots.operands[-1].append(value_207)
-        state.global_vendor_cordis_src_logger_ts_defaultForma_cfbddf59f9.value = value_207
-        value_208 = unit_f2361ae0656e.fn_vendor_cordis_src_logger_ts_Logger_2532__0e946a47d7(state)
-        _roots.operands[-1].append(value_208)
-        state.global_vendor_cordis_src_logger_ts_Logger_2532__5d7658f5c6.value = value_208
-        value_209 = unit_f2361ae0656e.fn_vendor_cordis_src_logger_ts_c16_5572___i_b3a64a5eed(state)
+        state.global_vendor_cordis_src_service_ts_t2p_module__959d936dbe.value = value_207
+        value_208 = unit_129ce135bd01.fn_vendor_cordis_src_service_ts__initializa_c33ef41d54(state)
+        state.global_vendor_cordis_src_service_ts__initializa_cc8ae6aa57.value = value_208
+        value_209 = unit_218395ffc2aa.fn_vendor_cordis_src_logger_ts_defaultForma_6309a3e230(state)
         _roots.operands[-1].append(value_209)
-        state.global_vendor_cordis_src_logger_ts_c16_5572____7a17683b34.value = value_209
-        value_210 = unit_f2361ae0656e.fn_vendor_cordis_src_logger_ts_c256_5679____8628a1205b(state)
+        state.global_vendor_cordis_src_logger_ts_defaultForma_cfbddf59f9.value = value_209
+        value_210 = unit_f2361ae0656e.fn_vendor_cordis_src_logger_ts_Logger_2532__0e946a47d7(state)
         _roots.operands[-1].append(value_210)
-        state.global_vendor_cordis_src_logger_ts_c256_5679____35e8d341b7.value = value_210
-        value_211 = unit_f50538ca2d77.fn_vendor_cordis_src_logger_ts_LoggerServic_c5eb15f816(state)
+        state.global_vendor_cordis_src_logger_ts_Logger_2532__5d7658f5c6.value = value_210
+        value_211 = unit_f2361ae0656e.fn_vendor_cordis_src_logger_ts_c16_5572___i_b3a64a5eed(state)
         _roots.operands[-1].append(value_211)
-        state.global_vendor_cordis_src_logger_ts_LoggerServic_271afdca43.value = value_211
-        value_212 = unit_f5cfba8240aa.fn_vendor_cordis_src_logger_ts_t2p_module_r_e29331dd28(state)
+        state.global_vendor_cordis_src_logger_ts_c16_5572____7a17683b34.value = value_211
+        value_212 = unit_f2361ae0656e.fn_vendor_cordis_src_logger_ts_c256_5679____8628a1205b(state)
         _roots.operands[-1].append(value_212)
-        state.global_vendor_cordis_src_logger_ts_t2p_module_r_93d1a98cae.value = value_212
-        value_213 = unit_8072cb8ae5db.fn_vendor_cordis_src_logger_ts__initializat_fd0527ce30(state)
-        state.global_vendor_cordis_src_logger_ts__initializat_5c36df94dc.value = value_213
-        value_214 = unit_14789ed3641d.fn_vendor_cordis_src_registry_ts_RegistrySe_557c23cd98(state)
+        state.global_vendor_cordis_src_logger_ts_c256_5679____35e8d341b7.value = value_212
+        value_213 = unit_f50538ca2d77.fn_vendor_cordis_src_logger_ts_LoggerServic_c5eb15f816(state)
+        _roots.operands[-1].append(value_213)
+        state.global_vendor_cordis_src_logger_ts_LoggerServic_271afdca43.value = value_213
+        value_214 = unit_f5cfba8240aa.fn_vendor_cordis_src_logger_ts_t2p_module_r_e29331dd28(state)
         _roots.operands[-1].append(value_214)
-        state.global_vendor_cordis_src_registry_ts_RegistrySe_3842858bf7.value = value_214
-        value_215 = unit_14789ed3641d.fn_vendor_cordis_src_registry_ts_t2p_module_9a323f351f(state)
-        _roots.operands[-1].append(value_215)
-        state.global_vendor_cordis_src_registry_ts_t2p_module_8ac6f7519d.value = value_215
-        value_216 = unit_14789ed3641d.fn_vendor_cordis_src_registry_ts__initializ_fc0af68ae5(state)
-        state.global_vendor_cordis_src_registry_ts__initializ_f6f2fd7e74.value = value_216
-        value_217 = unit_b9f644c79035.fn_vendor_cordis_src_context_ts_Context_181_44d472da57(state)
+        state.global_vendor_cordis_src_logger_ts_t2p_module_r_93d1a98cae.value = value_214
+        value_215 = unit_8072cb8ae5db.fn_vendor_cordis_src_logger_ts__initializat_fd0527ce30(state)
+        state.global_vendor_cordis_src_logger_ts__initializat_5c36df94dc.value = value_215
+        value_216 = unit_14789ed3641d.fn_vendor_cordis_src_registry_ts_RegistrySe_557c23cd98(state)
+        _roots.operands[-1].append(value_216)
+        state.global_vendor_cordis_src_registry_ts_RegistrySe_3842858bf7.value = value_216
+        value_217 = unit_14789ed3641d.fn_vendor_cordis_src_registry_ts_t2p_module_9a323f351f(state)
         _roots.operands[-1].append(value_217)
-        state.global_vendor_cordis_src_context_ts_Context_181_99630258f0.value = value_217
-        value_218 = unit_b9f644c79035.fn_vendor_cordis_src_context_ts_t2p_module__e7c9b87943(state)
-        _roots.operands[-1].append(value_218)
-        state.global_vendor_cordis_src_context_ts_t2p_module__72920843d9.value = value_218
-        value_219 = unit_b9f644c79035.fn_vendor_cordis_src_context_ts__initializa_3c56ef4e4d(state)
-        state.global_vendor_cordis_src_context_ts__initializa_3e99ff9f38.value = value_219
-        value_220 = unit_8708833b1cd3.fn_vendor_cordis_src_index_ts_t2p_module_re_83ba319fd2(state)
+        state.global_vendor_cordis_src_registry_ts_t2p_module_8ac6f7519d.value = value_217
+        value_218 = unit_14789ed3641d.fn_vendor_cordis_src_registry_ts__initializ_fc0af68ae5(state)
+        state.global_vendor_cordis_src_registry_ts__initializ_f6f2fd7e74.value = value_218
+        value_219 = unit_b9f644c79035.fn_vendor_cordis_src_context_ts_Context_181_44d472da57(state)
+        _roots.operands[-1].append(value_219)
+        state.global_vendor_cordis_src_context_ts_Context_181_99630258f0.value = value_219
+        value_220 = unit_b9f644c79035.fn_vendor_cordis_src_context_ts_t2p_module__e7c9b87943(state)
         _roots.operands[-1].append(value_220)
-        state.global_vendor_cordis_src_index_ts_t2p_module_re_27b59e2664.value = value_220
-        value_221 = unit_8708833b1cd3.fn_vendor_cordis_src_index_ts__initializati_5546366f00(state)
-        state.global_vendor_cordis_src_index_ts__initializati_6aff02b1a7.value = value_221
-        value_222 = unit_1f76fb9e9aca.fn_apps_web_src_node_module_stub_ts_createR_f79926ae99(state)
+        state.global_vendor_cordis_src_context_ts_t2p_module__72920843d9.value = value_220
+        value_221 = unit_b9f644c79035.fn_vendor_cordis_src_context_ts__initializa_3c56ef4e4d(state)
+        state.global_vendor_cordis_src_context_ts__initializa_3e99ff9f38.value = value_221
+        value_222 = unit_8708833b1cd3.fn_vendor_cordis_src_index_ts_t2p_module_re_83ba319fd2(state)
         _roots.operands[-1].append(value_222)
-        state.global_apps_web_src_node_module_stub_ts_createR_28c7e65ccc.value = value_222
-        value_223 = unit_1f76fb9e9aca.fn_apps_web_src_node_module_stub_ts_t2p_mod_c4f134a09a(state)
-        _roots.operands[-1].append(value_223)
-        state.global_apps_web_src_node_module_stub_ts_t2p_mod_23aab808b9.value = value_223
-        value_224 = unit_1f76fb9e9aca.fn_apps_web_src_node_module_stub_ts__initia_aa60529699(state)
-        state.global_apps_web_src_node_module_stub_ts__initia_67d73c2cb9.value = value_224
-        value_225 = unit_98de00645690.fn_vendor_loader_src_internal_ts_t2p_build__eb4b72afd3(state)
+        state.global_vendor_cordis_src_index_ts_t2p_module_re_27b59e2664.value = value_222
+        value_223 = unit_8708833b1cd3.fn_vendor_cordis_src_index_ts__initializati_5546366f00(state)
+        state.global_vendor_cordis_src_index_ts__initializati_6aff02b1a7.value = value_223
+        value_224 = unit_1f76fb9e9aca.fn_apps_web_src_node_module_stub_ts_createR_f79926ae99(state)
+        _roots.operands[-1].append(value_224)
+        state.global_apps_web_src_node_module_stub_ts_createR_28c7e65ccc.value = value_224
+        value_225 = unit_1f76fb9e9aca.fn_apps_web_src_node_module_stub_ts_t2p_mod_c4f134a09a(state)
         _roots.operands[-1].append(value_225)
-        state.global_vendor_loader_src_internal_ts_t2p_build__8b679327fa.value = value_225
-        value_226 = unit_98de00645690.fn_vendor_loader_src_internal_ts_ModuleLoad_f4e0d944ea(state)
-        _roots.operands[-1].append(value_226)
-        state.global_vendor_loader_src_internal_ts_ModuleLoad_cff1e4d5cd.value = value_226
-        value_227 = unit_98de00645690.fn_vendor_loader_src_internal_ts_t2p_module_5e9e882bd0(state)
+        state.global_apps_web_src_node_module_stub_ts_t2p_mod_23aab808b9.value = value_225
+        value_226 = unit_1f76fb9e9aca.fn_apps_web_src_node_module_stub_ts__initia_aa60529699(state)
+        state.global_apps_web_src_node_module_stub_ts__initia_67d73c2cb9.value = value_226
+        value_227 = unit_98de00645690.fn_vendor_loader_src_internal_ts_t2p_build__eb4b72afd3(state)
         _roots.operands[-1].append(value_227)
-        state.global_vendor_loader_src_internal_ts_t2p_module_10cf879f25.value = value_227
-        value_228 = unit_98de00645690.fn_vendor_loader_src_internal_ts__initializ_e9bdaff3a0(state)
-        state.global_vendor_loader_src_internal_ts__initializ_53dbb05600.value = value_228
-        value_229 = unit_8cf71d0a5c1d.fn_______harness_draftmap_5fe3743e_20261227_b81b81d987(state)
+        state.global_vendor_loader_src_internal_ts_t2p_build__8b679327fa.value = value_227
+        value_228 = unit_98de00645690.fn_vendor_loader_src_internal_ts_ModuleLoad_f4e0d944ea(state)
+        _roots.operands[-1].append(value_228)
+        state.global_vendor_loader_src_internal_ts_ModuleLoad_cff1e4d5cd.value = value_228
+        value_229 = unit_98de00645690.fn_vendor_loader_src_internal_ts_t2p_module_5e9e882bd0(state)
         _roots.operands[-1].append(value_229)
-        state.global_______harness_draftmap_5fe3743e_20261227_86eb5a716d.value = value_229
-        value_230 = unit_8cf71d0a5c1d.fn_______harness_draftmap_5fe3743e_20261227_9ca255aa0f(state)
-        _roots.operands[-1].append(value_230)
-        state.global_______harness_draftmap_5fe3743e_20261227_9084d1a4bf.value = value_230
-        value_231 = unit_8cf71d0a5c1d.fn_______harness_draftmap_5fe3743e_20261227_5ea1de71cc(state)
-        state.global_______harness_draftmap_5fe3743e_20261227_450b85090e.value = value_231
-        value_232 = unit_f0ba9b9a908a.fn_vendor_loader_src_config_utils_ts_evalua_5a5a1988b4(state)
+        state.global_vendor_loader_src_internal_ts_t2p_module_10cf879f25.value = value_229
+        value_230 = unit_98de00645690.fn_vendor_loader_src_internal_ts__initializ_e9bdaff3a0(state)
+        state.global_vendor_loader_src_internal_ts__initializ_53dbb05600.value = value_230
+        value_231 = unit_8cf71d0a5c1d.fn_______harness_draftmap_5fe3743e_20261227_b81b81d987(state)
+        _roots.operands[-1].append(value_231)
+        state.global_______harness_draftmap_5fe3743e_20261227_86eb5a716d.value = value_231
+        value_232 = unit_8cf71d0a5c1d.fn_______harness_draftmap_5fe3743e_20261227_9ca255aa0f(state)
         _roots.operands[-1].append(value_232)
-        state.global_vendor_loader_src_config_utils_ts_evalua_21dd96e062.value = value_232
-        value_233 = unit_f0ba9b9a908a.fn_vendor_loader_src_config_utils_ts_EntryV_f21ae9696f(state)
-        _roots.operands[-1].append(value_233)
-        state.global_vendor_loader_src_config_utils_ts_EntryV_d0d4ce3b22.value = value_233
-        value_234 = unit_f0ba9b9a908a.fn_vendor_loader_src_config_utils_ts_t2p_mo_54238387d9(state)
+        state.global_______harness_draftmap_5fe3743e_20261227_9084d1a4bf.value = value_232
+        value_233 = unit_8cf71d0a5c1d.fn_______harness_draftmap_5fe3743e_20261227_5ea1de71cc(state)
+        state.global_______harness_draftmap_5fe3743e_20261227_450b85090e.value = value_233
+        value_234 = unit_f0ba9b9a908a.fn_vendor_loader_src_config_utils_ts_evalua_5a5a1988b4(state)
         _roots.operands[-1].append(value_234)
-        state.global_vendor_loader_src_config_utils_ts_t2p_mo_a45689dff7.value = value_234
-        value_235 = unit_f0ba9b9a908a.fn_vendor_loader_src_config_utils_ts__initi_3c378b34c4(state)
-        state.global_vendor_loader_src_config_utils_ts__initi_8ba55d9f29.value = value_235
-        value_236 = unit_d9c6204afeab.fn_vendor_loader_src_config_group_ts_EntryG_65048b2380(state)
+        state.global_vendor_loader_src_config_utils_ts_evalua_21dd96e062.value = value_234
+        value_235 = unit_f0ba9b9a908a.fn_vendor_loader_src_config_utils_ts_EntryV_f21ae9696f(state)
+        _roots.operands[-1].append(value_235)
+        state.global_vendor_loader_src_config_utils_ts_EntryV_d0d4ce3b22.value = value_235
+        value_236 = unit_f0ba9b9a908a.fn_vendor_loader_src_config_utils_ts_t2p_mo_54238387d9(state)
         _roots.operands[-1].append(value_236)
-        state.global_vendor_loader_src_config_group_ts_EntryG_883dcd0bdc.value = value_236
-        value_237 = unit_55be0e491afa.fn_vendor_loader_src_config_group_ts_Group__009f6395d2(state)
-        _roots.operands[-1].append(value_237)
-        state.global_vendor_loader_src_config_group_ts_Group__5db8eb8afe.value = value_237
-        value_238 = unit_259fa5880ff7.fn_vendor_loader_src_config_group_ts_t2p_mo_2ddfd5d2d7(state)
+        state.global_vendor_loader_src_config_utils_ts_t2p_mo_a45689dff7.value = value_236
+        value_237 = unit_f0ba9b9a908a.fn_vendor_loader_src_config_utils_ts__initi_3c378b34c4(state)
+        state.global_vendor_loader_src_config_utils_ts__initi_8ba55d9f29.value = value_237
+        value_238 = unit_d9c6204afeab.fn_vendor_loader_src_config_group_ts_EntryG_65048b2380(state)
         _roots.operands[-1].append(value_238)
-        state.global_vendor_loader_src_config_group_ts_t2p_mo_0841963b7c.value = value_238
-        value_239 = unit_a08a743a62ea.fn_vendor_loader_src_config_group_ts__initi_1cee57eaa4(state)
-        state.global_vendor_loader_src_config_group_ts__initi_649194291b.value = value_239
-        value_240 = unit_fabee925a72d.fn_vendor_loader_src_resolve_ts_HELPER_FILE_048a785a0d(state)
+        state.global_vendor_loader_src_config_group_ts_EntryG_883dcd0bdc.value = value_238
+        value_239 = unit_55be0e491afa.fn_vendor_loader_src_config_group_ts_Group__009f6395d2(state)
+        _roots.operands[-1].append(value_239)
+        state.global_vendor_loader_src_config_group_ts_Group__5db8eb8afe.value = value_239
+        value_240 = unit_259fa5880ff7.fn_vendor_loader_src_config_group_ts_t2p_mo_2ddfd5d2d7(state)
         _roots.operands[-1].append(value_240)
-        state.global_vendor_loader_src_resolve_ts_HELPER_FILE_e530b8246e.value = value_240
-        value_241 = unit_8cb2786f2d0d.fn_vendor_loader_src_resolve_ts_cache_868___b581a5efe5(state)
-        _roots.operands[-1].append(value_241)
-        state.global_vendor_loader_src_resolve_ts_cache_868___12981c984a.value = value_241
-        value_242 = unit_09df672743ae.fn_vendor_loader_src_resolve_ts_RENAME_RETR_7edc68187b(state)
+        state.global_vendor_loader_src_config_group_ts_t2p_mo_0841963b7c.value = value_240
+        value_241 = unit_a08a743a62ea.fn_vendor_loader_src_config_group_ts__initi_1cee57eaa4(state)
+        state.global_vendor_loader_src_config_group_ts__initi_649194291b.value = value_241
+        value_242 = unit_fabee925a72d.fn_vendor_loader_src_resolve_ts_HELPER_FILE_048a785a0d(state)
         _roots.operands[-1].append(value_242)
-        state.global_vendor_loader_src_resolve_ts_RENAME_RETR_5b984a2e08.value = value_242
-        value_243 = unit_50f65670d49d.fn_vendor_loader_src_resolve_ts_RENAME_BACK_811194fe9f(state)
+        state.global_vendor_loader_src_resolve_ts_HELPER_FILE_e530b8246e.value = value_242
+        value_243 = unit_8cb2786f2d0d.fn_vendor_loader_src_resolve_ts_cache_868___b581a5efe5(state)
         _roots.operands[-1].append(value_243)
-        state.global_vendor_loader_src_resolve_ts_RENAME_BACK_387258543d.value = value_243
-        value_244 = unit_6054ff1ac67d.fn_vendor_loader_src_resolve_ts_t2p_module__25990eeb03(state)
+        state.global_vendor_loader_src_resolve_ts_cache_868___12981c984a.value = value_243
+        value_244 = unit_09df672743ae.fn_vendor_loader_src_resolve_ts_RENAME_RETR_7edc68187b(state)
         _roots.operands[-1].append(value_244)
-        state.global_vendor_loader_src_resolve_ts_t2p_module__b8311084c8.value = value_244
-        value_245 = unit_fabee925a72d.fn_vendor_loader_src_resolve_ts__initializa_75d1c641da(state)
-        state.global_vendor_loader_src_resolve_ts__initializa_5efcae111a.value = value_245
-        value_246 = unit_b3bec980459e.fn_vendor_loader_src_config_tree_ts_driveLe_92f8f1c7ad(state)
+        state.global_vendor_loader_src_resolve_ts_RENAME_RETR_5b984a2e08.value = value_244
+        value_245 = unit_50f65670d49d.fn_vendor_loader_src_resolve_ts_RENAME_BACK_811194fe9f(state)
+        _roots.operands[-1].append(value_245)
+        state.global_vendor_loader_src_resolve_ts_RENAME_BACK_387258543d.value = value_245
+        value_246 = unit_6054ff1ac67d.fn_vendor_loader_src_resolve_ts_t2p_module__25990eeb03(state)
         _roots.operands[-1].append(value_246)
-        state.global_vendor_loader_src_config_tree_ts_driveLe_7b0bf06918.value = value_246
-        value_247 = unit_940be905919c.fn_vendor_loader_src_config_tree_ts_ModuleN_4517d3c338(state)
-        _roots.operands[-1].append(value_247)
-        state.global_vendor_loader_src_config_tree_ts_ModuleN_e331663224.value = value_247
-        value_248 = unit_015e0cf98f5c.fn_vendor_loader_src_config_tree_ts_EntryTr_4b253c4cda(state)
+        state.global_vendor_loader_src_resolve_ts_t2p_module__b8311084c8.value = value_246
+        value_247 = unit_fabee925a72d.fn_vendor_loader_src_resolve_ts__initializa_75d1c641da(state)
+        state.global_vendor_loader_src_resolve_ts__initializa_5efcae111a.value = value_247
+        value_248 = unit_b3bec980459e.fn_vendor_loader_src_config_tree_ts_driveLe_92f8f1c7ad(state)
         _roots.operands[-1].append(value_248)
-        state.global_vendor_loader_src_config_tree_ts_EntryTr_9c76d05a2c.value = value_248
-        value_249 = unit_b3bec980459e.fn_vendor_loader_src_config_tree_ts_t2p_mod_3d2338197a(state)
+        state.global_vendor_loader_src_config_tree_ts_driveLe_7b0bf06918.value = value_248
+        value_249 = unit_940be905919c.fn_vendor_loader_src_config_tree_ts_ModuleN_4517d3c338(state)
         _roots.operands[-1].append(value_249)
-        state.global_vendor_loader_src_config_tree_ts_t2p_mod_8c1547b360.value = value_249
-        value_250 = unit_0562ff66fac8.fn_vendor_loader_src_config_tree_ts__initia_3c4e23e9a0(state)
-        state.global_vendor_loader_src_config_tree_ts__initia_aba8e900c3.value = value_250
-        value_251 = unit_b6c9d80ab5be.fn_vendor_loader_src_config_diff_ts_t2p_mod_c1f27c58a7(state)
+        state.global_vendor_loader_src_config_tree_ts_ModuleN_e331663224.value = value_249
+        value_250 = unit_015e0cf98f5c.fn_vendor_loader_src_config_tree_ts_EntryTr_4b253c4cda(state)
+        _roots.operands[-1].append(value_250)
+        state.global_vendor_loader_src_config_tree_ts_EntryTr_9c76d05a2c.value = value_250
+        value_251 = unit_b3bec980459e.fn_vendor_loader_src_config_tree_ts_t2p_mod_3d2338197a(state)
         _roots.operands[-1].append(value_251)
-        state.global_vendor_loader_src_config_diff_ts_t2p_mod_9a546c0f71.value = value_251
-        value_252 = unit_b6c9d80ab5be.fn_vendor_loader_src_config_diff_ts__initia_088f8939b1(state)
-        state.global_vendor_loader_src_config_diff_ts__initia_531808a507.value = value_252
-        value_253 = unit_40369aa6799f.fn_vendor_loader_src_config_entry_ts_Entry__8c73833f02(state)
+        state.global_vendor_loader_src_config_tree_ts_t2p_mod_8c1547b360.value = value_251
+        value_252 = unit_0562ff66fac8.fn_vendor_loader_src_config_tree_ts__initia_3c4e23e9a0(state)
+        state.global_vendor_loader_src_config_tree_ts__initia_aba8e900c3.value = value_252
+        value_253 = unit_b6c9d80ab5be.fn_vendor_loader_src_config_diff_ts_t2p_mod_c1f27c58a7(state)
         _roots.operands[-1].append(value_253)
-        state.global_vendor_loader_src_config_entry_ts_Entry__e5ad9c4023.value = value_253
-        value_254 = unit_2ba5cc3acfc5.fn_vendor_loader_src_config_entry_ts_t2p_mo_76b1662fa2(state)
-        _roots.operands[-1].append(value_254)
-        state.global_vendor_loader_src_config_entry_ts_t2p_mo_d3ca4d3e8b.value = value_254
-        value_255 = unit_fab99a42d54c.fn_vendor_loader_src_config_entry_ts__initi_519189bab5(state)
-        state.global_vendor_loader_src_config_entry_ts__initi_11055954db.value = value_255
-        value_256 = unit_dde71f1f5d0a.fn_vendor_loader_src_config_isolate_ts_Real_c0734a1a3e(state)
+        state.global_vendor_loader_src_config_diff_ts_t2p_mod_9a546c0f71.value = value_253
+        value_254 = unit_b6c9d80ab5be.fn_vendor_loader_src_config_diff_ts__initia_088f8939b1(state)
+        state.global_vendor_loader_src_config_diff_ts__initia_531808a507.value = value_254
+        value_255 = unit_40369aa6799f.fn_vendor_loader_src_config_entry_ts_Entry__8c73833f02(state)
+        _roots.operands[-1].append(value_255)
+        state.global_vendor_loader_src_config_entry_ts_Entry__e5ad9c4023.value = value_255
+        value_256 = unit_2ba5cc3acfc5.fn_vendor_loader_src_config_entry_ts_t2p_mo_76b1662fa2(state)
         _roots.operands[-1].append(value_256)
-        state.global_vendor_loader_src_config_isolate_ts_Real_8d868fd72a.value = value_256
-        value_257 = unit_d991cce2623a.fn_vendor_loader_src_config_isolate_ts_Loca_6e71457c3b(state)
-        _roots.operands[-1].append(value_257)
-        state.global_vendor_loader_src_config_isolate_ts_Loca_774eeb3b0a.value = value_257
-        value_258 = unit_d7066306e858.fn_vendor_loader_src_config_isolate_ts_Glob_ca7939c870(state)
+        state.global_vendor_loader_src_config_entry_ts_t2p_mo_d3ca4d3e8b.value = value_256
+        value_257 = unit_fab99a42d54c.fn_vendor_loader_src_config_entry_ts__initi_519189bab5(state)
+        state.global_vendor_loader_src_config_entry_ts__initi_11055954db.value = value_257
+        value_258 = unit_dde71f1f5d0a.fn_vendor_loader_src_config_isolate_ts_Real_c0734a1a3e(state)
         _roots.operands[-1].append(value_258)
-        state.global_vendor_loader_src_config_isolate_ts_Glob_e88c889800.value = value_258
-        value_259 = unit_d991cce2623a.fn_vendor_loader_src_config_isolate_ts_t2p__b52e472e38(state)
+        state.global_vendor_loader_src_config_isolate_ts_Real_8d868fd72a.value = value_258
+        value_259 = unit_d991cce2623a.fn_vendor_loader_src_config_isolate_ts_Loca_6e71457c3b(state)
         _roots.operands[-1].append(value_259)
-        state.global_vendor_loader_src_config_isolate_ts_t2p__31e2430248.value = value_259
-        value_260 = unit_1fbbf905b949.fn_vendor_loader_src_config_isolate_ts__ini_3c8b376590(state)
-        state.global_vendor_loader_src_config_isolate_ts__ini_35ecf5a03f.value = value_260
-        value_261 = unit_67d294ad5d03.fn_vendor_loader_src_index_ts_Loader_2737___984aa92f3f(state)
+        state.global_vendor_loader_src_config_isolate_ts_Loca_774eeb3b0a.value = value_259
+        value_260 = unit_d7066306e858.fn_vendor_loader_src_config_isolate_ts_Glob_ca7939c870(state)
+        _roots.operands[-1].append(value_260)
+        state.global_vendor_loader_src_config_isolate_ts_Glob_e88c889800.value = value_260
+        value_261 = unit_d991cce2623a.fn_vendor_loader_src_config_isolate_ts_t2p__b52e472e38(state)
         _roots.operands[-1].append(value_261)
-        state.global_vendor_loader_src_index_ts_Loader_2737___21c8043d1d.value = value_261
-        value_262 = unit_67d294ad5d03.fn_vendor_loader_src_index_ts_t2p_default_e_3179eeda8b(state)
-        _roots.operands[-1].append(value_262)
-        state.global_vendor_loader_src_index_ts_t2p_default_e_dda9349721.value = value_262
-        value_263 = unit_67d294ad5d03.fn_vendor_loader_src_index_ts_t2p_module_re_e98f77011f(state)
+        state.global_vendor_loader_src_config_isolate_ts_t2p__31e2430248.value = value_261
+        value_262 = unit_1fbbf905b949.fn_vendor_loader_src_config_isolate_ts__ini_3c8b376590(state)
+        state.global_vendor_loader_src_config_isolate_ts__ini_35ecf5a03f.value = value_262
+        value_263 = unit_67d294ad5d03.fn_vendor_loader_src_index_ts_Loader_2737___984aa92f3f(state)
         _roots.operands[-1].append(value_263)
-        state.global_vendor_loader_src_index_ts_t2p_module_re_416afaca93.value = value_263
-        value_264 = unit_67d294ad5d03.fn_vendor_loader_src_index_ts__initializati_b1b1764ea5(state)
-        state.global_vendor_loader_src_index_ts__initializati_0419f0c3b2.value = value_264
-        value_265 = unit_680ca2b4839a.fn_packages_client_web_src_loader_status_ts_6d405880c8(state)
+        state.global_vendor_loader_src_index_ts_Loader_2737___21c8043d1d.value = value_263
+        value_264 = unit_67d294ad5d03.fn_vendor_loader_src_index_ts_t2p_default_e_3179eeda8b(state)
+        _roots.operands[-1].append(value_264)
+        state.global_vendor_loader_src_index_ts_t2p_default_e_dda9349721.value = value_264
+        value_265 = unit_67d294ad5d03.fn_vendor_loader_src_index_ts_t2p_module_re_e98f77011f(state)
         _roots.operands[-1].append(value_265)
-        state.global_packages_client_web_src_loader_status_ts_8b7c37488d.value = value_265
-        value_266 = unit_680ca2b4839a.fn_packages_client_web_src_loader_status_ts_f481834ed6(state)
-        _roots.operands[-1].append(value_266)
-        state.global_packages_client_web_src_loader_status_ts_99a20eb127.value = value_266
-        value_267 = unit_680ca2b4839a.fn_packages_client_web_src_loader_status_ts_ab3b57e492(state)
+        state.global_vendor_loader_src_index_ts_t2p_module_re_416afaca93.value = value_265
+        value_266 = unit_67d294ad5d03.fn_vendor_loader_src_index_ts__initializati_b1b1764ea5(state)
+        state.global_vendor_loader_src_index_ts__initializati_0419f0c3b2.value = value_266
+        value_267 = unit_680ca2b4839a.fn_packages_client_web_src_loader_status_ts_6d405880c8(state)
         _roots.operands[-1].append(value_267)
-        state.global_packages_client_web_src_loader_status_ts_e4659bac62.value = value_267
-        value_268 = unit_680ca2b4839a.fn_packages_client_web_src_loader_status_ts_ddbc3db81c(state)
-        state.global_packages_client_web_src_loader_status_ts_884a72b4fd.value = value_268
-        value_269 = unit_38893bb4b46f.fn_packages_client_web_src_boot_client_ts_r_e5e65dd2fc(state)
+        state.global_packages_client_web_src_loader_status_ts_8b7c37488d.value = value_267
+        value_268 = unit_680ca2b4839a.fn_packages_client_web_src_loader_status_ts_f481834ed6(state)
+        _roots.operands[-1].append(value_268)
+        state.global_packages_client_web_src_loader_status_ts_99a20eb127.value = value_268
+        value_269 = unit_680ca2b4839a.fn_packages_client_web_src_loader_status_ts_ab3b57e492(state)
         _roots.operands[-1].append(value_269)
-        state.global_packages_client_web_src_boot_client_ts_r_6fcc22ec10.value = value_269
-        value_270 = unit_71f191ac0b89.fn_packages_client_web_src_boot_client_ts_t_196c695b9d(state)
-        _roots.operands[-1].append(value_270)
-        state.global_packages_client_web_src_boot_client_ts_t_32a2918cad.value = value_270
-        value_271 = unit_e1a6172a35cc.fn_packages_client_web_src_boot_client_ts___c28d82013e(state)
-        state.global_packages_client_web_src_boot_client_ts___6b4057fc04.value = value_271
-        value_272 = unit_e7460e670f93.fn_t2p_css_e6699339fb1f5f83c1a886921499ba0c_4161fde4d4(state)
+        state.global_packages_client_web_src_loader_status_ts_e4659bac62.value = value_269
+        value_270 = unit_680ca2b4839a.fn_packages_client_web_src_loader_status_ts_ddbc3db81c(state)
+        state.global_packages_client_web_src_loader_status_ts_884a72b4fd.value = value_270
+        value_271 = unit_38893bb4b46f.fn_packages_client_web_src_boot_client_ts_r_e5e65dd2fc(state)
+        _roots.operands[-1].append(value_271)
+        state.global_packages_client_web_src_boot_client_ts_r_6fcc22ec10.value = value_271
+        value_272 = unit_71f191ac0b89.fn_packages_client_web_src_boot_client_ts_t_196c695b9d(state)
         _roots.operands[-1].append(value_272)
-        state.global_t2p_css_e6699339fb1f5f83c1a886921499ba0c_b64a68accc.value = value_272
-        value_273 = unit_570d2b67ab79.fn_packages_client_web_src_boot_page_ts_Boo_d239d7018c(state)
-        _roots.operands[-1].append(value_273)
-        state.global_packages_client_web_src_boot_page_ts_Boo_4c57020885.value = value_273
-        value_274 = unit_570d2b67ab79.fn_packages_client_web_src_boot_page_ts_t2p_a4ef7a95e5(state)
+        state.global_packages_client_web_src_boot_client_ts_t_32a2918cad.value = value_272
+        value_273 = unit_e1a6172a35cc.fn_packages_client_web_src_boot_client_ts___c28d82013e(state)
+        state.global_packages_client_web_src_boot_client_ts___6b4057fc04.value = value_273
+        value_274 = unit_e7460e670f93.fn_t2p_css_e6699339fb1f5f83c1a886921499ba0c_4161fde4d4(state)
         _roots.operands[-1].append(value_274)
-        state.global_packages_client_web_src_boot_page_ts_t2p_d51c61a568.value = value_274
-        value_275 = unit_570d2b67ab79.fn_packages_client_web_src_boot_page_ts__in_8a86e6f1e3(state)
-        state.global_packages_client_web_src_boot_page_ts__in_8de3244aeb.value = value_275
-        value_276 = unit_9c5df2260528.fn_packages_client_web_src_mount_ts_t2p_mod_3978921e51(state)
+        state.global_t2p_css_e6699339fb1f5f83c1a886921499ba0c_b64a68accc.value = value_274
+        value_275 = unit_570d2b67ab79.fn_packages_client_web_src_boot_page_ts_Boo_d239d7018c(state)
+        _roots.operands[-1].append(value_275)
+        state.global_packages_client_web_src_boot_page_ts_Boo_4c57020885.value = value_275
+        value_276 = unit_570d2b67ab79.fn_packages_client_web_src_boot_page_ts_t2p_a4ef7a95e5(state)
         _roots.operands[-1].append(value_276)
-        state.global_packages_client_web_src_mount_ts_t2p_mod_f5d82ddd96.value = value_276
-        value_277 = unit_9c5df2260528.fn_packages_client_web_src_mount_ts__initia_b464b48d8f(state)
-        state.global_packages_client_web_src_mount_ts__initia_330ab3fe0b.value = value_277
-        value_278 = unit_8503b917afb1.fn_packages_client_store_lib_index_js____ds_a22ebc8c73(state)
+        state.global_packages_client_web_src_boot_page_ts_t2p_d51c61a568.value = value_276
+        value_277 = unit_570d2b67ab79.fn_packages_client_web_src_boot_page_ts__in_8a86e6f1e3(state)
+        state.global_packages_client_web_src_boot_page_ts__in_8de3244aeb.value = value_277
+        value_278 = unit_9c5df2260528.fn_packages_client_web_src_mount_ts_t2p_mod_3978921e51(state)
         _roots.operands[-1].append(value_278)
-        state.global_packages_client_store_lib_index_js____ds_7889e99493.value = value_278
-        value_279 = unit_36328be6458a.fn_packages_client_store_lib_index_js_t2p_m_d836d6bb4f(state)
-        _roots.operands[-1].append(value_279)
-        state.global_packages_client_store_lib_index_js_t2p_m_7d094b72ab.value = value_279
-        value_280 = unit_8503b917afb1.fn_packages_client_store_lib_index_js__init_71dfac5a51(state)
-        state.global_packages_client_store_lib_index_js__init_eb5f62b782.value = value_280
-        value_281 = unit_f0d83459cae0.fn_packages_client_web_src_platform_ts_PLAT_0970e0f525(state)
+        state.global_packages_client_web_src_mount_ts_t2p_mod_f5d82ddd96.value = value_278
+        value_279 = unit_9c5df2260528.fn_packages_client_web_src_mount_ts__initia_b464b48d8f(state)
+        state.global_packages_client_web_src_mount_ts__initia_330ab3fe0b.value = value_279
+        value_280 = unit_8503b917afb1.fn_packages_client_store_lib_index_js____ds_a22ebc8c73(state)
+        _roots.operands[-1].append(value_280)
+        state.global_packages_client_store_lib_index_js____ds_7889e99493.value = value_280
+        value_281 = unit_36328be6458a.fn_packages_client_store_lib_index_js_t2p_m_d836d6bb4f(state)
         _roots.operands[-1].append(value_281)
-        state.global_packages_client_web_src_platform_ts_PLAT_11a5ddd1d5.value = value_281
-        value_282 = unit_f0d83459cae0.fn_packages_client_web_src_platform_ts_STAT_0112cb2028(state)
-        _roots.operands[-1].append(value_282)
-        state.global_packages_client_web_src_platform_ts_STAT_3955dcadab.value = value_282
-        value_283 = unit_f0d83459cae0.fn_packages_client_web_src_platform_ts_PREL_c98ecfd47a(state)
+        state.global_packages_client_store_lib_index_js_t2p_m_7d094b72ab.value = value_281
+        value_282 = unit_8503b917afb1.fn_packages_client_store_lib_index_js__init_71dfac5a51(state)
+        state.global_packages_client_store_lib_index_js__init_eb5f62b782.value = value_282
+        value_283 = unit_f0d83459cae0.fn_packages_client_web_src_platform_ts_PLAT_0970e0f525(state)
         _roots.operands[-1].append(value_283)
-        state.global_packages_client_web_src_platform_ts_PREL_2d0ee5be95.value = value_283
-        value_284 = unit_f0d83459cae0.fn_packages_client_web_src_platform_ts_t2p__48ad138162(state)
+        state.global_packages_client_web_src_platform_ts_PLAT_11a5ddd1d5.value = value_283
+        value_284 = unit_f0d83459cae0.fn_packages_client_web_src_platform_ts_STAT_0112cb2028(state)
         _roots.operands[-1].append(value_284)
-        state.global_packages_client_web_src_platform_ts_t2p__93f78ffba7.value = value_284
-        value_285 = unit_f0d83459cae0.fn_packages_client_web_src_platform_ts__ini_f39e570753(state)
-        state.global_packages_client_web_src_platform_ts__ini_8fd3d0cdad.value = value_285
-        value_286 = unit_7f5e3bef4316.fn_packages_client_web_src_seed_ts_t2p_modu_34161729f6(state)
+        state.global_packages_client_web_src_platform_ts_STAT_3955dcadab.value = value_284
+        value_285 = unit_f0d83459cae0.fn_packages_client_web_src_platform_ts_PREL_c98ecfd47a(state)
+        _roots.operands[-1].append(value_285)
+        state.global_packages_client_web_src_platform_ts_PREL_2d0ee5be95.value = value_285
+        value_286 = unit_f0d83459cae0.fn_packages_client_web_src_platform_ts_t2p__48ad138162(state)
         _roots.operands[-1].append(value_286)
-        state.global_packages_client_web_src_seed_ts_t2p_modu_cfb692a36b.value = value_286
-        value_287 = unit_7f5e3bef4316.fn_packages_client_web_src_seed_ts__initial_0990e5225c(state)
-        state.global_packages_client_web_src_seed_ts__initial_4f04730439.value = value_287
-        value_288 = unit_5f09182f196e.fn_packages_client_web_src_window_drag_regi_837e91f8aa(state)
+        state.global_packages_client_web_src_platform_ts_t2p__93f78ffba7.value = value_286
+        value_287 = unit_f0d83459cae0.fn_packages_client_web_src_platform_ts__ini_f39e570753(state)
+        state.global_packages_client_web_src_platform_ts__ini_8fd3d0cdad.value = value_287
+        value_288 = unit_7f5e3bef4316.fn_packages_client_web_src_seed_ts_t2p_modu_34161729f6(state)
         _roots.operands[-1].append(value_288)
-        state.global_packages_client_web_src_window_drag_regi_e2fe69e513.value = value_288
-        value_289 = unit_5f09182f196e.fn_packages_client_web_src_window_drag_regi_9fd7c02dd6(state)
-        _roots.operands[-1].append(value_289)
-        state.global_packages_client_web_src_window_drag_regi_5f799400ee.value = value_289
-        value_290 = unit_5f09182f196e.fn_packages_client_web_src_window_drag_regi_2c28681411(state)
+        state.global_packages_client_web_src_seed_ts_t2p_modu_cfb692a36b.value = value_288
+        value_289 = unit_7f5e3bef4316.fn_packages_client_web_src_seed_ts__initial_0990e5225c(state)
+        state.global_packages_client_web_src_seed_ts__initial_4f04730439.value = value_289
+        value_290 = unit_5f09182f196e.fn_packages_client_web_src_window_drag_regi_837e91f8aa(state)
         _roots.operands[-1].append(value_290)
-        state.global_packages_client_web_src_window_drag_regi_d88a27cd3c.value = value_290
-        value_291 = unit_5f09182f196e.fn_packages_client_web_src_window_drag_regi_1dc30e9e02(state)
+        state.global_packages_client_web_src_window_drag_regi_e2fe69e513.value = value_290
+        value_291 = unit_5f09182f196e.fn_packages_client_web_src_window_drag_regi_9fd7c02dd6(state)
         _roots.operands[-1].append(value_291)
-        state.global_packages_client_web_src_window_drag_regi_bba796d2d1.value = value_291
-        value_292 = unit_5f09182f196e.fn_packages_client_web_src_window_drag_regi_8bdf8fe051(state)
-        state.global_packages_client_web_src_window_drag_regi_63e4c2e990.value = value_292
-        value_293 = unit_f7c13dabac4e.fn_packages_client_web_src_window_drag_reca_f966d4fc2d(state)
+        state.global_packages_client_web_src_window_drag_regi_5f799400ee.value = value_291
+        value_292 = unit_5f09182f196e.fn_packages_client_web_src_window_drag_regi_2c28681411(state)
+        _roots.operands[-1].append(value_292)
+        state.global_packages_client_web_src_window_drag_regi_d88a27cd3c.value = value_292
+        value_293 = unit_5f09182f196e.fn_packages_client_web_src_window_drag_regi_1dc30e9e02(state)
         _roots.operands[-1].append(value_293)
-        state.global_packages_client_web_src_window_drag_reca_8f9ff36351.value = value_293
-        value_294 = unit_f7c13dabac4e.fn_packages_client_web_src_window_drag_reca_c560bdc085(state)
-        _roots.operands[-1].append(value_294)
-        state.global_packages_client_web_src_window_drag_reca_16dea51123.value = value_294
-        value_295 = unit_f7c13dabac4e.fn_packages_client_web_src_window_drag_reca_5a3dec5bf8(state)
+        state.global_packages_client_web_src_window_drag_regi_bba796d2d1.value = value_293
+        value_294 = unit_5f09182f196e.fn_packages_client_web_src_window_drag_regi_8bdf8fe051(state)
+        state.global_packages_client_web_src_window_drag_regi_63e4c2e990.value = value_294
+        value_295 = unit_f7c13dabac4e.fn_packages_client_web_src_window_drag_reca_f966d4fc2d(state)
         _roots.operands[-1].append(value_295)
-        state.global_packages_client_web_src_window_drag_reca_2bcffdbe4e.value = value_295
-        value_296 = unit_f7c13dabac4e.fn_packages_client_web_src_window_drag_reca_c722077cb4(state)
+        state.global_packages_client_web_src_window_drag_reca_8f9ff36351.value = value_295
+        value_296 = unit_f7c13dabac4e.fn_packages_client_web_src_window_drag_reca_c560bdc085(state)
         _roots.operands[-1].append(value_296)
-        state.global_packages_client_web_src_window_drag_reca_e7ab97e7f0.value = value_296
-        value_297 = unit_f7c13dabac4e.fn_packages_client_web_src_window_drag_reca_672a85a65b(state)
-        state.global_packages_client_web_src_window_drag_reca_422f0d600d.value = value_297
-        value_298 = unit_4fe7429eef46.fn_t2p_css_06d1c672735a62231efb476e8a8c1702_55cffafd3b(state)
+        state.global_packages_client_web_src_window_drag_reca_16dea51123.value = value_296
+        value_297 = unit_f7c13dabac4e.fn_packages_client_web_src_window_drag_reca_5a3dec5bf8(state)
+        _roots.operands[-1].append(value_297)
+        state.global_packages_client_web_src_window_drag_reca_2bcffdbe4e.value = value_297
+        value_298 = unit_f7c13dabac4e.fn_packages_client_web_src_window_drag_reca_c722077cb4(state)
         _roots.operands[-1].append(value_298)
-        state.global_t2p_css_06d1c672735a62231efb476e8a8c1702_bc0e7953a0.value = value_298
-        value_299 = unit_b90ca878708d.fn_packages_client_web_src_boot_ts_AppWebEn_34f25979d5(state)
-        _roots.operands[-1].append(value_299)
-        state.global_packages_client_web_src_boot_ts_AppWebEn_b559bfdf3b.value = value_299
-        value_300 = unit_6dba4ea30aa8.fn_packages_client_web_src_boot_ts_t2p_modu_82e62f3b9e(state)
+        state.global_packages_client_web_src_window_drag_reca_e7ab97e7f0.value = value_298
+        value_299 = unit_f7c13dabac4e.fn_packages_client_web_src_window_drag_reca_672a85a65b(state)
+        state.global_packages_client_web_src_window_drag_reca_422f0d600d.value = value_299
+        value_300 = unit_4fe7429eef46.fn_t2p_css_06d1c672735a62231efb476e8a8c1702_55cffafd3b(state)
         _roots.operands[-1].append(value_300)
-        state.global_packages_client_web_src_boot_ts_t2p_modu_3733135614.value = value_300
-        value_301 = unit_ff604e797b52.fn_packages_client_web_src_boot_ts__initial_4e60e9c8ce(state)
-        state.global_packages_client_web_src_boot_ts__initial_71e0044d39.value = value_301
-        value_302 = unit_878443450893.fn_packages_client_web_src_apply_injections_13e324102c(state)
+        state.global_t2p_css_06d1c672735a62231efb476e8a8c1702_bc0e7953a0.value = value_300
+        value_301 = unit_b90ca878708d.fn_packages_client_web_src_boot_ts_AppWebEn_34f25979d5(state)
+        _roots.operands[-1].append(value_301)
+        state.global_packages_client_web_src_boot_ts_AppWebEn_b559bfdf3b.value = value_301
+        value_302 = unit_6dba4ea30aa8.fn_packages_client_web_src_boot_ts_t2p_modu_82e62f3b9e(state)
         _roots.operands[-1].append(value_302)
-        state.global_packages_client_web_src_apply_injections_0e4f76a84a.value = value_302
-        value_303 = unit_878443450893.fn_packages_client_web_src_apply_injections_f37db41602(state)
-        state.global_packages_client_web_src_apply_injections_f04fb3d8d5.value = value_303
-        value_304 = unit_6848f9fdaa5d.fn_packages_client_web_src_index_ts_t2p_mod_64218b1c29(state)
+        state.global_packages_client_web_src_boot_ts_t2p_modu_3733135614.value = value_302
+        value_303 = unit_ff604e797b52.fn_packages_client_web_src_boot_ts__initial_4e60e9c8ce(state)
+        state.global_packages_client_web_src_boot_ts__initial_71e0044d39.value = value_303
+        value_304 = unit_878443450893.fn_packages_client_web_src_apply_injections_13e324102c(state)
         _roots.operands[-1].append(value_304)
-        state.global_packages_client_web_src_index_ts_t2p_mod_89edb2e9f0.value = value_304
-        value_305 = unit_6848f9fdaa5d.fn_packages_client_web_src_index_ts__initia_045fd7f69a(state)
-        state.global_packages_client_web_src_index_ts__initia_06c4ef9e7e.value = value_305
-        value_306 = unit_91049fe1db08.fn_boot_0_script_mjs_t2p_module_record___in_bce0da1a11(state)
+        state.global_packages_client_web_src_apply_injections_0e4f76a84a.value = value_304
+        value_305 = unit_878443450893.fn_packages_client_web_src_apply_injections_f37db41602(state)
+        state.global_packages_client_web_src_apply_injections_f04fb3d8d5.value = value_305
+        value_306 = unit_6848f9fdaa5d.fn_packages_client_web_src_index_ts_t2p_mod_64218b1c29(state)
         _roots.operands[-1].append(value_306)
-        state.global_boot_0_script_mjs_t2p_module_record____49802d15f5.value = value_306
-        value_307 = unit_91049fe1db08.fn_boot_0_script_mjs__initialization_cell___c6afc2f872(state)
-        state.global_boot_0_script_mjs__initialization_cell___052f118bec.value = value_307
-        value_308 = unit_a1c2deaa9dde.fn_boot_1_script_src_mjs_t2p_module_record__966aa2f54d(state)
+        state.global_packages_client_web_src_index_ts_t2p_mod_89edb2e9f0.value = value_306
+        value_307 = unit_6848f9fdaa5d.fn_packages_client_web_src_index_ts__initia_045fd7f69a(state)
+        state.global_packages_client_web_src_index_ts__initia_06c4ef9e7e.value = value_307
+        value_308 = unit_91049fe1db08.fn_boot_0_script_mjs_t2p_module_record___in_bce0da1a11(state)
         _roots.operands[-1].append(value_308)
-        state.global_boot_1_script_src_mjs_t2p_module_record__9ead9488b2.value = value_308
-        value_309 = unit_2a1fc5025fbf.fn_boot_1_script_src_mjs__initialization_ce_09d11f64bc(state)
-        state.global_boot_1_script_src_mjs__initialization_ce_078696c4fd.value = value_309
-        value_310 = unit_fb9171952b47.fn_boot_2_global_mjs_t2p_module_record___in_f8dc4dc2c5(state)
+        state.global_boot_0_script_mjs_t2p_module_record____49802d15f5.value = value_308
+        value_309 = unit_91049fe1db08.fn_boot_0_script_mjs__initialization_cell___c6afc2f872(state)
+        state.global_boot_0_script_mjs__initialization_cell___052f118bec.value = value_309
+        value_310 = unit_a1c2deaa9dde.fn_boot_1_script_src_mjs_t2p_module_record__966aa2f54d(state)
         _roots.operands[-1].append(value_310)
-        state.global_boot_2_global_mjs_t2p_module_record____c63ab7a6f5.value = value_310
-        value_311 = unit_fb9171952b47.fn_boot_2_global_mjs__initialization_cell___e307542d8d(state)
-        state.global_boot_2_global_mjs__initialization_cell___9e236bb6c6.value = value_311
-        value_312 = unit_b70bec4e12f7.fn_apps_web_src_main_ts_desktop_389___initi_045c2640be(state)
+        state.global_boot_1_script_src_mjs_t2p_module_record__9ead9488b2.value = value_310
+        value_311 = unit_2a1fc5025fbf.fn_boot_1_script_src_mjs__initialization_ce_09d11f64bc(state)
+        state.global_boot_1_script_src_mjs__initialization_ce_078696c4fd.value = value_311
+        value_312 = unit_fb9171952b47.fn_boot_2_global_mjs_t2p_module_record___in_f8dc4dc2c5(state)
         _roots.operands[-1].append(value_312)
-        state.global_apps_web_src_main_ts_desktop_389____5f6ca0c983.value = value_312
-        value_313 = unit_b70bec4e12f7.fn_apps_web_src_main_ts_reportFailure_454___88ce4ec52b(state)
-        _roots.operands[-1].append(value_313)
-        state.global_apps_web_src_main_ts_reportFailure_454___1c95c2187f.value = value_313
-        value_314 = unit_b70bec4e12f7.fn_apps_web_src_main_ts_t2p_module_record___94f8d4fe4a(state)
+        state.global_boot_2_global_mjs_t2p_module_record____c63ab7a6f5.value = value_312
+        value_313 = unit_fb9171952b47.fn_boot_2_global_mjs__initialization_cell___e307542d8d(state)
+        state.global_boot_2_global_mjs__initialization_cell___9e236bb6c6.value = value_313
+        value_314 = unit_36522bb3f655.fn_resource_0_mjs_t2p_module_record___initi_7999263dc3(state)
         _roots.operands[-1].append(value_314)
-        state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7.value = value_314
-        value_315 = unit_b70bec4e12f7.fn_apps_web_src_main_ts__initialization_cel_8f56683f8b(state)
-        state.global_apps_web_src_main_ts__initialization_cel_f4cf18fbb3.value = value_315
-        value_316 = unit_2937b0e65c54.fn_browser_replay_driver__startup__initiali_395ddb9abb(state)
-        state.global_browser_replay_driver__startup__initiali_d7bb474231.value = value_316
+        state.global_resource_0_mjs_t2p_module_record____0362386b04.value = value_314
+        value_315 = unit_ea6b3ecffbf5.fn_resource_0_mjs__initialization_cell____i_7809260fd4(state)
+        state.global_resource_0_mjs__initialization_cell_____efa7661cbf.value = value_315
+        value_316 = unit_b70bec4e12f7.fn_apps_web_src_main_ts_desktop_389___initi_045c2640be(state)
+        _roots.operands[-1].append(value_316)
+        state.global_apps_web_src_main_ts_desktop_389____5f6ca0c983.value = value_316
+        value_317 = unit_b70bec4e12f7.fn_apps_web_src_main_ts_reportFailure_454___88ce4ec52b(state)
+        _roots.operands[-1].append(value_317)
+        state.global_apps_web_src_main_ts_reportFailure_454___1c95c2187f.value = value_317
+        value_318 = unit_b70bec4e12f7.fn_apps_web_src_main_ts_t2p_module_record___94f8d4fe4a(state)
+        _roots.operands[-1].append(value_318)
+        state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7.value = value_318
+        value_319 = unit_b70bec4e12f7.fn_apps_web_src_main_ts__initialization_cel_8f56683f8b(state)
+        state.global_apps_web_src_main_ts__initialization_cel_f4cf18fbb3.value = value_319
+        value_320 = unit_2937b0e65c54.fn_browser_replay_driver__startup__initiali_395ddb9abb(state)
+        state.global_browser_replay_driver__startup__initiali_d7bb474231.value = value_320
 
 def _initialize(state):
     with state._lock:

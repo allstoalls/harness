@@ -3,6 +3,7 @@ from pcc_js.runtime.units.runtime_source import source_import_4de96d46a3 as unit
 from pcc_web.runtime.units.runtime_source import css_data_1ac2b14d57 as unit_0e067794d24b
 from pcc_js.runtime.units.runtime_source import module_exports_bf3d6de1a5 as unit_5f1acd6a945c
 from pcc_js.runtime.units.runtime_source.promise_6d7e9f3ef8 import types as unit_65cf4c55b078
+from harness._translated.units.apps.web.bootstrap.resource_0_db51a99638 import types as unit_7c31b37bd0b6
 from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
 from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
 from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
@@ -42,6 +43,50 @@ def _store_062cc0f1afef0c(previous, value):
 
 def _equal_062cc0f1afef0c(left, right):
     return left == right
+
+def _zero_383c960a03b6f9():
+    return unit_7c31b37bd0b6.Type_resource_0_mjs_t2p_switch_break_4085____53aec8936f._empty_0
+
+def _copy_383c960a03b6f9(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_383c960a03b6f9(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_383c960a03b6f9(previous, value):
+    return value
+
+def _equal_383c960a03b6f9(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
 
 def _zero_7bc36148b89082():
     return unit_a28d0c353178.Type_t2p_rt_async_ts_JsAsyncCompletion_1729___f536a4c9a4(0, [_Cell(_zero_33e0dd155dffea()), _Cell(_zero_cf47aa713f0633())])
@@ -1373,6 +1418,18 @@ def _store_d6d3d99f4428c1(previous, value):
     return value
 
 def _equal_d6d3d99f4428c1(left, right):
+    return left == right
+
+def _zero_78fe137819865d():
+    return 0
+
+def _copy_78fe137819865d(value, deep=False):
+    return value
+
+def _store_78fe137819865d(previous, value):
+    return value
+
+def _equal_78fe137819865d(left, right):
     return left == right
 
 def _zero_b8fe10dd8a1ed5():

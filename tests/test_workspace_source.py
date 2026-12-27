@@ -24,6 +24,22 @@ class WorkspaceSource(unittest.TestCase):
         for folder in (ROOT, runner.WORKSPACE):
             self.assertTrue((folder / 'harness/_translated/__main__.py').is_file())
 
+    def test_application_batch_is_tracked_separately_from_index_scripts(self):
+        workspace = runner.WORKSPACE
+        record = json.loads((workspace / 'upstream.json').read_bytes())
+        boot = record['browser_boot']
+        self.assertFalse(boot['full_profile'])
+        resources = boot['resources']
+        self.assertIn('@deepseek-ai/dsh-client-ui-slots',
+                      [name for item in resources for name in item['entries']])
+        mapping = json.loads((workspace / 'harness/_translated/_source_map.json').read_bytes())
+        sources = {row['source_file'] for row in mapping['symbols']}
+        for item in resources:
+            self.assertIn('/sources/browser/' + item['file'], sources)
+            self.assertIn('&rev=', item['url'])
+            self.assertGreater(item['bytes'], 0)
+            self.assertEqual(len(item['sha256']), 64)
+
     def test_index_scripts_and_author_sheet_are_tracked(self):
         record = json.loads((runner.WORKSPACE / 'upstream.json').read_bytes())
         package = runner.WORKSPACE / 'harness/_translated'

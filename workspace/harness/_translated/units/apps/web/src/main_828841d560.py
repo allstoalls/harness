@@ -4639,12 +4639,13 @@ def fn_apps_web_src_main_ts_t2p_module_referenc_e08ab2a848(state):
 _linked_fn_apps_web_src_main_ts__initialization_____1a51b694f5 = False
 def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
     "Generated function: fn_apps_web_src_main_ts__initialization_____1a51b694f5"
-    global _linked_fn_apps_web_src_main_ts__initialization_____1a51b694f5, unit_5874ec16c5f1, unit_5f1acd6a945c, unit_7632f6a8b5c5, unit_91049fe1db08, unit_b534c5afe96c, unit_d8d0bbb06088, unit_fa6768f26563, unit_fb9171952b47
+    global _linked_fn_apps_web_src_main_ts__initialization_____1a51b694f5, unit_5874ec16c5f1, unit_5f1acd6a945c, unit_7632f6a8b5c5, unit_91049fe1db08, unit_a129759e5133, unit_b534c5afe96c, unit_d8d0bbb06088, unit_fa6768f26563, unit_fb9171952b47
     if not _linked_fn_apps_web_src_main_ts__initialization_____1a51b694f5:
         from harness._translated.units.apps.web.assets import author_sheet as unit_5874ec16c5f1
         from pcc_js.runtime.units.runtime_source import module_exports_bf3d6de1a5 as unit_5f1acd6a945c
         from harness._translated.units.apps.web.bootstrap import boot_1_script_src_3ee88ba89b as unit_7632f6a8b5c5
         from harness._translated.units.apps.web.bootstrap import boot_0_script_4a730e9bb1 as unit_91049fe1db08
+        from harness._translated.units.apps.web.bootstrap import resource_0_db51a99638 as unit_a129759e5133
         from pcc_electron.runtime.units.runtime_source import browser_program_c8805f8a6d as unit_b534c5afe96c
         from pcc_node_runtime.runtime.units.runtime_source import node_module_location_1bca433dce as unit_d8d0bbb06088
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
@@ -4753,7 +4754,7 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_25)
                 value_26 = _Cell(value_25)
                 _stmt_stack[-1].append(value_26)
-                value_27 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddIn_5de4d4e6fa(state, value_24, value_26)
+                value_27 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddIn_91331a4b89(state, value_24, value_26)
             except (_Return, _Thrown) as _stmt_error:
                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                     _stmt_stack[-2].append(_stmt_error.value)
@@ -4774,7 +4775,7 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_30)
                 value_31 = _Cell(value_30)
                 _stmt_stack[-1].append(value_31)
-                value_32 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddIn_5de4d4e6fa(state, value_29, value_31)
+                value_32 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddIn_91331a4b89(state, value_29, value_31)
             except (_Return, _Thrown) as _stmt_error:
                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                     _stmt_stack[-2].append(_stmt_error.value)
@@ -4795,7 +4796,7 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_35)
                 value_36 = _Cell(value_35)
                 _stmt_stack[-1].append(value_36)
-                value_37 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddIn_5de4d4e6fa(state, value_34, value_36)
+                value_37 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddIn_91331a4b89(state, value_34, value_36)
             except (_Return, _Thrown) as _stmt_error:
                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                     _stmt_stack[-2].append(_stmt_error.value)
@@ -4812,11 +4813,34 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_38)
                 value_39 = _Cell(value_38)
                 _stmt_stack[-1].append(value_39)
-                value_40 = unit_5874ec16c5f1.fn_t2p_css_data_3f79458da7c85d8b80517db247f_60d8f44222(state)
+                value_40 = state.global_resource_0_mjs_t2p_module_record____0362386b04.get()
                 _stmt_stack[-1].append(value_40)
                 value_41 = _Cell(value_40)
                 _stmt_stack[-1].append(value_41)
-                value_42 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddAu_a66135857e(state, value_39, value_41)
+                value_42 = _Cell("plugins/??@deepseek-ai/dsh-client-ui-slots/client.js&rev=5d7194013a23")
+                _stmt_stack[-1].append(value_42)
+                value_43 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_39, value_41, value_42)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_44 = state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7.get()
+                _stmt_stack[-1].append(value_44)
+                value_45 = _Cell(value_44)
+                _stmt_stack[-1].append(value_45)
+                value_46 = unit_5874ec16c5f1.fn_t2p_css_data_3f79458da7c85d8b80517db247f_60d8f44222(state)
+                _stmt_stack[-1].append(value_46)
+                value_47 = _Cell(value_46)
+                _stmt_stack[-1].append(value_47)
+                value_48 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddAu_6d89210e07(state, value_45, value_47)
             except (_Return, _Thrown) as _stmt_error:
                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                     _stmt_stack[-2].append(_stmt_error.value)
