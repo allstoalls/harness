@@ -1,0 +1,12 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pcc-harness"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["pcc-electron==0.1.0a0", "pcc-js==0.1.0a0", "pcc-node-runtime==0.1.0a0", "pcc-npm-immer==10.2.0", "pcc-npm-zod==4.6.6", "pcc-npm-zustand==4.5.7", "pcc-web==0.1.0a0"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["harness"]
