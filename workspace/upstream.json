@@ -3,7 +3,7 @@
   "commit": "5cbf6b8d614020bb10f4c1343b0f26c61a40767f",
   "entry": "apps/web/src/main.ts",
   "document": "apps/web/index.html",
-  "abi_sha256": "b264a7838f30adf0110b1ef9bb79b974340170b318197cf1cfe3759a221aa55e",
+  "abi_sha256": "fd5018daa70520c136f8c3a734c1643ac364d30ee7d5e285f4eea950d5ce4f13",
   "dependencies": [
     "pcc_electron",
     "pcc_js",
@@ -14,6 +14,21 @@
     "pcc_web"
   ],
   "sources": {
+    "packages/client/modules/src/chunks.ts": "a00adc90d5480bbb33fc5d6c22c4971b79469685369d024e5325ebf7bfeadb14",
+    "packages/client/modules/src/client/manifest.ts": "4581859961c0960dc18408ce6f0e5bbca188e83a21e5e7c6ab5cb8cdc81fdc4d",
+    "packages/client/modules/src/client/isolated-realms.ts": "206f2077df97e0e988713a236775231360041b6fde750f74357b1ada98b62e9c",
+    "packages/client/modules/src/client/notify.ts": "e1015b1044e66d86ec7d347bf1a441f672b1c2e172682195ad390087d25d0891",
+    "packages/client/modules/src/client/release-change.ts": "756a26411ba30c4da16e48c5367a6b941b8f2f381c2e49823bc5fca65e35aada",
+    "packages/client/modules/src/client/entry-lifecycle.ts": "de46f7131fbfa865cd85074aa8e93eca8b743cd419d09a7f219fd673ee53a491",
+    "packages/client/modules/src/client/synced-config.ts": "8befca536c6e7a7cca0887cd19261cf7d7b0453942511a9efb20aa0b090a79db",
+    "packages/client/modules/src/client/entries.ts": "559850d062d806d4533a15137d0d9bca16033526c8aa0f1fc5bbb33659376901",
+    "packages/client/modules/src/client/main-realm.ts": "77620d9c414389db366a805d43a4a374d262737779bf968e5737739ba24b1a04",
+    "packages/client/modules/src/client/system.ts": "37ed29077ee4a676a655bf9d645dd5b0bd73fe3f03459085aecf261bd50d6bae",
+    "packages/client/modules/src/client/index.ts": "1679aa4a765c73db73f3bb7ad300e1d4d18944a896ee8fd74dc4bbb42d838e55",
+    "packages/client/modules/src/index.ts": "72cddd829a3d0ec755fc821a94ade286fd403098fa64d509c70ef76890b9fa6d",
+    "packages/client/modules/package.json": "57dfd091f5ca29ca5d146a681069559439eeaf1d6695d0045b38abd286c41716",
+    "packages/client/modules/tsdown.config.ts": "842a0344bf249237e3743c5c5ae3a5ad19f010b0290719d7957ddd7052a3aacb",
+    "packages/bundle/web-app/cordis.patch.yml": "b35257903a28d7a94f44539cf0a05b4b8b8163165e52b98fab295323cb704773",
     "apps/web/index.html": "c7baf480b9a88e198d92eb0f6e439092a290e9693848f98c29a7a8e7d422b553",
     "apps/web/src/main.ts": "fde2d8134e55b2f463c19453e255bb64fda2e46380ff405b6a6d27f1398e208c",
     "apps/web/src/node-module-stub.ts": "cf0eac2a050ca8392fab190a648f5b0c359a3b2aa5b819ec26e901900c4a532e",
@@ -63,10 +78,10 @@
     "harness/__init__.py": "0f02ce733bd74e4b9c232392b63253b4aca90ee9d8c381645dbfaecf32d8290e",
     "harness/_translated/__init__.py": "8e78d2ce7d702c576d18f5c6e75fa6699a85815ec5f479014282c4422cfb455a",
     "harness/_translated/__main__.py": "e962117d21d756eed7585316b44bfa311552b38e36df0bdba5daccde68b233a1",
-    "harness/_translated/_link.json": "7ca28eb83a620c8357b2310aa09cdd2bd31d6acdf58739e93a9e0180a4019291",
-    "harness/_translated/_program.py": "c8bb0712948c8e4d720a818abcfc120f4d0356f51a7087a326dff3a68144bc59",
-    "harness/_translated/_source_map.json": "a20b97b4d4d71bbaa6d166102ed76d8b230a46b8c27d48eacb57f2a0942c8463",
-    "harness/_translated/_support.py": "23976bfa21666ce81858fb24e61b4498a1722189aa8b185a2caeae1ec97c6832",
+    "harness/_translated/_link.json": "0ae462a5a2a9de87c5c65e894bb2486576082bd160777baa6a5cd51c9b53c404",
+    "harness/_translated/_program.py": "9a990f819360978054e47a6ab346a22e5904374006d636f1c4373dbb141ee39d",
+    "harness/_translated/_source_map.json": "424adacf7668bec035867fddd29e3da516687fc8d8215158ee539a3793b5e39a",
+    "harness/_translated/_support.py": "42a1dea883fd2c56a36a935751857916f322dcdd284ad1ba56c33337fb39dae5",
     "harness/_translated/_values.py": "632da22b644d3ed2485a2cbd68cb230ba9c9f0643e4afbae68a7e6bcba2ac8ad",
     "harness/_translated/licenses/LICENSE": "ebb4f09972aee8608be255debaf78451a68e95c290f55c240dec2ecfa16ea6be",
     "harness/_translated/licenses/THIRD_PARTY_NOTICES.md": "92c4db431ad25abec4ec7217ac7710b555eede0eb23bd34608df20bf485c8b43",
@@ -78,11 +93,32 @@
     "harness/_translated/units/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "harness/_translated/units/apps/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "harness/_translated/units/apps/web/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "harness/_translated/units/apps/web/bootstrap/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "harness/_translated/units/apps/web/bootstrap/boot_0_script_4a730e9bb1.py": "95907316668a24382324601ee95de62c023b2fb5711f13c02f6bc21d5a7e7c41",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/__init__.py": "8f925c572afe086219a3ec188f5107bae778bbc90faa35ef48e1fa2d591d231d",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_0.py": "45066b2be042b7118802cd5324e701a53d5eb69cbb29a456bd4fbc01b34dd2ed",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_1.py": "585564b6053fd5e3e1809654bb6d31f8857d2b2fd1f2eeadb2866e2feae89107",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_2.py": "d91ba8a7e88f4665449e7acad6333730411213578041434ac73e0af88888f14f",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_3.py": "bd7f70ecc9e662b7cef06df50431d9b248c0d5da6a1614f0cbffdfe46213f843",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_4.py": "6889d8fb07847d1a5a34cbf51a0ace46528f5783d2f3f5748038f4ae8bce741c",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_5.py": "e6341327307a0441acd2f70ea60585a4f2749e23af104f9d9fabde350861f412",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_6.py": "35409e9bc7190fae6eadd22109698965c630f3ed3b5323ae56937b176a475100",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_7.py": "36eb48c6c7a208e75436cb980fd055ca42ed11cf0f37ebce555e8775e3bd3436",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_8.py": "f6b90d4aa82a2da8deb07e599fcbe87cabe69dfb66bf2525ae05bf2dfaf1e376",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_9.py": "8ee3d0861dc35dd29b33446a3573f7d6d178c758d9b5fb762783cb2ac877e3c0",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_a.py": "ee97f8d6812aa8ff62a1de9db51c0c9b23aa6df0128220bcb88fe74910bcae33",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_b.py": "889d33db7053264e6a61c3a16a0c0c297ad5c339f2051eb3783695cd8bb587b8",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_c.py": "009e474a84b1dbc57a41aec9e9c8e6e48fd86064e74910335ca5a92bb1abccbf",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_d.py": "165670aabb0c0d0a088fae63bf4348d3393a6ea6cb750029310966748096bbbc",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_e.py": "10a55cf6e181c87e8fcbd520438962c5f4733b1767b048747911b5c8ce6338d0",
+    "harness/_translated/units/apps/web/bootstrap/boot_1_script_src_3ee88ba89b/functions/part_f.py": "b2d770a02b3a1c29dce4f0e46f9bf38b53c8fe742c674600ddbf6f13fccd61eb",
+    "harness/_translated/units/apps/web/bootstrap/boot_2_global_5cd367c43e.py": "26bda5c1553f453e3a8ffc8aa6ddf4301d3be297db392e00357f95583cf3a408",
     "harness/_translated/units/apps/web/index_3dbf19acaf.py": "4fc1e8af1bf2643f328bb295e00006366fe711a4be27a4d693966b6593b7f81d",
     "harness/_translated/units/apps/web/src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "harness/_translated/units/apps/web/src/main_0e30fd41d1.py": "997255e073f975e009526b1053327dd6eb93fe010f11ff3b282a53ff9984d52f",
     "harness/_translated/units/apps/web/src/main_517e1afd1c.py": "17fd56e3fbde8b1bbccbcbe2e6b233d85650e53674df98548164e62eb1c6f857",
-    "harness/_translated/units/apps/web/src/main_828841d560.py": "fd86655a8b7b9e7ab36a285dffa521096fb254acc53389e6b071ba4b34604173",
+    "harness/_translated/units/apps/web/src/main_828841d560.py": "fd401e45b62454359324e7d52b1eb0020a8cb5f7a07d9275c6ed720cecec025e",
     "harness/_translated/units/apps/web/src/node_module_stub_5666e52859.py": "0d78a5f9e01ac4f16a9b3a1544e9bd48bea64bada4ac14319f6056b5e50c2ec6",
     "harness/_translated/units/compiler/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "harness/_translated/units/compiler/vite_external_9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec_b397ea5dd3.py": "04a2210a6009a5a60c45e249f9008ba493b0c879191244b28bc56da407b737de",
@@ -385,5 +421,26 @@
     "harness/_translated/units/vendor/loader/src/resolve_f377b9ae8f/functions/part_e.py": "2ef15874332300c4577b55dd3bc448436844c92834c69484c1d4588dcda4b60b",
     "harness/_translated/units/vendor/loader/src/resolve_f377b9ae8f/functions/part_f.py": "8143f8cd69388404db3a097186ad87c866e428c4729d590ec87fa01b080a7839",
     "pyproject.toml": "7be5c7e280ad78f3423ce62ffdba686cf61666b712048d3a0f95b6cf572f04ab"
+  },
+  "browser_boot": {
+    "profile": "packages/bundle/web-app/cordis.patch.yml",
+    "full_profile": false,
+    "scripts": [
+      {
+        "file": "boot-0-script.mjs",
+        "kind": "script",
+        "sha256": "1fe3756411cfa8bd9c93e5d4adfa77ac8f956770fdad4243b688386eabc40e49"
+      },
+      {
+        "file": "boot-1-script-src.mjs",
+        "kind": "script-src",
+        "sha256": "1333a3fdfbb9d4d6db13077548b3087bc13bd3eed3ff1c46f8b4daa4a0d87e77"
+      },
+      {
+        "file": "boot-2-global.mjs",
+        "kind": "global",
+        "sha256": "255fe05c33b23f6385e87fdc797f2b732431a4d9c0aa39983c3ee2cbb0a0b857"
+      }
+    ]
   }
 }
