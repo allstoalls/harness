@@ -6,7 +6,29 @@ It handles navigation, masked sample input, validation and the failure shown
 when the credential service is offline. The preview does not save credentials
 or connect to a model. Use sample values only.
 
-## Try the renderer
+## Original web workspace
+
+The original web entry and its dependencies have a separate source tree
+under [workspace/harness/_translated](workspace/harness/_translated). Its
+[upstream record](workspace/upstream.json) identifies the original commit,
+page, source digests and generated file hashes. The welcome renderer below
+keeps its own package and library versions.
+
+Run the workspace from this checkout with Python 3.15.3. The seven translated
+libraries must match the recorded ABI. By default the launcher reads them
+from `build/workspace/<abi_sha256>/`. Use `--packages DIR` for an existing
+matching library directory. A clean checkout needs these dependencies.
+
+```sh
+python3.15 -I tools/run_workspace.py --verify
+TAGC_PRESENTATION=1 python3.15 -I tools/run_workspace.py
+```
+
+This executes the upstream workspace entry and writes any document frames to
+standard output. The desktop preload and conversation services are still
+under development. Keep real credentials out of preview sessions.
+
+## Try the welcome renderer
 
 Use a clean Python 3.15 virtual environment. The distribution name is
 `pcc-harness` and the Python import is `harness`. Keep it in a separate
