@@ -1247,7 +1247,7 @@ def fn_packages_client_web_src_seed_ts_getStati_f7f298bbe9(state, local_t2p_l20_
                                             _stmt_stack[-1].append(value_79)
                                             value_80 = _Cell(value_79)
                                             _stmt_stack[-1].append(value_80)
-                                            value_81 = state.global_______npm_catalog_evidence_20261017_cach_be07555c3a.get()
+                                            value_81 = state.global____locked_npm_be07555c3a.get()
                                             _stmt_stack[-1].append(value_81)
                                             value_82 = _Cell(value_81)
                                             _stmt_stack[-1].append(value_82)
@@ -1431,7 +1431,7 @@ def fn_packages_client_web_src_seed_ts_t2p_modu_3dc9a372ba(state):
             try:
                 value_1 = state.global_vendor_cordis_src_index_ts_t2p_module_re_27b59e2664.get()
                 value_2 = _Cell(value_1)
-                value_3 = state.global_______npm_catalog_evidence_20261017_cach_be07555c3a.get()
+                value_3 = state.global____locked_npm_be07555c3a.get()
                 value_4 = _Cell(value_3)
                 value_5 = state.global_packages_client_store_src_index_ts_t2p_m_ca34deafe1.get()
                 value_6 = _Cell(value_5)
@@ -1664,7 +1664,7 @@ def fn_packages_client_web_src_seed_ts_t2p_modu_7385085666(state):
     with state._heap.lock:
         _leaf_result = None
         try:
-            value_1 = state.global_______npm_catalog_evidence_20261017_cach_be07555c3a.get()
+            value_1 = state.global____locked_npm_be07555c3a.get()
             _leaf_result = value_1
             return _leaf_result
         finally:

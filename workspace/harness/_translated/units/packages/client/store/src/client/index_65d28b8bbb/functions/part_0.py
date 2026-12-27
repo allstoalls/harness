@@ -1373,7 +1373,7 @@ def fn_packages_client_store_src_client_index_t_0b5f1ce8f3(state, local_t2p_l158
                         _stmt_heap.collect()
             _stmt_stack.append([])
             try:
-                value_17 = state.global_______npm_catalog_evidence_20261017_cach_e7708c86d2.get()
+                value_17 = state.global____locked_npm_e7708c86d2.get()
                 _stmt_stack[-1].append(value_17)
                 value_18 = _Cell(value_17)
                 _stmt_stack[-1].append(value_18)

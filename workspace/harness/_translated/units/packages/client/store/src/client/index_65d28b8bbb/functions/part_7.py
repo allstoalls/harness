@@ -1120,11 +1120,11 @@ def fn_packages_client_store_src_client_index_t_a420ac66a1(state):
         _stmt_heap = _roots.heap
         try:
             try:
-                value_1 = state.global_______npm_catalog_evidence_20261017_cach_e555a3e404.get()
+                value_1 = state.global____locked_npm_e555a3e404.get()
                 value_2 = _Cell(value_1)
-                value_3 = state.global_______npm_catalog_evidence_20261017_cach_8cd019a545.get()
+                value_3 = state.global____locked_npm_8cd019a545.get()
                 value_4 = _Cell(value_3)
-                value_5 = state.global_______npm_catalog_evidence_20261017_cach_e7708c86d2.get()
+                value_5 = state.global____locked_npm_e7708c86d2.get()
                 value_6 = _Cell(value_5)
                 value_7 = _Vector([value_2, value_4, value_6], 3)
                 local_t2p_l168_b0cb593167_7 = _roots.bind(_Cell(value_7))

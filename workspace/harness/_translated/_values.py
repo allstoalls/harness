@@ -1,5 +1,6 @@
 from harness._translated._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from pcc_js.runtime.units.runtime_source import source_import_4de96d46a3 as unit_083d643c8e34
+from pcc_web.runtime.units.runtime_source import css_data_1ac2b14d57 as unit_0e067794d24b
 from pcc_js.runtime.units.runtime_source import module_exports_bf3d6de1a5 as unit_5f1acd6a945c
 from pcc_js.runtime.units.runtime_source.promise_6d7e9f3ef8 import types as unit_65cf4c55b078
 from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
@@ -1970,6 +1971,46 @@ def _store_a4be8eff6d759a(previous, value):
 def _equal_a4be8eff6d759a(left, right):
     return _equal_be596f1864d39b(left._read(0), right._read(0)) and _equal_cf47aa713f0633(left._read(1), right._read(1)) and _equal_cf47aa713f0633(left._read(2), right._read(2)) and _equal_25eaeffadb79e2(left._read(3), right._read(3)) and _equal_25eaeffadb79e2(left._read(4), right._read(4)) and _equal_f1ca25e7a6e0a6(left._read(5), right._read(5))
 
+def _zero_98bfeb38f85288():
+    return unit_0e067794d24b.Type_t2p_rt_css_data_ts_CssData_317____200f4f825d(_zero_822286924622d3())
+
+def _copy_98bfeb38f85288(value, deep=False):
+    return unit_0e067794d24b.Type_t2p_rt_css_data_ts_CssData_317____200f4f825d(_copy_822286924622d3(value._read(0), deep))
+
+def _store_98bfeb38f85288(previous, value):
+    if not isinstance(previous, unit_0e067794d24b.Type_t2p_rt_css_data_ts_CssData_317____200f4f825d):
+        return value
+    field0 = value._read(0)
+    previous._write(0, field0)
+    return previous
+
+def _equal_98bfeb38f85288(left, right):
+    return _equal_822286924622d3(left._read(0), right._read(0))
+
+def _zero_d8edf89ec4c7f9():
+    return unit_0e067794d24b.Type_t2p_rt_css_data_ts_CssNode_222____d02483c93a(_zero_c4c6dfa582008f(), _zero_c4c6dfa582008f(), _zero_c4c6dfa582008f(), _zero_cf47aa713f0633(), _zero_be596f1864d39b())
+
+def _copy_d8edf89ec4c7f9(value, deep=False):
+    return unit_0e067794d24b.Type_t2p_rt_css_data_ts_CssNode_222____d02483c93a(_copy_c4c6dfa582008f(value._read(0), deep), _copy_c4c6dfa582008f(value._read(1), deep), _copy_c4c6dfa582008f(value._read(2), deep), _copy_cf47aa713f0633(value._read(3), deep), _copy_be596f1864d39b(value._read(4), deep))
+
+def _store_d8edf89ec4c7f9(previous, value):
+    if not isinstance(previous, unit_0e067794d24b.Type_t2p_rt_css_data_ts_CssNode_222____d02483c93a):
+        return value
+    field0 = value._read(0)
+    field1 = value._read(1)
+    field2 = value._read(2)
+    field3 = value._read(3)
+    field4 = value._read(4)
+    previous._write(0, field0)
+    previous._write(1, field1)
+    previous._write(2, field2)
+    previous._write(3, field3)
+    previous._write(4, field4)
+    return previous
+
+def _equal_d8edf89ec4c7f9(left, right):
+    return _equal_c4c6dfa582008f(left._read(0), right._read(0)) and _equal_c4c6dfa582008f(left._read(1), right._read(1)) and _equal_c4c6dfa582008f(left._read(2), right._read(2)) and _equal_cf47aa713f0633(left._read(3), right._read(3)) and _equal_be596f1864d39b(left._read(4), right._read(4))
+
 def _zero_cf1ebdf3bb66eb():
     return unit_083d643c8e34.Type_t2p_rt_import_ts_JsImportAttribute_598___587ebee3f1(_zero_c4c6dfa582008f(), _zero_c4c6dfa582008f())
 
@@ -2462,6 +2503,30 @@ def _store_59619313b86c8f(previous, value):
 def _equal_59619313b86c8f(left, right):
     return _reference_identity(left) == _reference_identity(right)
 
+def _zero_dd002fec134a8f():
+    return None
+
+def _copy_dd002fec134a8f(value, deep=False):
+    return value
+
+def _store_dd002fec134a8f(previous, value):
+    return value
+
+def _equal_dd002fec134a8f(left, right):
+    return _reference_identity(left) == _reference_identity(right)
+
+def _zero_7e833a7985c0f6():
+    return None
+
+def _copy_7e833a7985c0f6(value, deep=False):
+    return value
+
+def _store_7e833a7985c0f6(previous, value):
+    return value
+
+def _equal_7e833a7985c0f6(left, right):
+    return _reference_identity(left) == _reference_identity(right)
+
 def _zero_2563c2a397c4ac():
     return None
 
@@ -2724,6 +2789,18 @@ def _store_15d0552dfe07a7(previous, value):
     return value
 
 def _equal_15d0552dfe07a7(left, right):
+    return _reference_identity(left) == _reference_identity(right)
+
+def _zero_822286924622d3():
+    return None
+
+def _copy_822286924622d3(value, deep=False):
+    return value
+
+def _store_822286924622d3(previous, value):
+    return value
+
+def _equal_822286924622d3(left, right):
     return _reference_identity(left) == _reference_identity(right)
 
 def _zero_23b06f490e6fa7():
@@ -3007,6 +3084,20 @@ def _store_f0570986976837(previous, value):
 
 def _equal_f0570986976837(left, right):
     return len(left.cells) == len(right.cells) and all(_equal_5efe15bebba159(a.get(), b.get()) for a, b in zip(left.cells, right.cells))
+
+def _zero_39eee7b30c8c29():
+    return _Vector([], 0)
+
+def _copy_39eee7b30c8c29(value, deep=False):
+    if not deep:
+        raise RuntimeError('non-Copy vector read')
+    return _Vector([_Cell(_copy_7e833a7985c0f6(cell.get(), True)) for cell in value.cells], len(value.cells))
+
+def _store_39eee7b30c8c29(previous, value):
+    return value
+
+def _equal_39eee7b30c8c29(left, right):
+    return len(left.cells) == len(right.cells) and all(_equal_7e833a7985c0f6(a.get(), b.get()) for a, b in zip(left.cells, right.cells))
 
 def _zero_ec24b8da183cd7():
     return _Vector([], 0)

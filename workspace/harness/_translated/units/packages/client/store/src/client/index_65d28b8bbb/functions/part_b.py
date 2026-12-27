@@ -487,7 +487,7 @@ def fn_packages_client_store_src_client_index_t_b1d2632615(state, local_t2p_l106
                 value_18 = local_t2p_l111_90fcc95819_8
                 value_19 = _Cell(value_18)
                 _stmt_stack[-1].append(value_19)
-                value_20 = state.global_______npm_catalog_evidence_20261017_cach_8cd019a545.get()
+                value_20 = state.global____locked_npm_8cd019a545.get()
                 _stmt_stack[-1].append(value_20)
                 value_21 = _Cell(value_20)
                 _stmt_stack[-1].append(value_21)
@@ -576,7 +576,7 @@ def fn_packages_client_store_src_client_index_t_b1d2632615(state, local_t2p_l106
                 value_53 = local_t2p_l112_d2555c70f0_12
                 value_54 = _Cell(value_53)
                 _stmt_stack[-1].append(value_54)
-                value_55 = state.global_______npm_catalog_evidence_20261017_cach_e555a3e404.get()
+                value_55 = state.global____locked_npm_e555a3e404.get()
                 _stmt_stack[-1].append(value_55)
                 value_56 = _Cell(value_55)
                 _stmt_stack[-1].append(value_56)
@@ -1667,7 +1667,7 @@ def fn_packages_client_store_src_client_index_t_80e1d5a750(state, local_t2p_l384
                     with _roots.heap.scope_context:
                         _stmt_stack.append([])
                         try:
-                            value_29 = state.global_______npm_catalog_evidence_20261017_cach_e7708c86d2.get()
+                            value_29 = state.global____locked_npm_e7708c86d2.get()
                             _stmt_stack[-1].append(value_29)
                             value_30 = _Cell(value_29)
                             _stmt_stack[-1].append(value_30)

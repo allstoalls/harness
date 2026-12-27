@@ -1,4 +1,5 @@
 """Check the tracked workspace without loading or compiling the renderer."""
+import hashlib
 import importlib.util
 import json
 from pathlib import Path
@@ -22,6 +23,20 @@ class WorkspaceSource(unittest.TestCase):
         self.assertIn('vendor/loader/src/config/utils.ts', record['sources'])
         for folder in (ROOT, runner.WORKSPACE):
             self.assertTrue((folder / 'harness/_translated/__main__.py').is_file())
+
+    def test_index_scripts_and_author_sheet_are_tracked(self):
+        record = json.loads((runner.WORKSPACE / 'upstream.json').read_bytes())
+        package = runner.WORKSPACE / 'harness/_translated'
+        rows = record['browser_boot']['scripts']
+        self.assertEqual([row['kind'] for row in rows], ['script', 'script-src', 'global'])
+        self.assertTrue((package / 'units/apps/web/bootstrap').is_dir())
+        sheet = record['stylesheet']
+        css = (package / 'assets' / sheet['file']).read_bytes()
+        self.assertEqual(len(css), sheet['bytes'])
+        self.assertEqual(hashlib.sha256(css).hexdigest(), sheet['sha256'])
+        self.assertTrue((package / 'units/apps/web/assets/author_sheet.py').is_file())
+        self.assertIn(b'@font-face', css)
+        self.assertIn(b'--dsh-boot-label-primary', css)
 
     def test_missing_or_foreign_dependencies_never_fall_back_to_welcome(self):
         with TemporaryDirectory() as raw:

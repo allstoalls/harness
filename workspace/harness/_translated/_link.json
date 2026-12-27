@@ -1,5 +1,5 @@
 {
-  "abi_sha256": "fd5018daa70520c136f8c3a734c1643ac364d30ee7d5e285f4eea950d5ce4f13",
+  "abi_sha256": "f44827233a596e1c5fb2331a47b28f2fd367344bb09c35e1c409a4b427827dd0",
   "boxed_parameters": true,
   "conditional_roots": true,
   "package": "harness._translated",
@@ -79349,9 +79349,9 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_u7061636b616765735f636c69656e745f73746f72655f7372635f636c69656e745f696e6465785f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f5f5f5f6e706d5f636174616c6f675f65766964656e63655f32303236313031375f63616368655f7061636b616765735f30383733393463626239616564653536633365613865386232346237653539363938653463653131643734383139353766303166376561386637356435326332316637383565353266643436373961623439323630616339643161393364353431633534313937323133343530633363636336643062326537616331643639375f7061636b6167655f65736d5f76616e696c6c615f6d6a73",
+      "linked_name": "t2p_u7061636b616765735f636c69656e745f73746f72655f7372635f636c69656e745f696e6465785f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f6c6f636b65645f6e706d5f30383733393463626239616564653536633365613865386232346237653539363938653463653131643734383139353766303166376561386637356435326332316637383565353266643436373961623439323630616339643161393364353431633534313937323133343530633363636336643062326537616331643639375f7061636b6167655f65736d5f76616e696c6c615f6d6a73",
       "source_file": "/sources/deepseek-harness/packages/client/store/src/client/index.ts",
-      "symbol": "t2p_module_reference_______npm_catalog_evidence_20261017_cache_packages_087394cbb9aede56c3ea8e8b24b7e59698e4ce11d7481957f01f7ea8f75d52c21f785e52fd4679ab49260ac9d1a93d541c54197213450c3ccc6d0b2e7ac1d697_package_esm_vanilla_mjs",
+      "symbol": "t2p_module_reference____locked_npm_087394cbb9aede56c3ea8e8b24b7e59698e4ce11d7481957f01f7ea8f75d52c21f785e52fd4679ab49260ac9d1a93d541c54197213450c3ccc6d0b2e7ac1d697_package_esm_vanilla_mjs",
       "type_arguments": [],
       "unit": "packages_client_store_src_client_index_ts"
     },
@@ -79370,9 +79370,9 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_u7061636b616765735f636c69656e745f73746f72655f7372635f636c69656e745f696e6465785f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f5f5f5f6e706d5f636174616c6f675f65766964656e63655f32303236313031375f63616368655f7061636b616765735f30383733393463626239616564653536633365613865386232346237653539363938653463653131643734383139353766303166376561386637356435326332316637383565353266643436373961623439323630616339643161393364353431633534313937323133343530633363636336643062326537616331643639375f7061636b6167655f65736d5f6d6964646c65776172655f6d6a73",
+      "linked_name": "t2p_u7061636b616765735f636c69656e745f73746f72655f7372635f636c69656e745f696e6465785f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f6c6f636b65645f6e706d5f30383733393463626239616564653536633365613865386232346237653539363938653463653131643734383139353766303166376561386637356435326332316637383565353266643436373961623439323630616339643161393364353431633534313937323133343530633363636336643062326537616331643639375f7061636b6167655f65736d5f6d6964646c65776172655f6d6a73",
       "source_file": "/sources/deepseek-harness/packages/client/store/src/client/index.ts",
-      "symbol": "t2p_module_reference_______npm_catalog_evidence_20261017_cache_packages_087394cbb9aede56c3ea8e8b24b7e59698e4ce11d7481957f01f7ea8f75d52c21f785e52fd4679ab49260ac9d1a93d541c54197213450c3ccc6d0b2e7ac1d697_package_esm_middleware_mjs",
+      "symbol": "t2p_module_reference____locked_npm_087394cbb9aede56c3ea8e8b24b7e59698e4ce11d7481957f01f7ea8f75d52c21f785e52fd4679ab49260ac9d1a93d541c54197213450c3ccc6d0b2e7ac1d697_package_esm_middleware_mjs",
       "type_arguments": [],
       "unit": "packages_client_store_src_client_index_ts"
     },
@@ -79391,9 +79391,9 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_u7061636b616765735f636c69656e745f73746f72655f7372635f636c69656e745f696e6465785f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f5f5f5f6e706d5f636174616c6f675f65766964656e63655f32303236313031375f63616368655f7061636b616765735f37376666393734636464663337636530663238656266336438306364653633656164353633353764383166323936326362626237386534363262356463333230333662303162396239643339373739356136323530363465326335643865343535316165366134643931383130636632343830393536656661623338653536665f7061636b6167655f646973745f696d6d65725f6d6a73",
+      "linked_name": "t2p_u7061636b616765735f636c69656e745f73746f72655f7372635f636c69656e745f696e6465785f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f6c6f636b65645f6e706d5f37376666393734636464663337636530663238656266336438306364653633656164353633353764383166323936326362626237386534363262356463333230333662303162396239643339373739356136323530363465326335643865343535316165366134643931383130636632343830393536656661623338653536665f7061636b6167655f646973745f696d6d65725f6d6a73",
       "source_file": "/sources/deepseek-harness/packages/client/store/src/client/index.ts",
-      "symbol": "t2p_module_reference_______npm_catalog_evidence_20261017_cache_packages_77ff974cddf37ce0f28ebf3d80cde63ead56357d81f2962cbbb78e462b5dc32036b01b9b9d397795a625064e2c5d8e4551ae6a4d91810cf2480956efab38e56f_package_dist_immer_mjs",
+      "symbol": "t2p_module_reference____locked_npm_77ff974cddf37ce0f28ebf3d80cde63ead56357d81f2962cbbb78e462b5dc32036b01b9b9d397795a625064e2c5d8e4551ae6a4d91810cf2480956efab38e56f_package_dist_immer_mjs",
       "type_arguments": [],
       "unit": "packages_client_store_src_client_index_ts"
     },
@@ -82655,9 +82655,9 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_u7061636b616765735f636c69656e745f7765625f7372635f736565645f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f5f5f5f6e706d5f636174616c6f675f65766964656e63655f32303236313031375f63616368655f7061636b616765735f65313439623334313431373937663162646637313831653536653330363637613335336563336538356230653735383563373836393266323430373165653733633131646333623634616133646261343031626362323736646438336535656337623861353137396634376466323138323331363032306330383866643438345f7061636b6167655f696e6465785f6a73",
+      "linked_name": "t2p_u7061636b616765735f636c69656e745f7765625f7372635f736565645f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f6c6f636b65645f6e706d5f65313439623334313431373937663162646637313831653536653330363637613335336563336538356230653735383563373836393266323430373165653733633131646333623634616133646261343031626362323736646438336535656337623861353137396634376466323138323331363032306330383866643438345f7061636b6167655f696e6465785f6a73",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/seed.ts",
-      "symbol": "t2p_module_reference_______npm_catalog_evidence_20261017_cache_packages_e149b34141797f1bdf7181e56e30667a353ec3e85b0e7585c78692f24071ee73c11dc3b64aa3dba401bcb276dd83e5ec7b8a5179f47df2182316020c088fd484_package_index_js",
+      "symbol": "t2p_module_reference____locked_npm_e149b34141797f1bdf7181e56e30667a353ec3e85b0e7585c78692f24071ee73c11dc3b64aa3dba401bcb276dd83e5ec7b8a5179f47df2182316020c088fd484_package_index_js",
       "type_arguments": [],
       "unit": "packages_client_web_src_seed_ts"
     },
@@ -206918,6 +206918,27 @@
     },
     {
       "kind": {
+        "Function": {
+          "params": [],
+          "result": {
+            "Ref": {
+              "element": {
+                "Record": "t2p_u7432705f72745f6373735f646174615f7473_s437373446174615f333137"
+              },
+              "mutable": true
+            }
+          }
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_u7432705f6373735f646174615f33663739343538646137633835643862383035313764623234376630356162333233386466386332393733313137363835613630303339636231353865643662_s73686565745f64617461",
+      "source_file": "native-vite-asset:web.css",
+      "symbol": "sheet_data",
+      "type_arguments": [],
+      "unit": "t2p_css_data_3f79458da7c85d8b80517db247f05ab3238df8c2973117685a60039cb158ed6b"
+    },
+    {
+      "kind": {
         "Global": {
           "mutable": false,
           "ty": {
@@ -208232,7 +208253,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_969",
+      "linked_name": "t2p_zero_init_970",
       "source_file": "/sources/deepseek-harness/packages/client/ui-theme/lib/styles/brand-font.css",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -208253,7 +208274,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_970",
+      "linked_name": "t2p_zero_init_971",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/misc.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -208267,7 +208288,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_971",
+      "linked_name": "t2p_zero_init_972",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/misc.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -208288,7 +208309,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_972",
+      "linked_name": "t2p_zero_init_973",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/array.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -208302,7 +208323,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_973",
+      "linked_name": "t2p_zero_init_974",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/array.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -208323,7 +208344,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_974",
+      "linked_name": "t2p_zero_init_975",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/volatile.ts",
       "symbol": "write_86::<initializer>",
       "type_arguments": [],
@@ -208344,7 +208365,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_975",
+      "linked_name": "t2p_zero_init_976",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/volatile.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -208358,7 +208379,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_976",
+      "linked_name": "t2p_zero_init_977",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/volatile.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -208379,7 +208400,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_977",
+      "linked_name": "t2p_zero_init_978",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
       "symbol": "Binary_1319::<initializer>",
       "type_arguments": [],
@@ -208400,7 +208421,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_978",
+      "linked_name": "t2p_zero_init_979",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
       "symbol": "base64ToArrayBuffer_3186::<initializer>",
       "type_arguments": [],
@@ -208421,7 +208442,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_979",
+      "linked_name": "t2p_zero_init_980",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
       "symbol": "arrayBufferToBase64_3276::<initializer>",
       "type_arguments": [],
@@ -208442,7 +208463,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_980",
+      "linked_name": "t2p_zero_init_981",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
       "symbol": "hexToArrayBuffer_3372::<initializer>",
       "type_arguments": [],
@@ -208463,7 +208484,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_981",
+      "linked_name": "t2p_zero_init_982",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
       "symbol": "arrayBufferToHex_3453::<initializer>",
       "type_arguments": [],
@@ -208484,7 +208505,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_982",
+      "linked_name": "t2p_zero_init_983",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -208498,7 +208519,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_983",
+      "linked_name": "t2p_zero_init_984",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -208519,7 +208540,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_984",
+      "linked_name": "t2p_zero_init_985",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/string.ts",
       "symbol": "camelize_1816::<initializer>",
       "type_arguments": [],
@@ -208540,7 +208561,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_985",
+      "linked_name": "t2p_zero_init_986",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/string.ts",
       "symbol": "hyphenate_1888::<initializer>",
       "type_arguments": [],
@@ -208561,7 +208582,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_986",
+      "linked_name": "t2p_zero_init_987",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/string.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -208575,7 +208596,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_987",
+      "linked_name": "t2p_zero_init_988",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/string.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -208596,7 +208617,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_988",
+      "linked_name": "t2p_zero_init_989",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/time.ts",
       "symbol": "Time_76::<initializer>",
       "type_arguments": [],
@@ -208617,7 +208638,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_989",
+      "linked_name": "t2p_zero_init_990",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/time.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -208631,7 +208652,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_990",
+      "linked_name": "t2p_zero_init_991",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/time.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -208652,7 +208673,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_991",
+      "linked_name": "t2p_zero_init_992",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/index.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -208666,7 +208687,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_992",
+      "linked_name": "t2p_zero_init_993",
       "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/index.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -208687,7 +208708,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_993",
+      "linked_name": "t2p_zero_init_994",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/utils.ts",
       "symbol": "DisposableList_233::<initializer>",
       "type_arguments": [],
@@ -208708,7 +208729,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_994",
+      "linked_name": "t2p_zero_init_995",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/utils.ts",
       "symbol": "symbols_1175::<initializer>",
       "type_arguments": [],
@@ -208729,7 +208750,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_995",
+      "linked_name": "t2p_zero_init_996",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/utils.ts",
       "symbol": "GeneratorFunction_2455::<initializer>",
       "type_arguments": [],
@@ -208750,7 +208771,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_996",
+      "linked_name": "t2p_zero_init_997",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/utils.ts",
       "symbol": "AsyncGeneratorFunction_2509::<initializer>",
       "type_arguments": [],
@@ -208771,7 +208792,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_997",
+      "linked_name": "t2p_zero_init_998",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/utils.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -208785,7 +208806,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_998",
+      "linked_name": "t2p_zero_init_999",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/utils.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -208806,7 +208827,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_999",
+      "linked_name": "t2p_zero_init_1000",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
       "symbol": "kValidationError_630::<initializer>",
       "type_arguments": [],
@@ -208827,7 +208848,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1000",
+      "linked_name": "t2p_zero_init_1001",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
       "symbol": "ValidationError_773::<initializer>",
       "type_arguments": [],
@@ -208848,7 +208869,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1001",
+      "linked_name": "t2p_zero_init_1002",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
       "symbol": "effectInertia_4642::<initializer>",
       "type_arguments": [],
@@ -208869,7 +208890,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1002",
+      "linked_name": "t2p_zero_init_1003",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
       "symbol": "CordisError_5941::<initializer>",
       "type_arguments": [],
@@ -208890,7 +208911,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1003",
+      "linked_name": "t2p_zero_init_1004",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
       "symbol": "INACTIVE_6446::<initializer>",
       "type_arguments": [],
@@ -208911,7 +208932,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1004",
+      "linked_name": "t2p_zero_init_1005",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
       "symbol": "Fiber_6691::<initializer>",
       "type_arguments": [],
@@ -208932,7 +208953,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1005",
+      "linked_name": "t2p_zero_init_1006",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -208946,7 +208967,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1006",
+      "linked_name": "t2p_zero_init_1007",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -208967,7 +208988,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1007",
+      "linked_name": "t2p_zero_init_1008",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/events.ts",
       "symbol": "EventsService_6852::<initializer>",
       "type_arguments": [],
@@ -208988,7 +209009,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1008",
+      "linked_name": "t2p_zero_init_1009",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/events.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209002,7 +209023,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1009",
+      "linked_name": "t2p_zero_init_1010",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/events.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209023,7 +209044,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1010",
+      "linked_name": "t2p_zero_init_1011",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/reflect.ts",
       "symbol": "RESERVED_WORDS_3940::<initializer>",
       "type_arguments": [],
@@ -209044,7 +209065,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1011",
+      "linked_name": "t2p_zero_init_1012",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/reflect.ts",
       "symbol": "ReflectService_7657::<initializer>",
       "type_arguments": [],
@@ -209065,7 +209086,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1012",
+      "linked_name": "t2p_zero_init_1013",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/reflect.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209079,7 +209100,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1013",
+      "linked_name": "t2p_zero_init_1014",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/reflect.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209100,7 +209121,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1014",
+      "linked_name": "t2p_zero_init_1015",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/service.ts",
       "symbol": "Service_476::<initializer>",
       "type_arguments": [],
@@ -209121,7 +209142,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1015",
+      "linked_name": "t2p_zero_init_1016",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/service.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209135,7 +209156,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1016",
+      "linked_name": "t2p_zero_init_1017",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/service.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209156,7 +209177,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1017",
+      "linked_name": "t2p_zero_init_1018",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
       "symbol": "defaultFormatters_1315::<initializer>",
       "type_arguments": [],
@@ -209177,7 +209198,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1018",
+      "linked_name": "t2p_zero_init_1019",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
       "symbol": "Logger_2532::<initializer>",
       "type_arguments": [],
@@ -209198,7 +209219,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1019",
+      "linked_name": "t2p_zero_init_1020",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
       "symbol": "c16_5572::<initializer>",
       "type_arguments": [],
@@ -209219,7 +209240,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1020",
+      "linked_name": "t2p_zero_init_1021",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
       "symbol": "c256_5679::<initializer>",
       "type_arguments": [],
@@ -209240,7 +209261,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1021",
+      "linked_name": "t2p_zero_init_1022",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
       "symbol": "LoggerService_6553::<initializer>",
       "type_arguments": [],
@@ -209261,7 +209282,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1022",
+      "linked_name": "t2p_zero_init_1023",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209275,7 +209296,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1023",
+      "linked_name": "t2p_zero_init_1024",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209296,7 +209317,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1024",
+      "linked_name": "t2p_zero_init_1025",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/registry.ts",
       "symbol": "RegistryService_7286::<initializer>",
       "type_arguments": [],
@@ -209317,7 +209338,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1025",
+      "linked_name": "t2p_zero_init_1026",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/registry.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209331,7 +209352,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1026",
+      "linked_name": "t2p_zero_init_1027",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/registry.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209352,7 +209373,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1027",
+      "linked_name": "t2p_zero_init_1028",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/context.ts",
       "symbol": "Context_1810::<initializer>",
       "type_arguments": [],
@@ -209373,7 +209394,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1028",
+      "linked_name": "t2p_zero_init_1029",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/context.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209387,7 +209408,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1029",
+      "linked_name": "t2p_zero_init_1030",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/context.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209408,7 +209429,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1030",
+      "linked_name": "t2p_zero_init_1031",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/index.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209422,7 +209443,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1031",
+      "linked_name": "t2p_zero_init_1032",
       "source_file": "/sources/deepseek-harness/vendor/cordis/src/index.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209443,7 +209464,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1032",
+      "linked_name": "t2p_zero_init_1033",
       "source_file": "/sources/deepseek-harness/apps/web/src/node-module-stub.ts",
       "symbol": "createRequire_226::<initializer>",
       "type_arguments": [],
@@ -209464,7 +209485,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1033",
+      "linked_name": "t2p_zero_init_1034",
       "source_file": "/sources/deepseek-harness/apps/web/src/node-module-stub.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209478,7 +209499,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1034",
+      "linked_name": "t2p_zero_init_1035",
       "source_file": "/sources/deepseek-harness/apps/web/src/node-module-stub.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209494,7 +209515,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1035",
+      "linked_name": "t2p_zero_init_1036",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/internal.ts",
       "symbol": "t2p_build_define_2::<initializer>",
       "type_arguments": [],
@@ -209515,7 +209536,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1036",
+      "linked_name": "t2p_zero_init_1037",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/internal.ts",
       "symbol": "ModuleLoader_4172::<initializer>",
       "type_arguments": [],
@@ -209536,7 +209557,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1037",
+      "linked_name": "t2p_zero_init_1038",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/internal.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209550,7 +209571,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1038",
+      "linked_name": "t2p_zero_init_1039",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/internal.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209571,7 +209592,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1039",
+      "linked_name": "t2p_zero_init_1040",
       "source_file": "/sources/vite/vite-external-9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec.mjs",
       "symbol": "t2p_default_export_value::<initializer>",
       "type_arguments": [],
@@ -209592,7 +209613,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1040",
+      "linked_name": "t2p_zero_init_1041",
       "source_file": "/sources/vite/vite-external-9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec.mjs",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209606,7 +209627,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1041",
+      "linked_name": "t2p_zero_init_1042",
       "source_file": "/sources/vite/vite-external-9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec.mjs",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209627,7 +209648,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1042",
+      "linked_name": "t2p_zero_init_1043",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/utils.ts",
       "symbol": "evaluate_175::<initializer>",
       "type_arguments": [],
@@ -209648,7 +209669,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1043",
+      "linked_name": "t2p_zero_init_1044",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/utils.ts",
       "symbol": "EntryValidationError_3532::<initializer>",
       "type_arguments": [],
@@ -209669,7 +209690,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1044",
+      "linked_name": "t2p_zero_init_1045",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/utils.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209683,7 +209704,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1045",
+      "linked_name": "t2p_zero_init_1046",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/utils.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209704,7 +209725,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1046",
+      "linked_name": "t2p_zero_init_1047",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/group.ts",
       "symbol": "EntryGroup_388::<initializer>",
       "type_arguments": [],
@@ -209725,7 +209746,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1047",
+      "linked_name": "t2p_zero_init_1048",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/group.ts",
       "symbol": "Group_4026::<initializer>",
       "type_arguments": [],
@@ -209746,7 +209767,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1048",
+      "linked_name": "t2p_zero_init_1049",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/group.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209760,7 +209781,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1049",
+      "linked_name": "t2p_zero_init_1050",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/group.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209781,7 +209802,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1050",
+      "linked_name": "t2p_zero_init_1051",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/resolve.ts",
       "symbol": "HELPER_FILES_423::<initializer>",
       "type_arguments": [],
@@ -209802,7 +209823,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1051",
+      "linked_name": "t2p_zero_init_1052",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/resolve.ts",
       "symbol": "cache_868::<initializer>",
       "type_arguments": [],
@@ -209823,7 +209844,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1052",
+      "linked_name": "t2p_zero_init_1053",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/resolve.ts",
       "symbol": "RENAME_RETRIES_939::<initializer>",
       "type_arguments": [],
@@ -209844,7 +209865,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1053",
+      "linked_name": "t2p_zero_init_1054",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/resolve.ts",
       "symbol": "RENAME_BACKOFF_965::<initializer>",
       "type_arguments": [],
@@ -209865,7 +209886,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1054",
+      "linked_name": "t2p_zero_init_1055",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/resolve.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209879,7 +209900,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1055",
+      "linked_name": "t2p_zero_init_1056",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/resolve.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209900,7 +209921,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1056",
+      "linked_name": "t2p_zero_init_1057",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/tree.ts",
       "symbol": "driveLetter_466::<initializer>",
       "type_arguments": [],
@@ -209921,7 +209942,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1057",
+      "linked_name": "t2p_zero_init_1058",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/tree.ts",
       "symbol": "ModuleNotFoundError_1303::<initializer>",
       "type_arguments": [],
@@ -209942,7 +209963,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1058",
+      "linked_name": "t2p_zero_init_1059",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/tree.ts",
       "symbol": "EntryTree_3027::<initializer>",
       "type_arguments": [],
@@ -209963,7 +209984,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1059",
+      "linked_name": "t2p_zero_init_1060",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/tree.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -209977,7 +209998,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1060",
+      "linked_name": "t2p_zero_init_1061",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/tree.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -209998,7 +210019,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1061",
+      "linked_name": "t2p_zero_init_1062",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/diff.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210012,7 +210033,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1062",
+      "linked_name": "t2p_zero_init_1063",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/diff.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210033,7 +210054,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1063",
+      "linked_name": "t2p_zero_init_1064",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/entry.ts",
       "symbol": "Entry_1686::<initializer>",
       "type_arguments": [],
@@ -210054,7 +210075,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1064",
+      "linked_name": "t2p_zero_init_1065",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/entry.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210068,7 +210089,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1065",
+      "linked_name": "t2p_zero_init_1066",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/entry.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210089,7 +210110,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1066",
+      "linked_name": "t2p_zero_init_1067",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/isolate.ts",
       "symbol": "Realm_713::<initializer>",
       "type_arguments": [],
@@ -210110,7 +210131,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1067",
+      "linked_name": "t2p_zero_init_1068",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/isolate.ts",
       "symbol": "LocalRealm_1187::<initializer>",
       "type_arguments": [],
@@ -210131,7 +210152,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1068",
+      "linked_name": "t2p_zero_init_1069",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/isolate.ts",
       "symbol": "GlobalRealm_1417::<initializer>",
       "type_arguments": [],
@@ -210152,7 +210173,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1069",
+      "linked_name": "t2p_zero_init_1070",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/isolate.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210166,7 +210187,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1070",
+      "linked_name": "t2p_zero_init_1071",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/config/isolate.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210187,7 +210208,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1071",
+      "linked_name": "t2p_zero_init_1072",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/index.ts",
       "symbol": "Loader_2737::<initializer>",
       "type_arguments": [],
@@ -210208,7 +210229,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1072",
+      "linked_name": "t2p_zero_init_1073",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/index.ts",
       "symbol": "t2p_default_export_value::<initializer>",
       "type_arguments": [],
@@ -210229,7 +210250,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1073",
+      "linked_name": "t2p_zero_init_1074",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/index.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210243,7 +210264,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1074",
+      "linked_name": "t2p_zero_init_1075",
       "source_file": "/sources/deepseek-harness/vendor/loader/src/index.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210264,7 +210285,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1075",
+      "linked_name": "t2p_zero_init_1076",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/loader-status.ts",
       "symbol": "FIBER_STATE_614::<initializer>",
       "type_arguments": [],
@@ -210285,7 +210306,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1076",
+      "linked_name": "t2p_zero_init_1077",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/loader-status.ts",
       "symbol": "STATE_LABELS_1149::<initializer>",
       "type_arguments": [],
@@ -210306,7 +210327,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1077",
+      "linked_name": "t2p_zero_init_1078",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/loader-status.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210320,7 +210341,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1078",
+      "linked_name": "t2p_zero_init_1079",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/loader-status.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210341,7 +210362,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1079",
+      "linked_name": "t2p_zero_init_1080",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/boot-client.ts",
       "symbol": "requiredClientEntryNames_1299::<initializer>",
       "type_arguments": [],
@@ -210362,7 +210383,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1080",
+      "linked_name": "t2p_zero_init_1081",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/boot-client.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210376,7 +210397,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1081",
+      "linked_name": "t2p_zero_init_1082",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/boot-client.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210397,7 +210418,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1082",
+      "linked_name": "t2p_zero_init_1083",
       "source_file": "/sources/deepseek-harness/packages/client/web/lib/boot-page.module.css",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210418,7 +210439,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1083",
+      "linked_name": "t2p_zero_init_1084",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/boot-page.ts",
       "symbol": "BootPage_671::<initializer>",
       "type_arguments": [],
@@ -210439,7 +210460,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1084",
+      "linked_name": "t2p_zero_init_1085",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/boot-page.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210453,7 +210474,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1085",
+      "linked_name": "t2p_zero_init_1086",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/boot-page.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210471,25 +210492,25 @@
               "mutable": true
             }
           }
-        }
-      },
-      "line": 0,
-      "linked_name": "t2p_zero_init_1086",
-      "source_file": "/sources/deepseek-harness/packages/client/web/src/mount.ts",
-      "symbol": "t2p_module_record::<initializer>",
-      "type_arguments": [],
-      "unit": "packages_client_web_src_mount_ts"
-    },
-    {
-      "kind": {
-        "Function": {
-          "params": [],
-          "result": "Unit"
         }
       },
       "line": 0,
       "linked_name": "t2p_zero_init_1087",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/mount.ts",
+      "symbol": "t2p_module_record::<initializer>",
+      "type_arguments": [],
+      "unit": "packages_client_web_src_mount_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [],
+          "result": "Unit"
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_zero_init_1088",
+      "source_file": "/sources/deepseek-harness/packages/client/web/src/mount.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
       "unit": "packages_client_web_src_mount_ts"
@@ -210509,7 +210530,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1873",
+      "linked_name": "t2p_zero_init_1874",
       "source_file": "/sources/deepseek-harness/packages/client/store/src/client/index.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210523,7 +210544,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1874",
+      "linked_name": "t2p_zero_init_1875",
       "source_file": "/sources/deepseek-harness/packages/client/store/src/client/index.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210544,7 +210565,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1875",
+      "linked_name": "t2p_zero_init_1876",
       "source_file": "/sources/deepseek-harness/packages/client/store/src/index.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210558,7 +210579,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1876",
+      "linked_name": "t2p_zero_init_1877",
       "source_file": "/sources/deepseek-harness/packages/client/store/src/index.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210579,7 +210600,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1877",
+      "linked_name": "t2p_zero_init_1878",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/platform.ts",
       "symbol": "PLATFORM_MODULES_670::<initializer>",
       "type_arguments": [],
@@ -210600,7 +210621,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1878",
+      "linked_name": "t2p_zero_init_1879",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/platform.ts",
       "symbol": "STATIC_MODULE_MANIFEST_EXPORT_1249::<initializer>",
       "type_arguments": [],
@@ -210621,7 +210642,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1879",
+      "linked_name": "t2p_zero_init_1880",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/platform.ts",
       "symbol": "PRELOADED_CLIENT_EXTERNALS_1420::<initializer>",
       "type_arguments": [],
@@ -210642,7 +210663,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1880",
+      "linked_name": "t2p_zero_init_1881",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/platform.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210656,7 +210677,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1881",
+      "linked_name": "t2p_zero_init_1882",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/platform.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210677,7 +210698,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1882",
+      "linked_name": "t2p_zero_init_1883",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/seed.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210691,7 +210712,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1883",
+      "linked_name": "t2p_zero_init_1884",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/seed.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210712,7 +210733,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1884",
+      "linked_name": "t2p_zero_init_1885",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/regions.ts",
       "symbol": "DRAG_MARK_1699::<initializer>",
       "type_arguments": [],
@@ -210733,7 +210754,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1885",
+      "linked_name": "t2p_zero_init_1886",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/regions.ts",
       "symbol": "RECALL_MARK_2068::<initializer>",
       "type_arguments": [],
@@ -210754,7 +210775,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1886",
+      "linked_name": "t2p_zero_init_1887",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/regions.ts",
       "symbol": "INTERACTIVE_SELECTOR_2476::<initializer>",
       "type_arguments": [],
@@ -210775,7 +210796,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1887",
+      "linked_name": "t2p_zero_init_1888",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/regions.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210789,7 +210810,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1888",
+      "linked_name": "t2p_zero_init_1889",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/regions.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210810,7 +210831,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1889",
+      "linked_name": "t2p_zero_init_1890",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/recall.ts",
       "symbol": "ROW_SELECTOR_1602::<initializer>",
       "type_arguments": [],
@@ -210831,7 +210852,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1890",
+      "linked_name": "t2p_zero_init_1891",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/recall.ts",
       "symbol": "GRACE_FRAMES_1897::<initializer>",
       "type_arguments": [],
@@ -210852,7 +210873,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1891",
+      "linked_name": "t2p_zero_init_1892",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/recall.ts",
       "symbol": "MOTION_EVENTS_2009::<initializer>",
       "type_arguments": [],
@@ -210873,7 +210894,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1892",
+      "linked_name": "t2p_zero_init_1893",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/recall.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210887,7 +210908,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1893",
+      "linked_name": "t2p_zero_init_1894",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/recall.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210908,7 +210929,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1894",
+      "linked_name": "t2p_zero_init_1895",
       "source_file": "/sources/deepseek-harness/packages/client/web/lib/base.css",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210929,7 +210950,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1895",
+      "linked_name": "t2p_zero_init_1896",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/boot.ts",
       "symbol": "AppWebEntry_993::<initializer>",
       "type_arguments": [],
@@ -210950,7 +210971,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1896",
+      "linked_name": "t2p_zero_init_1897",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/boot.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -210964,7 +210985,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1897",
+      "linked_name": "t2p_zero_init_1898",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/boot.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -210982,25 +211003,25 @@
               "mutable": true
             }
           }
-        }
-      },
-      "line": 0,
-      "linked_name": "t2p_zero_init_1898",
-      "source_file": "/sources/deepseek-harness/packages/client/web/src/apply-injections.ts",
-      "symbol": "t2p_module_record::<initializer>",
-      "type_arguments": [],
-      "unit": "packages_client_web_src_apply_injections_ts"
-    },
-    {
-      "kind": {
-        "Function": {
-          "params": [],
-          "result": "Unit"
         }
       },
       "line": 0,
       "linked_name": "t2p_zero_init_1899",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/apply-injections.ts",
+      "symbol": "t2p_module_record::<initializer>",
+      "type_arguments": [],
+      "unit": "packages_client_web_src_apply_injections_ts"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [],
+          "result": "Unit"
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_zero_init_1900",
+      "source_file": "/sources/deepseek-harness/packages/client/web/src/apply-injections.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
       "unit": "packages_client_web_src_apply_injections_ts"
@@ -211020,7 +211041,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1900",
+      "linked_name": "t2p_zero_init_1901",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/index.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -211034,7 +211055,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1901",
+      "linked_name": "t2p_zero_init_1902",
       "source_file": "/sources/deepseek-harness/packages/client/web/src/index.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -211052,25 +211073,25 @@
               "mutable": true
             }
           }
-        }
-      },
-      "line": 0,
-      "linked_name": "t2p_zero_init_1902",
-      "source_file": "/sources/browser/boot-0-script.mjs",
-      "symbol": "t2p_module_record::<initializer>",
-      "type_arguments": [],
-      "unit": "boot_0_script_mjs"
-    },
-    {
-      "kind": {
-        "Function": {
-          "params": [],
-          "result": "Unit"
         }
       },
       "line": 0,
       "linked_name": "t2p_zero_init_1903",
       "source_file": "/sources/browser/boot-0-script.mjs",
+      "symbol": "t2p_module_record::<initializer>",
+      "type_arguments": [],
+      "unit": "boot_0_script_mjs"
+    },
+    {
+      "kind": {
+        "Function": {
+          "params": [],
+          "result": "Unit"
+        }
+      },
+      "line": 0,
+      "linked_name": "t2p_zero_init_1904",
+      "source_file": "/sources/browser/boot-0-script.mjs",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
       "unit": "boot_0_script_mjs"
@@ -211090,7 +211111,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1904",
+      "linked_name": "t2p_zero_init_1905",
       "source_file": "/sources/browser/boot-1-script-src.mjs",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -211104,7 +211125,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1905",
+      "linked_name": "t2p_zero_init_1906",
       "source_file": "/sources/browser/boot-1-script-src.mjs",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -211125,7 +211146,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1906",
+      "linked_name": "t2p_zero_init_1907",
       "source_file": "/sources/browser/boot-2-global.mjs",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -211139,7 +211160,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1907",
+      "linked_name": "t2p_zero_init_1908",
       "source_file": "/sources/browser/boot-2-global.mjs",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -211160,7 +211181,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1908",
+      "linked_name": "t2p_zero_init_1909",
       "source_file": "/sources/deepseek-harness/apps/web/src/main.ts",
       "symbol": "desktop_389::<initializer>",
       "type_arguments": [],
@@ -211181,7 +211202,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1909",
+      "linked_name": "t2p_zero_init_1910",
       "source_file": "/sources/deepseek-harness/apps/web/src/main.ts",
       "symbol": "reportFailure_454::<initializer>",
       "type_arguments": [],
@@ -211202,7 +211223,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1910",
+      "linked_name": "t2p_zero_init_1911",
       "source_file": "/sources/deepseek-harness/apps/web/src/main.ts",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -211216,7 +211237,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1911",
+      "linked_name": "t2p_zero_init_1912",
       "source_file": "/sources/deepseek-harness/apps/web/src/main.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -211230,7 +211251,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1912",
+      "linked_name": "t2p_zero_init_1913",
       "source_file": "/sources/deepseek-harness/apps/web/src/main.ts",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -299999,9 +300020,9 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_u7061636b616765735f636c69656e745f73746f72655f7372635f636c69656e745f696e6465785f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f5f5f5f6e706d5f636174616c6f675f65766964656e63655f32303236313031375f63616368655f7061636b616765735f30383733393463626239616564653536633365613865386232346237653539363938653463653131643734383139353766303166376561386637356435326332316637383565353266643436373961623439323630616339643161393364353431633534313937323133343530633363636336643062326537616331643639375f7061636b6167655f65736d5f76616e696c6c615f6d6a73",
+        "linked_name": "t2p_u7061636b616765735f636c69656e745f73746f72655f7372635f636c69656e745f696e6465785f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f6c6f636b65645f6e706d5f30383733393463626239616564653536633365613865386232346237653539363938653463653131643734383139353766303166376561386637356435326332316637383565353266643436373961623439323630616339643161393364353431633534313937323133343530633363636336643062326537616331643639375f7061636b6167655f65736d5f76616e696c6c615f6d6a73",
         "source_file": "/sources/deepseek-harness/packages/client/store/src/client/index.ts",
-        "symbol": "t2p_module_reference_______npm_catalog_evidence_20261017_cache_packages_087394cbb9aede56c3ea8e8b24b7e59698e4ce11d7481957f01f7ea8f75d52c21f785e52fd4679ab49260ac9d1a93d541c54197213450c3ccc6d0b2e7ac1d697_package_esm_vanilla_mjs",
+        "symbol": "t2p_module_reference____locked_npm_087394cbb9aede56c3ea8e8b24b7e59698e4ce11d7481957f01f7ea8f75d52c21f785e52fd4679ab49260ac9d1a93d541c54197213450c3ccc6d0b2e7ac1d697_package_esm_vanilla_mjs",
         "type_arguments": [],
         "unit": "packages_client_store_src_client_index_ts"
       }
@@ -300024,9 +300045,9 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_u7061636b616765735f636c69656e745f73746f72655f7372635f636c69656e745f696e6465785f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f5f5f5f6e706d5f636174616c6f675f65766964656e63655f32303236313031375f63616368655f7061636b616765735f30383733393463626239616564653536633365613865386232346237653539363938653463653131643734383139353766303166376561386637356435326332316637383565353266643436373961623439323630616339643161393364353431633534313937323133343530633363636336643062326537616331643639375f7061636b6167655f65736d5f6d6964646c65776172655f6d6a73",
+        "linked_name": "t2p_u7061636b616765735f636c69656e745f73746f72655f7372635f636c69656e745f696e6465785f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f6c6f636b65645f6e706d5f30383733393463626239616564653536633365613865386232346237653539363938653463653131643734383139353766303166376561386637356435326332316637383565353266643436373961623439323630616339643161393364353431633534313937323133343530633363636336643062326537616331643639375f7061636b6167655f65736d5f6d6964646c65776172655f6d6a73",
         "source_file": "/sources/deepseek-harness/packages/client/store/src/client/index.ts",
-        "symbol": "t2p_module_reference_______npm_catalog_evidence_20261017_cache_packages_087394cbb9aede56c3ea8e8b24b7e59698e4ce11d7481957f01f7ea8f75d52c21f785e52fd4679ab49260ac9d1a93d541c54197213450c3ccc6d0b2e7ac1d697_package_esm_middleware_mjs",
+        "symbol": "t2p_module_reference____locked_npm_087394cbb9aede56c3ea8e8b24b7e59698e4ce11d7481957f01f7ea8f75d52c21f785e52fd4679ab49260ac9d1a93d541c54197213450c3ccc6d0b2e7ac1d697_package_esm_middleware_mjs",
         "type_arguments": [],
         "unit": "packages_client_store_src_client_index_ts"
       }
@@ -300049,9 +300070,9 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_u7061636b616765735f636c69656e745f73746f72655f7372635f636c69656e745f696e6465785f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f5f5f5f6e706d5f636174616c6f675f65766964656e63655f32303236313031375f63616368655f7061636b616765735f37376666393734636464663337636530663238656266336438306364653633656164353633353764383166323936326362626237386534363262356463333230333662303162396239643339373739356136323530363465326335643865343535316165366134643931383130636632343830393536656661623338653536665f7061636b6167655f646973745f696d6d65725f6d6a73",
+        "linked_name": "t2p_u7061636b616765735f636c69656e745f73746f72655f7372635f636c69656e745f696e6465785f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f6c6f636b65645f6e706d5f37376666393734636464663337636530663238656266336438306364653633656164353633353764383166323936326362626237386534363262356463333230333662303162396239643339373739356136323530363465326335643865343535316165366134643931383130636632343830393536656661623338653536665f7061636b6167655f646973745f696d6d65725f6d6a73",
         "source_file": "/sources/deepseek-harness/packages/client/store/src/client/index.ts",
-        "symbol": "t2p_module_reference_______npm_catalog_evidence_20261017_cache_packages_77ff974cddf37ce0f28ebf3d80cde63ead56357d81f2962cbbb78e462b5dc32036b01b9b9d397795a625064e2c5d8e4551ae6a4d91810cf2480956efab38e56f_package_dist_immer_mjs",
+        "symbol": "t2p_module_reference____locked_npm_77ff974cddf37ce0f28ebf3d80cde63ead56357d81f2962cbbb78e462b5dc32036b01b9b9d397795a625064e2c5d8e4551ae6a4d91810cf2480956efab38e56f_package_dist_immer_mjs",
         "type_arguments": [],
         "unit": "packages_client_store_src_client_index_ts"
       }
@@ -303713,9 +303734,9 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_u7061636b616765735f636c69656e745f7765625f7372635f736565645f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f5f5f5f6e706d5f636174616c6f675f65766964656e63655f32303236313031375f63616368655f7061636b616765735f65313439623334313431373937663162646637313831653536653330363637613335336563336538356230653735383563373836393266323430373165653733633131646333623634616133646261343031626362323736646438336535656337623861353137396634376466323138323331363032306330383866643438345f7061636b6167655f696e6465785f6a73",
+        "linked_name": "t2p_u7061636b616765735f636c69656e745f7765625f7372635f736565645f7473_s7432705f6d6f64756c655f7265666572656e63655f5f5f5f6c6f636b65645f6e706d5f65313439623334313431373937663162646637313831653536653330363637613335336563336538356230653735383563373836393266323430373165653733633131646333623634616133646261343031626362323736646438336535656337623861353137396634376466323138323331363032306330383866643438345f7061636b6167655f696e6465785f6a73",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/seed.ts",
-        "symbol": "t2p_module_reference_______npm_catalog_evidence_20261017_cache_packages_e149b34141797f1bdf7181e56e30667a353ec3e85b0e7585c78692f24071ee73c11dc3b64aa3dba401bcb276dd83e5ec7b8a5179f47df2182316020c088fd484_package_index_js",
+        "symbol": "t2p_module_reference____locked_npm_e149b34141797f1bdf7181e56e30667a353ec3e85b0e7585c78692f24071ee73c11dc3b64aa3dba401bcb276dd83e5ec7b8a5179f47df2182316020c088fd484_package_index_js",
         "type_arguments": [],
         "unit": "packages_client_web_src_seed_ts"
       }
@@ -433864,6 +433885,31 @@
       }
     },
     {
+      "python_module": "harness._translated.units.apps.web.assets.author_sheet",
+      "python_name": "fn_t2p_css_data_3f79458da7c85d8b80517db247f_60d8f44222",
+      "source": {
+        "kind": {
+          "Function": {
+            "params": [],
+            "result": {
+              "Ref": {
+                "element": {
+                  "Record": "t2p_u7432705f72745f6373735f646174615f7473_s437373446174615f333137"
+                },
+                "mutable": true
+              }
+            }
+          }
+        },
+        "line": 0,
+        "linked_name": "t2p_u7432705f6373735f646174615f33663739343538646137633835643862383035313764623234376630356162333233386466386332393733313137363835613630303339636231353865643662_s73686565745f64617461",
+        "source_file": "native-vite-asset:web.css",
+        "symbol": "sheet_data",
+        "type_arguments": [],
+        "unit": "t2p_css_data_3f79458da7c85d8b80517db247f05ab3238df8c2973117685a60039cb158ed6b"
+      }
+    },
+    {
       "python_module": "harness._translated.units.apps.web.src.main_828841d560",
       "python_name": "global_apps_web_src_main_ts_desktop_389____5f6ca0c983",
       "source": {
@@ -435362,7 +435408,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_969",
+        "linked_name": "t2p_zero_init_970",
         "source_file": "/sources/deepseek-harness/packages/client/ui-theme/lib/styles/brand-font.css",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -435387,7 +435433,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_970",
+        "linked_name": "t2p_zero_init_971",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/misc.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -435405,7 +435451,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_971",
+        "linked_name": "t2p_zero_init_972",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/misc.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -435430,7 +435476,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_972",
+        "linked_name": "t2p_zero_init_973",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/array.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -435448,7 +435494,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_973",
+        "linked_name": "t2p_zero_init_974",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/array.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -435473,7 +435519,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_974",
+        "linked_name": "t2p_zero_init_975",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/volatile.ts",
         "symbol": "write_86::<initializer>",
         "type_arguments": [],
@@ -435498,7 +435544,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_975",
+        "linked_name": "t2p_zero_init_976",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/volatile.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -435516,7 +435562,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_976",
+        "linked_name": "t2p_zero_init_977",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/volatile.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -435541,7 +435587,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_977",
+        "linked_name": "t2p_zero_init_978",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
         "symbol": "Binary_1319::<initializer>",
         "type_arguments": [],
@@ -435566,7 +435612,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_978",
+        "linked_name": "t2p_zero_init_979",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
         "symbol": "base64ToArrayBuffer_3186::<initializer>",
         "type_arguments": [],
@@ -435591,7 +435637,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_979",
+        "linked_name": "t2p_zero_init_980",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
         "symbol": "arrayBufferToBase64_3276::<initializer>",
         "type_arguments": [],
@@ -435616,7 +435662,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_980",
+        "linked_name": "t2p_zero_init_981",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
         "symbol": "hexToArrayBuffer_3372::<initializer>",
         "type_arguments": [],
@@ -435641,7 +435687,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_981",
+        "linked_name": "t2p_zero_init_982",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
         "symbol": "arrayBufferToHex_3453::<initializer>",
         "type_arguments": [],
@@ -435666,7 +435712,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_982",
+        "linked_name": "t2p_zero_init_983",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -435684,7 +435730,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_983",
+        "linked_name": "t2p_zero_init_984",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/types.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -435709,7 +435755,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_984",
+        "linked_name": "t2p_zero_init_985",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/string.ts",
         "symbol": "camelize_1816::<initializer>",
         "type_arguments": [],
@@ -435734,7 +435780,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_985",
+        "linked_name": "t2p_zero_init_986",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/string.ts",
         "symbol": "hyphenate_1888::<initializer>",
         "type_arguments": [],
@@ -435759,7 +435805,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_986",
+        "linked_name": "t2p_zero_init_987",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/string.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -435777,7 +435823,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_987",
+        "linked_name": "t2p_zero_init_988",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/string.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -435802,7 +435848,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_988",
+        "linked_name": "t2p_zero_init_989",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/time.ts",
         "symbol": "Time_76::<initializer>",
         "type_arguments": [],
@@ -435827,7 +435873,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_989",
+        "linked_name": "t2p_zero_init_990",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/time.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -435845,7 +435891,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_990",
+        "linked_name": "t2p_zero_init_991",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/time.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -435870,7 +435916,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_991",
+        "linked_name": "t2p_zero_init_992",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/index.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -435888,7 +435934,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_992",
+        "linked_name": "t2p_zero_init_993",
         "source_file": "/sources/deepseek-harness/vendor/cosmokit/src/index.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -435913,7 +435959,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_993",
+        "linked_name": "t2p_zero_init_994",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/utils.ts",
         "symbol": "DisposableList_233::<initializer>",
         "type_arguments": [],
@@ -435938,7 +435984,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_994",
+        "linked_name": "t2p_zero_init_995",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/utils.ts",
         "symbol": "symbols_1175::<initializer>",
         "type_arguments": [],
@@ -435963,7 +436009,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_995",
+        "linked_name": "t2p_zero_init_996",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/utils.ts",
         "symbol": "GeneratorFunction_2455::<initializer>",
         "type_arguments": [],
@@ -435988,7 +436034,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_996",
+        "linked_name": "t2p_zero_init_997",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/utils.ts",
         "symbol": "AsyncGeneratorFunction_2509::<initializer>",
         "type_arguments": [],
@@ -436013,7 +436059,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_997",
+        "linked_name": "t2p_zero_init_998",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/utils.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -436031,7 +436077,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_998",
+        "linked_name": "t2p_zero_init_999",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/utils.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -436056,7 +436102,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_999",
+        "linked_name": "t2p_zero_init_1000",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
         "symbol": "kValidationError_630::<initializer>",
         "type_arguments": [],
@@ -436081,7 +436127,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1000",
+        "linked_name": "t2p_zero_init_1001",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
         "symbol": "ValidationError_773::<initializer>",
         "type_arguments": [],
@@ -436106,7 +436152,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1001",
+        "linked_name": "t2p_zero_init_1002",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
         "symbol": "effectInertia_4642::<initializer>",
         "type_arguments": [],
@@ -436131,7 +436177,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1002",
+        "linked_name": "t2p_zero_init_1003",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
         "symbol": "CordisError_5941::<initializer>",
         "type_arguments": [],
@@ -436156,7 +436202,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1003",
+        "linked_name": "t2p_zero_init_1004",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
         "symbol": "INACTIVE_6446::<initializer>",
         "type_arguments": [],
@@ -436181,7 +436227,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1004",
+        "linked_name": "t2p_zero_init_1005",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
         "symbol": "Fiber_6691::<initializer>",
         "type_arguments": [],
@@ -436206,7 +436252,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1005",
+        "linked_name": "t2p_zero_init_1006",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -436224,7 +436270,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1006",
+        "linked_name": "t2p_zero_init_1007",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/fiber.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -436249,7 +436295,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1007",
+        "linked_name": "t2p_zero_init_1008",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/events.ts",
         "symbol": "EventsService_6852::<initializer>",
         "type_arguments": [],
@@ -436274,7 +436320,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1008",
+        "linked_name": "t2p_zero_init_1009",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/events.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -436292,7 +436338,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1009",
+        "linked_name": "t2p_zero_init_1010",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/events.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -436317,7 +436363,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1010",
+        "linked_name": "t2p_zero_init_1011",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/reflect.ts",
         "symbol": "RESERVED_WORDS_3940::<initializer>",
         "type_arguments": [],
@@ -436342,7 +436388,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1011",
+        "linked_name": "t2p_zero_init_1012",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/reflect.ts",
         "symbol": "ReflectService_7657::<initializer>",
         "type_arguments": [],
@@ -436367,7 +436413,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1012",
+        "linked_name": "t2p_zero_init_1013",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/reflect.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -436385,7 +436431,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1013",
+        "linked_name": "t2p_zero_init_1014",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/reflect.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -436410,7 +436456,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1014",
+        "linked_name": "t2p_zero_init_1015",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/service.ts",
         "symbol": "Service_476::<initializer>",
         "type_arguments": [],
@@ -436435,7 +436481,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1015",
+        "linked_name": "t2p_zero_init_1016",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/service.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -436453,7 +436499,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1016",
+        "linked_name": "t2p_zero_init_1017",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/service.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -436478,7 +436524,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1017",
+        "linked_name": "t2p_zero_init_1018",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
         "symbol": "defaultFormatters_1315::<initializer>",
         "type_arguments": [],
@@ -436503,7 +436549,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1018",
+        "linked_name": "t2p_zero_init_1019",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
         "symbol": "Logger_2532::<initializer>",
         "type_arguments": [],
@@ -436528,7 +436574,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1019",
+        "linked_name": "t2p_zero_init_1020",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
         "symbol": "c16_5572::<initializer>",
         "type_arguments": [],
@@ -436553,7 +436599,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1020",
+        "linked_name": "t2p_zero_init_1021",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
         "symbol": "c256_5679::<initializer>",
         "type_arguments": [],
@@ -436578,7 +436624,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1021",
+        "linked_name": "t2p_zero_init_1022",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
         "symbol": "LoggerService_6553::<initializer>",
         "type_arguments": [],
@@ -436603,7 +436649,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1022",
+        "linked_name": "t2p_zero_init_1023",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -436621,7 +436667,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1023",
+        "linked_name": "t2p_zero_init_1024",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/logger.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -436646,7 +436692,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1024",
+        "linked_name": "t2p_zero_init_1025",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/registry.ts",
         "symbol": "RegistryService_7286::<initializer>",
         "type_arguments": [],
@@ -436671,7 +436717,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1025",
+        "linked_name": "t2p_zero_init_1026",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/registry.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -436689,7 +436735,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1026",
+        "linked_name": "t2p_zero_init_1027",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/registry.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -436714,7 +436760,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1027",
+        "linked_name": "t2p_zero_init_1028",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/context.ts",
         "symbol": "Context_1810::<initializer>",
         "type_arguments": [],
@@ -436739,7 +436785,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1028",
+        "linked_name": "t2p_zero_init_1029",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/context.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -436757,7 +436803,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1029",
+        "linked_name": "t2p_zero_init_1030",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/context.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -436782,7 +436828,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1030",
+        "linked_name": "t2p_zero_init_1031",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/index.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -436800,7 +436846,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1031",
+        "linked_name": "t2p_zero_init_1032",
         "source_file": "/sources/deepseek-harness/vendor/cordis/src/index.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -436825,7 +436871,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1032",
+        "linked_name": "t2p_zero_init_1033",
         "source_file": "/sources/deepseek-harness/apps/web/src/node-module-stub.ts",
         "symbol": "createRequire_226::<initializer>",
         "type_arguments": [],
@@ -436850,7 +436896,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1033",
+        "linked_name": "t2p_zero_init_1034",
         "source_file": "/sources/deepseek-harness/apps/web/src/node-module-stub.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -436868,7 +436914,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1034",
+        "linked_name": "t2p_zero_init_1035",
         "source_file": "/sources/deepseek-harness/apps/web/src/node-module-stub.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -436888,7 +436934,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1035",
+        "linked_name": "t2p_zero_init_1036",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/internal.ts",
         "symbol": "t2p_build_define_2::<initializer>",
         "type_arguments": [],
@@ -436913,7 +436959,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1036",
+        "linked_name": "t2p_zero_init_1037",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/internal.ts",
         "symbol": "ModuleLoader_4172::<initializer>",
         "type_arguments": [],
@@ -436938,7 +436984,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1037",
+        "linked_name": "t2p_zero_init_1038",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/internal.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -436956,7 +437002,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1038",
+        "linked_name": "t2p_zero_init_1039",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/internal.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -436981,7 +437027,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1039",
+        "linked_name": "t2p_zero_init_1040",
         "source_file": "/sources/vite/vite-external-9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec.mjs",
         "symbol": "t2p_default_export_value::<initializer>",
         "type_arguments": [],
@@ -437006,7 +437052,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1040",
+        "linked_name": "t2p_zero_init_1041",
         "source_file": "/sources/vite/vite-external-9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec.mjs",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -437024,7 +437070,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1041",
+        "linked_name": "t2p_zero_init_1042",
         "source_file": "/sources/vite/vite-external-9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec.mjs",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -437049,7 +437095,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1042",
+        "linked_name": "t2p_zero_init_1043",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/utils.ts",
         "symbol": "evaluate_175::<initializer>",
         "type_arguments": [],
@@ -437074,7 +437120,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1043",
+        "linked_name": "t2p_zero_init_1044",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/utils.ts",
         "symbol": "EntryValidationError_3532::<initializer>",
         "type_arguments": [],
@@ -437099,7 +437145,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1044",
+        "linked_name": "t2p_zero_init_1045",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/utils.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -437117,7 +437163,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1045",
+        "linked_name": "t2p_zero_init_1046",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/utils.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -437142,7 +437188,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1046",
+        "linked_name": "t2p_zero_init_1047",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/group.ts",
         "symbol": "EntryGroup_388::<initializer>",
         "type_arguments": [],
@@ -437167,7 +437213,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1047",
+        "linked_name": "t2p_zero_init_1048",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/group.ts",
         "symbol": "Group_4026::<initializer>",
         "type_arguments": [],
@@ -437192,7 +437238,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1048",
+        "linked_name": "t2p_zero_init_1049",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/group.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -437210,7 +437256,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1049",
+        "linked_name": "t2p_zero_init_1050",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/group.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -437235,7 +437281,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1050",
+        "linked_name": "t2p_zero_init_1051",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/resolve.ts",
         "symbol": "HELPER_FILES_423::<initializer>",
         "type_arguments": [],
@@ -437260,7 +437306,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1051",
+        "linked_name": "t2p_zero_init_1052",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/resolve.ts",
         "symbol": "cache_868::<initializer>",
         "type_arguments": [],
@@ -437285,7 +437331,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1052",
+        "linked_name": "t2p_zero_init_1053",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/resolve.ts",
         "symbol": "RENAME_RETRIES_939::<initializer>",
         "type_arguments": [],
@@ -437310,7 +437356,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1053",
+        "linked_name": "t2p_zero_init_1054",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/resolve.ts",
         "symbol": "RENAME_BACKOFF_965::<initializer>",
         "type_arguments": [],
@@ -437335,7 +437381,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1054",
+        "linked_name": "t2p_zero_init_1055",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/resolve.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -437353,7 +437399,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1055",
+        "linked_name": "t2p_zero_init_1056",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/resolve.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -437378,7 +437424,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1056",
+        "linked_name": "t2p_zero_init_1057",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/tree.ts",
         "symbol": "driveLetter_466::<initializer>",
         "type_arguments": [],
@@ -437403,7 +437449,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1057",
+        "linked_name": "t2p_zero_init_1058",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/tree.ts",
         "symbol": "ModuleNotFoundError_1303::<initializer>",
         "type_arguments": [],
@@ -437428,7 +437474,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1058",
+        "linked_name": "t2p_zero_init_1059",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/tree.ts",
         "symbol": "EntryTree_3027::<initializer>",
         "type_arguments": [],
@@ -437453,7 +437499,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1059",
+        "linked_name": "t2p_zero_init_1060",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/tree.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -437471,7 +437517,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1060",
+        "linked_name": "t2p_zero_init_1061",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/tree.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -437496,7 +437542,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1061",
+        "linked_name": "t2p_zero_init_1062",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/diff.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -437514,7 +437560,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1062",
+        "linked_name": "t2p_zero_init_1063",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/diff.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -437539,7 +437585,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1063",
+        "linked_name": "t2p_zero_init_1064",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/entry.ts",
         "symbol": "Entry_1686::<initializer>",
         "type_arguments": [],
@@ -437564,7 +437610,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1064",
+        "linked_name": "t2p_zero_init_1065",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/entry.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -437582,7 +437628,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1065",
+        "linked_name": "t2p_zero_init_1066",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/entry.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -437607,7 +437653,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1066",
+        "linked_name": "t2p_zero_init_1067",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/isolate.ts",
         "symbol": "Realm_713::<initializer>",
         "type_arguments": [],
@@ -437632,7 +437678,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1067",
+        "linked_name": "t2p_zero_init_1068",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/isolate.ts",
         "symbol": "LocalRealm_1187::<initializer>",
         "type_arguments": [],
@@ -437657,7 +437703,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1068",
+        "linked_name": "t2p_zero_init_1069",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/isolate.ts",
         "symbol": "GlobalRealm_1417::<initializer>",
         "type_arguments": [],
@@ -437682,7 +437728,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1069",
+        "linked_name": "t2p_zero_init_1070",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/isolate.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -437700,7 +437746,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1070",
+        "linked_name": "t2p_zero_init_1071",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/config/isolate.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -437725,7 +437771,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1071",
+        "linked_name": "t2p_zero_init_1072",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/index.ts",
         "symbol": "Loader_2737::<initializer>",
         "type_arguments": [],
@@ -437750,7 +437796,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1072",
+        "linked_name": "t2p_zero_init_1073",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/index.ts",
         "symbol": "t2p_default_export_value::<initializer>",
         "type_arguments": [],
@@ -437775,7 +437821,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1073",
+        "linked_name": "t2p_zero_init_1074",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/index.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -437793,7 +437839,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1074",
+        "linked_name": "t2p_zero_init_1075",
         "source_file": "/sources/deepseek-harness/vendor/loader/src/index.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -437818,7 +437864,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1075",
+        "linked_name": "t2p_zero_init_1076",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/loader-status.ts",
         "symbol": "FIBER_STATE_614::<initializer>",
         "type_arguments": [],
@@ -437843,7 +437889,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1076",
+        "linked_name": "t2p_zero_init_1077",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/loader-status.ts",
         "symbol": "STATE_LABELS_1149::<initializer>",
         "type_arguments": [],
@@ -437868,7 +437914,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1077",
+        "linked_name": "t2p_zero_init_1078",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/loader-status.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -437886,7 +437932,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1078",
+        "linked_name": "t2p_zero_init_1079",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/loader-status.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -437911,7 +437957,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1079",
+        "linked_name": "t2p_zero_init_1080",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/boot-client.ts",
         "symbol": "requiredClientEntryNames_1299::<initializer>",
         "type_arguments": [],
@@ -437936,7 +437982,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1080",
+        "linked_name": "t2p_zero_init_1081",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/boot-client.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -437954,7 +438000,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1081",
+        "linked_name": "t2p_zero_init_1082",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/boot-client.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -437979,7 +438025,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1082",
+        "linked_name": "t2p_zero_init_1083",
         "source_file": "/sources/deepseek-harness/packages/client/web/lib/boot-page.module.css",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438004,7 +438050,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1083",
+        "linked_name": "t2p_zero_init_1084",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/boot-page.ts",
         "symbol": "BootPage_671::<initializer>",
         "type_arguments": [],
@@ -438029,7 +438075,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1084",
+        "linked_name": "t2p_zero_init_1085",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/boot-page.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438047,7 +438093,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1085",
+        "linked_name": "t2p_zero_init_1086",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/boot-page.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438072,7 +438118,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1086",
+        "linked_name": "t2p_zero_init_1087",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/mount.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438090,7 +438136,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1087",
+        "linked_name": "t2p_zero_init_1088",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/mount.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438115,7 +438161,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1873",
+        "linked_name": "t2p_zero_init_1874",
         "source_file": "/sources/deepseek-harness/packages/client/store/src/client/index.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438133,7 +438179,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1874",
+        "linked_name": "t2p_zero_init_1875",
         "source_file": "/sources/deepseek-harness/packages/client/store/src/client/index.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438158,7 +438204,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1875",
+        "linked_name": "t2p_zero_init_1876",
         "source_file": "/sources/deepseek-harness/packages/client/store/src/index.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438176,7 +438222,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1876",
+        "linked_name": "t2p_zero_init_1877",
         "source_file": "/sources/deepseek-harness/packages/client/store/src/index.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438201,7 +438247,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1877",
+        "linked_name": "t2p_zero_init_1878",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/platform.ts",
         "symbol": "PLATFORM_MODULES_670::<initializer>",
         "type_arguments": [],
@@ -438226,7 +438272,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1878",
+        "linked_name": "t2p_zero_init_1879",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/platform.ts",
         "symbol": "STATIC_MODULE_MANIFEST_EXPORT_1249::<initializer>",
         "type_arguments": [],
@@ -438251,7 +438297,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1879",
+        "linked_name": "t2p_zero_init_1880",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/platform.ts",
         "symbol": "PRELOADED_CLIENT_EXTERNALS_1420::<initializer>",
         "type_arguments": [],
@@ -438276,7 +438322,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1880",
+        "linked_name": "t2p_zero_init_1881",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/platform.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438294,7 +438340,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1881",
+        "linked_name": "t2p_zero_init_1882",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/platform.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438319,7 +438365,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1882",
+        "linked_name": "t2p_zero_init_1883",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/seed.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438337,7 +438383,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1883",
+        "linked_name": "t2p_zero_init_1884",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/seed.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438362,7 +438408,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1884",
+        "linked_name": "t2p_zero_init_1885",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/regions.ts",
         "symbol": "DRAG_MARK_1699::<initializer>",
         "type_arguments": [],
@@ -438387,7 +438433,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1885",
+        "linked_name": "t2p_zero_init_1886",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/regions.ts",
         "symbol": "RECALL_MARK_2068::<initializer>",
         "type_arguments": [],
@@ -438412,7 +438458,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1886",
+        "linked_name": "t2p_zero_init_1887",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/regions.ts",
         "symbol": "INTERACTIVE_SELECTOR_2476::<initializer>",
         "type_arguments": [],
@@ -438437,7 +438483,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1887",
+        "linked_name": "t2p_zero_init_1888",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/regions.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438455,7 +438501,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1888",
+        "linked_name": "t2p_zero_init_1889",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/regions.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438480,7 +438526,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1889",
+        "linked_name": "t2p_zero_init_1890",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/recall.ts",
         "symbol": "ROW_SELECTOR_1602::<initializer>",
         "type_arguments": [],
@@ -438505,7 +438551,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1890",
+        "linked_name": "t2p_zero_init_1891",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/recall.ts",
         "symbol": "GRACE_FRAMES_1897::<initializer>",
         "type_arguments": [],
@@ -438530,7 +438576,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1891",
+        "linked_name": "t2p_zero_init_1892",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/recall.ts",
         "symbol": "MOTION_EVENTS_2009::<initializer>",
         "type_arguments": [],
@@ -438555,7 +438601,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1892",
+        "linked_name": "t2p_zero_init_1893",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/recall.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438573,7 +438619,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1893",
+        "linked_name": "t2p_zero_init_1894",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/window-drag/recall.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438598,7 +438644,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1894",
+        "linked_name": "t2p_zero_init_1895",
         "source_file": "/sources/deepseek-harness/packages/client/web/lib/base.css",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438623,7 +438669,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1895",
+        "linked_name": "t2p_zero_init_1896",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/boot.ts",
         "symbol": "AppWebEntry_993::<initializer>",
         "type_arguments": [],
@@ -438648,7 +438694,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1896",
+        "linked_name": "t2p_zero_init_1897",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/boot.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438666,7 +438712,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1897",
+        "linked_name": "t2p_zero_init_1898",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/boot.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438691,7 +438737,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1898",
+        "linked_name": "t2p_zero_init_1899",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/apply-injections.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438709,7 +438755,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1899",
+        "linked_name": "t2p_zero_init_1900",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/apply-injections.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438734,7 +438780,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1900",
+        "linked_name": "t2p_zero_init_1901",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/index.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438752,7 +438798,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1901",
+        "linked_name": "t2p_zero_init_1902",
         "source_file": "/sources/deepseek-harness/packages/client/web/src/index.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438777,7 +438823,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1902",
+        "linked_name": "t2p_zero_init_1903",
         "source_file": "/sources/browser/boot-0-script.mjs",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438795,7 +438841,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1903",
+        "linked_name": "t2p_zero_init_1904",
         "source_file": "/sources/browser/boot-0-script.mjs",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438820,7 +438866,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1904",
+        "linked_name": "t2p_zero_init_1905",
         "source_file": "/sources/browser/boot-1-script-src.mjs",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438838,7 +438884,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1905",
+        "linked_name": "t2p_zero_init_1906",
         "source_file": "/sources/browser/boot-1-script-src.mjs",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438863,7 +438909,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1906",
+        "linked_name": "t2p_zero_init_1907",
         "source_file": "/sources/browser/boot-2-global.mjs",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438881,7 +438927,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1907",
+        "linked_name": "t2p_zero_init_1908",
         "source_file": "/sources/browser/boot-2-global.mjs",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438906,7 +438952,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1908",
+        "linked_name": "t2p_zero_init_1909",
         "source_file": "/sources/deepseek-harness/apps/web/src/main.ts",
         "symbol": "desktop_389::<initializer>",
         "type_arguments": [],
@@ -438931,7 +438977,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1909",
+        "linked_name": "t2p_zero_init_1910",
         "source_file": "/sources/deepseek-harness/apps/web/src/main.ts",
         "symbol": "reportFailure_454::<initializer>",
         "type_arguments": [],
@@ -438956,7 +439002,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1910",
+        "linked_name": "t2p_zero_init_1911",
         "source_file": "/sources/deepseek-harness/apps/web/src/main.ts",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -438974,7 +439020,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1911",
+        "linked_name": "t2p_zero_init_1912",
         "source_file": "/sources/deepseek-harness/apps/web/src/main.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -438992,7 +439038,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1912",
+        "linked_name": "t2p_zero_init_1913",
         "source_file": "/sources/deepseek-harness/apps/web/src/main.ts",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],

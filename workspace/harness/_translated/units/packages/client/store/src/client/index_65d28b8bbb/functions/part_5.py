@@ -15,7 +15,7 @@ def fn_packages_client_store_src_client_index_t_101c360245(state):
     with state._heap.lock:
         _leaf_result = None
         try:
-            value_1 = state.global_______npm_catalog_evidence_20261017_cach_e7708c86d2.get()
+            value_1 = state.global____locked_npm_e7708c86d2.get()
             _leaf_result = value_1
             return _leaf_result
         finally:
