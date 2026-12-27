@@ -44,17 +44,17 @@ def _store_062cc0f1afef0c(previous, value):
 def _equal_062cc0f1afef0c(left, right):
     return left == right
 
-def _zero_383c960a03b6f9():
-    return unit_7c31b37bd0b6.Type_resource_0_mjs_t2p_switch_break_4085____53aec8936f._empty_0
+def _zero_b1f5570d8dbb16():
+    return unit_7c31b37bd0b6.Type_resource_0_mjs_t2p_switch_break_10706____8aca539e24._empty_0
 
-def _copy_383c960a03b6f9(value, deep=False):
+def _copy_b1f5570d8dbb16(value, deep=False):
     if not deep:
         return value
     if value.tag == 0:
         return value
     raise RuntimeError('invalid enumeration tag')
 
-def _read_tag_383c960a03b6f9(value, operands):
+def _read_tag_b1f5570d8dbb16(value, operands):
     tag = value.tag
     if tag < 0 or tag >= 1:
         raise RuntimeError('invalid enumeration tag')
@@ -78,10 +78,10 @@ def _read_tag_383c960a03b6f9(value, operands):
             operands.extend(held)
     return tag
 
-def _store_383c960a03b6f9(previous, value):
+def _store_b1f5570d8dbb16(previous, value):
     return value
 
-def _equal_383c960a03b6f9(left, right):
+def _equal_b1f5570d8dbb16(left, right):
     if left.tag != right.tag:
         return False
     if left.tag == 0:

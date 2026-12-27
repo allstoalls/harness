@@ -4817,7 +4817,7 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_40)
                 value_41 = _Cell(value_40)
                 _stmt_stack[-1].append(value_41)
-                value_42 = _Cell("plugins/??@deepseek-ai/dsh-client-ui-slots/client.js&rev=5d7194013a23")
+                value_42 = _Cell("plugins/??@deepseek-ai/dsh-client-script-realm/client.js,@deepseek-ai/dsh-client-script-realm-iframe/client.js,@deepseek-ai/dsh-client-ui-slots/client.js&rev=faeabc4485ff")
                 _stmt_stack[-1].append(value_42)
                 value_43 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_39, value_41, value_42)
             except (_Return, _Thrown) as _stmt_error:

@@ -33,10 +33,12 @@ python3.15 -I tools/build_direct_preview.py --workspace --out "build/Harness Wor
 open "build/Harness Workspace.app"
 ```
 
-The application currently renders the original boot failure report. The
-desktop Host still needs to inject `window.__ModuleLoader__` and supply the
-client plugin graph. The workspace has no activated application stylesheets
-or interactive conversation yet. Keep real credentials out of previews.
+The browser entry runs the original module loader queue, bootstrap bundle
+and boot graph. It loads the CSS and fonts from the original web build.
+The current profile contains a subset of the upstream plugins. The native
+window displays the loading page while the application waits for the UI
+renderer. This preview has no credential service or interactive conversation.
+Keep real credentials out of the preview.
 
 ## Try the welcome renderer
 
