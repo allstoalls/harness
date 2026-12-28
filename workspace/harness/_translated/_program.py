@@ -320,7 +320,7 @@ def _initialize_globals(state):
         value_66 = _roots.keep(None)
         state.global_apps_web_src_node_module_stub_ts__initia_67d73c2cb9 = _Cell(value_66, True)
         state._global_roots.append(state.global_apps_web_src_node_module_stub_ts__initia_67d73c2cb9)
-        value_67 = _roots.keep(_storage._zero_1aae260824799b())
+        value_67 = _roots.keep(_storage._zero_e18b50ad06c684())
         state.global_vendor_loader_src_internal_ts_t2p_build__8b679327fa = _Cell(value_67, True)
         state._global_roots.append(state.global_vendor_loader_src_internal_ts_t2p_build__8b679327fa)
         value_68 = _roots.keep(None)

@@ -92,7 +92,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_2_f244bb22c0(state, local_t2p_l185
                 _stmt_stack[-1].append(value_2)
                 value_3 = _Cell(value_2)
                 _stmt_stack[-1].append(value_3)
-                value_4 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93._empty_0
+                value_4 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
                 _stmt_stack[-1].append(value_4)
                 value_5 = _Cell(value_4)
                 _stmt_stack[-1].append(value_5)

@@ -8,16 +8,17 @@ from harness._translated import _values as _storage
 _linked_fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563 = False
 def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_135d58562b_0, local_t2p_l2_2f5406a576_1, local_t2p_l3_4724bf89c3_2, local_t2p_l4_683efe3e44_3):
     "Generated function: fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563"
-    global _linked_fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_9cf40e83cb9a, unit_a28d0c353178, unit_ac2a4879f67a, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_fa6768f26563
+    global _linked_fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563, unit_3d0c4d3b503e, unit_51fda80c043a, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_fa6768f26563
     if not _linked_fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         _linked_fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563 = True
     with state._heap.frame(state, (local_t2p_l1_135d58562b_0, local_t2p_l2_2f5406a576_1, local_t2p_l3_4724bf89c3_2, local_t2p_l4_683efe3e44_3,)) as _roots:
@@ -86,7 +87,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                         _stmt_stack[-1].append(value_20)
                         value_21 = _Cell("message")
                         _stmt_stack[-1].append(value_21)
-                        value_22 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsGet_38895____f78c9a5243(state, value_20, value_21)
+                        value_22 = unit_de618a50001c.fn_t2p_rt_core_ts_jsGet_38995____309db92e16(state, value_20, value_21)
                         _stmt_stack[-1].append(value_22)
                         value_23 = _Cell(value_22)
                         _stmt_stack[-1].append(value_23)
@@ -106,7 +107,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                     value_27 = value_26
                 value_28 = _Cell(value_27)
                 _stmt_stack[-1].append(value_28)
-                value_29 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsConstruct_92419____48d17ca086(state, value_18, value_28)
+                value_29 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsConstruct_92519____f46a11cb6e(state, value_18, value_28)
                 _stmt_stack[-1].append(value_29)
                 value_30 = _Cell(value_29)
                 _stmt_stack[-1].append(value_30)
@@ -138,7 +139,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                         _stmt_stack[-1].append(value_37)
                         value_38 = _Cell("stack")
                         _stmt_stack[-1].append(value_38)
-                        value_39 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsGet_38895____f78c9a5243(state, value_37, value_38)
+                        value_39 = unit_de618a50001c.fn_t2p_rt_core_ts_jsGet_38995____309db92e16(state, value_37, value_38)
                         _stmt_stack[-1].append(value_39)
                         local_t2p_l8_73d7c64049_39 = value_39
                         _roots.scopes[-1].append(local_t2p_l8_73d7c64049_39)
@@ -158,11 +159,11 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                         value_42 = _Cell(value_41)
                         _stmt_stack[-1].append(value_42)
                         value_43 = "split"
-                        value_44 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_43,))
+                        value_44 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_43,))
                         _stmt_stack[-1].append(value_44)
                         value_45 = _Cell(value_44)
                         _stmt_stack[-1].append(value_45)
-                        value_46 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsPreparePropertyKey_1255_251b4da8fa(state, value_42, value_45)
+                        value_46 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_5d48b18567(state, value_42, value_45)
                         _stmt_stack[-1].append(value_46)
                         local_t2p_l9_48b1474cb7_46 = value_46
                         _roots.scopes[-1].append(local_t2p_l9_48b1474cb7_46)
@@ -184,7 +185,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                         value_50 = local_t2p_l9_48b1474cb7_46
                         value_51 = _Cell(value_50)
                         _stmt_stack[-1].append(value_51)
-                        value_52 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetProperty_39112____96a7e7e75f(state, value_49, value_51)
+                        value_52 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetProperty_39212____b105066dca(state, value_49, value_51)
                         _stmt_stack[-1].append(value_52)
                         local_t2p_l10_bfb1783f2d_52 = value_52
                         _roots.scopes[-1].append(local_t2p_l10_bfb1783f2d_52)
@@ -210,7 +211,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                     with _roots.heap.scope_context:
                         try:
                             value_60 = "\n"
-                            value_61 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_60,))
+                            value_61 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_60,))
                             value_62 = _Cell(value_61)
                             value_63 = _Vector([value_62], 1)
                             local_t2p_l11_3de17e38ad_63 = _roots.bind(_Cell(value_63))
@@ -223,7 +224,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                         value_66 = value_65
                     value_67 = _Cell(value_66)
                     _stmt_stack[-1].append(value_67)
-                    value_68 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallPropertyMember_1295_1cec54a4ab(state, value_55, value_57, value_59, value_67)
+                    value_68 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_39e3bd0e37(state, value_55, value_57, value_59, value_67)
                     _stmt_stack[-1].append(value_68)
                     value_69 = value_68
                 value_70 = _Cell(value_69)
@@ -267,11 +268,11 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                         value_77 = _Cell(value_76)
                         _stmt_stack[-1].append(value_77)
                         value_78 = "splice"
-                        value_79 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_78,))
+                        value_79 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_78,))
                         _stmt_stack[-1].append(value_79)
                         value_80 = _Cell(value_79)
                         _stmt_stack[-1].append(value_80)
-                        value_81 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsPreparePropertyKey_1255_251b4da8fa(state, value_77, value_80)
+                        value_81 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_5d48b18567(state, value_77, value_80)
                         _stmt_stack[-1].append(value_81)
                         local_t2p_l13_7c5e0b83ce_81 = value_81
                         _roots.scopes[-1].append(local_t2p_l13_7c5e0b83ce_81)
@@ -293,7 +294,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                         value_85 = local_t2p_l13_7c5e0b83ce_81
                         value_86 = _Cell(value_85)
                         _stmt_stack[-1].append(value_86)
-                        value_87 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetProperty_39112____96a7e7e75f(state, value_84, value_86)
+                        value_87 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetProperty_39212____b105066dca(state, value_84, value_86)
                         _stmt_stack[-1].append(value_87)
                         local_t2p_l14_1e0578a88a_87 = value_87
                         _roots.scopes[-1].append(local_t2p_l14_1e0578a88a_87)
@@ -320,17 +321,17 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                         _stmt_stack.append([])
                         try:
                             value_95 = 0.0
-                            value_96 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(3, (value_95,))
+                            value_96 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(3, (value_95,))
                             _stmt_stack[-1].append(value_96)
                             value_97 = _Cell(value_96)
                             _stmt_stack[-1].append(value_97)
                             value_98 = 3.0
-                            value_99 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(3, (value_98,))
+                            value_99 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(3, (value_98,))
                             _stmt_stack[-1].append(value_99)
                             value_100 = _Cell(value_99)
                             _stmt_stack[-1].append(value_100)
                             value_101 = "Error: "
-                            value_102 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_101,))
+                            value_102 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_101,))
                             _stmt_stack[-1].append(value_102)
                             value_103 = _Cell(value_102)
                             _stmt_stack[-1].append(value_103)
@@ -343,24 +344,24 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                             _stmt_stack[-1].append(value_107)
                             value_108 = _Cell("message")
                             _stmt_stack[-1].append(value_108)
-                            value_109 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsGet_38895____f78c9a5243(state, value_107, value_108)
+                            value_109 = unit_de618a50001c.fn_t2p_rt_core_ts_jsGet_38995____309db92e16(state, value_107, value_108)
                             _stmt_stack[-1].append(value_109)
                             value_110 = _Cell(value_109)
                             _stmt_stack[-1].append(value_110)
-                            value_111 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsTemplateText_160148____7fa6156114(state, value_110)
+                            value_111 = unit_de618a50001c.fn_t2p_rt_core_ts_jsTemplateText_160248____1a5fb07779(state, value_110)
                             _stmt_stack[-1].append(value_111)
                             value_112 = _Cell(value_111)
                             _stmt_stack[-1].append(value_112)
                             value_113 = ""
-                            value_114 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_113,))
+                            value_114 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_113,))
                             _stmt_stack[-1].append(value_114)
                             value_115 = _Cell(value_114)
                             _stmt_stack[-1].append(value_115)
-                            value_116 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsAdd_361542____8fdc432ddb(state, value_112, value_115)
+                            value_116 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsAdd_363335____7a36e3e1ec(state, value_112, value_115)
                             _stmt_stack[-1].append(value_116)
                             value_117 = _Cell(value_116)
                             _stmt_stack[-1].append(value_117)
-                            value_118 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsAdd_361542____8fdc432ddb(state, value_103, value_117)
+                            value_118 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsAdd_363335____7a36e3e1ec(state, value_103, value_117)
                             _stmt_stack[-1].append(value_118)
                             value_119 = _Cell(value_118)
                             _stmt_stack[-1].append(value_119)
@@ -380,7 +381,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                         value_123 = value_122
                     value_124 = _Cell(value_123)
                     _stmt_stack[-1].append(value_124)
-                    value_125 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallPropertyMember_1295_1cec54a4ab(state, value_90, value_92, value_94, value_124)
+                    value_125 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_39e3bd0e37(state, value_90, value_92, value_94, value_124)
                     _stmt_stack[-1].append(value_125)
                     value_126 = value_125
             except (_Return, _Thrown) as _stmt_error:
@@ -417,7 +418,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                                 _stmt_heap.collect()
                     try:
                         value_131 = "stack"
-                        value_132 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_131,))
+                        value_132 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_131,))
                         local_t2p_l17_abcbcd630c_132 = value_132
                         _roots.scopes[-1].append(local_t2p_l17_abcbcd630c_132)
                     finally:
@@ -454,11 +455,11 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                                     value_139 = _Cell(value_138)
                                     _stmt_stack[-1].append(value_139)
                                     value_140 = "join"
-                                    value_141 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_140,))
+                                    value_141 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_140,))
                                     _stmt_stack[-1].append(value_141)
                                     value_142 = _Cell(value_141)
                                     _stmt_stack[-1].append(value_142)
-                                    value_143 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsPreparePropertyKey_1255_251b4da8fa(state, value_139, value_142)
+                                    value_143 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_5d48b18567(state, value_139, value_142)
                                     _stmt_stack[-1].append(value_143)
                                     local_t2p_l19_4c1a73dcb3_143 = value_143
                                     _roots.scopes[-1].append(local_t2p_l19_4c1a73dcb3_143)
@@ -480,7 +481,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                                     value_147 = local_t2p_l19_4c1a73dcb3_143
                                     value_148 = _Cell(value_147)
                                     _stmt_stack[-1].append(value_148)
-                                    value_149 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetProperty_39112____96a7e7e75f(state, value_146, value_148)
+                                    value_149 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetProperty_39212____b105066dca(state, value_146, value_148)
                                     _stmt_stack[-1].append(value_149)
                                     local_t2p_l20_414de710bd_149 = value_149
                                     _roots.scopes[-1].append(local_t2p_l20_414de710bd_149)
@@ -506,7 +507,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                                 with _roots.heap.scope_context:
                                     try:
                                         value_157 = "\n"
-                                        value_158 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_157,))
+                                        value_158 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_157,))
                                         value_159 = _Cell(value_158)
                                         value_160 = _Vector([value_159], 1)
                                         local_t2p_l21_5df930dc86_160 = _roots.bind(_Cell(value_160))
@@ -519,7 +520,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                                     value_163 = value_162
                                 value_164 = _Cell(value_163)
                                 _stmt_stack[-1].append(value_164)
-                                value_165 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallPropertyMember_1295_1cec54a4ab(state, value_152, value_154, value_156, value_164)
+                                value_165 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_39e3bd0e37(state, value_152, value_154, value_156, value_164)
                                 _stmt_stack[-1].append(value_165)
                                 value_166 = value_165
                             local_t2p_l22_ac72df1520_166 = value_166
@@ -547,7 +548,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                             _stmt_stack[-1].append(value_173)
                             value_174 = _Cell(True)
                             _stmt_stack[-1].append(value_174)
-                            value_175 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsSetKeyMode_347195____79528ce6e8(state, value_169, value_171, value_173, value_174)
+                            value_175 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsSetKeyMode_348988____b184915bef(state, value_169, value_171, value_173, value_174)
                         except (_Return, _Thrown) as _stmt_error:
                             if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                 _stmt_stack[-2].append(_stmt_error.value)
@@ -591,7 +592,7 @@ def fn_vendor_cordis_src_reflect_ts_enhanceAcce_41366f7563(state, local_t2p_l1_1
                     if _stmt_heap.work >= _stmt_heap._poll_at:
                         _stmt_heap.collect()
             try:
-                value_182 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93._empty_0
+                value_182 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
                 _roots.operands[0].append(value_182)
                 return value_182
             finally:
@@ -669,16 +670,15 @@ def fn_vendor_cordis_src_reflect_ts_t2p_call_86_2212b7d80c(state, local_t2p_l120
 _linked_fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86 = False
 def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271_bf8de92c10_0, local_t2p_l272_de3e04135b_1, local_t2p_l273_599ca134c8_2, local_t2p_l274_814c01004e_3):
     "Generated function: fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86"
-    global _linked_fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86, unit_232313f05355, unit_4d89f1d7a209, unit_5b13a77dc822, unit_5f1acd6a945c, unit_a28d0c353178, unit_ac2a4879f67a, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
+    global _linked_fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86, unit_5b13a77dc822, unit_5f1acd6a945c, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_fa6768f26563
     if not _linked_fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from harness._translated.units.vendor.cordis.src import utils_462e68b147 as unit_5b13a77dc822
         from pcc_js.runtime.units.runtime_source import module_exports_bf3d6de1a5 as unit_5f1acd6a945c
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         _linked_fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86 = True
     with state._heap.frame(state, (local_t2p_l271_bf8de92c10_0, local_t2p_l272_de3e04135b_1, local_t2p_l273_599ca134c8_2, local_t2p_l274_814c01004e_3,)) as _roots:
@@ -698,12 +698,12 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
                     value_7 = local_t2p_l275_13f950b6f8_5
-                    value_8 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93._empty_0
+                    value_8 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
                     _stmt_stack[-1].append(value_8)
-                    value_9 = _storage._equal_1aae260824799b(value_7, value_8)
+                    value_9 = _storage._equal_e18b50ad06c684(value_7, value_8)
                     if value_9:
                         value_11 = True
-                        value_12 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(2, (value_11,))
+                        value_12 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_11,))
                         _stmt_stack[-1].append(value_12)
                         value_10 = value_12
                     else:
@@ -773,7 +773,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
                 _stmt_stack[-1].append(value_27)
                 value_28 = _Cell("ctx")
                 _stmt_stack[-1].append(value_28)
-                value_29 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsGet_38895____f78c9a5243(state, value_27, value_28)
+                value_29 = unit_de618a50001c.fn_t2p_rt_core_ts_jsGet_38995____309db92e16(state, value_27, value_28)
                 _stmt_stack[-1].append(value_29)
                 value_30 = _Cell(value_29)
                 _stmt_stack[-1].append(value_30)
@@ -791,11 +791,11 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
                 _stmt_stack[-1].append(value_36)
                 value_37 = _Cell("isolate")
                 _stmt_stack[-1].append(value_37)
-                value_38 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsGet_38895____f78c9a5243(state, value_36, value_37)
+                value_38 = unit_de618a50001c.fn_t2p_rt_core_ts_jsGet_38995____309db92e16(state, value_36, value_37)
                 _stmt_stack[-1].append(value_38)
                 value_39 = _Cell(value_38)
                 _stmt_stack[-1].append(value_39)
-                value_40 = unit_232313f05355.fn_t2p_rt_core_ts_jsGetKey_351463____b40b9890a0(state, value_30, value_39)
+                value_40 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsGetKey_353256____a0f529bad7(state, value_30, value_39)
                 _stmt_stack[-1].append(value_40)
                 value_41 = _Cell(value_40)
                 _stmt_stack[-1].append(value_41)
@@ -803,7 +803,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
                 _stmt_stack[-1].append(value_42)
                 value_43 = _Cell(value_42)
                 _stmt_stack[-1].append(value_43)
-                value_44 = unit_232313f05355.fn_t2p_rt_core_ts_jsGetKey_351463____b40b9890a0(state, value_41, value_43)
+                value_44 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsGetKey_353256____a0f529bad7(state, value_41, value_43)
                 _stmt_stack[-1].append(value_44)
                 value_45 = _Cell(value_44)
                 _stmt_stack[-1].append(value_45)
@@ -846,7 +846,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
                     value_53 = local_t2p_l279_6d31a1df08_51
                     value_54 = _Cell(value_53)
                     _stmt_stack[-1].append(value_54)
-                    value_55 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_133211____8c97211726(state, value_54)
+                    value_55 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsTruthy_133311____8408490ece(state, value_54)
                     if value_55:
                         value_57 = local_t2p_l272_de3e04135b_1.get()
                         _stmt_stack[-1].append(value_57)
@@ -854,7 +854,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
                         _stmt_stack[-1].append(value_58)
                         value_59 = _Cell("store")
                         _stmt_stack[-1].append(value_59)
-                        value_60 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsGet_38895____f78c9a5243(state, value_58, value_59)
+                        value_60 = unit_de618a50001c.fn_t2p_rt_core_ts_jsGet_38995____309db92e16(state, value_58, value_59)
                         _stmt_stack[-1].append(value_60)
                         value_61 = _Cell(value_60)
                         _stmt_stack[-1].append(value_61)
@@ -865,7 +865,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
                         _stmt_stack[-1].append(value_64)
                         value_65 = _Cell(value_64)
                         _stmt_stack[-1].append(value_65)
-                        value_66 = unit_232313f05355.fn_t2p_rt_core_ts_jsGetKey_351463____b40b9890a0(state, value_61, value_65)
+                        value_66 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsGetKey_353256____a0f529bad7(state, value_61, value_65)
                         _stmt_stack[-1].append(value_66)
                         value_56 = value_66
                     else:
@@ -894,17 +894,17 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
                 _stmt_stack[-1].append(value_73)
                 value_74 = _Cell(value_73)
                 _stmt_stack[-1].append(value_74)
-                value_75 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_133211____8c97211726(state, value_74)
+                value_75 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsTruthy_133311____8408490ece(state, value_74)
                 value_76 = not (value_75)
                 value_77 = value_76
-                value_78 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(2, (value_77,))
+                value_78 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_77,))
                 _stmt_stack[-1].append(value_78)
                 value_79 = _Cell(value_78)
                 _stmt_stack[-1].append(value_79)
-                value_80 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_133211____8c97211726(state, value_79)
+                value_80 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsTruthy_133311____8408490ece(state, value_79)
                 if value_80:
                     try:
-                        value_81 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93._empty_0
+                        value_81 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
                         _roots.operands[0].append(value_81)
                         return value_81
                     finally:
@@ -939,7 +939,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
                     value_84 = local_t2p_l280_ccb2842d97_82
                     value_85 = _Cell(value_84)
                     _stmt_stack[-1].append(value_85)
-                    value_86 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_133211____8c97211726(state, value_85)
+                    value_86 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsTruthy_133311____8408490ece(state, value_85)
                     if value_86:
                         value_88 = local_t2p_l278_ed361bf816_22
                         value_89 = _Cell(value_88)
@@ -950,31 +950,31 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
                         _stmt_stack[-1].append(value_91)
                         value_92 = _Cell("ctx")
                         _stmt_stack[-1].append(value_92)
-                        value_93 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsGet_38895____f78c9a5243(state, value_91, value_92)
+                        value_93 = unit_de618a50001c.fn_t2p_rt_core_ts_jsGet_38995____309db92e16(state, value_91, value_92)
                         _stmt_stack[-1].append(value_93)
                         value_94 = _Cell(value_93)
                         _stmt_stack[-1].append(value_94)
                         value_95 = _Cell("fiber")
                         _stmt_stack[-1].append(value_95)
-                        value_96 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsGet_38895____f78c9a5243(state, value_94, value_95)
+                        value_96 = unit_de618a50001c.fn_t2p_rt_core_ts_jsGet_38995____309db92e16(state, value_94, value_95)
                         _stmt_stack[-1].append(value_96)
                         value_97 = _Cell(value_96)
                         _stmt_stack[-1].append(value_97)
                         value_98 = _Cell("state")
                         _stmt_stack[-1].append(value_98)
-                        value_99 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsGet_38895____f78c9a5243(state, value_97, value_98)
+                        value_99 = unit_de618a50001c.fn_t2p_rt_core_ts_jsGet_38995____309db92e16(state, value_97, value_98)
                         _stmt_stack[-1].append(value_99)
                         value_100 = _Cell(value_99)
                         _stmt_stack[-1].append(value_100)
                         value_101 = 2.0
-                        value_102 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(3, (value_101,))
+                        value_102 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(3, (value_101,))
                         _stmt_stack[-1].append(value_102)
                         value_103 = _Cell(value_102)
                         _stmt_stack[-1].append(value_103)
-                        value_104 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsStrictEqual_116449____9c1f7bba35(state, value_100, value_103)
+                        value_104 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsStrictEqual_116549____e66134da2f(state, value_100, value_103)
                         value_105 = not (value_104)
                         value_106 = value_105
-                        value_107 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(2, (value_106,))
+                        value_107 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_106,))
                         _stmt_stack[-1].append(value_107)
                         value_87 = value_107
                     else:
@@ -983,10 +983,10 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
                     value_109 = _roots.keep(value_87)
                 value_110 = _Cell(value_109)
                 _stmt_stack[-1].append(value_110)
-                value_111 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_133211____8c97211726(state, value_110)
+                value_111 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsTruthy_133311____8408490ece(state, value_110)
                 if value_111:
                     try:
-                        value_112 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93._empty_0
+                        value_112 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
                         _roots.operands[0].append(value_112)
                         return value_112
                     finally:
@@ -1026,7 +1026,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
                     if _stmt_heap.work >= _stmt_heap._poll_at:
                         _stmt_heap.collect()
             try:
-                value_116 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93._empty_0
+                value_116 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
                 _roots.operands[0].append(value_116)
                 return value_116
             finally:
@@ -1041,9 +1041,9 @@ def fn_vendor_cordis_src_reflect_ts_t2p_method__e772e40e86(state, local_t2p_l271
 _linked_fn_vendor_cordis_src_reflect_ts_t2p_call_11_1976c5bee6 = False
 def fn_vendor_cordis_src_reflect_ts_t2p_call_11_1976c5bee6(state, local_t2p_l281_864fd093f5_0, local_t2p_l282_eccd916f33_1, local_t2p_l283_a60f7df81f_2):
     "Generated function: fn_vendor_cordis_src_reflect_ts_t2p_call_11_1976c5bee6"
-    global _linked_fn_vendor_cordis_src_reflect_ts_t2p_call_11_1976c5bee6, unit_f27a6b9cd6f7
+    global _linked_fn_vendor_cordis_src_reflect_ts_t2p_call_11_1976c5bee6, unit_4d89f1d7a209
     if not _linked_fn_vendor_cordis_src_reflect_ts_t2p_call_11_1976c5bee6:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         _linked_fn_vendor_cordis_src_reflect_ts_t2p_call_11_1976c5bee6 = True
     with state._heap.frame(state, (local_t2p_l281_864fd093f5_0, local_t2p_l282_eccd916f33_1, local_t2p_l283_a60f7df81f_2,)) as _roots:
         _stmt_stack = _roots.operands
@@ -1065,7 +1065,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_call_11_1976c5bee6(state, local_t2p_l281
                 _stmt_stack[-1].append(value_9)
                 value_10 = _Cell(0.0)
                 _stmt_stack[-1].append(value_10)
-                value_11 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_9, value_10)
+                value_11 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101804____fb0c104eaa(state, value_9, value_10)
                 _stmt_stack[-1].append(value_11)
                 value_12 = _Cell(value_11)
                 _stmt_stack[-1].append(value_12)
@@ -1075,7 +1075,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_call_11_1976c5bee6(state, local_t2p_l281
                 _stmt_stack[-1].append(value_14)
                 value_15 = _Cell(1.0)
                 _stmt_stack[-1].append(value_15)
-                value_16 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_14, value_15)
+                value_16 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101804____fb0c104eaa(state, value_14, value_15)
                 _stmt_stack[-1].append(value_16)
                 value_17 = _Cell(value_16)
                 _stmt_stack[-1].append(value_17)
@@ -1144,10 +1144,10 @@ def fn_vendor_cordis_src_reflect_ts_t2p_async_1_83732fa3eb(state, local_t2p_l321
                         return unit_238e0cd6cc14.fn_vendor_cordis_src_reflect_ts_t2p_async_1_f4392ace8d(state, capture0, capture1, capture2, capture3, _Cell(argument4))
                     def clone():
                         value_21 = capture0.get()
-                        value_22 = _storage._copy_1aae260824799b(value_21, True)
+                        value_22 = _storage._copy_e18b50ad06c684(value_21, True)
                         value_23 = _Cell(value_22)
                         value_24 = capture1.get()
-                        value_25 = _storage._copy_1aae260824799b(value_24, True)
+                        value_25 = _storage._copy_e18b50ad06c684(value_24, True)
                         value_26 = _Cell(value_25)
                         value_27 = capture2.get()
                         value_28 = _Cell(value_27)
@@ -1176,20 +1176,19 @@ def fn_vendor_cordis_src_reflect_ts_t2p_async_1_83732fa3eb(state, local_t2p_l321
 _linked_fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b = False
 def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606_548bfca67e_0, local_t2p_l607_d1388aeabe_1, local_t2p_l608_0813a5c274_2, local_t2p_l609_8eb6f84026_3, local_t2p_l610_8fcb7e5587_4, local_t2p_l611_023b6f0a0f_5, local_t2p_l612_762577214f_6, local_t2p_l613_d8b1291d46_7, local_t2p_l614_a15f3c9119_8):
     "Generated function: fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b"
-    global _linked_fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b, unit_232313f05355, unit_4d89f1d7a209, unit_5b13a77dc822, unit_5eff9a3dc39c, unit_5f1acd6a945c, unit_8bbb157562b1, unit_9cf40e83cb9a, unit_a28d0c353178, unit_ac2a4879f67a, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
+    global _linked_fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b, unit_5b13a77dc822, unit_5eff9a3dc39c, unit_5f1acd6a945c, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_9cf40e83cb9a, unit_a28d0c353178, unit_ac2a4879f67a, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6768f26563
     if not _linked_fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from harness._translated.units.vendor.cordis.src import utils_462e68b147 as unit_5b13a77dc822
         from harness._translated.units.vendor.cosmokit.src import index_58ce598c87 as unit_5eff9a3dc39c
         from pcc_js.runtime.units.runtime_source import module_exports_bf3d6de1a5 as unit_5f1acd6a945c
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         _linked_fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b = True
     with state._heap.frame(state, (local_t2p_l606_548bfca67e_0, local_t2p_l607_d1388aeabe_1, local_t2p_l608_0813a5c274_2, local_t2p_l609_8eb6f84026_3, local_t2p_l610_8fcb7e5587_4, local_t2p_l611_023b6f0a0f_5, local_t2p_l612_762577214f_6, local_t2p_l613_d8b1291d46_7, local_t2p_l614_a15f3c9119_8,)) as _roots:
@@ -1269,7 +1268,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                 _stmt_stack[-1].append(value_26)
                 value_27 = _Cell(value_26)
                 _stmt_stack[-1].append(value_27)
-                value_28 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93._empty_0
+                value_28 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
                 _stmt_stack[-1].append(value_28)
                 value_29 = _Cell(value_28)
                 _stmt_stack[-1].append(value_29)
@@ -1294,7 +1293,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                 _stmt_stack[-1].append(value_39)
                 value_40 = _Cell(True)
                 _stmt_stack[-1].append(value_40)
-                value_41 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsCallSource_90095____9e7a3d4205(state, value_27, value_29, value_38, value_39, value_40)
+                value_41 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsCallSource_90195____fc89731b6c(state, value_27, value_29, value_38, value_39, value_40)
                 _stmt_stack[-1].append(value_41)
                 value_42 = _Cell(value_41)
                 _stmt_stack[-1].append(value_42)
@@ -1323,7 +1322,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                 _stmt_stack[-1].append(value_48)
                 value_49 = _Cell(value_48)
                 _stmt_stack[-1].append(value_49)
-                value_50 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93._empty_0
+                value_50 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
                 _stmt_stack[-1].append(value_50)
                 value_51 = _Cell(value_50)
                 _stmt_stack[-1].append(value_51)
@@ -1357,11 +1356,11 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                 _stmt_stack[-1].append(value_61)
                 value_62 = _Cell(True)
                 _stmt_stack[-1].append(value_62)
-                value_63 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsCallSource_90095____9e7a3d4205(state, value_49, value_51, value_60, value_61, value_62)
+                value_63 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsCallSource_90195____fc89731b6c(state, value_49, value_51, value_60, value_61, value_62)
                 _stmt_stack[-1].append(value_63)
                 value_64 = _Cell(value_63)
                 _stmt_stack[-1].append(value_64)
-                value_65 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_133211____8c97211726(state, value_64)
+                value_65 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsTruthy_133311____8408490ece(state, value_64)
                 if value_65:
                     _stmt_stack.append([])
                     try:
@@ -1403,7 +1402,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                 _stmt_stack[-1].append(value_71)
                 value_72 = _Cell(value_71)
                 _stmt_stack[-1].append(value_72)
-                value_73 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_133211____8c97211726(state, value_72)
+                value_73 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsTruthy_133311____8408490ece(state, value_72)
                 if value_73:
                     value_75 = state.global_vendor_cordis_src_utils_ts_t2p_module_re_41c0cdd69f.get()
                     _stmt_stack[-1].append(value_75)
@@ -1417,7 +1416,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                     _stmt_stack[-1].append(value_79)
                     value_80 = _Cell(value_79)
                     _stmt_stack[-1].append(value_80)
-                    value_81 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93._empty_0
+                    value_81 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
                     _stmt_stack[-1].append(value_81)
                     value_82 = _Cell(value_81)
                     _stmt_stack[-1].append(value_82)
@@ -1455,7 +1454,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                     _stmt_stack[-1].append(value_94)
                     value_95 = _Cell(True)
                     _stmt_stack[-1].append(value_95)
-                    value_96 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsCallSource_90095____9e7a3d4205(state, value_80, value_82, value_93, value_94, value_95)
+                    value_96 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsCallSource_90195____fc89731b6c(state, value_80, value_82, value_93, value_94, value_95)
                     _stmt_stack[-1].append(value_96)
                     value_74 = value_96
                 else:
@@ -1510,11 +1509,11 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                         value_109 = _Cell(value_108)
                         _stmt_stack[-1].append(value_109)
                         value_110 = "get"
-                        value_111 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_110,))
+                        value_111 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_110,))
                         _stmt_stack[-1].append(value_111)
                         value_112 = _Cell(value_111)
                         _stmt_stack[-1].append(value_112)
-                        value_113 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsPreparePropertyKey_1255_251b4da8fa(state, value_109, value_112)
+                        value_113 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_5d48b18567(state, value_109, value_112)
                         _stmt_stack[-1].append(value_113)
                         local_t2p_l622_45ac3b43a3_113 = value_113
                         _roots.scopes[-1].append(local_t2p_l622_45ac3b43a3_113)
@@ -1536,7 +1535,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                         value_117 = local_t2p_l622_45ac3b43a3_113
                         value_118 = _Cell(value_117)
                         _stmt_stack[-1].append(value_118)
-                        value_119 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetProperty_39112____96a7e7e75f(state, value_116, value_118)
+                        value_119 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetProperty_39212____b105066dca(state, value_116, value_118)
                         _stmt_stack[-1].append(value_119)
                         local_t2p_l623_9ee99d117b_119 = value_119
                         _roots.scopes[-1].append(local_t2p_l623_9ee99d117b_119)
@@ -1600,7 +1599,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                         value_142 = value_141
                     value_143 = _Cell(value_142)
                     _stmt_stack[-1].append(value_143)
-                    value_144 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallPropertyMember_1295_1cec54a4ab(state, value_122, value_124, value_126, value_143)
+                    value_144 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_39e3bd0e37(state, value_122, value_124, value_126, value_143)
                     _stmt_stack[-1].append(value_144)
                     value_145 = value_144
                 value_146 = _Cell(value_145)
@@ -1625,25 +1624,25 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                 _stmt_stack[-1].append(value_150)
                 value_151 = _Cell(value_150)
                 _stmt_stack[-1].append(value_151)
-                value_152 = unit_232313f05355.fn_t2p_rt_core_ts_jsTypeof_131994____1f9ad5444f(state, value_151)
+                value_152 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsTypeof_132094____06a9a36444(state, value_151)
                 value_153 = value_152
-                value_154 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_153,))
+                value_154 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_153,))
                 _stmt_stack[-1].append(value_154)
                 value_155 = _Cell(value_154)
                 _stmt_stack[-1].append(value_155)
                 value_156 = "function"
-                value_157 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_156,))
+                value_157 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_156,))
                 _stmt_stack[-1].append(value_157)
                 value_158 = _Cell(value_157)
                 _stmt_stack[-1].append(value_158)
-                value_159 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsStrictEqual_116449____9c1f7bba35(state, value_155, value_158)
+                value_159 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsStrictEqual_116549____e66134da2f(state, value_155, value_158)
                 value_160 = not (value_159)
                 value_161 = value_160
-                value_162 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(2, (value_161,))
+                value_162 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_161,))
                 _stmt_stack[-1].append(value_162)
                 value_163 = _Cell(value_162)
                 _stmt_stack[-1].append(value_163)
-                value_164 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_133211____8c97211726(state, value_163)
+                value_164 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsTruthy_133311____8408490ece(state, value_163)
                 if value_164:
                     _stmt_stack.append([])
                     try:
@@ -1704,11 +1703,11 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                         value_173 = _Cell(value_172)
                         _stmt_stack[-1].append(value_173)
                         value_174 = "bind"
-                        value_175 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_174,))
+                        value_175 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_174,))
                         _stmt_stack[-1].append(value_175)
                         value_176 = _Cell(value_175)
                         _stmt_stack[-1].append(value_176)
-                        value_177 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsPreparePropertyKey_1255_251b4da8fa(state, value_173, value_176)
+                        value_177 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_5d48b18567(state, value_173, value_176)
                         _stmt_stack[-1].append(value_177)
                         local_t2p_l626_61cc1c48af_177 = value_177
                         _roots.scopes[-1].append(local_t2p_l626_61cc1c48af_177)
@@ -1730,7 +1729,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                         value_181 = local_t2p_l626_61cc1c48af_177
                         value_182 = _Cell(value_181)
                         _stmt_stack[-1].append(value_182)
-                        value_183 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetProperty_39112____96a7e7e75f(state, value_180, value_182)
+                        value_183 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetProperty_39212____b105066dca(state, value_180, value_182)
                         _stmt_stack[-1].append(value_183)
                         local_t2p_l627_ec02110cf1_183 = value_183
                         _roots.scopes[-1].append(local_t2p_l627_ec02110cf1_183)
@@ -1814,7 +1813,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                         value_212 = value_211
                     value_213 = _Cell(value_212)
                     _stmt_stack[-1].append(value_213)
-                    value_214 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallPropertyMember_1295_1cec54a4ab(state, value_186, value_188, value_190, value_213)
+                    value_214 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_39e3bd0e37(state, value_186, value_188, value_190, value_213)
                     _stmt_stack[-1].append(value_214)
                     value_215 = value_214
                 _roots.operands[0].append(value_215)
@@ -1830,7 +1829,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_fn_1670_bd33647d4b(state, local_t2p_l606
                     if _stmt_heap.work >= _stmt_heap._poll_at:
                         _stmt_heap.collect()
             try:
-                value_216 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93._empty_0
+                value_216 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
                 _roots.operands[0].append(value_216)
                 return value_216
             finally:
@@ -1904,10 +1903,10 @@ def fn_vendor_cordis_src_reflect_ts_t2p_generat_6ac65cd6de(state, local_t2p_l702
 _linked_fn_vendor_cordis_src_reflect_ts_t2p_call_16_7447bbe46d = False
 def fn_vendor_cordis_src_reflect_ts_t2p_call_16_7447bbe46d(state, local_t2p_l749_43b5bcfde9_0, local_t2p_l750_a99328a5cb_1, local_t2p_l751_0ff01b33b6_2, local_t2p_l752_f592c34038_3, local_t2p_l753_373fe7cb50_4, local_t2p_l754_13cbea76dc_5):
     "Generated function: fn_vendor_cordis_src_reflect_ts_t2p_call_16_7447bbe46d"
-    global _linked_fn_vendor_cordis_src_reflect_ts_t2p_call_16_7447bbe46d, unit_22cf4059b657, unit_f27a6b9cd6f7
+    global _linked_fn_vendor_cordis_src_reflect_ts_t2p_call_16_7447bbe46d, unit_22cf4059b657, unit_4d89f1d7a209
     if not _linked_fn_vendor_cordis_src_reflect_ts_t2p_call_16_7447bbe46d:
         from harness._translated.units.vendor.cordis.src.reflect_63f86ea8d6.functions import part_d as unit_22cf4059b657
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         _linked_fn_vendor_cordis_src_reflect_ts_t2p_call_16_7447bbe46d = True
     with state._heap.frame(state, (local_t2p_l749_43b5bcfde9_0, local_t2p_l750_a99328a5cb_1, local_t2p_l751_0ff01b33b6_2, local_t2p_l752_f592c34038_3, local_t2p_l753_373fe7cb50_4, local_t2p_l754_13cbea76dc_5,)) as _roots:
         _stmt_stack = _roots.operands
@@ -1941,7 +1940,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_call_16_7447bbe46d(state, local_t2p_l749
                 _stmt_stack[-1].append(value_18)
                 value_19 = _Cell(0.0)
                 _stmt_stack[-1].append(value_19)
-                value_20 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_18, value_19)
+                value_20 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101804____fb0c104eaa(state, value_18, value_19)
                 _stmt_stack[-1].append(value_20)
                 value_21 = _Cell(value_20)
                 _stmt_stack[-1].append(value_21)
@@ -1951,7 +1950,7 @@ def fn_vendor_cordis_src_reflect_ts_t2p_call_16_7447bbe46d(state, local_t2p_l749
                 _stmt_stack[-1].append(value_23)
                 value_24 = _Cell(1.0)
                 _stmt_stack[-1].append(value_24)
-                value_25 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_23, value_24)
+                value_25 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101804____fb0c104eaa(state, value_23, value_24)
                 _stmt_stack[-1].append(value_25)
                 value_26 = _Cell(value_25)
                 _stmt_stack[-1].append(value_26)

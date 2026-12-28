@@ -8,10 +8,10 @@ from harness._translated import _values as _storage
 _linked_fn_chunk_react_mjs_t2p_call_6307____779d7edca9 = False
 def fn_chunk_react_mjs_t2p_call_6307____779d7edca9(state, local_t2p_l415_301f0c8f2d_0, local_t2p_l416_80449e707c_1, local_t2p_l417_d86c330bbb_2, local_t2p_l418_86f5d81ddc_3, local_t2p_l419_2e543eb58d_4):
     "Generated function: fn_chunk_react_mjs_t2p_call_6307____779d7edca9"
-    global _linked_fn_chunk_react_mjs_t2p_call_6307____779d7edca9, unit_32c13d1df817, unit_f27a6b9cd6f7
+    global _linked_fn_chunk_react_mjs_t2p_call_6307____779d7edca9, unit_32c13d1df817, unit_4d89f1d7a209
     if not _linked_fn_chunk_react_mjs_t2p_call_6307____779d7edca9:
         from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_6 as unit_32c13d1df817
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         _linked_fn_chunk_react_mjs_t2p_call_6307____779d7edca9 = True
     with state._heap.frame(state, (local_t2p_l415_301f0c8f2d_0, local_t2p_l416_80449e707c_1, local_t2p_l417_d86c330bbb_2, local_t2p_l418_86f5d81ddc_3, local_t2p_l419_2e543eb58d_4,)) as _roots:
         _stmt_stack = _roots.operands
@@ -45,7 +45,7 @@ def fn_chunk_react_mjs_t2p_call_6307____779d7edca9(state, local_t2p_l415_301f0c8
                 _stmt_stack[-1].append(value_17)
                 value_18 = _Cell(0.0)
                 _stmt_stack[-1].append(value_18)
-                value_19 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_17, value_18)
+                value_19 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101804____fb0c104eaa(state, value_17, value_18)
                 _stmt_stack[-1].append(value_19)
                 value_20 = _Cell(value_19)
                 _stmt_stack[-1].append(value_20)
@@ -55,7 +55,7 @@ def fn_chunk_react_mjs_t2p_call_6307____779d7edca9(state, local_t2p_l415_301f0c8
                 _stmt_stack[-1].append(value_22)
                 value_23 = _Cell(1.0)
                 _stmt_stack[-1].append(value_23)
-                value_24 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_22, value_23)
+                value_24 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101804____fb0c104eaa(state, value_22, value_23)
                 _stmt_stack[-1].append(value_24)
                 value_25 = _Cell(value_24)
                 _stmt_stack[-1].append(value_25)
@@ -65,7 +65,7 @@ def fn_chunk_react_mjs_t2p_call_6307____779d7edca9(state, local_t2p_l415_301f0c8
                 _stmt_stack[-1].append(value_27)
                 value_28 = _Cell(2.0)
                 _stmt_stack[-1].append(value_28)
-                value_29 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_27, value_28)
+                value_29 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101804____fb0c104eaa(state, value_27, value_28)
                 _stmt_stack[-1].append(value_29)
                 value_30 = _Cell(value_29)
                 _stmt_stack[-1].append(value_30)
@@ -90,10 +90,10 @@ def fn_chunk_react_mjs_t2p_call_6307____779d7edca9(state, local_t2p_l415_301f0c8
 _linked_fn_chunk_react_mjs_t2p_call_6628____29e7a85616 = False
 def fn_chunk_react_mjs_t2p_call_6628____29e7a85616(state, local_t2p_l441_8510a59661_0, local_t2p_l442_981916214f_1, local_t2p_l443_7cdff1acde_2, local_t2p_l444_0c7325cf67_3, local_t2p_l445_8af2c7bced_4, local_t2p_l446_a340583acc_5):
     "Generated function: fn_chunk_react_mjs_t2p_call_6628____29e7a85616"
-    global _linked_fn_chunk_react_mjs_t2p_call_6628____29e7a85616, unit_caee31b77d92, unit_f27a6b9cd6f7
+    global _linked_fn_chunk_react_mjs_t2p_call_6628____29e7a85616, unit_4d89f1d7a209, unit_caee31b77d92
     if not _linked_fn_chunk_react_mjs_t2p_call_6628____29e7a85616:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_d as unit_caee31b77d92
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         _linked_fn_chunk_react_mjs_t2p_call_6628____29e7a85616 = True
     with state._heap.frame(state, (local_t2p_l441_8510a59661_0, local_t2p_l442_981916214f_1, local_t2p_l443_7cdff1acde_2, local_t2p_l444_0c7325cf67_3, local_t2p_l445_8af2c7bced_4, local_t2p_l446_a340583acc_5,)) as _roots:
         _stmt_stack = _roots.operands
@@ -131,7 +131,7 @@ def fn_chunk_react_mjs_t2p_call_6628____29e7a85616(state, local_t2p_l441_8510a59
                 _stmt_stack[-1].append(value_20)
                 value_21 = _Cell(0.0)
                 _stmt_stack[-1].append(value_21)
-                value_22 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_20, value_21)
+                value_22 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101804____fb0c104eaa(state, value_20, value_21)
                 _stmt_stack[-1].append(value_22)
                 value_23 = _Cell(value_22)
                 _stmt_stack[-1].append(value_23)
@@ -156,9 +156,10 @@ def fn_chunk_react_mjs_t2p_call_6628____29e7a85616(state, local_t2p_l441_8510a59
 _linked_fn_chunk_react_mjs_t2p_fn_11633____eb4aee5623 = False
 def fn_chunk_react_mjs_t2p_fn_11633____eb4aee5623(state, local_t2p_l934_aad8be63d6_0, local_t2p_l935_a115a2bb49_1, local_t2p_l936_06c9f58fca_2, local_t2p_l937_05a72c8605_3):
     "Generated function: fn_chunk_react_mjs_t2p_fn_11633____eb4aee5623"
-    global _linked_fn_chunk_react_mjs_t2p_fn_11633____eb4aee5623, unit_4d89f1d7a209, unit_d79bc5f7d0bd
+    global _linked_fn_chunk_react_mjs_t2p_fn_11633____eb4aee5623, unit_3d0c4d3b503e, unit_ac73ed8aef22, unit_d79bc5f7d0bd
     if not _linked_fn_chunk_react_mjs_t2p_fn_11633____eb4aee5623:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         _linked_fn_chunk_react_mjs_t2p_fn_11633____eb4aee5623 = True
     with state._heap.frame(state, (local_t2p_l934_aad8be63d6_0, local_t2p_l935_a115a2bb49_1, local_t2p_l936_06c9f58fca_2, local_t2p_l937_05a72c8605_3,)) as _roots:
@@ -170,7 +171,7 @@ def fn_chunk_react_mjs_t2p_fn_11633____eb4aee5623(state, local_t2p_l934_aad8be63
                 with _roots.heap.scope_context:
                     _stmt_stack.append([])
                     try:
-                        value_5 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsObjectNew_20822____96d4441577(state)
+                        value_5 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsObjectNew_20922____a57459e7b5(state)
                         _stmt_stack[-1].append(value_5)
                         local_t2p_l938_4acf75f896_5 = value_5
                         _roots.scopes[-1].append(local_t2p_l938_4acf75f896_5)
@@ -191,11 +192,11 @@ def fn_chunk_react_mjs_t2p_fn_11633____eb4aee5623(state, local_t2p_l934_aad8be63
                         _stmt_stack[-1].append(value_8)
                         value_9 = _Cell("current")
                         _stmt_stack[-1].append(value_9)
-                        value_10 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93._empty_1
+                        value_10 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_1
                         _stmt_stack[-1].append(value_10)
                         value_11 = _Cell(value_10)
                         _stmt_stack[-1].append(value_11)
-                        value_12 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsDefine_35656____bc5564aeb1(state, value_8, value_9, value_11)
+                        value_12 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsDefine_35756____d72432e0ef(state, value_8, value_9, value_11)
                     except (_Return, _Thrown) as _stmt_error:
                         if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                             _stmt_stack[-2].append(_stmt_error.value)
@@ -221,7 +222,7 @@ def fn_chunk_react_mjs_t2p_fn_11633____eb4aee5623(state, local_t2p_l934_aad8be63
                     if _stmt_heap.work >= _stmt_heap._poll_at:
                         _stmt_heap.collect()
             try:
-                value_15 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93._empty_0
+                value_15 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
                 _roots.operands[0].append(value_15)
                 return value_15
             finally:

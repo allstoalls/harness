@@ -8,9 +8,9 @@ from harness._translated import _values as _storage
 _linked_fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a = False
 def fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a(state) -> None:
     "Generated function: fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a"
-    global _linked_fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a, unit_73e301235121, unit_d79bc5f7d0bd, unit_fa6768f26563
+    global _linked_fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_fa6768f26563
     if not _linked_fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_7 as unit_73e301235121
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         _linked_fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a = True
@@ -27,37 +27,37 @@ def fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a(state) -> None:
                 with _roots.heap.scope_context:
                     try:
                         value_3 = "react"
-                        value_4 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_3,))
+                        value_4 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_3,))
                         value_5 = _Cell(value_4)
                         value_6 = "react/jsx-runtime"
-                        value_7 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_6,))
+                        value_7 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_6,))
                         value_8 = _Cell(value_7)
                         value_9 = "react-dom"
-                        value_10 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_9,))
+                        value_10 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_9,))
                         value_11 = _Cell(value_10)
                         value_12 = "react-dom/client"
-                        value_13 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_12,))
+                        value_13 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_12,))
                         value_14 = _Cell(value_13)
                         value_15 = "@deepseek-ai/cordis"
-                        value_16 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_15,))
+                        value_16 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_15,))
                         value_17 = _Cell(value_16)
                         value_18 = "zod"
-                        value_19 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_18,))
+                        value_19 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_18,))
                         value_20 = _Cell(value_19)
                         value_21 = "@tanstack/react-virtual"
-                        value_22 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_21,))
+                        value_22 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_21,))
                         value_23 = _Cell(value_22)
                         value_24 = "@deepseek-ai/dsh-client-store"
-                        value_25 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_24,))
+                        value_25 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_24,))
                         value_26 = _Cell(value_25)
                         value_27 = "@deepseek-ai/dsh-client-ui-slots"
-                        value_28 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_27,))
+                        value_28 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_27,))
                         value_29 = _Cell(value_28)
                         value_30 = "@deepseek-ai/dsh-client-ui-primitives"
-                        value_31 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_30,))
+                        value_31 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_30,))
                         value_32 = _Cell(value_31)
                         value_33 = "@deepseek-ai/dsh-client-ui-dockkit"
-                        value_34 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_33,))
+                        value_34 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_33,))
                         value_35 = _Cell(value_34)
                         value_36 = _Vector([value_5, value_8, value_11, value_14, value_17, value_20, value_23, value_26, value_29, value_32, value_35], 11)
                         local_t2p_l1_135d58562b_36 = _roots.bind(_Cell(value_36))
@@ -70,7 +70,7 @@ def fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a(state) -> None:
                     value_39 = value_38
                 value_40 = _Cell(value_39)
                 _stmt_stack[-1].append(value_40)
-                value_41 = unit_73e301235121.fn_t2p_rt_core_ts_jsArrayNew_63846____2787535973(state, value_40)
+                value_41 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArrayNew_63946____be07898c8d(state, value_40)
                 _stmt_stack[-1].append(value_41)
                 value_42 = _Cell(value_41)
                 _stmt_stack[-1].append(value_42)
@@ -92,7 +92,7 @@ def fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a(state) -> None:
                 value_45 = _Cell(value_44)
                 _stmt_stack[-1].append(value_45)
                 value_46 = "__$dsh_client_module_manifest"
-                value_47 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_46,))
+                value_47 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_46,))
                 _stmt_stack[-1].append(value_47)
                 value_48 = _Cell(value_47)
                 _stmt_stack[-1].append(value_48)
@@ -126,7 +126,7 @@ def fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a(state) -> None:
                     value_55 = value_54
                 value_56 = _Cell(value_55)
                 _stmt_stack[-1].append(value_56)
-                value_57 = unit_73e301235121.fn_t2p_rt_core_ts_jsArrayNew_63846____2787535973(state, value_56)
+                value_57 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArrayNew_63946____be07898c8d(state, value_56)
                 _stmt_stack[-1].append(value_57)
                 value_58 = _Cell(value_57)
                 _stmt_stack[-1].append(value_58)

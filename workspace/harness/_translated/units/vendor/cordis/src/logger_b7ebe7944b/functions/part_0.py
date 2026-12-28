@@ -8,9 +8,9 @@ from harness._translated import _values as _storage
 _linked_fn_vendor_cordis_src_logger_ts_t2p_call_155_e223d8b78b = False
 def fn_vendor_cordis_src_logger_ts_t2p_call_155_e223d8b78b(state, local_t2p_l98_fb80d8a83a_0, local_t2p_l99_92f082e013_1, local_t2p_l100_b145b592de_2, local_t2p_l101_11840e347f_3):
     "Generated function: fn_vendor_cordis_src_logger_ts_t2p_call_155_e223d8b78b"
-    global _linked_fn_vendor_cordis_src_logger_ts_t2p_call_155_e223d8b78b, unit_f27a6b9cd6f7, unit_f304cd9df45a
+    global _linked_fn_vendor_cordis_src_logger_ts_t2p_call_155_e223d8b78b, unit_4d89f1d7a209, unit_f304cd9df45a
     if not _linked_fn_vendor_cordis_src_logger_ts_t2p_call_155_e223d8b78b:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from harness._translated.units.vendor.cordis.src.logger_b7ebe7944b.functions import part_5 as unit_f304cd9df45a
         _linked_fn_vendor_cordis_src_logger_ts_t2p_call_155_e223d8b78b = True
     with state._heap.frame(state, (local_t2p_l98_fb80d8a83a_0, local_t2p_l99_92f082e013_1, local_t2p_l100_b145b592de_2, local_t2p_l101_11840e347f_3,)) as _roots:
@@ -37,7 +37,7 @@ def fn_vendor_cordis_src_logger_ts_t2p_call_155_e223d8b78b(state, local_t2p_l98_
                 _stmt_stack[-1].append(value_12)
                 value_13 = _Cell(0.0)
                 _stmt_stack[-1].append(value_13)
-                value_14 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_12, value_13)
+                value_14 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101804____fb0c104eaa(state, value_12, value_13)
                 _stmt_stack[-1].append(value_14)
                 value_15 = _Cell(value_14)
                 _stmt_stack[-1].append(value_15)

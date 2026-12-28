@@ -8,9 +8,9 @@ from harness._translated import _values as _storage
 _linked_fn_______harness_draftmap_5fe3743e_20261227_7508dbb8ce = False
 def fn_______harness_draftmap_5fe3743e_20261227_7508dbb8ce(state) -> None:
     "Generated function: fn_______harness_draftmap_5fe3743e_20261227_7508dbb8ce"
-    global _linked_fn_______harness_draftmap_5fe3743e_20261227_7508dbb8ce, unit_4d89f1d7a209, unit_fa6768f26563
+    global _linked_fn_______harness_draftmap_5fe3743e_20261227_7508dbb8ce, unit_3d0c4d3b503e, unit_fa6768f26563
     if not _linked_fn_______harness_draftmap_5fe3743e_20261227_7508dbb8ce:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         _linked_fn_______harness_draftmap_5fe3743e_20261227_7508dbb8ce = True
     with state._heap.frame(state, ()) as _roots:
@@ -26,7 +26,7 @@ def fn_______harness_draftmap_5fe3743e_20261227_7508dbb8ce(state) -> None:
                 with _roots.heap.scope_context:
                     _stmt_stack.append([])
                     try:
-                        value_3 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsObjectNew_20822____96d4441577(state)
+                        value_3 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsObjectNew_20922____a57459e7b5(state)
                         _stmt_stack[-1].append(value_3)
                         local_t2p_l1_135d58562b_3 = value_3
                         _roots.scopes[-1].append(local_t2p_l1_135d58562b_3)

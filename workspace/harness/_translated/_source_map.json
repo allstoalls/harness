@@ -258833,7 +258833,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_973",
+      "linked_symbol": "t2p_zero_init_979",
       "module": "packages.client.ui_theme.lib.styles.brand_font_0c789e2c05",
       "python_module": "harness._translated.units.packages.client.ui_theme.lib.styles.brand_font_0c789e2c05",
       "python_name": "fn_t2p_css_9caf24e19958dd55780a27492621eb71_38566d1f6d",
@@ -258844,7 +258844,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_974",
+      "linked_symbol": "t2p_zero_init_980",
       "module": "vendor.cosmokit.src.misc_908289ddfb",
       "python_module": "harness._translated.units.vendor.cosmokit.src.misc_908289ddfb",
       "python_name": "fn_vendor_cosmokit_src_misc_ts_t2p_module_r_0c07cd7ae9",
@@ -258855,7 +258855,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_975",
+      "linked_symbol": "t2p_zero_init_981",
       "module": "vendor.cosmokit.src.misc_908289ddfb",
       "python_module": "harness._translated.units.vendor.cosmokit.src.misc_908289ddfb",
       "python_name": "fn_vendor_cosmokit_src_misc_ts__initializat_23298db1fc",
@@ -258866,7 +258866,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_976",
+      "linked_symbol": "t2p_zero_init_982",
       "module": "vendor.cosmokit.src.array_0db72910a2",
       "python_module": "harness._translated.units.vendor.cosmokit.src.array_0db72910a2",
       "python_name": "fn_vendor_cosmokit_src_array_ts_t2p_module__ccbaf39a08",
@@ -258877,7 +258877,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_977",
+      "linked_symbol": "t2p_zero_init_983",
       "module": "vendor.cosmokit.src.array_0db72910a2",
       "python_module": "harness._translated.units.vendor.cosmokit.src.array_0db72910a2",
       "python_name": "fn_vendor_cosmokit_src_array_ts__initializa_e9691d09bb",
@@ -258888,7 +258888,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_978",
+      "linked_symbol": "t2p_zero_init_984",
       "module": "vendor.cosmokit.src.volatile_8d75acbcf9",
       "python_module": "harness._translated.units.vendor.cosmokit.src.volatile_8d75acbcf9",
       "python_name": "fn_vendor_cosmokit_src_volatile_ts_write_86_7461910ac5",
@@ -258899,7 +258899,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_979",
+      "linked_symbol": "t2p_zero_init_985",
       "module": "vendor.cosmokit.src.volatile_8d75acbcf9",
       "python_module": "harness._translated.units.vendor.cosmokit.src.volatile_8d75acbcf9",
       "python_name": "fn_vendor_cosmokit_src_volatile_ts_t2p_modu_e9f5c8fc1f",
@@ -258910,7 +258910,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_980",
+      "linked_symbol": "t2p_zero_init_986",
       "module": "vendor.cosmokit.src.volatile_8d75acbcf9",
       "python_module": "harness._translated.units.vendor.cosmokit.src.volatile_8d75acbcf9",
       "python_name": "fn_vendor_cosmokit_src_volatile_ts__initial_2a303eb404",
@@ -258921,7 +258921,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_981",
+      "linked_symbol": "t2p_zero_init_987",
       "module": "vendor.cosmokit.src.types_ca1fd5993e",
       "python_module": "harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions.part_2",
       "python_name": "fn_vendor_cosmokit_src_types_ts_Binary_1319_5dc28b2ced",
@@ -258932,7 +258932,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_982",
+      "linked_symbol": "t2p_zero_init_988",
       "module": "vendor.cosmokit.src.types_ca1fd5993e",
       "python_module": "harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions.part_e",
       "python_name": "fn_vendor_cosmokit_src_types_ts_base64ToArr_1cf5f95298",
@@ -258943,7 +258943,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_983",
+      "linked_symbol": "t2p_zero_init_989",
       "module": "vendor.cosmokit.src.types_ca1fd5993e",
       "python_module": "harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions.part_b",
       "python_name": "fn_vendor_cosmokit_src_types_ts_arrayBuffer_98d1072747",
@@ -258954,7 +258954,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_984",
+      "linked_symbol": "t2p_zero_init_990",
       "module": "vendor.cosmokit.src.types_ca1fd5993e",
       "python_module": "harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions.part_9",
       "python_name": "fn_vendor_cosmokit_src_types_ts_hexToArrayB_e8ac6fd140",
@@ -258965,7 +258965,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_985",
+      "linked_symbol": "t2p_zero_init_991",
       "module": "vendor.cosmokit.src.types_ca1fd5993e",
       "python_module": "harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions.part_9",
       "python_name": "fn_vendor_cosmokit_src_types_ts_arrayBuffer_a55e9dc637",
@@ -258976,7 +258976,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_986",
+      "linked_symbol": "t2p_zero_init_992",
       "module": "vendor.cosmokit.src.types_ca1fd5993e",
       "python_module": "harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions.part_1",
       "python_name": "fn_vendor_cosmokit_src_types_ts_t2p_module__dd37c65185",
@@ -258987,7 +258987,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_987",
+      "linked_symbol": "t2p_zero_init_993",
       "module": "vendor.cosmokit.src.types_ca1fd5993e",
       "python_module": "harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions.part_7",
       "python_name": "fn_vendor_cosmokit_src_types_ts__initializa_fe8c4ed293",
@@ -258998,7 +258998,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_988",
+      "linked_symbol": "t2p_zero_init_994",
       "module": "vendor.cosmokit.src.string_f422c61a4a",
       "python_module": "harness._translated.units.vendor.cosmokit.src.string_f422c61a4a",
       "python_name": "fn_vendor_cosmokit_src_string_ts_camelize_1_77d97d85bd",
@@ -259009,7 +259009,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_989",
+      "linked_symbol": "t2p_zero_init_995",
       "module": "vendor.cosmokit.src.string_f422c61a4a",
       "python_module": "harness._translated.units.vendor.cosmokit.src.string_f422c61a4a",
       "python_name": "fn_vendor_cosmokit_src_string_ts_hyphenate__6e5c3e473a",
@@ -259020,7 +259020,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_990",
+      "linked_symbol": "t2p_zero_init_996",
       "module": "vendor.cosmokit.src.string_f422c61a4a",
       "python_module": "harness._translated.units.vendor.cosmokit.src.string_f422c61a4a",
       "python_name": "fn_vendor_cosmokit_src_string_ts_t2p_module_a95db4b7a8",
@@ -259031,7 +259031,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_991",
+      "linked_symbol": "t2p_zero_init_997",
       "module": "vendor.cosmokit.src.string_f422c61a4a",
       "python_module": "harness._translated.units.vendor.cosmokit.src.string_f422c61a4a",
       "python_name": "fn_vendor_cosmokit_src_string_ts__initializ_4abd2c5589",
@@ -259042,7 +259042,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_992",
+      "linked_symbol": "t2p_zero_init_998",
       "module": "vendor.cosmokit.src.time_f0552954c7",
       "python_module": "harness._translated.units.vendor.cosmokit.src.time_f0552954c7",
       "python_name": "fn_vendor_cosmokit_src_time_ts_Time_76___in_0e3aee2928",
@@ -259053,7 +259053,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_993",
+      "linked_symbol": "t2p_zero_init_999",
       "module": "vendor.cosmokit.src.time_f0552954c7",
       "python_module": "harness._translated.units.vendor.cosmokit.src.time_f0552954c7",
       "python_name": "fn_vendor_cosmokit_src_time_ts_t2p_module_r_9b0efe8bfa",
@@ -259064,7 +259064,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_994",
+      "linked_symbol": "t2p_zero_init_1000",
       "module": "vendor.cosmokit.src.time_f0552954c7",
       "python_module": "harness._translated.units.vendor.cosmokit.src.time_f0552954c7",
       "python_name": "fn_vendor_cosmokit_src_time_ts__initializat_226e0f0fad",
@@ -259075,7 +259075,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_995",
+      "linked_symbol": "t2p_zero_init_1001",
       "module": "vendor.cosmokit.src.index_58ce598c87",
       "python_module": "harness._translated.units.vendor.cosmokit.src.index_58ce598c87",
       "python_name": "fn_vendor_cosmokit_src_index_ts_t2p_module__b3fc30ae06",
@@ -259086,7 +259086,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_996",
+      "linked_symbol": "t2p_zero_init_1002",
       "module": "vendor.cosmokit.src.index_58ce598c87",
       "python_module": "harness._translated.units.vendor.cosmokit.src.index_58ce598c87",
       "python_name": "fn_vendor_cosmokit_src_index_ts__initializa_53279feae0",
@@ -259097,7 +259097,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_997",
+      "linked_symbol": "t2p_zero_init_1003",
       "module": "vendor.cordis.src.utils_462e68b147",
       "python_module": "harness._translated.units.vendor.cordis.src.utils_462e68b147.functions.part_a",
       "python_name": "fn_vendor_cordis_src_utils_ts_DisposableLis_47a7efba0b",
@@ -259108,7 +259108,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_998",
+      "linked_symbol": "t2p_zero_init_1004",
       "module": "vendor.cordis.src.utils_462e68b147",
       "python_module": "harness._translated.units.vendor.cordis.src.utils_462e68b147.functions.part_0",
       "python_name": "fn_vendor_cordis_src_utils_ts_symbols_1175__430d00088c",
@@ -259119,7 +259119,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_999",
+      "linked_symbol": "t2p_zero_init_1005",
       "module": "vendor.cordis.src.utils_462e68b147",
       "python_module": "harness._translated.units.vendor.cordis.src.utils_462e68b147.functions.part_5",
       "python_name": "fn_vendor_cordis_src_utils_ts_GeneratorFunc_eba954ad89",
@@ -259130,7 +259130,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1000",
+      "linked_symbol": "t2p_zero_init_1006",
       "module": "vendor.cordis.src.utils_462e68b147",
       "python_module": "harness._translated.units.vendor.cordis.src.utils_462e68b147.functions.part_d",
       "python_name": "fn_vendor_cordis_src_utils_ts_AsyncGenerato_8056fd8a88",
@@ -259141,7 +259141,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1001",
+      "linked_symbol": "t2p_zero_init_1007",
       "module": "vendor.cordis.src.utils_462e68b147",
       "python_module": "harness._translated.units.vendor.cordis.src.utils_462e68b147.functions.part_1",
       "python_name": "fn_vendor_cordis_src_utils_ts_t2p_module_re_e1e400bdca",
@@ -259152,7 +259152,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1002",
+      "linked_symbol": "t2p_zero_init_1008",
       "module": "vendor.cordis.src.utils_462e68b147",
       "python_module": "harness._translated.units.vendor.cordis.src.utils_462e68b147.functions.part_7",
       "python_name": "fn_vendor_cordis_src_utils_ts__initializati_1b9f95ca79",
@@ -259163,7 +259163,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1003",
+      "linked_symbol": "t2p_zero_init_1009",
       "module": "vendor.cordis.src.fiber_fb95c41cd4",
       "python_module": "harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions.part_c",
       "python_name": "fn_vendor_cordis_src_fiber_ts_kValidationEr_8630894ab3",
@@ -259174,7 +259174,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1004",
+      "linked_symbol": "t2p_zero_init_1010",
       "module": "vendor.cordis.src.fiber_fb95c41cd4",
       "python_module": "harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions.part_8",
       "python_name": "fn_vendor_cordis_src_fiber_ts_ValidationErr_21269c1f69",
@@ -259185,7 +259185,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1005",
+      "linked_symbol": "t2p_zero_init_1011",
       "module": "vendor.cordis.src.fiber_fb95c41cd4",
       "python_module": "harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions.part_5",
       "python_name": "fn_vendor_cordis_src_fiber_ts_effectInertia_357e36415a",
@@ -259196,7 +259196,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1006",
+      "linked_symbol": "t2p_zero_init_1012",
       "module": "vendor.cordis.src.fiber_fb95c41cd4",
       "python_module": "harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions.part_a",
       "python_name": "fn_vendor_cordis_src_fiber_ts_CordisError_5_f77cdbbce3",
@@ -259207,7 +259207,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1007",
+      "linked_symbol": "t2p_zero_init_1013",
       "module": "vendor.cordis.src.fiber_fb95c41cd4",
       "python_module": "harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions.part_f",
       "python_name": "fn_vendor_cordis_src_fiber_ts_INACTIVE_6446_a7795923e2",
@@ -259218,7 +259218,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1008",
+      "linked_symbol": "t2p_zero_init_1014",
       "module": "vendor.cordis.src.fiber_fb95c41cd4",
       "python_module": "harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions.part_3",
       "python_name": "fn_vendor_cordis_src_fiber_ts_Fiber_6691____5da144d001",
@@ -259229,7 +259229,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1009",
+      "linked_symbol": "t2p_zero_init_1015",
       "module": "vendor.cordis.src.fiber_fb95c41cd4",
       "python_module": "harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions.part_1",
       "python_name": "fn_vendor_cordis_src_fiber_ts_t2p_module_re_5282be3b31",
@@ -259240,7 +259240,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1010",
+      "linked_symbol": "t2p_zero_init_1016",
       "module": "vendor.cordis.src.fiber_fb95c41cd4",
       "python_module": "harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions.part_7",
       "python_name": "fn_vendor_cordis_src_fiber_ts__initializati_07ff3ac45c",
@@ -259251,7 +259251,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1011",
+      "linked_symbol": "t2p_zero_init_1017",
       "module": "vendor.cordis.src.events_183e510e64",
       "python_module": "harness._translated.units.vendor.cordis.src.events_183e510e64.functions.part_7",
       "python_name": "fn_vendor_cordis_src_events_ts_EventsServic_2a989cf5f1",
@@ -259262,7 +259262,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1012",
+      "linked_symbol": "t2p_zero_init_1018",
       "module": "vendor.cordis.src.events_183e510e64",
       "python_module": "harness._translated.units.vendor.cordis.src.events_183e510e64.functions.part_1",
       "python_name": "fn_vendor_cordis_src_events_ts_t2p_module_r_0fd6541d4b",
@@ -259273,7 +259273,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1013",
+      "linked_symbol": "t2p_zero_init_1019",
       "module": "vendor.cordis.src.events_183e510e64",
       "python_module": "harness._translated.units.vendor.cordis.src.events_183e510e64.functions.part_7",
       "python_name": "fn_vendor_cordis_src_events_ts__initializat_b5791a9ef0",
@@ -259284,7 +259284,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1014",
+      "linked_symbol": "t2p_zero_init_1020",
       "module": "vendor.cordis.src.reflect_63f86ea8d6",
       "python_module": "harness._translated.units.vendor.cordis.src.reflect_63f86ea8d6.functions.part_5",
       "python_name": "fn_vendor_cordis_src_reflect_ts_RESERVED_WO_e3218007cc",
@@ -259295,7 +259295,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1015",
+      "linked_symbol": "t2p_zero_init_1021",
       "module": "vendor.cordis.src.reflect_63f86ea8d6",
       "python_module": "harness._translated.units.vendor.cordis.src.reflect_63f86ea8d6.functions.part_7",
       "python_name": "fn_vendor_cordis_src_reflect_ts_ReflectServ_8d0626c8ae",
@@ -259306,7 +259306,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1016",
+      "linked_symbol": "t2p_zero_init_1022",
       "module": "vendor.cordis.src.reflect_63f86ea8d6",
       "python_module": "harness._translated.units.vendor.cordis.src.reflect_63f86ea8d6.functions.part_1",
       "python_name": "fn_vendor_cordis_src_reflect_ts_t2p_module__9f76f7583b",
@@ -259317,7 +259317,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1017",
+      "linked_symbol": "t2p_zero_init_1023",
       "module": "vendor.cordis.src.reflect_63f86ea8d6",
       "python_module": "harness._translated.units.vendor.cordis.src.reflect_63f86ea8d6.functions.part_7",
       "python_name": "fn_vendor_cordis_src_reflect_ts__initializa_1a8aa3ea50",
@@ -259328,7 +259328,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1018",
+      "linked_symbol": "t2p_zero_init_1024",
       "module": "vendor.cordis.src.service_63c5c67b13",
       "python_module": "harness._translated.units.vendor.cordis.src.service_63c5c67b13",
       "python_name": "fn_vendor_cordis_src_service_ts_Service_476_2cd5f4ed72",
@@ -259339,7 +259339,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1019",
+      "linked_symbol": "t2p_zero_init_1025",
       "module": "vendor.cordis.src.service_63c5c67b13",
       "python_module": "harness._translated.units.vendor.cordis.src.service_63c5c67b13",
       "python_name": "fn_vendor_cordis_src_service_ts_t2p_module__f2f4dc818c",
@@ -259350,7 +259350,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1020",
+      "linked_symbol": "t2p_zero_init_1026",
       "module": "vendor.cordis.src.service_63c5c67b13",
       "python_module": "harness._translated.units.vendor.cordis.src.service_63c5c67b13",
       "python_name": "fn_vendor_cordis_src_service_ts__initializa_c33ef41d54",
@@ -259361,7 +259361,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1021",
+      "linked_symbol": "t2p_zero_init_1027",
       "module": "vendor.cordis.src.logger_b7ebe7944b",
       "python_module": "harness._translated.units.vendor.cordis.src.logger_b7ebe7944b.functions.part_4",
       "python_name": "fn_vendor_cordis_src_logger_ts_defaultForma_6309a3e230",
@@ -259372,7 +259372,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1022",
+      "linked_symbol": "t2p_zero_init_1028",
       "module": "vendor.cordis.src.logger_b7ebe7944b",
       "python_module": "harness._translated.units.vendor.cordis.src.logger_b7ebe7944b.functions.part_6",
       "python_name": "fn_vendor_cordis_src_logger_ts_Logger_2532__0e946a47d7",
@@ -259383,7 +259383,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1023",
+      "linked_symbol": "t2p_zero_init_1029",
       "module": "vendor.cordis.src.logger_b7ebe7944b",
       "python_module": "harness._translated.units.vendor.cordis.src.logger_b7ebe7944b.functions.part_6",
       "python_name": "fn_vendor_cordis_src_logger_ts_c16_5572___i_b3a64a5eed",
@@ -259394,7 +259394,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1024",
+      "linked_symbol": "t2p_zero_init_1030",
       "module": "vendor.cordis.src.logger_b7ebe7944b",
       "python_module": "harness._translated.units.vendor.cordis.src.logger_b7ebe7944b.functions.part_6",
       "python_name": "fn_vendor_cordis_src_logger_ts_c256_5679____8628a1205b",
@@ -259405,7 +259405,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1025",
+      "linked_symbol": "t2p_zero_init_1031",
       "module": "vendor.cordis.src.logger_b7ebe7944b",
       "python_module": "harness._translated.units.vendor.cordis.src.logger_b7ebe7944b.functions.part_0",
       "python_name": "fn_vendor_cordis_src_logger_ts_LoggerServic_c5eb15f816",
@@ -259416,7 +259416,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1026",
+      "linked_symbol": "t2p_zero_init_1032",
       "module": "vendor.cordis.src.logger_b7ebe7944b",
       "python_module": "harness._translated.units.vendor.cordis.src.logger_b7ebe7944b.functions.part_1",
       "python_name": "fn_vendor_cordis_src_logger_ts_t2p_module_r_e29331dd28",
@@ -259427,7 +259427,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1027",
+      "linked_symbol": "t2p_zero_init_1033",
       "module": "vendor.cordis.src.logger_b7ebe7944b",
       "python_module": "harness._translated.units.vendor.cordis.src.logger_b7ebe7944b.functions.part_7",
       "python_name": "fn_vendor_cordis_src_logger_ts__initializat_fd0527ce30",
@@ -259438,7 +259438,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1028",
+      "linked_symbol": "t2p_zero_init_1034",
       "module": "vendor.cordis.src.registry_40afbe69bf",
       "python_module": "harness._translated.units.vendor.cordis.src.registry_40afbe69bf",
       "python_name": "fn_vendor_cordis_src_registry_ts_RegistrySe_557c23cd98",
@@ -259449,7 +259449,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1029",
+      "linked_symbol": "t2p_zero_init_1035",
       "module": "vendor.cordis.src.registry_40afbe69bf",
       "python_module": "harness._translated.units.vendor.cordis.src.registry_40afbe69bf",
       "python_name": "fn_vendor_cordis_src_registry_ts_t2p_module_9a323f351f",
@@ -259460,7 +259460,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1030",
+      "linked_symbol": "t2p_zero_init_1036",
       "module": "vendor.cordis.src.registry_40afbe69bf",
       "python_module": "harness._translated.units.vendor.cordis.src.registry_40afbe69bf",
       "python_name": "fn_vendor_cordis_src_registry_ts__initializ_fc0af68ae5",
@@ -259471,7 +259471,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1031",
+      "linked_symbol": "t2p_zero_init_1037",
       "module": "vendor.cordis.src.context_e0bdbf8e4b",
       "python_module": "harness._translated.units.vendor.cordis.src.context_e0bdbf8e4b",
       "python_name": "fn_vendor_cordis_src_context_ts_Context_181_44d472da57",
@@ -259482,7 +259482,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1032",
+      "linked_symbol": "t2p_zero_init_1038",
       "module": "vendor.cordis.src.context_e0bdbf8e4b",
       "python_module": "harness._translated.units.vendor.cordis.src.context_e0bdbf8e4b",
       "python_name": "fn_vendor_cordis_src_context_ts_t2p_module__e7c9b87943",
@@ -259493,7 +259493,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1033",
+      "linked_symbol": "t2p_zero_init_1039",
       "module": "vendor.cordis.src.context_e0bdbf8e4b",
       "python_module": "harness._translated.units.vendor.cordis.src.context_e0bdbf8e4b",
       "python_name": "fn_vendor_cordis_src_context_ts__initializa_3c56ef4e4d",
@@ -259504,7 +259504,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1034",
+      "linked_symbol": "t2p_zero_init_1040",
       "module": "vendor.cordis.src.index_f603e153a4",
       "python_module": "harness._translated.units.vendor.cordis.src.index_f603e153a4",
       "python_name": "fn_vendor_cordis_src_index_ts_t2p_module_re_83ba319fd2",
@@ -259515,7 +259515,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1035",
+      "linked_symbol": "t2p_zero_init_1041",
       "module": "vendor.cordis.src.index_f603e153a4",
       "python_module": "harness._translated.units.vendor.cordis.src.index_f603e153a4",
       "python_name": "fn_vendor_cordis_src_index_ts__initializati_5546366f00",
@@ -259526,7 +259526,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1036",
+      "linked_symbol": "t2p_zero_init_1042",
       "module": "apps.web.src.node_module_stub_5666e52859",
       "python_module": "harness._translated.units.apps.web.src.node_module_stub_5666e52859",
       "python_name": "fn_apps_web_src_node_module_stub_ts_createR_f79926ae99",
@@ -259537,7 +259537,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1037",
+      "linked_symbol": "t2p_zero_init_1043",
       "module": "apps.web.src.node_module_stub_5666e52859",
       "python_module": "harness._translated.units.apps.web.src.node_module_stub_5666e52859",
       "python_name": "fn_apps_web_src_node_module_stub_ts_t2p_mod_c4f134a09a",
@@ -259548,7 +259548,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1038",
+      "linked_symbol": "t2p_zero_init_1044",
       "module": "apps.web.src.node_module_stub_5666e52859",
       "python_module": "harness._translated.units.apps.web.src.node_module_stub_5666e52859",
       "python_name": "fn_apps_web_src_node_module_stub_ts__initia_aa60529699",
@@ -259559,7 +259559,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1039",
+      "linked_symbol": "t2p_zero_init_1045",
       "module": "vendor.loader.src.internal_8c65d5718f",
       "python_module": "harness._translated.units.vendor.loader.src.internal_8c65d5718f",
       "python_name": "fn_vendor_loader_src_internal_ts_t2p_build__eb4b72afd3",
@@ -259570,7 +259570,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1040",
+      "linked_symbol": "t2p_zero_init_1046",
       "module": "vendor.loader.src.internal_8c65d5718f",
       "python_module": "harness._translated.units.vendor.loader.src.internal_8c65d5718f",
       "python_name": "fn_vendor_loader_src_internal_ts_ModuleLoad_f4e0d944ea",
@@ -259581,7 +259581,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1041",
+      "linked_symbol": "t2p_zero_init_1047",
       "module": "vendor.loader.src.internal_8c65d5718f",
       "python_module": "harness._translated.units.vendor.loader.src.internal_8c65d5718f",
       "python_name": "fn_vendor_loader_src_internal_ts_t2p_module_5e9e882bd0",
@@ -259592,7 +259592,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1042",
+      "linked_symbol": "t2p_zero_init_1048",
       "module": "vendor.loader.src.internal_8c65d5718f",
       "python_module": "harness._translated.units.vendor.loader.src.internal_8c65d5718f",
       "python_name": "fn_vendor_loader_src_internal_ts__initializ_e9bdaff3a0",
@@ -259603,7 +259603,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1043",
+      "linked_symbol": "t2p_zero_init_1049",
       "module": "compiler.vite_external_9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec_b397ea5dd3",
       "python_module": "harness._translated.units.compiler.vite_external_9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec_b397ea5dd3",
       "python_name": "fn_______harness_draftmap_5fe3743e_20261227_b81b81d987",
@@ -259614,7 +259614,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1044",
+      "linked_symbol": "t2p_zero_init_1050",
       "module": "compiler.vite_external_9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec_b397ea5dd3",
       "python_module": "harness._translated.units.compiler.vite_external_9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec_b397ea5dd3",
       "python_name": "fn_______harness_draftmap_5fe3743e_20261227_9ca255aa0f",
@@ -259625,7 +259625,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1045",
+      "linked_symbol": "t2p_zero_init_1051",
       "module": "compiler.vite_external_9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec_b397ea5dd3",
       "python_module": "harness._translated.units.compiler.vite_external_9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec_b397ea5dd3",
       "python_name": "fn_______harness_draftmap_5fe3743e_20261227_5ea1de71cc",
@@ -259636,7 +259636,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1046",
+      "linked_symbol": "t2p_zero_init_1052",
       "module": "vendor.loader.src.config.utils_f1a458bdbd",
       "python_module": "harness._translated.units.vendor.loader.src.config.utils_f1a458bdbd",
       "python_name": "fn_vendor_loader_src_config_utils_ts_evalua_5a5a1988b4",
@@ -259647,7 +259647,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1047",
+      "linked_symbol": "t2p_zero_init_1053",
       "module": "vendor.loader.src.config.utils_f1a458bdbd",
       "python_module": "harness._translated.units.vendor.loader.src.config.utils_f1a458bdbd",
       "python_name": "fn_vendor_loader_src_config_utils_ts_EntryV_f21ae9696f",
@@ -259658,7 +259658,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1048",
+      "linked_symbol": "t2p_zero_init_1054",
       "module": "vendor.loader.src.config.utils_f1a458bdbd",
       "python_module": "harness._translated.units.vendor.loader.src.config.utils_f1a458bdbd",
       "python_name": "fn_vendor_loader_src_config_utils_ts_t2p_mo_54238387d9",
@@ -259669,7 +259669,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1049",
+      "linked_symbol": "t2p_zero_init_1055",
       "module": "vendor.loader.src.config.utils_f1a458bdbd",
       "python_module": "harness._translated.units.vendor.loader.src.config.utils_f1a458bdbd",
       "python_name": "fn_vendor_loader_src_config_utils_ts__initi_3c378b34c4",
@@ -259680,7 +259680,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1050",
+      "linked_symbol": "t2p_zero_init_1056",
       "module": "vendor.loader.src.config.group_07bf516404",
       "python_module": "harness._translated.units.vendor.loader.src.config.group_07bf516404.functions.part_f",
       "python_name": "fn_vendor_loader_src_config_group_ts_EntryG_65048b2380",
@@ -259691,7 +259691,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1051",
+      "linked_symbol": "t2p_zero_init_1057",
       "module": "vendor.loader.src.config.group_07bf516404",
       "python_module": "harness._translated.units.vendor.loader.src.config.group_07bf516404.functions.part_2",
       "python_name": "fn_vendor_loader_src_config_group_ts_Group__009f6395d2",
@@ -259702,7 +259702,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1052",
+      "linked_symbol": "t2p_zero_init_1058",
       "module": "vendor.loader.src.config.group_07bf516404",
       "python_module": "harness._translated.units.vendor.loader.src.config.group_07bf516404.functions.part_1",
       "python_name": "fn_vendor_loader_src_config_group_ts_t2p_mo_2ddfd5d2d7",
@@ -259713,7 +259713,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1053",
+      "linked_symbol": "t2p_zero_init_1059",
       "module": "vendor.loader.src.config.group_07bf516404",
       "python_module": "harness._translated.units.vendor.loader.src.config.group_07bf516404.functions.part_7",
       "python_name": "fn_vendor_loader_src_config_group_ts__initi_1cee57eaa4",
@@ -259724,7 +259724,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1054",
+      "linked_symbol": "t2p_zero_init_1060",
       "module": "vendor.loader.src.resolve_f377b9ae8f",
       "python_module": "harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions.part_7",
       "python_name": "fn_vendor_loader_src_resolve_ts_HELPER_FILE_048a785a0d",
@@ -259735,7 +259735,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1055",
+      "linked_symbol": "t2p_zero_init_1061",
       "module": "vendor.loader.src.resolve_f377b9ae8f",
       "python_module": "harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions.part_a",
       "python_name": "fn_vendor_loader_src_resolve_ts_cache_868___b581a5efe5",
@@ -259746,7 +259746,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1056",
+      "linked_symbol": "t2p_zero_init_1062",
       "module": "vendor.loader.src.resolve_f377b9ae8f",
       "python_module": "harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions.part_d",
       "python_name": "fn_vendor_loader_src_resolve_ts_RENAME_RETR_7edc68187b",
@@ -259757,7 +259757,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1057",
+      "linked_symbol": "t2p_zero_init_1063",
       "module": "vendor.loader.src.resolve_f377b9ae8f",
       "python_module": "harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions.part_3",
       "python_name": "fn_vendor_loader_src_resolve_ts_RENAME_BACK_811194fe9f",
@@ -259768,7 +259768,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1058",
+      "linked_symbol": "t2p_zero_init_1064",
       "module": "vendor.loader.src.resolve_f377b9ae8f",
       "python_module": "harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions.part_1",
       "python_name": "fn_vendor_loader_src_resolve_ts_t2p_module__25990eeb03",
@@ -259779,7 +259779,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1059",
+      "linked_symbol": "t2p_zero_init_1065",
       "module": "vendor.loader.src.resolve_f377b9ae8f",
       "python_module": "harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions.part_7",
       "python_name": "fn_vendor_loader_src_resolve_ts__initializa_75d1c641da",
@@ -259790,7 +259790,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1060",
+      "linked_symbol": "t2p_zero_init_1066",
       "module": "vendor.loader.src.config.tree_3c01bcbe09",
       "python_module": "harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions.part_1",
       "python_name": "fn_vendor_loader_src_config_tree_ts_driveLe_92f8f1c7ad",
@@ -259801,7 +259801,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1061",
+      "linked_symbol": "t2p_zero_init_1067",
       "module": "vendor.loader.src.config.tree_3c01bcbe09",
       "python_module": "harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions.part_6",
       "python_name": "fn_vendor_loader_src_config_tree_ts_ModuleN_4517d3c338",
@@ -259812,7 +259812,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1062",
+      "linked_symbol": "t2p_zero_init_1068",
       "module": "vendor.loader.src.config.tree_3c01bcbe09",
       "python_module": "harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions.part_a",
       "python_name": "fn_vendor_loader_src_config_tree_ts_EntryTr_4b253c4cda",
@@ -259823,7 +259823,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1063",
+      "linked_symbol": "t2p_zero_init_1069",
       "module": "vendor.loader.src.config.tree_3c01bcbe09",
       "python_module": "harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions.part_1",
       "python_name": "fn_vendor_loader_src_config_tree_ts_t2p_mod_3d2338197a",
@@ -259834,7 +259834,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1064",
+      "linked_symbol": "t2p_zero_init_1070",
       "module": "vendor.loader.src.config.tree_3c01bcbe09",
       "python_module": "harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions.part_7",
       "python_name": "fn_vendor_loader_src_config_tree_ts__initia_3c4e23e9a0",
@@ -259845,7 +259845,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1065",
+      "linked_symbol": "t2p_zero_init_1071",
       "module": "vendor.loader.src.config.diff_7af47fbe1c",
       "python_module": "harness._translated.units.vendor.loader.src.config.diff_7af47fbe1c",
       "python_name": "fn_vendor_loader_src_config_diff_ts_t2p_mod_c1f27c58a7",
@@ -259856,7 +259856,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1066",
+      "linked_symbol": "t2p_zero_init_1072",
       "module": "vendor.loader.src.config.diff_7af47fbe1c",
       "python_module": "harness._translated.units.vendor.loader.src.config.diff_7af47fbe1c",
       "python_name": "fn_vendor_loader_src_config_diff_ts__initia_088f8939b1",
@@ -259867,7 +259867,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1067",
+      "linked_symbol": "t2p_zero_init_1073",
       "module": "vendor.loader.src.config.entry_b2658ad0dc",
       "python_module": "harness._translated.units.vendor.loader.src.config.entry_b2658ad0dc.functions.part_f",
       "python_name": "fn_vendor_loader_src_config_entry_ts_Entry__8c73833f02",
@@ -259878,7 +259878,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1068",
+      "linked_symbol": "t2p_zero_init_1074",
       "module": "vendor.loader.src.config.entry_b2658ad0dc",
       "python_module": "harness._translated.units.vendor.loader.src.config.entry_b2658ad0dc.functions.part_1",
       "python_name": "fn_vendor_loader_src_config_entry_ts_t2p_mo_76b1662fa2",
@@ -259889,7 +259889,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1069",
+      "linked_symbol": "t2p_zero_init_1075",
       "module": "vendor.loader.src.config.entry_b2658ad0dc",
       "python_module": "harness._translated.units.vendor.loader.src.config.entry_b2658ad0dc.functions.part_7",
       "python_name": "fn_vendor_loader_src_config_entry_ts__initi_519189bab5",
@@ -259900,7 +259900,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1070",
+      "linked_symbol": "t2p_zero_init_1076",
       "module": "vendor.loader.src.config.isolate_6513197081",
       "python_module": "harness._translated.units.vendor.loader.src.config.isolate_6513197081.functions.part_9",
       "python_name": "fn_vendor_loader_src_config_isolate_ts_Real_c0734a1a3e",
@@ -259911,7 +259911,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1071",
+      "linked_symbol": "t2p_zero_init_1077",
       "module": "vendor.loader.src.config.isolate_6513197081",
       "python_module": "harness._translated.units.vendor.loader.src.config.isolate_6513197081.functions.part_1",
       "python_name": "fn_vendor_loader_src_config_isolate_ts_Loca_6e71457c3b",
@@ -259922,7 +259922,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1072",
+      "linked_symbol": "t2p_zero_init_1078",
       "module": "vendor.loader.src.config.isolate_6513197081",
       "python_module": "harness._translated.units.vendor.loader.src.config.isolate_6513197081.functions.part_6",
       "python_name": "fn_vendor_loader_src_config_isolate_ts_Glob_ca7939c870",
@@ -259933,7 +259933,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1073",
+      "linked_symbol": "t2p_zero_init_1079",
       "module": "vendor.loader.src.config.isolate_6513197081",
       "python_module": "harness._translated.units.vendor.loader.src.config.isolate_6513197081.functions.part_1",
       "python_name": "fn_vendor_loader_src_config_isolate_ts_t2p__b52e472e38",
@@ -259944,7 +259944,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1074",
+      "linked_symbol": "t2p_zero_init_1080",
       "module": "vendor.loader.src.config.isolate_6513197081",
       "python_module": "harness._translated.units.vendor.loader.src.config.isolate_6513197081.functions.part_7",
       "python_name": "fn_vendor_loader_src_config_isolate_ts__ini_3c8b376590",
@@ -259955,7 +259955,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1075",
+      "linked_symbol": "t2p_zero_init_1081",
       "module": "vendor.loader.src.index_b5ef427193",
       "python_module": "harness._translated.units.vendor.loader.src.index_b5ef427193",
       "python_name": "fn_vendor_loader_src_index_ts_Loader_2737___984aa92f3f",
@@ -259966,7 +259966,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1076",
+      "linked_symbol": "t2p_zero_init_1082",
       "module": "vendor.loader.src.index_b5ef427193",
       "python_module": "harness._translated.units.vendor.loader.src.index_b5ef427193",
       "python_name": "fn_vendor_loader_src_index_ts_t2p_default_e_3179eeda8b",
@@ -259977,7 +259977,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1077",
+      "linked_symbol": "t2p_zero_init_1083",
       "module": "vendor.loader.src.index_b5ef427193",
       "python_module": "harness._translated.units.vendor.loader.src.index_b5ef427193",
       "python_name": "fn_vendor_loader_src_index_ts_t2p_module_re_e98f77011f",
@@ -259988,7 +259988,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1078",
+      "linked_symbol": "t2p_zero_init_1084",
       "module": "vendor.loader.src.index_b5ef427193",
       "python_module": "harness._translated.units.vendor.loader.src.index_b5ef427193",
       "python_name": "fn_vendor_loader_src_index_ts__initializati_b1b1764ea5",
@@ -259999,7 +259999,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1079",
+      "linked_symbol": "t2p_zero_init_1085",
       "module": "packages.client.web.src.loader_status_0425777b31",
       "python_module": "harness._translated.units.packages.client.web.src.loader_status_0425777b31",
       "python_name": "fn_packages_client_web_src_loader_status_ts_6d405880c8",
@@ -260010,7 +260010,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1080",
+      "linked_symbol": "t2p_zero_init_1086",
       "module": "packages.client.web.src.loader_status_0425777b31",
       "python_module": "harness._translated.units.packages.client.web.src.loader_status_0425777b31",
       "python_name": "fn_packages_client_web_src_loader_status_ts_f481834ed6",
@@ -260021,7 +260021,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1081",
+      "linked_symbol": "t2p_zero_init_1087",
       "module": "packages.client.web.src.loader_status_0425777b31",
       "python_module": "harness._translated.units.packages.client.web.src.loader_status_0425777b31",
       "python_name": "fn_packages_client_web_src_loader_status_ts_ab3b57e492",
@@ -260032,7 +260032,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1082",
+      "linked_symbol": "t2p_zero_init_1088",
       "module": "packages.client.web.src.loader_status_0425777b31",
       "python_module": "harness._translated.units.packages.client.web.src.loader_status_0425777b31",
       "python_name": "fn_packages_client_web_src_loader_status_ts_ddbc3db81c",
@@ -260043,7 +260043,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1083",
+      "linked_symbol": "t2p_zero_init_1089",
       "module": "packages.client.web.src.boot_client_bc70d6baf0",
       "python_module": "harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions.part_c",
       "python_name": "fn_packages_client_web_src_boot_client_ts_r_e5e65dd2fc",
@@ -260054,7 +260054,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1084",
+      "linked_symbol": "t2p_zero_init_1090",
       "module": "packages.client.web.src.boot_client_bc70d6baf0",
       "python_module": "harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions.part_1",
       "python_name": "fn_packages_client_web_src_boot_client_ts_t_196c695b9d",
@@ -260065,7 +260065,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1085",
+      "linked_symbol": "t2p_zero_init_1091",
       "module": "packages.client.web.src.boot_client_bc70d6baf0",
       "python_module": "harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions.part_7",
       "python_name": "fn_packages_client_web_src_boot_client_ts___c28d82013e",
@@ -260076,7 +260076,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1086",
+      "linked_symbol": "t2p_zero_init_1092",
       "module": "packages.client.web.lib.boot_page_module_cb8ed1033d",
       "python_module": "harness._translated.units.packages.client.web.lib.boot_page_module_cb8ed1033d",
       "python_name": "fn_t2p_css_e6699339fb1f5f83c1a886921499ba0c_4161fde4d4",
@@ -260087,7 +260087,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1087",
+      "linked_symbol": "t2p_zero_init_1093",
       "module": "packages.client.web.src.boot_page_ac95f76a67",
       "python_module": "harness._translated.units.packages.client.web.src.boot_page_ac95f76a67",
       "python_name": "fn_packages_client_web_src_boot_page_ts_Boo_d239d7018c",
@@ -260098,7 +260098,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1088",
+      "linked_symbol": "t2p_zero_init_1094",
       "module": "packages.client.web.src.boot_page_ac95f76a67",
       "python_module": "harness._translated.units.packages.client.web.src.boot_page_ac95f76a67",
       "python_name": "fn_packages_client_web_src_boot_page_ts_t2p_a4ef7a95e5",
@@ -260109,7 +260109,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1089",
+      "linked_symbol": "t2p_zero_init_1095",
       "module": "packages.client.web.src.boot_page_ac95f76a67",
       "python_module": "harness._translated.units.packages.client.web.src.boot_page_ac95f76a67",
       "python_name": "fn_packages_client_web_src_boot_page_ts__in_8a86e6f1e3",
@@ -260120,7 +260120,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1090",
+      "linked_symbol": "t2p_zero_init_1096",
       "module": "packages.client.web.src.mount_5baeb50588",
       "python_module": "harness._translated.units.packages.client.web.src.mount_5baeb50588",
       "python_name": "fn_packages_client_web_src_mount_ts_t2p_mod_3978921e51",
@@ -260131,7 +260131,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1091",
+      "linked_symbol": "t2p_zero_init_1097",
       "module": "packages.client.web.src.mount_5baeb50588",
       "python_module": "harness._translated.units.packages.client.web.src.mount_5baeb50588",
       "python_name": "fn_packages_client_web_src_mount_ts__initia_b464b48d8f",
@@ -260142,7 +260142,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1877",
+      "linked_symbol": "t2p_zero_init_1883",
       "module": "packages.client.store.lib.index_80d77dc70a",
       "python_module": "harness._translated.units.packages.client.store.lib.index_80d77dc70a.functions.part_7",
       "python_name": "fn_packages_client_store_lib_index_js____ds_a22ebc8c73",
@@ -260153,7 +260153,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1878",
+      "linked_symbol": "t2p_zero_init_1884",
       "module": "packages.client.store.lib.index_80d77dc70a",
       "python_module": "harness._translated.units.packages.client.store.lib.index_80d77dc70a.functions.part_1",
       "python_name": "fn_packages_client_store_lib_index_js_t2p_m_d836d6bb4f",
@@ -260164,7 +260164,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1879",
+      "linked_symbol": "t2p_zero_init_1885",
       "module": "packages.client.store.lib.index_80d77dc70a",
       "python_module": "harness._translated.units.packages.client.store.lib.index_80d77dc70a.functions.part_7",
       "python_name": "fn_packages_client_store_lib_index_js__init_71dfac5a51",
@@ -260175,7 +260175,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1880",
+      "linked_symbol": "t2p_zero_init_1886",
       "module": "packages.client.web.src.platform_0875dea7e8",
       "python_module": "harness._translated.units.packages.client.web.src.platform_0875dea7e8",
       "python_name": "fn_packages_client_web_src_platform_ts_PLAT_0970e0f525",
@@ -260186,7 +260186,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1881",
+      "linked_symbol": "t2p_zero_init_1887",
       "module": "packages.client.web.src.platform_0875dea7e8",
       "python_module": "harness._translated.units.packages.client.web.src.platform_0875dea7e8",
       "python_name": "fn_packages_client_web_src_platform_ts_STAT_0112cb2028",
@@ -260197,7 +260197,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1882",
+      "linked_symbol": "t2p_zero_init_1888",
       "module": "packages.client.web.src.platform_0875dea7e8",
       "python_module": "harness._translated.units.packages.client.web.src.platform_0875dea7e8",
       "python_name": "fn_packages_client_web_src_platform_ts_PREL_c98ecfd47a",
@@ -260208,7 +260208,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1883",
+      "linked_symbol": "t2p_zero_init_1889",
       "module": "packages.client.web.src.platform_0875dea7e8",
       "python_module": "harness._translated.units.packages.client.web.src.platform_0875dea7e8",
       "python_name": "fn_packages_client_web_src_platform_ts_t2p__48ad138162",
@@ -260219,7 +260219,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1884",
+      "linked_symbol": "t2p_zero_init_1890",
       "module": "packages.client.web.src.platform_0875dea7e8",
       "python_module": "harness._translated.units.packages.client.web.src.platform_0875dea7e8",
       "python_name": "fn_packages_client_web_src_platform_ts__ini_f39e570753",
@@ -260230,7 +260230,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1885",
+      "linked_symbol": "t2p_zero_init_1891",
       "module": "packages.client.web.src.seed_0bc9dab680",
       "python_module": "harness._translated.units.packages.client.web.src.seed_0bc9dab680",
       "python_name": "fn_packages_client_web_src_seed_ts_t2p_modu_34161729f6",
@@ -260241,7 +260241,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1886",
+      "linked_symbol": "t2p_zero_init_1892",
       "module": "packages.client.web.src.seed_0bc9dab680",
       "python_module": "harness._translated.units.packages.client.web.src.seed_0bc9dab680",
       "python_name": "fn_packages_client_web_src_seed_ts__initial_0990e5225c",
@@ -260252,7 +260252,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1887",
+      "linked_symbol": "t2p_zero_init_1893",
       "module": "packages.client.web.src.window_drag.regions_ab5c4fc5c5",
       "python_module": "harness._translated.units.packages.client.web.src.window_drag.regions_ab5c4fc5c5",
       "python_name": "fn_packages_client_web_src_window_drag_regi_837e91f8aa",
@@ -260263,7 +260263,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1888",
+      "linked_symbol": "t2p_zero_init_1894",
       "module": "packages.client.web.src.window_drag.regions_ab5c4fc5c5",
       "python_module": "harness._translated.units.packages.client.web.src.window_drag.regions_ab5c4fc5c5",
       "python_name": "fn_packages_client_web_src_window_drag_regi_9fd7c02dd6",
@@ -260274,7 +260274,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1889",
+      "linked_symbol": "t2p_zero_init_1895",
       "module": "packages.client.web.src.window_drag.regions_ab5c4fc5c5",
       "python_module": "harness._translated.units.packages.client.web.src.window_drag.regions_ab5c4fc5c5",
       "python_name": "fn_packages_client_web_src_window_drag_regi_2c28681411",
@@ -260285,7 +260285,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1890",
+      "linked_symbol": "t2p_zero_init_1896",
       "module": "packages.client.web.src.window_drag.regions_ab5c4fc5c5",
       "python_module": "harness._translated.units.packages.client.web.src.window_drag.regions_ab5c4fc5c5",
       "python_name": "fn_packages_client_web_src_window_drag_regi_1dc30e9e02",
@@ -260296,7 +260296,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1891",
+      "linked_symbol": "t2p_zero_init_1897",
       "module": "packages.client.web.src.window_drag.regions_ab5c4fc5c5",
       "python_module": "harness._translated.units.packages.client.web.src.window_drag.regions_ab5c4fc5c5",
       "python_name": "fn_packages_client_web_src_window_drag_regi_8bdf8fe051",
@@ -260307,7 +260307,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1892",
+      "linked_symbol": "t2p_zero_init_1898",
       "module": "packages.client.web.src.window_drag.recall_cc8d3fc9ae",
       "python_module": "harness._translated.units.packages.client.web.src.window_drag.recall_cc8d3fc9ae",
       "python_name": "fn_packages_client_web_src_window_drag_reca_f966d4fc2d",
@@ -260318,7 +260318,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1893",
+      "linked_symbol": "t2p_zero_init_1899",
       "module": "packages.client.web.src.window_drag.recall_cc8d3fc9ae",
       "python_module": "harness._translated.units.packages.client.web.src.window_drag.recall_cc8d3fc9ae",
       "python_name": "fn_packages_client_web_src_window_drag_reca_c560bdc085",
@@ -260329,7 +260329,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1894",
+      "linked_symbol": "t2p_zero_init_1900",
       "module": "packages.client.web.src.window_drag.recall_cc8d3fc9ae",
       "python_module": "harness._translated.units.packages.client.web.src.window_drag.recall_cc8d3fc9ae",
       "python_name": "fn_packages_client_web_src_window_drag_reca_5a3dec5bf8",
@@ -260340,7 +260340,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1895",
+      "linked_symbol": "t2p_zero_init_1901",
       "module": "packages.client.web.src.window_drag.recall_cc8d3fc9ae",
       "python_module": "harness._translated.units.packages.client.web.src.window_drag.recall_cc8d3fc9ae",
       "python_name": "fn_packages_client_web_src_window_drag_reca_c722077cb4",
@@ -260351,7 +260351,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1896",
+      "linked_symbol": "t2p_zero_init_1902",
       "module": "packages.client.web.src.window_drag.recall_cc8d3fc9ae",
       "python_module": "harness._translated.units.packages.client.web.src.window_drag.recall_cc8d3fc9ae",
       "python_name": "fn_packages_client_web_src_window_drag_reca_672a85a65b",
@@ -260362,7 +260362,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1897",
+      "linked_symbol": "t2p_zero_init_1903",
       "module": "packages.client.web.lib.base_9df3e97fe2",
       "python_module": "harness._translated.units.packages.client.web.lib.base_9df3e97fe2",
       "python_name": "fn_t2p_css_06d1c672735a62231efb476e8a8c1702_55cffafd3b",
@@ -260373,7 +260373,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1898",
+      "linked_symbol": "t2p_zero_init_1904",
       "module": "packages.client.web.src.boot_14a7c3d731",
       "python_module": "harness._translated.units.packages.client.web.src.boot_14a7c3d731.functions.part_f",
       "python_name": "fn_packages_client_web_src_boot_ts_AppWebEn_34f25979d5",
@@ -260384,7 +260384,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1899",
+      "linked_symbol": "t2p_zero_init_1905",
       "module": "packages.client.web.src.boot_14a7c3d731",
       "python_module": "harness._translated.units.packages.client.web.src.boot_14a7c3d731.functions.part_1",
       "python_name": "fn_packages_client_web_src_boot_ts_t2p_modu_82e62f3b9e",
@@ -260395,7 +260395,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1900",
+      "linked_symbol": "t2p_zero_init_1906",
       "module": "packages.client.web.src.boot_14a7c3d731",
       "python_module": "harness._translated.units.packages.client.web.src.boot_14a7c3d731.functions.part_7",
       "python_name": "fn_packages_client_web_src_boot_ts__initial_4e60e9c8ce",
@@ -260406,7 +260406,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1901",
+      "linked_symbol": "t2p_zero_init_1907",
       "module": "packages.client.web.src.apply_injections_b2fabefb5d",
       "python_module": "harness._translated.units.packages.client.web.src.apply_injections_b2fabefb5d",
       "python_name": "fn_packages_client_web_src_apply_injections_13e324102c",
@@ -260417,7 +260417,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1902",
+      "linked_symbol": "t2p_zero_init_1908",
       "module": "packages.client.web.src.apply_injections_b2fabefb5d",
       "python_module": "harness._translated.units.packages.client.web.src.apply_injections_b2fabefb5d",
       "python_name": "fn_packages_client_web_src_apply_injections_f37db41602",
@@ -260428,7 +260428,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1903",
+      "linked_symbol": "t2p_zero_init_1909",
       "module": "packages.client.web.src.index_4704cf0ba7",
       "python_module": "harness._translated.units.packages.client.web.src.index_4704cf0ba7",
       "python_name": "fn_packages_client_web_src_index_ts_t2p_mod_64218b1c29",
@@ -260439,7 +260439,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1904",
+      "linked_symbol": "t2p_zero_init_1910",
       "module": "packages.client.web.src.index_4704cf0ba7",
       "python_module": "harness._translated.units.packages.client.web.src.index_4704cf0ba7",
       "python_name": "fn_packages_client_web_src_index_ts__initia_045fd7f69a",
@@ -260450,7 +260450,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1905",
+      "linked_symbol": "t2p_zero_init_1911",
       "module": "apps.web.bootstrap.boot_0_script_4a730e9bb1",
       "python_module": "harness._translated.units.apps.web.bootstrap.boot_0_script_4a730e9bb1",
       "python_name": "fn_boot_0_script_mjs_t2p_module_record___in_bce0da1a11",
@@ -260461,7 +260461,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1906",
+      "linked_symbol": "t2p_zero_init_1912",
       "module": "apps.web.bootstrap.boot_0_script_4a730e9bb1",
       "python_module": "harness._translated.units.apps.web.bootstrap.boot_0_script_4a730e9bb1",
       "python_name": "fn_boot_0_script_mjs__initialization_cell___c6afc2f872",
@@ -260472,7 +260472,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1907",
+      "linked_symbol": "t2p_zero_init_1913",
       "module": "apps.web.bootstrap.boot_1_script_src_3ee88ba89b",
       "python_module": "harness._translated.units.apps.web.bootstrap.boot_1_script_src_3ee88ba89b.functions.part_1",
       "python_name": "fn_boot_1_script_src_mjs_t2p_module_record__966aa2f54d",
@@ -260483,7 +260483,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1908",
+      "linked_symbol": "t2p_zero_init_1914",
       "module": "apps.web.bootstrap.boot_1_script_src_3ee88ba89b",
       "python_module": "harness._translated.units.apps.web.bootstrap.boot_1_script_src_3ee88ba89b.functions.part_7",
       "python_name": "fn_boot_1_script_src_mjs__initialization_ce_09d11f64bc",
@@ -260494,7 +260494,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1909",
+      "linked_symbol": "t2p_zero_init_1915",
       "module": "apps.web.bootstrap.boot_2_global_5cd367c43e",
       "python_module": "harness._translated.units.apps.web.bootstrap.boot_2_global_5cd367c43e",
       "python_name": "fn_boot_2_global_mjs_t2p_module_record___in_f8dc4dc2c5",
@@ -260505,7 +260505,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1910",
+      "linked_symbol": "t2p_zero_init_1916",
       "module": "apps.web.bootstrap.boot_2_global_5cd367c43e",
       "python_module": "harness._translated.units.apps.web.bootstrap.boot_2_global_5cd367c43e",
       "python_name": "fn_boot_2_global_mjs__initialization_cell___e307542d8d",
@@ -260516,7 +260516,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1911",
+      "linked_symbol": "t2p_zero_init_1917",
       "module": "apps.web.bootstrap.boot_3_theme_6afbff5f4e",
       "python_module": "harness._translated.units.apps.web.bootstrap.boot_3_theme_6afbff5f4e",
       "python_name": "fn_boot_3_theme_mjs_t2p_module_record___ini_f3815fbc67",
@@ -260527,7 +260527,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1912",
+      "linked_symbol": "t2p_zero_init_1918",
       "module": "apps.web.bootstrap.boot_3_theme_6afbff5f4e",
       "python_module": "harness._translated.units.apps.web.bootstrap.boot_3_theme_6afbff5f4e",
       "python_name": "fn_boot_3_theme_mjs__initialization_cell____2641d1e730",
@@ -260538,7 +260538,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1913",
+      "linked_symbol": "t2p_zero_init_1919",
       "module": "apps.web.bootstrap.boot_4_ready_94dfbc5bf6",
       "python_module": "harness._translated.units.apps.web.bootstrap.boot_4_ready_94dfbc5bf6",
       "python_name": "fn_boot_4_ready_mjs_t2p_module_record___ini_f8018deffb",
@@ -260549,7 +260549,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1914",
+      "linked_symbol": "t2p_zero_init_1920",
       "module": "apps.web.bootstrap.boot_4_ready_94dfbc5bf6",
       "python_module": "harness._translated.units.apps.web.bootstrap.boot_4_ready_94dfbc5bf6",
       "python_name": "fn_boot_4_ready_mjs__initialization_cell____a1672a5765",
@@ -260560,7 +260560,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1915",
+      "linked_symbol": "t2p_zero_init_1921",
       "module": "apps.web.bootstrap.resource_0_db51a99638",
       "python_module": "harness._translated.units.apps.web.bootstrap.resource_0_db51a99638.functions.part_1",
       "python_name": "fn_resource_0_mjs_t2p_module_record___initi_7999263dc3",
@@ -260571,7 +260571,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1916",
+      "linked_symbol": "t2p_zero_init_1922",
       "module": "apps.web.bootstrap.resource_0_db51a99638",
       "python_module": "harness._translated.units.apps.web.bootstrap.resource_0_db51a99638.functions.part_7",
       "python_name": "fn_resource_0_mjs__initialization_cell____i_7809260fd4",
@@ -260582,7 +260582,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1917",
+      "linked_symbol": "t2p_zero_init_1923",
       "module": "apps.web.bootstrap.chunk_react_dom_client_9b75e67564",
       "python_module": "harness._translated.units.apps.web.bootstrap.chunk_react_dom_client_9b75e67564.functions.part_1",
       "python_name": "fn_chunk_react_dom_client_mjs_t2p_module_re_fdabcdd8f2",
@@ -260593,7 +260593,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1918",
+      "linked_symbol": "t2p_zero_init_1924",
       "module": "apps.web.bootstrap.chunk_react_dom_client_9b75e67564",
       "python_module": "harness._translated.units.apps.web.bootstrap.chunk_react_dom_client_9b75e67564.functions.part_7",
       "python_name": "fn_chunk_react_dom_client_mjs__initializati_11743747aa",
@@ -260604,7 +260604,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1919",
+      "linked_symbol": "t2p_zero_init_1925",
       "module": "apps.web.bootstrap.chunk_react_dom_dc2549af8c",
       "python_module": "harness._translated.units.apps.web.bootstrap.chunk_react_dom_dc2549af8c",
       "python_name": "fn_chunk_react_dom_mjs_t2p_module_record____a658f7fe8b",
@@ -260615,7 +260615,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1920",
+      "linked_symbol": "t2p_zero_init_1926",
       "module": "apps.web.bootstrap.chunk_react_dom_dc2549af8c",
       "python_module": "harness._translated.units.apps.web.bootstrap.chunk_react_dom_dc2549af8c",
       "python_name": "fn_chunk_react_dom_mjs__initialization_cell_6263e18c6e",
@@ -260626,7 +260626,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1921",
+      "linked_symbol": "t2p_zero_init_1927",
       "module": "apps.web.bootstrap.chunk_react_jsx_runtime_7b4a276978",
       "python_module": "harness._translated.units.apps.web.bootstrap.chunk_react_jsx_runtime_7b4a276978",
       "python_name": "fn_chunk_react_jsx_runtime_mjs_t2p_module_r_14a5c346dc",
@@ -260637,7 +260637,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1922",
+      "linked_symbol": "t2p_zero_init_1928",
       "module": "apps.web.bootstrap.chunk_react_jsx_runtime_7b4a276978",
       "python_module": "harness._translated.units.apps.web.bootstrap.chunk_react_jsx_runtime_7b4a276978",
       "python_name": "fn_chunk_react_jsx_runtime_mjs__initializat_173d77a9bb",
@@ -260648,7 +260648,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1923",
+      "linked_symbol": "t2p_zero_init_1929",
       "module": "apps.web.bootstrap.chunk_react_virtual_5c519111aa",
       "python_module": "harness._translated.units.apps.web.bootstrap.chunk_react_virtual_5c519111aa.functions.part_1",
       "python_name": "fn_chunk_react_virtual_mjs_t2p_module_recor_b1a087ff11",
@@ -260659,7 +260659,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1924",
+      "linked_symbol": "t2p_zero_init_1930",
       "module": "apps.web.bootstrap.chunk_react_virtual_5c519111aa",
       "python_module": "harness._translated.units.apps.web.bootstrap.chunk_react_virtual_5c519111aa.functions.part_7",
       "python_name": "fn_chunk_react_virtual_mjs__initialization__35857d03c9",
@@ -260670,7 +260670,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1925",
+      "linked_symbol": "t2p_zero_init_1931",
       "module": "apps.web.bootstrap.chunk_react_54f301d2cb",
       "python_module": "harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions.part_1",
       "python_name": "fn_chunk_react_mjs_t2p_module_record___init_fbfdaa54f1",
@@ -260681,7 +260681,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1926",
+      "linked_symbol": "t2p_zero_init_1932",
       "module": "apps.web.bootstrap.chunk_react_54f301d2cb",
       "python_module": "harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions.part_7",
       "python_name": "fn_chunk_react_mjs__initialization_cell_____036509b180",
@@ -260692,7 +260692,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1927",
+      "linked_symbol": "t2p_zero_init_1933",
       "module": "apps.web.bootstrap.chunk_rolldown_runtime_0d2841b8bd",
       "python_module": "harness._translated.units.apps.web.bootstrap.chunk_rolldown_runtime_0d2841b8bd",
       "python_name": "fn_chunk_rolldown_runtime_mjs_t2p_module_re_4cf616b555",
@@ -260703,7 +260703,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1928",
+      "linked_symbol": "t2p_zero_init_1934",
       "module": "apps.web.bootstrap.chunk_rolldown_runtime_0d2841b8bd",
       "python_module": "harness._translated.units.apps.web.bootstrap.chunk_rolldown_runtime_0d2841b8bd",
       "python_name": "fn_chunk_rolldown_runtime_mjs__initializati_3576dc8a39",
@@ -260714,7 +260714,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1929",
+      "linked_symbol": "t2p_zero_init_1935",
       "module": "apps.web.src.main_828841d560",
       "python_module": "harness._translated.units.apps.web.src.main_828841d560",
       "python_name": "fn_apps_web_src_main_ts_desktop_389___initi_045c2640be",
@@ -260725,7 +260725,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1930",
+      "linked_symbol": "t2p_zero_init_1936",
       "module": "apps.web.src.main_828841d560",
       "python_module": "harness._translated.units.apps.web.src.main_828841d560",
       "python_name": "fn_apps_web_src_main_ts_reportFailure_454___88ce4ec52b",
@@ -260736,7 +260736,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1931",
+      "linked_symbol": "t2p_zero_init_1937",
       "module": "apps.web.src.main_828841d560",
       "python_module": "harness._translated.units.apps.web.src.main_828841d560",
       "python_name": "fn_apps_web_src_main_ts_t2p_module_record___94f8d4fe4a",
@@ -260747,7 +260747,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1932",
+      "linked_symbol": "t2p_zero_init_1938",
       "module": "apps.web.src.main_828841d560",
       "python_module": "harness._translated.units.apps.web.src.main_828841d560",
       "python_name": "fn_apps_web_src_main_ts__initialization_cel_8f56683f8b",
@@ -260758,7 +260758,7 @@
     },
     {
       "line": 0,
-      "linked_symbol": "t2p_zero_init_1933",
+      "linked_symbol": "t2p_zero_init_1939",
       "module": "apps.web.src.main_0e30fd41d1",
       "python_module": "harness._translated.units.apps.web.src.main_0e30fd41d1",
       "python_name": "fn_browser_replay_driver__startup__initiali_395ddb9abb",

@@ -40,9 +40,22 @@ provider, session controller, layout, locale and shortcuts are in the
 generated source tree. The upstream record also identifies the browser
 dependencies and the corresponding license files.
 
-This subset still lacks the conversation and chat plugins, model settings
-and a connected credential service. It cannot send messages. Keep real
-credentials out of the preview.
+The current workspace stops before its first frame when the Markdown
+renderer requests Unicode script properties. The conversation editor,
+chat view, model settings and credential service are still outside this
+startup graph. Keep real credentials out of the preview.
+
+## Agent model routing
+
+The agent has a separate provider registry. Register a caller-owned
+`pcc_llm` engine through `harness.direct_engine.InProcessEngineProvider`
+and select its provider and model with `HarnessRuntime.select_model`
+between turns. Local inference calls the engine in process. The engine
+owner manages its lifetime. An unavailable model or a context overflow
+ends the request without sending it to a cloud provider.
+
+Remote routes use `DeepSeekSseProvider` with the supplied transport.
+The desktop preview has no connection to this registry yet.
 
 ## Try the welcome renderer
 

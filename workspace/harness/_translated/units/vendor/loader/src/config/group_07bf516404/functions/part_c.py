@@ -8,11 +8,11 @@ from harness._translated import _values as _storage
 _linked_fn_vendor_loader_src_config_group_ts_t2p_as_73d780cc82 = False
 def fn_vendor_loader_src_config_group_ts_t2p_as_73d780cc82(state, local_t2p_l83_8862fa430a_0, local_t2p_l84_b80febd6a6_1, local_t2p_l85_d19e62c43f_2):
     "Generated function: fn_vendor_loader_src_config_group_ts_t2p_as_73d780cc82"
-    global _linked_fn_vendor_loader_src_config_group_ts_t2p_as_73d780cc82, unit_8667e5abd78d, unit_a28d0c353178, unit_f27a6b9cd6f7
+    global _linked_fn_vendor_loader_src_config_group_ts_t2p_as_73d780cc82, unit_4d89f1d7a209, unit_8667e5abd78d, unit_a28d0c353178
     if not _linked_fn_vendor_loader_src_config_group_ts_t2p_as_73d780cc82:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from harness._translated.units.vendor.loader.src.config.group_07bf516404.functions import part_4 as unit_8667e5abd78d
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         _linked_fn_vendor_loader_src_config_group_ts_t2p_as_73d780cc82 = True
     with state._heap.frame(state, (local_t2p_l83_8862fa430a_0, local_t2p_l84_b80febd6a6_1, local_t2p_l85_d19e62c43f_2,)) as _roots:
         _stmt_stack = _roots.operands
@@ -60,7 +60,7 @@ def fn_vendor_loader_src_config_group_ts_t2p_as_73d780cc82(state, local_t2p_l83_
                             _stmt_stack[-1].append(value_16)
                             value_17 = _Cell(0.0)
                             _stmt_stack[-1].append(value_17)
-                            value_18 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_16, value_17)
+                            value_18 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101804____fb0c104eaa(state, value_16, value_17)
                             _stmt_stack[-1].append(value_18)
                             value_19 = _Cell(value_18)
                             _stmt_stack[-1].append(value_19)
@@ -131,7 +131,7 @@ def fn_vendor_loader_src_config_group_ts_t2p_as_73d780cc82(state, local_t2p_l83_
                                 if _stmt_heap.work >= _stmt_heap._poll_at:
                                     _stmt_heap.collect()
                     except _Thrown as value_11:
-                        if value_11.type_key == "_exception_1aae260824799b":
+                        if value_11.type_key == "_exception_e18b50ad06c684":
                             with _roots.heap.scope_context:
                                 local_t2p_l87_b8501ed3b0_36 = _roots.bind(_Cell(value_11.value))
                                 _stmt_stack.append([])
@@ -201,12 +201,12 @@ def fn_vendor_loader_src_config_group_ts_t2p_as_73d780cc82(state, local_t2p_l83_
 _linked_fn_vendor_loader_src_config_group_ts_t2p_as_5abe425133 = False
 def fn_vendor_loader_src_config_group_ts_t2p_as_5abe425133(state, local_t2p_l256_f6bd75e590_0, local_t2p_l257_5f50f1db47_1, local_t2p_l258_e93f55970c_2, local_t2p_l259_a965fa378c_3) -> None:
     "Generated function: fn_vendor_loader_src_config_group_ts_t2p_as_5abe425133"
-    global _linked_fn_vendor_loader_src_config_group_ts_t2p_as_5abe425133, unit_22183e80031a, unit_a28d0c353178, unit_cb71145493b5, unit_f3e69b8f1871
+    global _linked_fn_vendor_loader_src_config_group_ts_t2p_as_5abe425133, unit_22183e80031a, unit_a28d0c353178, unit_cb71145493b5, unit_eb829ee37b31
     if not _linked_fn_vendor_loader_src_config_group_ts_t2p_as_5abe425133:
         from harness._translated.units.vendor.loader.src.config.group_07bf516404.functions import part_b as unit_22183e80031a
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from harness._translated.units.vendor.loader.src.config.group_07bf516404.functions import part_3 as unit_cb71145493b5
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
         _linked_fn_vendor_loader_src_config_group_ts_t2p_as_5abe425133 = True
     with state._heap.frame(state, (local_t2p_l256_f6bd75e590_0, local_t2p_l257_5f50f1db47_1, local_t2p_l258_e93f55970c_2, local_t2p_l259_a965fa378c_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -222,7 +222,7 @@ def fn_vendor_loader_src_config_group_ts_t2p_as_5abe425133(state, local_t2p_l256
                 _stmt_stack[-1].append(value_7)
                 value_8 = _Cell(value_7)
                 _stmt_stack[-1].append(value_8)
-                value_9 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_133211____8c97211726(state, value_8)
+                value_9 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsTruthy_133311____8408490ece(state, value_8)
                 if value_9:
                     _stmt_stack.append([])
                     try:
@@ -247,7 +247,7 @@ def fn_vendor_loader_src_config_group_ts_t2p_as_5abe425133(state, local_t2p_l256
                                 return unit_22183e80031a.fn_vendor_loader_src_config_group_ts_t2p_as_32f7ce905e(state, capture0, capture1, capture2, _Cell(argument3))
                             def clone():
                                 value_19 = capture0.get()
-                                value_20 = _storage._copy_1aae260824799b(value_19, True)
+                                value_20 = _storage._copy_e18b50ad06c684(value_19, True)
                                 value_21 = _Cell(value_20)
                                 value_22 = capture1.get()
                                 value_23 = _Cell(value_22)
@@ -293,7 +293,7 @@ def fn_vendor_loader_src_config_group_ts_t2p_as_5abe425133(state, local_t2p_l256
                                 return unit_cb71145493b5.fn_vendor_loader_src_config_group_ts_t2p_as_f6ccc9c339(state, capture0, capture1, capture2, _Cell(argument3))
                             def clone():
                                 value_38 = capture0.get()
-                                value_39 = _storage._copy_1aae260824799b(value_38, True)
+                                value_39 = _storage._copy_e18b50ad06c684(value_38, True)
                                 value_40 = _Cell(value_39)
                                 value_41 = capture1.get()
                                 value_42 = _Cell(value_41)
