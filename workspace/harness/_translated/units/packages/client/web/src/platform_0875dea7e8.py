@@ -8,9 +8,9 @@ from harness._translated import _values as _storage
 _linked_fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a = False
 def fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a(state) -> None:
     "Generated function: fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a"
-    global _linked_fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a, unit_8bbb157562b1, unit_d79bc5f7d0bd, unit_fa6768f26563
+    global _linked_fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a, unit_73e301235121, unit_d79bc5f7d0bd, unit_fa6768f26563
     if not _linked_fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_7 as unit_73e301235121
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         _linked_fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a = True
@@ -70,7 +70,7 @@ def fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a(state) -> None:
                     value_39 = value_38
                 value_40 = _Cell(value_39)
                 _stmt_stack[-1].append(value_40)
-                value_41 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsArrayNew_63255____9703e4e836(state, value_40)
+                value_41 = unit_73e301235121.fn_t2p_rt_core_ts_jsArrayNew_63846____2787535973(state, value_40)
                 _stmt_stack[-1].append(value_41)
                 value_42 = _Cell(value_41)
                 _stmt_stack[-1].append(value_42)
@@ -126,7 +126,7 @@ def fn_packages_client_web_src_platform_ts_t2p__2d9dabc37a(state) -> None:
                     value_55 = value_54
                 value_56 = _Cell(value_55)
                 _stmt_stack[-1].append(value_56)
-                value_57 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsArrayNew_63255____9703e4e836(state, value_56)
+                value_57 = unit_73e301235121.fn_t2p_rt_core_ts_jsArrayNew_63846____2787535973(state, value_56)
                 _stmt_stack[-1].append(value_57)
                 value_58 = _Cell(value_57)
                 _stmt_stack[-1].append(value_58)

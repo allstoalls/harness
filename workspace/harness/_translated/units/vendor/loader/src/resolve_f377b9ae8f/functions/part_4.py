@@ -29,7 +29,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_1_d04d676bc7(state, local_t2p_l101
                 _stmt_stack[-1].append(value_4)
                 value_5 = _Cell(value_4)
                 _stmt_stack[-1].append(value_5)
-                value_6 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_132505____4388c84336(state, value_5)
+                value_6 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_133211____8c97211726(state, value_5)
                 if value_6:
                     _stmt_stack.append([])
                     try:
@@ -130,7 +130,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_call_ve_773a9d22f4(state, local_t2p_l102
                 _stmt_stack[-1].append(value_12)
                 value_13 = _Cell(0.0)
                 _stmt_stack[-1].append(value_13)
-                value_14 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101113____812f4b770f(state, value_12, value_13)
+                value_14 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_12, value_13)
                 _stmt_stack[-1].append(value_14)
                 value_15 = _Cell(value_14)
                 _stmt_stack[-1].append(value_15)
@@ -153,18 +153,18 @@ def fn_vendor_loader_src_resolve_ts_t2p_call_ve_773a9d22f4(state, local_t2p_l102
             return returned.value
 
 _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571 = False
-def fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571(state, local_t2p_l233_e0ea624ee3_0) -> None:
+def fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571(state, local_t2p_l232_30d45adcf1_0) -> None:
     "Generated function: fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571"
-    global _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571, unit_18fc1bd940ca, unit_46acd96066bc, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_fa6768f26563
+    global _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571, unit_18fc1bd940ca, unit_46acd96066bc, unit_978244ecfe9e, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_fa6768f26563
     if not _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571:
         from harness._translated.units.vendor.loader.src import resolve_f377b9ae8f as unit_18fc1bd940ca
         from harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions import part_9 as unit_46acd96066bc
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571 = True
-    with state._heap.frame(state, (local_t2p_l233_e0ea624ee3_0,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l232_30d45adcf1_0,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
@@ -180,7 +180,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571(state, local_t2p_l233
                 _stmt_stack[-1].append(value_5)
                 value_6 = _Cell(value_5)
                 _stmt_stack[-1].append(value_6)
-                value_7 = local_t2p_l233_e0ea624ee3_0.get()
+                value_7 = local_t2p_l232_30d45adcf1_0.get()
                 _stmt_stack[-1].append(value_7)
                 value_8 = _Cell(value_7)
                 _stmt_stack[-1].append(value_8)
@@ -192,7 +192,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571(state, local_t2p_l233
                 _stmt_stack[-1].append(value_11)
                 value_12 = _Cell(True)
                 _stmt_stack[-1].append(value_12)
-                value_13 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsDeleteKeyMode_343649____fed1b90d65(state, value_6, value_11, value_12)
+                value_13 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsDeleteKeyMode_347670____0bb05c42fe(state, value_6, value_11, value_12)
                 value_14 = value_13
                 value_15 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(2, (value_14,))
                 _stmt_stack[-1].append(value_15)
@@ -208,7 +208,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571(state, local_t2p_l233
                         _stmt_heap.collect()
             _stmt_stack.append([])
             try:
-                value_16 = local_t2p_l233_e0ea624ee3_0.get()
+                value_16 = local_t2p_l232_30d45adcf1_0.get()
                 _stmt_stack[-1].append(value_16)
                 value_17 = _Cell(value_16)
                 _stmt_stack[-1].append(value_17)
@@ -237,7 +237,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571(state, local_t2p_l233
             return returned.value
 
 _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_514dc39ec4 = False
-def fn_vendor_loader_src_resolve_ts_t2p_async_3_514dc39ec4(state, local_t2p_l235_26c22d455c_0) -> None:
+def fn_vendor_loader_src_resolve_ts_t2p_async_3_514dc39ec4(state, local_t2p_l234_99f8724dff_0) -> None:
     "Generated function: fn_vendor_loader_src_resolve_ts_t2p_async_3_514dc39ec4"
     global _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_514dc39ec4, unit_46acd96066bc, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_f3e69b8f1871
     if not _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_514dc39ec4:
@@ -246,17 +246,17 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_3_514dc39ec4(state, local_t2p_l235
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_514dc39ec4 = True
-    with state._heap.frame(state, (local_t2p_l235_26c22d455c_0,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l234_99f8724dff_0,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
             _stmt_stack.append([])
             try:
-                value_2 = local_t2p_l235_26c22d455c_0.get()
+                value_2 = local_t2p_l234_99f8724dff_0.get()
                 _stmt_stack[-1].append(value_2)
                 value_3 = _Cell(value_2)
                 _stmt_stack[-1].append(value_3)
-                value_4 = local_t2p_l235_26c22d455c_0.get()
+                value_4 = local_t2p_l234_99f8724dff_0.get()
                 _stmt_stack[-1].append(value_4)
                 value_5 = _Cell(value_4)
                 _stmt_stack[-1].append(value_5)
@@ -266,7 +266,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_3_514dc39ec4(state, local_t2p_l235
                 _stmt_stack[-1].append(value_7)
                 value_8 = _Cell(value_7)
                 _stmt_stack[-1].append(value_8)
-                value_9 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_132505____4388c84336(state, value_8)
+                value_9 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_133211____8c97211726(state, value_8)
                 value_10 = not (value_9)
                 value_11 = value_10
                 value_12 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(2, (value_11,))
@@ -286,7 +286,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_3_514dc39ec4(state, local_t2p_l235
                         _stmt_heap.collect()
             _stmt_stack.append([])
             try:
-                value_15 = local_t2p_l235_26c22d455c_0.get()
+                value_15 = local_t2p_l234_99f8724dff_0.get()
                 _stmt_stack[-1].append(value_15)
                 value_16 = _Cell(value_15)
                 _stmt_stack[-1].append(value_16)

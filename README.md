@@ -33,14 +33,16 @@ python3.15 -I tools/build_direct_preview.py --workspace --out "build/Harness Wor
 open "build/Harness Workspace.app"
 ```
 
-The browser entry runs the original module loader, application bundle and
-six React provider chunks. It includes the upstream layout plugin and
-its AppFrame component. The loader stops before mounting that component
-because the selected plugin set lacks the theme, locale and shortcuts
-services. The window shows the original plugin failure page. A successful
-process exit only means the page was delivered. The preview has no
-credential service or interactive conversation. Keep real credentials out
-of the preview.
+The workspace includes the original module loader and 20 application
+plugins from the upstream web profile. It loads the served theme, browser
+readiness script, Vite stylesheet and six React chunks. The session
+provider, session controller, layout, locale and shortcuts are in the
+generated source tree. The upstream record also identifies the browser
+dependencies and the corresponding license files.
+
+This subset still lacks the conversation and chat plugins, model settings
+and a connected credential service. It cannot send messages. Keep real
+credentials out of the preview.
 
 ## Try the welcome renderer
 

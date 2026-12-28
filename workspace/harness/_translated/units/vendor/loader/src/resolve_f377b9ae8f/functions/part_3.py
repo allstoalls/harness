@@ -339,23 +339,23 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_1_c7de6c8ea0(state, local_t2p_l133
             return returned.value
 
 _linked_fn_vendor_loader_src_resolve_ts_t2p_async_2_26e2eb31f8 = False
-def fn_vendor_loader_src_resolve_ts_t2p_async_2_26e2eb31f8(state, local_t2p_l164_eedf7b2887_0) -> None:
+def fn_vendor_loader_src_resolve_ts_t2p_async_2_26e2eb31f8(state, local_t2p_l163_2b47db7f96_0) -> None:
     "Generated function: fn_vendor_loader_src_resolve_ts_t2p_async_2_26e2eb31f8"
     global _linked_fn_vendor_loader_src_resolve_ts_t2p_async_2_26e2eb31f8, unit_a28d0c353178
     if not _linked_fn_vendor_loader_src_resolve_ts_t2p_async_2_26e2eb31f8:
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         _linked_fn_vendor_loader_src_resolve_ts_t2p_async_2_26e2eb31f8 = True
-    with state._heap.frame(state, (local_t2p_l164_eedf7b2887_0,)) as _roots:
+    with state._heap.frame(state, (local_t2p_l163_2b47db7f96_0,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
             _stmt_stack.append([])
             try:
-                value_2 = local_t2p_l164_eedf7b2887_0.get()
+                value_2 = local_t2p_l163_2b47db7f96_0.get()
                 _stmt_stack[-1].append(value_2)
                 value_3 = _Cell(value_2)
                 _stmt_stack[-1].append(value_3)
-                value_4 = local_t2p_l164_eedf7b2887_0.get()
+                value_4 = local_t2p_l163_2b47db7f96_0.get()
                 _stmt_stack[-1].append(value_4)
                 value_5 = _Cell(value_4)
                 _stmt_stack[-1].append(value_5)

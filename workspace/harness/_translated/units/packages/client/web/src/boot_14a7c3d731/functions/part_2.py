@@ -56,12 +56,12 @@ def fn_packages_client_web_src_boot_ts_t2p_asyn_3a90143847(state, local_t2p_l32_
 _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_fce5ccecad = False
 def fn_packages_client_web_src_boot_ts_t2p_asyn_fce5ccecad(state, local_t2p_l129_56603719a4_0, local_t2p_l130_57da4bd172_1) -> None:
     "Generated function: fn_packages_client_web_src_boot_ts_t2p_asyn_fce5ccecad"
-    global _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_fce5ccecad, unit_9cf40e83cb9a, unit_a28d0c353178, unit_f1f35b87b8a3, unit_f3e69b8f1871
+    global _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_fce5ccecad, unit_9cf40e83cb9a, unit_a28d0c353178, unit_ac2a4879f67a, unit_f1f35b87b8a3
     if not _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_fce5ccecad:
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
         from harness._translated.units.packages.client.web.src.boot_14a7c3d731.functions import part_b as unit_f1f35b87b8a3
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_fce5ccecad = True
     with state._heap.frame(state, (local_t2p_l129_56603719a4_0, local_t2p_l130_57da4bd172_1,)) as _roots:
         _stmt_stack = _roots.operands
@@ -83,7 +83,7 @@ def fn_packages_client_web_src_boot_ts_t2p_asyn_fce5ccecad(state, local_t2p_l129
                 _stmt_stack[-1].append(value_8)
                 value_9 = _Cell("__DSH_TRANSPORT__")
                 _stmt_stack[-1].append(value_9)
-                value_10 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGet_38692____f134b48610(state, value_8, value_9)
+                value_10 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsGet_38895____f78c9a5243(state, value_8, value_9)
                 _stmt_stack[-1].append(value_10)
                 value_11 = _Cell(value_10)
                 _stmt_stack[-1].append(value_11)
@@ -157,7 +157,7 @@ def fn_packages_client_web_src_boot_ts_t2p_asyn_5399efd770(state, local_t2p_l138
                 _stmt_stack[-1].append(value_5)
                 value_6 = _Cell(value_5)
                 _stmt_stack[-1].append(value_6)
-                value_7 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_132505____4388c84336(state, value_6)
+                value_7 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_133211____8c97211726(state, value_6)
                 if value_7:
                     _stmt_stack.append([])
                     try:
@@ -293,7 +293,7 @@ def fn_packages_client_web_src_boot_ts_t2p_asyn_05832ef7cc(state, local_t2p_l165
                             _stmt_stack[-1].append(value_16)
                             value_17 = _Cell(0.0)
                             _stmt_stack[-1].append(value_17)
-                            value_18 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101113____812f4b770f(state, value_16, value_17)
+                            value_18 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_16, value_17)
                             _stmt_stack[-1].append(value_18)
                             value_19 = _Cell(value_18)
                             _stmt_stack[-1].append(value_19)
@@ -515,7 +515,7 @@ def fn_packages_client_web_src_boot_ts_t2p_call_ad53a1b6e1(state, local_t2p_l265
                 _stmt_stack[-1].append(value_15)
                 value_16 = _Cell(0.0)
                 _stmt_stack[-1].append(value_16)
-                value_17 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101113____812f4b770f(state, value_15, value_16)
+                value_17 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_15, value_16)
                 _stmt_stack[-1].append(value_17)
                 value_18 = _Cell(value_17)
                 _stmt_stack[-1].append(value_18)
@@ -592,7 +592,7 @@ def fn_packages_client_web_src_boot_ts_t2p_asyn_b0699e6304(state, local_t2p_l310
                             _stmt_stack[-1].append(value_16)
                             value_17 = _Cell(0.0)
                             _stmt_stack[-1].append(value_17)
-                            value_18 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101113____812f4b770f(state, value_16, value_17)
+                            value_18 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101704____8d13839372(state, value_16, value_17)
                             _stmt_stack[-1].append(value_18)
                             value_19 = _Cell(value_18)
                             _stmt_stack[-1].append(value_19)

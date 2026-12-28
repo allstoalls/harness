@@ -31,7 +31,10 @@ class WorkspaceSource(unittest.TestCase):
         self.assertFalse(boot['full_profile'])
         resources = boot['resources']
         batch, = [item for item in resources if 'chunk' not in item]
-        for entry in ('ui-react', 'ui-slots', 'ui-renderer', 'ui-layout'):
+        self.assertEqual(len(set(batch['entries'])), 20)
+        self.assertIn('@deepseek-ai/dsh-api-session-controller', batch['entries'])
+        for entry in ('ui-react', 'ui-slots', 'ui-renderer', 'ui-layout', 'ui-session',
+                      'ui-primitives', 'ui-theme', 'locale', 'shortcuts', 'connection'):
             self.assertIn('@deepseek-ai/dsh-client-' + entry, batch['entries'])
         chunks = [item for item in resources if 'chunk' in item]
         self.assertCountEqual(
@@ -56,23 +59,57 @@ class WorkspaceSource(unittest.TestCase):
                        'stores.ts', 'theme-presenter.ts'):
             self.assertEqual(len(record['sources'][layout + source]), 64)
 
+    def test_session_and_service_sources_belong_to_the_same_workspace(self):
+        record = json.loads((runner.WORKSPACE / 'upstream.json').read_bytes())
+        sources = record['sources']
+        for path in ('client/ui-session/src/client/session-provider.tsx',
+                     'api/session-controller/src/client/transport.ts',
+                     'api/session-controller/src/client/sessions/assistant-stream.ts',
+                     'host/webserver/src/injections.ts', 'client/ui-theme/src/client/index.ts',
+                     'client/locale/src/client/index.ts', 'client/shortcuts/src/client/index.ts',
+                     'client/ui-primitives/src/client/index.ts'):
+            self.assertRegex(sources['packages/' + path], '^[0-9a-f]{64}$')
+
     def test_browser_provider_notices_match_the_source_inventory(self):
         workspace = runner.WORKSPACE
         record = json.loads((workspace / 'upstream.json').read_bytes())
         providers = record['browser_boot']['providers']
         expected = {name.lstrip('@').split('@', 1)[0].replace('/', '-') for name in providers}
-        self.assertEqual(expected, {'react', 'react-dom', 'scheduler', 'tanstack-virtual-core',
-                                    'tanstack-react-virtual', 'use-sync-external-store'})
+        self.assertEqual(len(expected), 72)
+        self.assertTrue({'react', 'react-dom', 'scheduler', 'tanstack-virtual-core', 'katex',
+                         'tanstack-react-virtual', 'use-sync-external-store', 'oniguruma-to-es',
+                         'simple-icons', 'diff'} <= expected)
+        self.assertEqual(sum(len(item['files']) for item in providers.values()), 160)
         for name in expected:
             notice = 'harness/_translated/licenses/browser/' + name + '/LICENSE'
             self.assertIn(notice, record['generated'])
-            self.assertIn(b'Permission is hereby granted', (workspace / notice).read_bytes())
+            content = (workspace / notice).read_bytes()
+            self.assertTrue(content.strip())
+            if name == 'simple-icons':
+                self.assertIn(b'CC0 1.0 Universal', content)
+            elif name == 'diff':
+                self.assertIn(b'Redistribution and use', content)
+            elif name in {'react', 'react-dom', 'scheduler', 'katex', 'tanstack-virtual-core',
+                          'tanstack-react-virtual', 'use-sync-external-store'}:
+                self.assertIn(b'Permission is hereby granted', content)
 
     def test_index_scripts_and_author_sheet_are_tracked(self):
         record = json.loads((runner.WORKSPACE / 'upstream.json').read_bytes())
         package = runner.WORKSPACE / 'harness/_translated'
         rows = record['browser_boot']['scripts']
-        self.assertEqual([row['kind'] for row in rows], ['script', 'script-src', 'global'])
+        self.assertEqual([row['kind'] for row in rows], ['script', 'script-src', 'global', 'theme', 'ready'])
+        self.assertRegex(record['browser_boot']['document_sha256'], '^[0-9a-f]{64}$')
+        mapping = json.loads((package / '_source_map.json').read_bytes())
+        sources = {row['source_file'] for row in mapping['symbols']}
+        for row in rows:
+            self.assertIn('/sources/browser/' + row['file'], sources)
+        self.assertIn('native-index-asset:theme.css', sources)
+        theme = record['browser_boot']['theme']
+        content = (package / 'assets' / theme['file']).read_bytes()
+        self.assertEqual(len(content), theme['bytes'])
+        self.assertEqual(hashlib.sha256(content).hexdigest(), theme['sha256'])
+        self.assertIn(b'prefers-color-scheme:dark', content)
+        self.assertTrue((package / 'units/apps/web/assets/index_theme.py').is_file())
         self.assertTrue((package / 'units/apps/web/bootstrap').is_dir())
         sheet = record['stylesheet']
         css = (package / 'assets' / sheet['file']).read_bytes()
