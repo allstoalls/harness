@@ -30,15 +30,36 @@ class WorkspaceSource(unittest.TestCase):
         boot = record['browser_boot']
         self.assertFalse(boot['full_profile'])
         resources = boot['resources']
-        self.assertIn('@deepseek-ai/dsh-client-ui-slots',
-                      [name for item in resources for name in item['entries']])
+        batch, = [item for item in resources if 'chunk' not in item]
+        for entry in ('ui-react', 'ui-slots', 'ui-renderer'):
+            self.assertIn('@deepseek-ai/dsh-client-' + entry, batch['entries'])
+        chunks = [item for item in resources if 'chunk' in item]
+        self.assertCountEqual(
+            [item['chunk'] for item in chunks],
+            ['client.react-dom-client.js', 'client.react-dom.js', 'client.react-jsx-runtime.js',
+             'client.react-virtual.js', 'client.react.js', 'client.rolldown-runtime.js'])
+        for item in chunks:
+            self.assertEqual(item['owner'], '@deepseek-ai/dsh-client-ui-react')
+            self.assertIn('/' + item['owner'] + '/' + item['chunk'] + '?rev=', item['url'])
         mapping = json.loads((workspace / 'harness/_translated/_source_map.json').read_bytes())
         sources = {row['source_file'] for row in mapping['symbols']}
         for item in resources:
             self.assertIn('/sources/browser/' + item['file'], sources)
-            self.assertIn('&rev=', item['url'])
+            self.assertIn('?rev=' if 'chunk' in item else '&rev=', item['url'])
             self.assertGreater(item['bytes'], 0)
             self.assertEqual(len(item['sha256']), 64)
+
+    def test_browser_provider_notices_match_the_source_inventory(self):
+        workspace = runner.WORKSPACE
+        record = json.loads((workspace / 'upstream.json').read_bytes())
+        providers = record['browser_boot']['providers']
+        expected = {name.lstrip('@').split('@', 1)[0].replace('/', '-') for name in providers}
+        self.assertEqual(expected, {'react', 'react-dom', 'scheduler', 'tanstack-virtual-core',
+                                    'tanstack-react-virtual', 'use-sync-external-store'})
+        for name in expected:
+            notice = 'harness/_translated/licenses/browser/' + name + '/LICENSE'
+            self.assertIn(notice, record['generated'])
+            self.assertIn(b'Permission is hereby granted', (workspace / notice).read_bytes())
 
     def test_index_scripts_and_author_sheet_are_tracked(self):
         record = json.loads((runner.WORKSPACE / 'upstream.json').read_bytes())

@@ -3,8 +3,10 @@ from pcc_js.runtime.units.runtime_source import source_import_4de96d46a3 as unit
 from pcc_web.runtime.units.runtime_source import css_data_1ac2b14d57 as unit_0e067794d24b
 from pcc_js.runtime.units.runtime_source import module_exports_bf3d6de1a5 as unit_5f1acd6a945c
 from pcc_js.runtime.units.runtime_source.promise_6d7e9f3ef8 import types as unit_65cf4c55b078
+from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb import types as unit_6619a2e7c76d
 from harness._translated.units.apps.web.bootstrap.resource_0_db51a99638 import types as unit_7c31b37bd0b6
 from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
+from harness._translated.units.apps.web.bootstrap.chunk_react_dom_client_9b75e67564 import types as unit_cffcc7664ef6
 from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
 from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
 
@@ -44,17 +46,17 @@ def _store_062cc0f1afef0c(previous, value):
 def _equal_062cc0f1afef0c(left, right):
     return left == right
 
-def _zero_b1f5570d8dbb16():
-    return unit_7c31b37bd0b6.Type_resource_0_mjs_t2p_switch_break_10706____8aca539e24._empty_0
+def _zero_52bf9714699af0():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_b6f27fb68f._empty_0
 
-def _copy_b1f5570d8dbb16(value, deep=False):
+def _copy_52bf9714699af0(value, deep=False):
     if not deep:
         return value
     if value.tag == 0:
         return value
     raise RuntimeError('invalid enumeration tag')
 
-def _read_tag_b1f5570d8dbb16(value, operands):
+def _read_tag_52bf9714699af0(value, operands):
     tag = value.tag
     if tag < 0 or tag >= 1:
         raise RuntimeError('invalid enumeration tag')
@@ -78,10 +80,8018 @@ def _read_tag_b1f5570d8dbb16(value, operands):
             operands.extend(held)
     return tag
 
-def _store_b1f5570d8dbb16(previous, value):
+def _store_52bf9714699af0(previous, value):
     return value
 
-def _equal_b1f5570d8dbb16(left, right):
+def _equal_52bf9714699af0(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_2a6b66631e0542():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_38de4e2e88._empty_0
+
+def _copy_2a6b66631e0542(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_2a6b66631e0542(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_2a6b66631e0542(previous, value):
+    return value
+
+def _equal_2a6b66631e0542(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_5584a69359b317():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_7f3e68e460._empty_0
+
+def _copy_5584a69359b317(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_5584a69359b317(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_5584a69359b317(previous, value):
+    return value
+
+def _equal_5584a69359b317(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_db8bbf4156004d():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_4e9bfa00b9._empty_0
+
+def _copy_db8bbf4156004d(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_db8bbf4156004d(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_db8bbf4156004d(previous, value):
+    return value
+
+def _equal_db8bbf4156004d(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_c9d89108796a2e():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_9de351c425._empty_0
+
+def _copy_c9d89108796a2e(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_c9d89108796a2e(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_c9d89108796a2e(previous, value):
+    return value
+
+def _equal_c9d89108796a2e(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_e80302bb482803():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_a2bc98a290._empty_0
+
+def _copy_e80302bb482803(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_e80302bb482803(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_e80302bb482803(previous, value):
+    return value
+
+def _equal_e80302bb482803(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_bd24f65e1fff91():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_2c832d244f._empty_0
+
+def _copy_bd24f65e1fff91(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_bd24f65e1fff91(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_bd24f65e1fff91(previous, value):
+    return value
+
+def _equal_bd24f65e1fff91(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_61fde2a4dc9947():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_f60c472ce5._empty_0
+
+def _copy_61fde2a4dc9947(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_61fde2a4dc9947(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_61fde2a4dc9947(previous, value):
+    return value
+
+def _equal_61fde2a4dc9947(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_8fb1dc8a186b10():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_af5708a50e._empty_0
+
+def _copy_8fb1dc8a186b10(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_8fb1dc8a186b10(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_8fb1dc8a186b10(previous, value):
+    return value
+
+def _equal_8fb1dc8a186b10(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_a64f3e13353596():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_f1b1f9e425._empty_0
+
+def _copy_a64f3e13353596(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_a64f3e13353596(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_a64f3e13353596(previous, value):
+    return value
+
+def _equal_a64f3e13353596(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_5cf7082072aa16():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_608353ca18._empty_0
+
+def _copy_5cf7082072aa16(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_5cf7082072aa16(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_5cf7082072aa16(previous, value):
+    return value
+
+def _equal_5cf7082072aa16(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_492e51698b1b2d():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_8ae7916463._empty_0
+
+def _copy_492e51698b1b2d(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_492e51698b1b2d(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_492e51698b1b2d(previous, value):
+    return value
+
+def _equal_492e51698b1b2d(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_4b6528bafa7ca8():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_2f40a70411._empty_0
+
+def _copy_4b6528bafa7ca8(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_4b6528bafa7ca8(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_4b6528bafa7ca8(previous, value):
+    return value
+
+def _equal_4b6528bafa7ca8(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_11c9c2c3d6f465():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_281f6a38b8._empty_0
+
+def _copy_11c9c2c3d6f465(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_11c9c2c3d6f465(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_11c9c2c3d6f465(previous, value):
+    return value
+
+def _equal_11c9c2c3d6f465(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_2813d926e86783():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_913b320e46._empty_0
+
+def _copy_2813d926e86783(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_2813d926e86783(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_2813d926e86783(previous, value):
+    return value
+
+def _equal_2813d926e86783(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_5181ae87cfb20f():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_5214cb6f57._empty_0
+
+def _copy_5181ae87cfb20f(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_5181ae87cfb20f(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_5181ae87cfb20f(previous, value):
+    return value
+
+def _equal_5181ae87cfb20f(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_f248122b4ac894():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_7eb19b80a3._empty_0
+
+def _copy_f248122b4ac894(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_f248122b4ac894(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_f248122b4ac894(previous, value):
+    return value
+
+def _equal_f248122b4ac894(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_0f13a7e0466fa5():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_8eb461731a._empty_0
+
+def _copy_0f13a7e0466fa5(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_0f13a7e0466fa5(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_0f13a7e0466fa5(previous, value):
+    return value
+
+def _equal_0f13a7e0466fa5(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_45da0720fe21cd():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_753c2b990a._empty_0
+
+def _copy_45da0720fe21cd(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_45da0720fe21cd(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_45da0720fe21cd(previous, value):
+    return value
+
+def _equal_45da0720fe21cd(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_c2c8183aa520ab():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_c4f6446665._empty_0
+
+def _copy_c2c8183aa520ab(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_c2c8183aa520ab(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_c2c8183aa520ab(previous, value):
+    return value
+
+def _equal_c2c8183aa520ab(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_02983f8e21cf18():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_41252cb910._empty_0
+
+def _copy_02983f8e21cf18(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_02983f8e21cf18(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_02983f8e21cf18(previous, value):
+    return value
+
+def _equal_02983f8e21cf18(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_ca0fc19a489c80():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_8484880e22._empty_0
+
+def _copy_ca0fc19a489c80(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_ca0fc19a489c80(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_ca0fc19a489c80(previous, value):
+    return value
+
+def _equal_ca0fc19a489c80(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_23f45b5ab21271():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_154b27ff3a._empty_0
+
+def _copy_23f45b5ab21271(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_23f45b5ab21271(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_23f45b5ab21271(previous, value):
+    return value
+
+def _equal_23f45b5ab21271(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_af90ab9daed082():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_36f329c84f._empty_0
+
+def _copy_af90ab9daed082(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_af90ab9daed082(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_af90ab9daed082(previous, value):
+    return value
+
+def _equal_af90ab9daed082(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_e7b2092aeaccb9():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_9f97b00916._empty_0
+
+def _copy_e7b2092aeaccb9(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_e7b2092aeaccb9(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_e7b2092aeaccb9(previous, value):
+    return value
+
+def _equal_e7b2092aeaccb9(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_137d7c4dbae9d2():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_de170c80a7._empty_0
+
+def _copy_137d7c4dbae9d2(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_137d7c4dbae9d2(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_137d7c4dbae9d2(previous, value):
+    return value
+
+def _equal_137d7c4dbae9d2(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_224e51d1e999df():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_11bb0f1d7d._empty_0
+
+def _copy_224e51d1e999df(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_224e51d1e999df(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_224e51d1e999df(previous, value):
+    return value
+
+def _equal_224e51d1e999df(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_0d2747003b7e6a():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_5c8687992e._empty_0
+
+def _copy_0d2747003b7e6a(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_0d2747003b7e6a(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_0d2747003b7e6a(previous, value):
+    return value
+
+def _equal_0d2747003b7e6a(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_41a41251285d01():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_169a97da3e._empty_0
+
+def _copy_41a41251285d01(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_41a41251285d01(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_41a41251285d01(previous, value):
+    return value
+
+def _equal_41a41251285d01(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_f9aacbc1c161de():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_399fbdaa29._empty_0
+
+def _copy_f9aacbc1c161de(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_f9aacbc1c161de(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_f9aacbc1c161de(previous, value):
+    return value
+
+def _equal_f9aacbc1c161de(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_1c1199b59e888e():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_7f422a20a5._empty_0
+
+def _copy_1c1199b59e888e(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_1c1199b59e888e(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_1c1199b59e888e(previous, value):
+    return value
+
+def _equal_1c1199b59e888e(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_9f2c5a67f67177():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_561e469540._empty_0
+
+def _copy_9f2c5a67f67177(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_9f2c5a67f67177(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_9f2c5a67f67177(previous, value):
+    return value
+
+def _equal_9f2c5a67f67177(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_9db0aae3b48c8b():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_8ceb8fe436._empty_0
+
+def _copy_9db0aae3b48c8b(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_9db0aae3b48c8b(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_9db0aae3b48c8b(previous, value):
+    return value
+
+def _equal_9db0aae3b48c8b(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_4803db622f24c8():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_19dfb3b834._empty_0
+
+def _copy_4803db622f24c8(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_4803db622f24c8(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_4803db622f24c8(previous, value):
+    return value
+
+def _equal_4803db622f24c8(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_eb8f6d8af36d17():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_62e5a13008._empty_0
+
+def _copy_eb8f6d8af36d17(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_eb8f6d8af36d17(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_eb8f6d8af36d17(previous, value):
+    return value
+
+def _equal_eb8f6d8af36d17(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_660e55ec2ac280():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_3f9574dde3._empty_0
+
+def _copy_660e55ec2ac280(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_660e55ec2ac280(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_660e55ec2ac280(previous, value):
+    return value
+
+def _equal_660e55ec2ac280(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d77592785d8905():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_51a3c801f9._empty_0
+
+def _copy_d77592785d8905(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d77592785d8905(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d77592785d8905(previous, value):
+    return value
+
+def _equal_d77592785d8905(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_12c5b33acc7d75():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_0edf2e7bd7._empty_0
+
+def _copy_12c5b33acc7d75(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_12c5b33acc7d75(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_12c5b33acc7d75(previous, value):
+    return value
+
+def _equal_12c5b33acc7d75(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_b1adb1c14371fe():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_68b0a81c89._empty_0
+
+def _copy_b1adb1c14371fe(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_b1adb1c14371fe(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_b1adb1c14371fe(previous, value):
+    return value
+
+def _equal_b1adb1c14371fe(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_f11b8e3cc5e2b5():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_bd9bdc6a17._empty_0
+
+def _copy_f11b8e3cc5e2b5(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_f11b8e3cc5e2b5(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_f11b8e3cc5e2b5(previous, value):
+    return value
+
+def _equal_f11b8e3cc5e2b5(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_b80e3fb4eea365():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_efd7483e32._empty_0
+
+def _copy_b80e3fb4eea365(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_b80e3fb4eea365(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_b80e3fb4eea365(previous, value):
+    return value
+
+def _equal_b80e3fb4eea365(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_1e54fe79f66f79():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_50c60faad0._empty_0
+
+def _copy_1e54fe79f66f79(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_1e54fe79f66f79(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_1e54fe79f66f79(previous, value):
+    return value
+
+def _equal_1e54fe79f66f79(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_59598770dba368():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_4ecf8d20f4._empty_0
+
+def _copy_59598770dba368(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_59598770dba368(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_59598770dba368(previous, value):
+    return value
+
+def _equal_59598770dba368(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_70fabf45be3600():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_bre_adda7b6e0d._empty_0
+
+def _copy_70fabf45be3600(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_70fabf45be3600(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_70fabf45be3600(previous, value):
+    return value
+
+def _equal_70fabf45be3600(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_1a81604ce14b12():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_con_3f586e1553._empty_0
+
+def _copy_1a81604ce14b12(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_1a81604ce14b12(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_1a81604ce14b12(previous, value):
+    return value
+
+def _equal_1a81604ce14b12(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_231ebe79608438():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_con_e5ec609981._empty_0
+
+def _copy_231ebe79608438(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_231ebe79608438(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_231ebe79608438(previous, value):
+    return value
+
+def _equal_231ebe79608438(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_03c94d60756669():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_con_977bf5c949._empty_0
+
+def _copy_03c94d60756669(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_03c94d60756669(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_03c94d60756669(previous, value):
+    return value
+
+def _equal_03c94d60756669(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d43aa1edbdc121():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_con_7e5f027e44._empty_0
+
+def _copy_d43aa1edbdc121(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d43aa1edbdc121(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d43aa1edbdc121(previous, value):
+    return value
+
+def _equal_d43aa1edbdc121(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_21545636b115b4():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_con_04f15be800._empty_0
+
+def _copy_21545636b115b4(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_21545636b115b4(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_21545636b115b4(previous, value):
+    return value
+
+def _equal_21545636b115b4(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_4a269ba8f8973c():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_con_81c647ebaa._empty_0
+
+def _copy_4a269ba8f8973c(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_4a269ba8f8973c(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_4a269ba8f8973c(previous, value):
+    return value
+
+def _equal_4a269ba8f8973c(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_8b6aae81610be7():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_con_1291be533c._empty_0
+
+def _copy_8b6aae81610be7(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_8b6aae81610be7(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_8b6aae81610be7(previous, value):
+    return value
+
+def _equal_8b6aae81610be7(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_0ee8d9c2ba5240():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_con_7e677b9e9f._empty_0
+
+def _copy_0ee8d9c2ba5240(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_0ee8d9c2ba5240(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_0ee8d9c2ba5240(previous, value):
+    return value
+
+def _equal_0ee8d9c2ba5240(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_81e5502c83eb23():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_con_71cdfc2d8c._empty_0
+
+def _copy_81e5502c83eb23(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_81e5502c83eb23(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_81e5502c83eb23(previous, value):
+    return value
+
+def _equal_81e5502c83eb23(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_e4a243ae0cd351():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_con_145ea2e46c._empty_0
+
+def _copy_e4a243ae0cd351(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_e4a243ae0cd351(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_e4a243ae0cd351(previous, value):
+    return value
+
+def _equal_e4a243ae0cd351(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_ff6f1def709b4d():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_con_0f64002077._empty_0
+
+def _copy_ff6f1def709b4d(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_ff6f1def709b4d(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_ff6f1def709b4d(previous, value):
+    return value
+
+def _equal_ff6f1def709b4d(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_e8e0c18a712a65():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_label_con_01460379b9._empty_0
+
+def _copy_e8e0c18a712a65(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_e8e0c18a712a65(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_e8e0c18a712a65(previous, value):
+    return value
+
+def _equal_e8e0c18a712a65(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_7fbb7e3666b241():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_5209c7d463._empty_0
+
+def _copy_7fbb7e3666b241(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_7fbb7e3666b241(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_7fbb7e3666b241(previous, value):
+    return value
+
+def _equal_7fbb7e3666b241(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_a5677563be870c():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_8cfa39f018._empty_0
+
+def _copy_a5677563be870c(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_a5677563be870c(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_a5677563be870c(previous, value):
+    return value
+
+def _equal_a5677563be870c(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_978983d1021751():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_6bdcea14e4._empty_0
+
+def _copy_978983d1021751(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_978983d1021751(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_978983d1021751(previous, value):
+    return value
+
+def _equal_978983d1021751(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_84c9780f1bae2a():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_ccf0fd242d._empty_0
+
+def _copy_84c9780f1bae2a(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_84c9780f1bae2a(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_84c9780f1bae2a(previous, value):
+    return value
+
+def _equal_84c9780f1bae2a(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d3e28ab8ea56ca():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_5310dfdbe5._empty_0
+
+def _copy_d3e28ab8ea56ca(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d3e28ab8ea56ca(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d3e28ab8ea56ca(previous, value):
+    return value
+
+def _equal_d3e28ab8ea56ca(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_3a5d0ad26d5343():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_d35c8a5ecb._empty_0
+
+def _copy_3a5d0ad26d5343(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_3a5d0ad26d5343(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_3a5d0ad26d5343(previous, value):
+    return value
+
+def _equal_3a5d0ad26d5343(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_f77ac567f7619e():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_ce2c835cfa._empty_0
+
+def _copy_f77ac567f7619e(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_f77ac567f7619e(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_f77ac567f7619e(previous, value):
+    return value
+
+def _equal_f77ac567f7619e(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_7c301afe14cf36():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_b73e42aa4d._empty_0
+
+def _copy_7c301afe14cf36(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_7c301afe14cf36(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_7c301afe14cf36(previous, value):
+    return value
+
+def _equal_7c301afe14cf36(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_7807fe8edb5559():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_a03032132f._empty_0
+
+def _copy_7807fe8edb5559(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_7807fe8edb5559(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_7807fe8edb5559(previous, value):
+    return value
+
+def _equal_7807fe8edb5559(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_6755c68e01414c():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_353cabc65b._empty_0
+
+def _copy_6755c68e01414c(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_6755c68e01414c(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_6755c68e01414c(previous, value):
+    return value
+
+def _equal_6755c68e01414c(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_990d19d0f0debd():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_786290bb88._empty_0
+
+def _copy_990d19d0f0debd(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_990d19d0f0debd(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_990d19d0f0debd(previous, value):
+    return value
+
+def _equal_990d19d0f0debd(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d6991acec1b4e8():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_e1e89ffda1._empty_0
+
+def _copy_d6991acec1b4e8(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d6991acec1b4e8(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d6991acec1b4e8(previous, value):
+    return value
+
+def _equal_d6991acec1b4e8(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d09374c212e82c():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_9f5ed6dcea._empty_0
+
+def _copy_d09374c212e82c(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d09374c212e82c(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d09374c212e82c(previous, value):
+    return value
+
+def _equal_d09374c212e82c(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_90a03f9459aa63():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_72dae76f9c._empty_0
+
+def _copy_90a03f9459aa63(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_90a03f9459aa63(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_90a03f9459aa63(previous, value):
+    return value
+
+def _equal_90a03f9459aa63(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d2e8b741a60bd4():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_39fa336a7b._empty_0
+
+def _copy_d2e8b741a60bd4(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d2e8b741a60bd4(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d2e8b741a60bd4(previous, value):
+    return value
+
+def _equal_d2e8b741a60bd4(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_9b9d5f8e5c8b3e():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_f3c59f0438._empty_0
+
+def _copy_9b9d5f8e5c8b3e(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_9b9d5f8e5c8b3e(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_9b9d5f8e5c8b3e(previous, value):
+    return value
+
+def _equal_9b9d5f8e5c8b3e(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_3ad95e86f39859():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_91147a7b28._empty_0
+
+def _copy_3ad95e86f39859(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_3ad95e86f39859(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_3ad95e86f39859(previous, value):
+    return value
+
+def _equal_3ad95e86f39859(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_91a1a08af57f38():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_ec67faee30._empty_0
+
+def _copy_91a1a08af57f38(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_91a1a08af57f38(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_91a1a08af57f38(previous, value):
+    return value
+
+def _equal_91a1a08af57f38(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_b4393161b458f1():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_751ec984d4._empty_0
+
+def _copy_b4393161b458f1(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_b4393161b458f1(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_b4393161b458f1(previous, value):
+    return value
+
+def _equal_b4393161b458f1(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_173321e4e8eeef():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_18b13eadab._empty_0
+
+def _copy_173321e4e8eeef(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_173321e4e8eeef(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_173321e4e8eeef(previous, value):
+    return value
+
+def _equal_173321e4e8eeef(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_05af46ee9d1647():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_04cd088fba._empty_0
+
+def _copy_05af46ee9d1647(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_05af46ee9d1647(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_05af46ee9d1647(previous, value):
+    return value
+
+def _equal_05af46ee9d1647(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_3f7b9ee9102802():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_7597fbfd16._empty_0
+
+def _copy_3f7b9ee9102802(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_3f7b9ee9102802(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_3f7b9ee9102802(previous, value):
+    return value
+
+def _equal_3f7b9ee9102802(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_84f79ac643ee39():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_24f4d2a3ad._empty_0
+
+def _copy_84f79ac643ee39(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_84f79ac643ee39(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_84f79ac643ee39(previous, value):
+    return value
+
+def _equal_84f79ac643ee39(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_9de8df3f1a9d76():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_c40def3ac3._empty_0
+
+def _copy_9de8df3f1a9d76(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_9de8df3f1a9d76(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_9de8df3f1a9d76(previous, value):
+    return value
+
+def _equal_9de8df3f1a9d76(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d82087cfbebb29():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_50348eb72b._empty_0
+
+def _copy_d82087cfbebb29(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d82087cfbebb29(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d82087cfbebb29(previous, value):
+    return value
+
+def _equal_d82087cfbebb29(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_fbea3444487f42():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_b0cafa9271._empty_0
+
+def _copy_fbea3444487f42(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_fbea3444487f42(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_fbea3444487f42(previous, value):
+    return value
+
+def _equal_fbea3444487f42(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_e84a5029d2d61a():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_8ac74ba38f._empty_0
+
+def _copy_e84a5029d2d61a(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_e84a5029d2d61a(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_e84a5029d2d61a(previous, value):
+    return value
+
+def _equal_e84a5029d2d61a(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_a958b1d3378109():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_95d4fc4123._empty_0
+
+def _copy_a958b1d3378109(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_a958b1d3378109(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_a958b1d3378109(previous, value):
+    return value
+
+def _equal_a958b1d3378109(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_838d6010d4df45():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_7274815d12._empty_0
+
+def _copy_838d6010d4df45(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_838d6010d4df45(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_838d6010d4df45(previous, value):
+    return value
+
+def _equal_838d6010d4df45(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_6677acd38c9749():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_ca0d08041f._empty_0
+
+def _copy_6677acd38c9749(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_6677acd38c9749(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_6677acd38c9749(previous, value):
+    return value
+
+def _equal_6677acd38c9749(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_3eca571b80d224():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_25f18fef16._empty_0
+
+def _copy_3eca571b80d224(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_3eca571b80d224(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_3eca571b80d224(previous, value):
+    return value
+
+def _equal_3eca571b80d224(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_b83040261aaa00():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_55050220a6._empty_0
+
+def _copy_b83040261aaa00(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_b83040261aaa00(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_b83040261aaa00(previous, value):
+    return value
+
+def _equal_b83040261aaa00(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_fb61a1c9d4e102():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_1ccac4d516._empty_0
+
+def _copy_fb61a1c9d4e102(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_fb61a1c9d4e102(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_fb61a1c9d4e102(previous, value):
+    return value
+
+def _equal_fb61a1c9d4e102(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_f4685729b624fe():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_24263ad60b._empty_0
+
+def _copy_f4685729b624fe(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_f4685729b624fe(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_f4685729b624fe(previous, value):
+    return value
+
+def _equal_f4685729b624fe(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_c51faf0c330302():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_6e8526b126._empty_0
+
+def _copy_c51faf0c330302(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_c51faf0c330302(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_c51faf0c330302(previous, value):
+    return value
+
+def _equal_c51faf0c330302(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_59074cb83ddedd():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_5f8d9fe5ea._empty_0
+
+def _copy_59074cb83ddedd(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_59074cb83ddedd(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_59074cb83ddedd(previous, value):
+    return value
+
+def _equal_59074cb83ddedd(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_6f29b70d3e4ccb():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_d5e3e87480._empty_0
+
+def _copy_6f29b70d3e4ccb(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_6f29b70d3e4ccb(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_6f29b70d3e4ccb(previous, value):
+    return value
+
+def _equal_6f29b70d3e4ccb(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_4baca9af632477():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_7d9fec5d30._empty_0
+
+def _copy_4baca9af632477(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_4baca9af632477(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_4baca9af632477(previous, value):
+    return value
+
+def _equal_4baca9af632477(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_b20543999fb027():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_85ace9117a._empty_0
+
+def _copy_b20543999fb027(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_b20543999fb027(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_b20543999fb027(previous, value):
+    return value
+
+def _equal_b20543999fb027(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_0d035f171fde01():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_80c513ebdd._empty_0
+
+def _copy_0d035f171fde01(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_0d035f171fde01(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_0d035f171fde01(previous, value):
+    return value
+
+def _equal_0d035f171fde01(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_243df727ecdb72():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_ca06acc7e4._empty_0
+
+def _copy_243df727ecdb72(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_243df727ecdb72(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_243df727ecdb72(previous, value):
+    return value
+
+def _equal_243df727ecdb72(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_0375e3063c53f1():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_b7f580901a._empty_0
+
+def _copy_0375e3063c53f1(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_0375e3063c53f1(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_0375e3063c53f1(previous, value):
+    return value
+
+def _equal_0375e3063c53f1(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_06ef7da570b20c():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_01db7eeb7a._empty_0
+
+def _copy_06ef7da570b20c(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_06ef7da570b20c(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_06ef7da570b20c(previous, value):
+    return value
+
+def _equal_06ef7da570b20c(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_4452127cb9d056():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_21ef733020._empty_0
+
+def _copy_4452127cb9d056(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_4452127cb9d056(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_4452127cb9d056(previous, value):
+    return value
+
+def _equal_4452127cb9d056(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_dc0d0c5a83002d():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_e6b89d7dd8._empty_0
+
+def _copy_dc0d0c5a83002d(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_dc0d0c5a83002d(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_dc0d0c5a83002d(previous, value):
+    return value
+
+def _equal_dc0d0c5a83002d(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_98730160d5f508():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_30af611d5c._empty_0
+
+def _copy_98730160d5f508(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_98730160d5f508(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_98730160d5f508(previous, value):
+    return value
+
+def _equal_98730160d5f508(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_68b3d314614635():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_be1842db5d._empty_0
+
+def _copy_68b3d314614635(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_68b3d314614635(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_68b3d314614635(previous, value):
+    return value
+
+def _equal_68b3d314614635(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_7d2c5dd0442897():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_76863924c3._empty_0
+
+def _copy_7d2c5dd0442897(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_7d2c5dd0442897(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_7d2c5dd0442897(previous, value):
+    return value
+
+def _equal_7d2c5dd0442897(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_b10e2c7ea27aca():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_046d1c2a6d._empty_0
+
+def _copy_b10e2c7ea27aca(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_b10e2c7ea27aca(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_b10e2c7ea27aca(previous, value):
+    return value
+
+def _equal_b10e2c7ea27aca(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_69c0a1ffb96e52():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_8855d2abca._empty_0
+
+def _copy_69c0a1ffb96e52(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_69c0a1ffb96e52(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_69c0a1ffb96e52(previous, value):
+    return value
+
+def _equal_69c0a1ffb96e52(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_4cf9a5ff2fc1f3():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_46fc949d79._empty_0
+
+def _copy_4cf9a5ff2fc1f3(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_4cf9a5ff2fc1f3(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_4cf9a5ff2fc1f3(previous, value):
+    return value
+
+def _equal_4cf9a5ff2fc1f3(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_54492476c61bfe():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_76297a4618._empty_0
+
+def _copy_54492476c61bfe(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_54492476c61bfe(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_54492476c61bfe(previous, value):
+    return value
+
+def _equal_54492476c61bfe(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_b9f3c4719b59bc():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_cd2670ee5d._empty_0
+
+def _copy_b9f3c4719b59bc(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_b9f3c4719b59bc(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_b9f3c4719b59bc(previous, value):
+    return value
+
+def _equal_b9f3c4719b59bc(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_51ed439ffccba9():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_3b1c5c99fc._empty_0
+
+def _copy_51ed439ffccba9(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_51ed439ffccba9(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_51ed439ffccba9(previous, value):
+    return value
+
+def _equal_51ed439ffccba9(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_e903fd9b397da6():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_41d77fff01._empty_0
+
+def _copy_e903fd9b397da6(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_e903fd9b397da6(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_e903fd9b397da6(previous, value):
+    return value
+
+def _equal_e903fd9b397da6(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_a5231f38534b39():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_53c6dd1eff._empty_0
+
+def _copy_a5231f38534b39(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_a5231f38534b39(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_a5231f38534b39(previous, value):
+    return value
+
+def _equal_a5231f38534b39(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_93c16be15d5800():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_93e2b214d2._empty_0
+
+def _copy_93c16be15d5800(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_93c16be15d5800(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_93c16be15d5800(previous, value):
+    return value
+
+def _equal_93c16be15d5800(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_6790184c2f5575():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_296ee24c6a._empty_0
+
+def _copy_6790184c2f5575(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_6790184c2f5575(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_6790184c2f5575(previous, value):
+    return value
+
+def _equal_6790184c2f5575(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_eabfcda1f45c07():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_ff0753a8c9._empty_0
+
+def _copy_eabfcda1f45c07(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_eabfcda1f45c07(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_eabfcda1f45c07(previous, value):
+    return value
+
+def _equal_eabfcda1f45c07(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d8212f011313be():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_b8f72bb377._empty_0
+
+def _copy_d8212f011313be(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d8212f011313be(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d8212f011313be(previous, value):
+    return value
+
+def _equal_d8212f011313be(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_27816d3d5189dd():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_d79276591c._empty_0
+
+def _copy_27816d3d5189dd(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_27816d3d5189dd(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_27816d3d5189dd(previous, value):
+    return value
+
+def _equal_27816d3d5189dd(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d113d1d3ef67a9():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_6e2ba2f3e7._empty_0
+
+def _copy_d113d1d3ef67a9(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d113d1d3ef67a9(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d113d1d3ef67a9(previous, value):
+    return value
+
+def _equal_d113d1d3ef67a9(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_8b4a19fda67c34():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_6fc98e007b._empty_0
+
+def _copy_8b4a19fda67c34(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_8b4a19fda67c34(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_8b4a19fda67c34(previous, value):
+    return value
+
+def _equal_8b4a19fda67c34(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_545196292ee1cf():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_e128a38759._empty_0
+
+def _copy_545196292ee1cf(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_545196292ee1cf(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_545196292ee1cf(previous, value):
+    return value
+
+def _equal_545196292ee1cf(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_8aa34a0601c4c7():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_a8e3a886b9._empty_0
+
+def _copy_8aa34a0601c4c7(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_8aa34a0601c4c7(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_8aa34a0601c4c7(previous, value):
+    return value
+
+def _equal_8aa34a0601c4c7(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_225dc60743dbc7():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_1f4286ad69._empty_0
+
+def _copy_225dc60743dbc7(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_225dc60743dbc7(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_225dc60743dbc7(previous, value):
+    return value
+
+def _equal_225dc60743dbc7(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_b89369e0983ef8():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_43c72ceac3._empty_0
+
+def _copy_b89369e0983ef8(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_b89369e0983ef8(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_b89369e0983ef8(previous, value):
+    return value
+
+def _equal_b89369e0983ef8(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_5fadfd1db1e5bc():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_213dcdbb4c._empty_0
+
+def _copy_5fadfd1db1e5bc(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_5fadfd1db1e5bc(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_5fadfd1db1e5bc(previous, value):
+    return value
+
+def _equal_5fadfd1db1e5bc(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_078557f61b7dc5():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_5103177c1c._empty_0
+
+def _copy_078557f61b7dc5(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_078557f61b7dc5(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_078557f61b7dc5(previous, value):
+    return value
+
+def _equal_078557f61b7dc5(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_bf1022f8d38df1():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_baa98f660d._empty_0
+
+def _copy_bf1022f8d38df1(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_bf1022f8d38df1(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_bf1022f8d38df1(previous, value):
+    return value
+
+def _equal_bf1022f8d38df1(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_60d9d65e0732dd():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_85b3637ac9._empty_0
+
+def _copy_60d9d65e0732dd(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_60d9d65e0732dd(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_60d9d65e0732dd(previous, value):
+    return value
+
+def _equal_60d9d65e0732dd(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_5bcd5ba1286d7e():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_1d5914cbc8._empty_0
+
+def _copy_5bcd5ba1286d7e(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_5bcd5ba1286d7e(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_5bcd5ba1286d7e(previous, value):
+    return value
+
+def _equal_5bcd5ba1286d7e(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_36b8158ffac205():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_01c1b6113d._empty_0
+
+def _copy_36b8158ffac205(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_36b8158ffac205(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_36b8158ffac205(previous, value):
+    return value
+
+def _equal_36b8158ffac205(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_1585afd3ca893f():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_2e84c11087._empty_0
+
+def _copy_1585afd3ca893f(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_1585afd3ca893f(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_1585afd3ca893f(previous, value):
+    return value
+
+def _equal_1585afd3ca893f(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d5efe2e477e89b():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_00947f8038._empty_0
+
+def _copy_d5efe2e477e89b(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d5efe2e477e89b(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d5efe2e477e89b(previous, value):
+    return value
+
+def _equal_d5efe2e477e89b(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_6bc599af017f6e():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_93ed2c8174._empty_0
+
+def _copy_6bc599af017f6e(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_6bc599af017f6e(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_6bc599af017f6e(previous, value):
+    return value
+
+def _equal_6bc599af017f6e(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_ff2d5b4cdada2c():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_16abe5c319._empty_0
+
+def _copy_ff2d5b4cdada2c(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_ff2d5b4cdada2c(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_ff2d5b4cdada2c(previous, value):
+    return value
+
+def _equal_ff2d5b4cdada2c(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_8dbf7db240d221():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_6bf0ef037e._empty_0
+
+def _copy_8dbf7db240d221(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_8dbf7db240d221(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_8dbf7db240d221(previous, value):
+    return value
+
+def _equal_8dbf7db240d221(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_9cffac455034f9():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_dd0bc6cf95._empty_0
+
+def _copy_9cffac455034f9(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_9cffac455034f9(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_9cffac455034f9(previous, value):
+    return value
+
+def _equal_9cffac455034f9(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_8d71ab561727f3():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_bbb7fd4160._empty_0
+
+def _copy_8d71ab561727f3(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_8d71ab561727f3(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_8d71ab561727f3(previous, value):
+    return value
+
+def _equal_8d71ab561727f3(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_e9a4ef29ded19e():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_88267c3875._empty_0
+
+def _copy_e9a4ef29ded19e(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_e9a4ef29ded19e(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_e9a4ef29ded19e(previous, value):
+    return value
+
+def _equal_e9a4ef29ded19e(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_dbdd3c85cf0a78():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_950f830945._empty_0
+
+def _copy_dbdd3c85cf0a78(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_dbdd3c85cf0a78(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_dbdd3c85cf0a78(previous, value):
+    return value
+
+def _equal_dbdd3c85cf0a78(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_1eba385a045fdf():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_9f65d944f1._empty_0
+
+def _copy_1eba385a045fdf(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_1eba385a045fdf(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_1eba385a045fdf(previous, value):
+    return value
+
+def _equal_1eba385a045fdf(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_0c382aee642db3():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_b3d6b664e7._empty_0
+
+def _copy_0c382aee642db3(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_0c382aee642db3(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_0c382aee642db3(previous, value):
+    return value
+
+def _equal_0c382aee642db3(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_92e37c0a4ac228():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_ae4af6e50d._empty_0
+
+def _copy_92e37c0a4ac228(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_92e37c0a4ac228(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_92e37c0a4ac228(previous, value):
+    return value
+
+def _equal_92e37c0a4ac228(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_a5cc0c948a9c13():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_7c8c27f8c4._empty_0
+
+def _copy_a5cc0c948a9c13(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_a5cc0c948a9c13(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_a5cc0c948a9c13(previous, value):
+    return value
+
+def _equal_a5cc0c948a9c13(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_a528a9906d8e7c():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_9b1f215243._empty_0
+
+def _copy_a528a9906d8e7c(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_a528a9906d8e7c(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_a528a9906d8e7c(previous, value):
+    return value
+
+def _equal_a528a9906d8e7c(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_2eeee5aa77dc02():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_2335cf589e._empty_0
+
+def _copy_2eeee5aa77dc02(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_2eeee5aa77dc02(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_2eeee5aa77dc02(previous, value):
+    return value
+
+def _equal_2eeee5aa77dc02(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_393e5d68567f92():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_423ffa1bf7._empty_0
+
+def _copy_393e5d68567f92(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_393e5d68567f92(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_393e5d68567f92(previous, value):
+    return value
+
+def _equal_393e5d68567f92(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_b66a9222f7b068():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_0a870f6b80._empty_0
+
+def _copy_b66a9222f7b068(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_b66a9222f7b068(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_b66a9222f7b068(previous, value):
+    return value
+
+def _equal_b66a9222f7b068(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_fe026b7756235d():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_7149bff69d._empty_0
+
+def _copy_fe026b7756235d(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_fe026b7756235d(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_fe026b7756235d(previous, value):
+    return value
+
+def _equal_fe026b7756235d(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_3ecf7d596c163c():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_d34e24d789._empty_0
+
+def _copy_3ecf7d596c163c(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_3ecf7d596c163c(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_3ecf7d596c163c(previous, value):
+    return value
+
+def _equal_3ecf7d596c163c(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_e07a03d91a888b():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_66264ae84b._empty_0
+
+def _copy_e07a03d91a888b(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_e07a03d91a888b(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_e07a03d91a888b(previous, value):
+    return value
+
+def _equal_e07a03d91a888b(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_7f0da228da39c7():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_457647627d._empty_0
+
+def _copy_7f0da228da39c7(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_7f0da228da39c7(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_7f0da228da39c7(previous, value):
+    return value
+
+def _equal_7f0da228da39c7(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_9ccf444809e404():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_bfe53fa708._empty_0
+
+def _copy_9ccf444809e404(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_9ccf444809e404(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_9ccf444809e404(previous, value):
+    return value
+
+def _equal_9ccf444809e404(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_b3eeee5ed72bfc():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_6c89723576._empty_0
+
+def _copy_b3eeee5ed72bfc(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_b3eeee5ed72bfc(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_b3eeee5ed72bfc(previous, value):
+    return value
+
+def _equal_b3eeee5ed72bfc(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_c7135d7d5be05c():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_76230febe7._empty_0
+
+def _copy_c7135d7d5be05c(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_c7135d7d5be05c(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_c7135d7d5be05c(previous, value):
+    return value
+
+def _equal_c7135d7d5be05c(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d6d2d33961a0bc():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_41fd9b68ce._empty_0
+
+def _copy_d6d2d33961a0bc(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d6d2d33961a0bc(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d6d2d33961a0bc(previous, value):
+    return value
+
+def _equal_d6d2d33961a0bc(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_769f5a0b1d478e():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_30894165c0._empty_0
+
+def _copy_769f5a0b1d478e(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_769f5a0b1d478e(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_769f5a0b1d478e(previous, value):
+    return value
+
+def _equal_769f5a0b1d478e(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_e605f5171c78a2():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_8333a751e6._empty_0
+
+def _copy_e605f5171c78a2(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_e605f5171c78a2(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_e605f5171c78a2(previous, value):
+    return value
+
+def _equal_e605f5171c78a2(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_010ccac9de9813():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_f464b6ace9._empty_0
+
+def _copy_010ccac9de9813(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_010ccac9de9813(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_010ccac9de9813(previous, value):
+    return value
+
+def _equal_010ccac9de9813(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_338ef0ad48a2a9():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_6ee9fd0734._empty_0
+
+def _copy_338ef0ad48a2a9(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_338ef0ad48a2a9(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_338ef0ad48a2a9(previous, value):
+    return value
+
+def _equal_338ef0ad48a2a9(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_065b7b6ebe6187():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_10b63e8692._empty_0
+
+def _copy_065b7b6ebe6187(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_065b7b6ebe6187(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_065b7b6ebe6187(previous, value):
+    return value
+
+def _equal_065b7b6ebe6187(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_6b5c4d39afdce1():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_61f68ee577._empty_0
+
+def _copy_6b5c4d39afdce1(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_6b5c4d39afdce1(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_6b5c4d39afdce1(previous, value):
+    return value
+
+def _equal_6b5c4d39afdce1(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_bc1b299b0ccace():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_41d91a402f._empty_0
+
+def _copy_bc1b299b0ccace(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_bc1b299b0ccace(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_bc1b299b0ccace(previous, value):
+    return value
+
+def _equal_bc1b299b0ccace(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_8a438c173a4f5e():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_a7a3b5c749._empty_0
+
+def _copy_8a438c173a4f5e(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_8a438c173a4f5e(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_8a438c173a4f5e(previous, value):
+    return value
+
+def _equal_8a438c173a4f5e(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_1a7fbfc6110188():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_16e19341b5._empty_0
+
+def _copy_1a7fbfc6110188(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_1a7fbfc6110188(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_1a7fbfc6110188(previous, value):
+    return value
+
+def _equal_1a7fbfc6110188(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_ac75ccd88e29ab():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_e83002c4fc._empty_0
+
+def _copy_ac75ccd88e29ab(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_ac75ccd88e29ab(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_ac75ccd88e29ab(previous, value):
+    return value
+
+def _equal_ac75ccd88e29ab(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_faa00a7be60896():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_22fb0ec266._empty_0
+
+def _copy_faa00a7be60896(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_faa00a7be60896(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_faa00a7be60896(previous, value):
+    return value
+
+def _equal_faa00a7be60896(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_4ce73e13301b0c():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_42e016acbd._empty_0
+
+def _copy_4ce73e13301b0c(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_4ce73e13301b0c(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_4ce73e13301b0c(previous, value):
+    return value
+
+def _equal_4ce73e13301b0c(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_3a57e44bb8dcaf():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_499af5f6a9._empty_0
+
+def _copy_3a57e44bb8dcaf(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_3a57e44bb8dcaf(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_3a57e44bb8dcaf(previous, value):
+    return value
+
+def _equal_3a57e44bb8dcaf(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_dc82296773e4d1():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_797a75aefc._empty_0
+
+def _copy_dc82296773e4d1(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_dc82296773e4d1(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_dc82296773e4d1(previous, value):
+    return value
+
+def _equal_dc82296773e4d1(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_a363fbf2a86ce7():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_002380dd53._empty_0
+
+def _copy_a363fbf2a86ce7(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_a363fbf2a86ce7(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_a363fbf2a86ce7(previous, value):
+    return value
+
+def _equal_a363fbf2a86ce7(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d484d5016ebbe8():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_f46b5e3fab._empty_0
+
+def _copy_d484d5016ebbe8(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d484d5016ebbe8(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d484d5016ebbe8(previous, value):
+    return value
+
+def _equal_d484d5016ebbe8(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_613a97a71f15f1():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_9693c55448._empty_0
+
+def _copy_613a97a71f15f1(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_613a97a71f15f1(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_613a97a71f15f1(previous, value):
+    return value
+
+def _equal_613a97a71f15f1(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_c75f19318de690():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_57c2502aae._empty_0
+
+def _copy_c75f19318de690(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_c75f19318de690(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_c75f19318de690(previous, value):
+    return value
+
+def _equal_c75f19318de690(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_7af74dc6ad8dee():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_04afed59b1._empty_0
+
+def _copy_7af74dc6ad8dee(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_7af74dc6ad8dee(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_7af74dc6ad8dee(previous, value):
+    return value
+
+def _equal_7af74dc6ad8dee(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_ad8295e72fa924():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_7c1a9c185b._empty_0
+
+def _copy_ad8295e72fa924(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_ad8295e72fa924(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_ad8295e72fa924(previous, value):
+    return value
+
+def _equal_ad8295e72fa924(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_96cd4778e27a42():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_1e12b97421._empty_0
+
+def _copy_96cd4778e27a42(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_96cd4778e27a42(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_96cd4778e27a42(previous, value):
+    return value
+
+def _equal_96cd4778e27a42(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_212d7b8c2104d1():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_569d38a9af._empty_0
+
+def _copy_212d7b8c2104d1(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_212d7b8c2104d1(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_212d7b8c2104d1(previous, value):
+    return value
+
+def _equal_212d7b8c2104d1(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_bda17048257f98():
+    return unit_cffcc7664ef6.Type_chunk_react_dom_client_mjs_t2p_switch_br_5700b1997f._empty_0
+
+def _copy_bda17048257f98(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_bda17048257f98(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_bda17048257f98(previous, value):
+    return value
+
+def _equal_bda17048257f98(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_5be2cea38c4e3b():
+    return unit_6619a2e7c76d.Type_chunk_react_mjs_t2p_switch_break_3662____35eff4e9f2._empty_0
+
+def _copy_5be2cea38c4e3b(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_5be2cea38c4e3b(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_5be2cea38c4e3b(previous, value):
+    return value
+
+def _equal_5be2cea38c4e3b(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_acd1f9b4417856():
+    return unit_6619a2e7c76d.Type_chunk_react_mjs_t2p_switch_break_3769____11c90f11ae._empty_0
+
+def _copy_acd1f9b4417856(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_acd1f9b4417856(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_acd1f9b4417856(previous, value):
+    return value
+
+def _equal_acd1f9b4417856(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_d50a020dd75706():
+    return unit_6619a2e7c76d.Type_chunk_react_mjs_t2p_switch_break_4412____497e201168._empty_0
+
+def _copy_d50a020dd75706(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_d50a020dd75706(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_d50a020dd75706(previous, value):
+    return value
+
+def _equal_d50a020dd75706(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_837cd862a89d75():
+    return unit_6619a2e7c76d.Type_chunk_react_mjs_t2p_switch_break_4501____a8cc7bc404._empty_0
+
+def _copy_837cd862a89d75(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_837cd862a89d75(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_837cd862a89d75(previous, value):
+    return value
+
+def _equal_837cd862a89d75(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_c51e097e451142():
+    return unit_7c31b37bd0b6.Type_resource_0_mjs_t2p_switch_break_11440____bae857f2a8._empty_0
+
+def _copy_c51e097e451142(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_c51e097e451142(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_c51e097e451142(previous, value):
+    return value
+
+def _equal_c51e097e451142(left, right):
+    if left.tag != right.tag:
+        return False
+    if left.tag == 0:
+        return True
+    raise RuntimeError('invalid enumeration tag')
+
+def _zero_708b8efc9acf78():
+    return unit_7c31b37bd0b6.Type_resource_0_mjs_t2p_switch_break_55000____47f6b78f5d._empty_0
+
+def _copy_708b8efc9acf78(value, deep=False):
+    if not deep:
+        return value
+    if value.tag == 0:
+        return value
+    raise RuntimeError('invalid enumeration tag')
+
+def _read_tag_708b8efc9acf78(value, operands):
+    tag = value.tag
+    if tag < 0 or tag >= 1:
+        raise RuntimeError('invalid enumeration tag')
+    if type(value._payload) is tuple:
+        if operands is not None and (0,)[tag]:
+            operands.append(value._payload)
+        return tag
+    count = (0,)[tag]
+    if count == 1:
+        payload = value.cells[0].get()
+        if operands is not None and (0,)[tag]:
+            operands.append(payload)
+    elif count:
+        mask = (0,)[tag] if operands is not None else 0
+        held = []
+        for i in range(count):
+            payload = value.cells[i].get()
+            if (mask >> i) & 1:
+                held.append(payload)
+        if held:
+            operands.extend(held)
+    return tag
+
+def _store_708b8efc9acf78(previous, value):
+    return value
+
+def _equal_708b8efc9acf78(left, right):
     if left.tag != right.tag:
         return False
     if left.tag == 0:

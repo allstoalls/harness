@@ -33,12 +33,13 @@ python3.15 -I tools/build_direct_preview.py --workspace --out "build/Harness Wor
 open "build/Harness Workspace.app"
 ```
 
-The browser entry runs the original module loader queue, bootstrap bundle
-and boot graph. It loads the CSS and fonts from the original web build.
-The current profile contains a subset of the upstream plugins. The native
-window displays the loading page while the application waits for the UI
-renderer. This preview has no credential service or interactive conversation.
-Keep real credentials out of the preview.
+The browser entry runs the original module loader, application bundle and
+six React provider chunks. The first frame shows the upstream loading page
+with the CSS and fonts from the web build. The current plugin set reaches
+the UI renderer but lacks a layout registered in the `root` slot. The
+command exits with an error when React reads the diagnostic stack. The
+preview has no credential service or interactive conversation. Keep real
+credentials out of the preview.
 
 ## Try the welcome renderer
 

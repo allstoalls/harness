@@ -4639,17 +4639,23 @@ def fn_apps_web_src_main_ts_t2p_module_referenc_e08ab2a848(state):
 _linked_fn_apps_web_src_main_ts__initialization_____1a51b694f5 = False
 def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
     "Generated function: fn_apps_web_src_main_ts__initialization_____1a51b694f5"
-    global _linked_fn_apps_web_src_main_ts__initialization_____1a51b694f5, unit_5874ec16c5f1, unit_5f1acd6a945c, unit_7632f6a8b5c5, unit_91049fe1db08, unit_a129759e5133, unit_b534c5afe96c, unit_d8d0bbb06088, unit_fa6768f26563, unit_fb9171952b47
+    global _linked_fn_apps_web_src_main_ts__initialization_____1a51b694f5, unit_2224c8218ad9, unit_5874ec16c5f1, unit_5f1acd6a945c, unit_7632f6a8b5c5, unit_8dcae54a4582, unit_91049fe1db08, unit_93f291315193, unit_9d44f8c88401, unit_a129759e5133, unit_a3318a38934e, unit_b534c5afe96c, unit_d8d0bbb06088, unit_fa6768f26563, unit_fb9171952b47, unit_ff6c52e2c129
     if not _linked_fn_apps_web_src_main_ts__initialization_____1a51b694f5:
+        from harness._translated.units.apps.web.bootstrap import chunk_react_54f301d2cb as unit_2224c8218ad9
         from harness._translated.units.apps.web.assets import author_sheet as unit_5874ec16c5f1
         from pcc_js.runtime.units.runtime_source import module_exports_bf3d6de1a5 as unit_5f1acd6a945c
         from harness._translated.units.apps.web.bootstrap import boot_1_script_src_3ee88ba89b as unit_7632f6a8b5c5
+        from harness._translated.units.apps.web.bootstrap import chunk_rolldown_runtime_0d2841b8bd as unit_8dcae54a4582
         from harness._translated.units.apps.web.bootstrap import boot_0_script_4a730e9bb1 as unit_91049fe1db08
+        from harness._translated.units.apps.web.bootstrap import chunk_react_dom_client_9b75e67564 as unit_93f291315193
+        from harness._translated.units.apps.web.bootstrap import chunk_react_jsx_runtime_7b4a276978 as unit_9d44f8c88401
         from harness._translated.units.apps.web.bootstrap import resource_0_db51a99638 as unit_a129759e5133
+        from harness._translated.units.apps.web.bootstrap import chunk_react_dom_dc2549af8c as unit_a3318a38934e
         from pcc_electron.runtime.units.runtime_source import browser_program_c8805f8a6d as unit_b534c5afe96c
         from pcc_node_runtime.runtime.units.runtime_source import node_module_location_1bca433dce as unit_d8d0bbb06088
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         from harness._translated.units.apps.web.bootstrap import boot_2_global_5cd367c43e as unit_fb9171952b47
+        from harness._translated.units.apps.web.bootstrap import chunk_react_virtual_5c519111aa as unit_ff6c52e2c129
         _linked_fn_apps_web_src_main_ts__initialization_____1a51b694f5 = True
     with state._heap.frame(state, ()) as _roots:
         _stmt_stack = _roots.operands
@@ -4817,7 +4823,7 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_40)
                 value_41 = _Cell(value_40)
                 _stmt_stack[-1].append(value_41)
-                value_42 = _Cell("plugins/??@deepseek-ai/dsh-client-script-realm/client.js,@deepseek-ai/dsh-client-script-realm-iframe/client.js,@deepseek-ai/dsh-client-ui-slots/client.js&rev=faeabc4485ff")
+                value_42 = _Cell("plugins/??@deepseek-ai/dsh-client-script-realm/client.js,@deepseek-ai/dsh-client-script-realm-iframe/client.js,@deepseek-ai/dsh-client-ui-react/client.js,@deepseek-ai/dsh-client-ui-slots/client.js,@deepseek-ai/dsh-client-ui-renderer/client.js&rev=34c08b549f84")
                 _stmt_stack[-1].append(value_42)
                 value_43 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_39, value_41, value_42)
             except (_Return, _Thrown) as _stmt_error:
@@ -4836,11 +4842,149 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_44)
                 value_45 = _Cell(value_44)
                 _stmt_stack[-1].append(value_45)
-                value_46 = unit_5874ec16c5f1.fn_t2p_css_data_3f79458da7c85d8b80517db247f_60d8f44222(state)
+                value_46 = state.global_chunk_react_dom_client_mjs_t2p_module_re_9500d5cf32.get()
                 _stmt_stack[-1].append(value_46)
                 value_47 = _Cell(value_46)
                 _stmt_stack[-1].append(value_47)
-                value_48 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddAu_6d89210e07(state, value_45, value_47)
+                value_48 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react-dom-client.js?rev=7b3dd9454bef")
+                _stmt_stack[-1].append(value_48)
+                value_49 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_45, value_47, value_48)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_50 = state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7.get()
+                _stmt_stack[-1].append(value_50)
+                value_51 = _Cell(value_50)
+                _stmt_stack[-1].append(value_51)
+                value_52 = state.global_chunk_react_dom_mjs_t2p_module_record____3258dc0eec.get()
+                _stmt_stack[-1].append(value_52)
+                value_53 = _Cell(value_52)
+                _stmt_stack[-1].append(value_53)
+                value_54 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react-dom.js?rev=7b3dd9454bef")
+                _stmt_stack[-1].append(value_54)
+                value_55 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_51, value_53, value_54)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_56 = state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7.get()
+                _stmt_stack[-1].append(value_56)
+                value_57 = _Cell(value_56)
+                _stmt_stack[-1].append(value_57)
+                value_58 = state.global_chunk_react_jsx_runtime_mjs_t2p_module_r_fc30033395.get()
+                _stmt_stack[-1].append(value_58)
+                value_59 = _Cell(value_58)
+                _stmt_stack[-1].append(value_59)
+                value_60 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react-jsx-runtime.js?rev=7b3dd9454bef")
+                _stmt_stack[-1].append(value_60)
+                value_61 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_57, value_59, value_60)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_62 = state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7.get()
+                _stmt_stack[-1].append(value_62)
+                value_63 = _Cell(value_62)
+                _stmt_stack[-1].append(value_63)
+                value_64 = state.global_chunk_react_virtual_mjs_t2p_module_recor_3eebd3e669.get()
+                _stmt_stack[-1].append(value_64)
+                value_65 = _Cell(value_64)
+                _stmt_stack[-1].append(value_65)
+                value_66 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react-virtual.js?rev=7b3dd9454bef")
+                _stmt_stack[-1].append(value_66)
+                value_67 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_63, value_65, value_66)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_68 = state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7.get()
+                _stmt_stack[-1].append(value_68)
+                value_69 = _Cell(value_68)
+                _stmt_stack[-1].append(value_69)
+                value_70 = state.global_chunk_react_mjs_t2p_module_record____d611a4b3b8.get()
+                _stmt_stack[-1].append(value_70)
+                value_71 = _Cell(value_70)
+                _stmt_stack[-1].append(value_71)
+                value_72 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react.js?rev=7b3dd9454bef")
+                _stmt_stack[-1].append(value_72)
+                value_73 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_69, value_71, value_72)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_74 = state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7.get()
+                _stmt_stack[-1].append(value_74)
+                value_75 = _Cell(value_74)
+                _stmt_stack[-1].append(value_75)
+                value_76 = state.global_chunk_rolldown_runtime_mjs_t2p_module_re_6a8e582557.get()
+                _stmt_stack[-1].append(value_76)
+                value_77 = _Cell(value_76)
+                _stmt_stack[-1].append(value_77)
+                value_78 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.rolldown-runtime.js?rev=7b3dd9454bef")
+                _stmt_stack[-1].append(value_78)
+                value_79 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_75, value_77, value_78)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_80 = state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7.get()
+                _stmt_stack[-1].append(value_80)
+                value_81 = _Cell(value_80)
+                _stmt_stack[-1].append(value_81)
+                value_82 = unit_5874ec16c5f1.fn_t2p_css_data_3f79458da7c85d8b80517db247f_60d8f44222(state)
+                _stmt_stack[-1].append(value_82)
+                value_83 = _Cell(value_82)
+                _stmt_stack[-1].append(value_83)
+                value_84 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddAu_6d89210e07(state, value_81, value_83)
             except (_Return, _Thrown) as _stmt_error:
                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                     _stmt_stack[-2].append(_stmt_error.value)
