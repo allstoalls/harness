@@ -1,7 +1,8 @@
 """Model provider registry, deterministic provider, and DeepSeek SSE adapter.
 
-``LocalEngineProvider`` is the local route: an OpenAI-compatible engine on
-loopback, such as pcc-llm's engine process. Its failures are typed
+The in-process route lives in ``direct_engine``. ``LocalEngineProvider``
+adapts a separately launched OpenAI-compatible engine on loopback.
+Both report typed
 ``ModelRouteError``s whose ``code`` the agent and the UI read:
 
 - ``model-unavailable``: the engine is stopped, unreachable, lost during a
@@ -552,25 +553,34 @@ class LocalEngineProvider:
         return result
 
     def _accept(self, payloads, chunks, engine: EngineLimits) -> bool:
-        i = 0
-        while i < len(payloads):
-            payload = payloads[i]
-            if payload == "[DONE]":
-                return True
-            try:
-                record = json.loads(payload)
-            except json.JSONDecodeError as error:
-                raise _protocol_error("an event is not JSON: " + str(error)) from None
-            if isinstance(record, dict) and record.get("system_fingerprint") != engine.fingerprint:
+        try:
+            return accept_engine_events(payloads, chunks, engine)
+        except ModelRouteError as exc:
+            if exc.code == "engine-changed":
                 self.limits = None
-                raise ModelRouteError(
-                    "engine-changed",
-                    "the response names engine " + str(record.get("system_fingerprint"))
-                    + ", not " + engine.fingerprint,
-                )
-            decode_deepseek_payload(payload, chunks)
-            i += 1
-        return False
+            raise
+
+
+def accept_engine_events(payloads, chunks, engine: EngineLimits) -> bool:
+    """Validate the producing engine before publishing each event."""
+    i = 0
+    while i < len(payloads):
+        payload = payloads[i]
+        if payload == "[DONE]":
+            return True
+        try:
+            record = json.loads(payload)
+        except json.JSONDecodeError as error:
+            raise _protocol_error("an event is not JSON: " + str(error)) from None
+        if isinstance(record, dict) and record.get("system_fingerprint") != engine.fingerprint:
+            raise ModelRouteError(
+                "engine-changed",
+                "the response names engine " + str(record.get("system_fingerprint"))
+                + ", not " + engine.fingerprint,
+            )
+        decode_deepseek_payload(payload, chunks)
+        i += 1
+    return False
 
 
 class SseDecoder:

@@ -116,6 +116,19 @@ class HarnessRuntime:
         scope.provide("credentials", self.credentials)
         scope.provide("planMode", self.plan)
 
+    def select_model(self, provider: str, model: str) -> None:
+        """Select one registered route for subsequent turns and tool steps."""
+        if self.session.active_turn:
+            raise RuntimeError("cannot switch models during an active turn")
+        if not model:
+            raise ValueError("model id must not be empty")
+        selected = self.models.resolve(provider)
+        if getattr(selected, "model", model) != model:
+            raise ValueError("the provider does not serve the selected model")
+        self.settings.update("harness", {"provider": provider, "model": model})
+        self.config.provider = provider
+        self.config.model = model
+
     def configure_home(self, home: str, identity_generator=None) -> None:
         """Bind durable identity and session services to one Harness home."""
         if home == "":
