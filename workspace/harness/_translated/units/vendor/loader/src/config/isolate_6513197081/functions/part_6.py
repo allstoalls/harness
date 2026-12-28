@@ -8,12 +8,12 @@ from harness._translated import _values as _storage
 _linked_fn_vendor_loader_src_config_isolate_ts_t2p__85af915c1b = False
 def fn_vendor_loader_src_config_isolate_ts_t2p__85af915c1b(state, local_t2p_l480_3616a0eccc_0, local_t2p_l481_b96326ab50_1, local_t2p_l482_951451dd01_2, local_t2p_l483_22f2ebc3d5_3) -> None:
     "Generated function: fn_vendor_loader_src_config_isolate_ts_t2p__85af915c1b"
-    global _linked_fn_vendor_loader_src_config_isolate_ts_t2p__85af915c1b, unit_0855831083a6, unit_3d0c4d3b503e, unit_85a185a4b744, unit_a28d0c353178
+    global _linked_fn_vendor_loader_src_config_isolate_ts_t2p__85af915c1b, unit_0855831083a6, unit_85a185a4b744, unit_a28d0c353178, unit_f3e69b8f1871
     if not _linked_fn_vendor_loader_src_config_isolate_ts_t2p__85af915c1b:
         from harness._translated.units.vendor.loader.src.config.isolate_6513197081.functions import part_2 as unit_0855831083a6
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
         from harness._translated.units.vendor.loader.src.config.isolate_6513197081.functions import part_a as unit_85a185a4b744
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         _linked_fn_vendor_loader_src_config_isolate_ts_t2p__85af915c1b = True
     with state._heap.frame(state, (local_t2p_l480_3616a0eccc_0, local_t2p_l481_b96326ab50_1, local_t2p_l482_951451dd01_2, local_t2p_l483_22f2ebc3d5_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -29,7 +29,7 @@ def fn_vendor_loader_src_config_isolate_ts_t2p__85af915c1b(state, local_t2p_l480
                 _stmt_stack[-1].append(value_7)
                 value_8 = _Cell(value_7)
                 _stmt_stack[-1].append(value_8)
-                value_9 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsTruthy_130186____bef2a6bc9a(state, value_8)
+                value_9 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsTruthy_132505____4388c84336(state, value_8)
                 if value_9:
                     _stmt_stack.append([])
                     try:

@@ -280,7 +280,7 @@ def fn_apps_web_src_node_module_stub_ts_t2p_fn__8b52fedac0(state, local_t2p_l4_6
                     value_14 = value_13
                 value_15 = _Cell(value_14)
                 _stmt_stack[-1].append(value_15)
-                value_16 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsConstruct_91680____a04349c6c5(state, value_7, value_15)
+                value_16 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsConstruct_91828____d6f788bcf1(state, value_7, value_15)
                 _stmt_stack[-1].append(value_16)
                 raise _Thrown("_exception_1aae260824799b", value_16, True)
             except (_Return, _Thrown) as _stmt_error:

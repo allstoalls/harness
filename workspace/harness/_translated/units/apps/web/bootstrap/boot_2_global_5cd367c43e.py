@@ -8,12 +8,12 @@ from harness._translated import _values as _storage
 _linked_fn_boot_2_global_mjs_t2p_top_0____a923f6238e = False
 def fn_boot_2_global_mjs_t2p_top_0____a923f6238e(state) -> None:
     "Generated function: fn_boot_2_global_mjs_t2p_top_0____a923f6238e"
-    global _linked_fn_boot_2_global_mjs_t2p_top_0____a923f6238e, unit_51fda80c043a, unit_73e301235121, unit_9cf40e83cb9a, unit_ac2a4879f67a, unit_d79bc5f7d0bd, unit_f3e69b8f1871
+    global _linked_fn_boot_2_global_mjs_t2p_top_0____a923f6238e, unit_232313f05355, unit_8bbb157562b1, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_d79bc5f7d0bd, unit_f3e69b8f1871
     if not _linked_fn_boot_2_global_mjs_t2p_top_0____a923f6238e:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_7 as unit_73e301235121
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         _linked_fn_boot_2_global_mjs_t2p_top_0____a923f6238e = True
@@ -88,7 +88,7 @@ def fn_boot_2_global_mjs_t2p_top_0____a923f6238e(state) -> None:
                                     _stmt_stack[-1].append(value_15)
                                     value_16 = _Cell(value_15)
                                     _stmt_stack[-1].append(value_16)
-                                    value_17 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsPreparePropertyKey_1225_dd1818e9d9(state, value_13, value_16)
+                                    value_17 = unit_232313f05355.fn_t2p_rt_core_ts_jsPreparePropertyKey_1248_21bd0ffc7e(state, value_13, value_16)
                                     _stmt_stack[-1].append(value_17)
                                     local_t2p_l4_683efe3e44_17 = value_17
                                     _roots.scopes[-1].append(local_t2p_l4_683efe3e44_17)
@@ -135,7 +135,7 @@ def fn_boot_2_global_mjs_t2p_top_0____a923f6238e(state) -> None:
                                 _stmt_stack[-1].append(value_30)
                                 with _roots.heap.scope_context:
                                     try:
-                                        value_31 = "{\"rev\":\"1934620cbb53\",\"release\":{\"version\":\"0.3.0-rc.2\"},\"entries\":[{\"id\":\"@deepseek-ai/dsh-client-modules\",\"url\":\"plugins/??@deepseek-ai/dsh-client-modules/client.js&rev=02ea0a17647e\",\"rev\":\"02ea0a17647e\",\"inject\":[],\"immediately\":true},{\"id\":\"@deepseek-ai/dsh-client-script-realm\",\"url\":\"plugins/??@deepseek-ai/dsh-client-script-realm/client.js&rev=77e997a8d65e\",\"rev\":\"77e997a8d65e\"},{\"id\":\"@deepseek-ai/dsh-client-script-realm-iframe\",\"url\":\"plugins/??@deepseek-ai/dsh-client-script-realm-iframe/client.js&rev=5e4a8df23c66\",\"rev\":\"5e4a8df23c66\",\"external\":[\"@deepseek-ai/dsh-client-script-realm/client\"]},{\"id\":\"@deepseek-ai/dsh-client-ui-react\",\"url\":\"plugins/??@deepseek-ai/dsh-client-ui-react/client.js&rev=7b3dd9454bef\",\"rev\":\"7b3dd9454bef\",\"immediately\":true},{\"id\":\"@deepseek-ai/dsh-client-ui-slots\",\"url\":\"plugins/??@deepseek-ai/dsh-client-ui-slots/client.js&rev=e1b402f6942b\",\"rev\":\"e1b402f6942b\",\"inject\":[],\"immediately\":true},{\"id\":\"@deepseek-ai/dsh-client-ui-renderer\",\"url\":\"plugins/??@deepseek-ai/dsh-client-ui-renderer/client.js&rev=adb76a6db16c\",\"rev\":\"adb76a6db16c\",\"inject\":[\"@deepseek-ai/dsh-client-modules\"],\"immediately\":true}],\"batches\":[{\"phase\":\"bootstrap\",\"url\":\"plugins/??@deepseek-ai/dsh-client-modules/client.js&rev=8a8e89127704\",\"rev\":\"8a8e89127704\",\"entries\":[\"@deepseek-ai/dsh-client-modules\"]},{\"phase\":\"application\",\"url\":\"plugins/??@deepseek-ai/dsh-client-script-realm/client.js,@deepseek-ai/dsh-client-script-realm-iframe/client.js,@deepseek-ai/dsh-client-ui-react/client.js,@deepseek-ai/dsh-client-ui-slots/client.js,@deepseek-ai/dsh-client-ui-renderer/client.js&rev=34c08b549f84\",\"rev\":\"34c08b549f84\",\"entries\":[\"@deepseek-ai/dsh-client-script-realm\",\"@deepseek-ai/dsh-client-script-realm-iframe\",\"@deepseek-ai/dsh-client-ui-react\",\"@deepseek-ai/dsh-client-ui-slots\",\"@deepseek-ai/dsh-client-ui-renderer\"]}]}"
+                                        value_31 = "{\"rev\":\"dc15700f8544\",\"release\":{\"version\":\"0.3.0-rc.2\"},\"entries\":[{\"id\":\"@deepseek-ai/dsh-client-modules\",\"url\":\"plugins/??@deepseek-ai/dsh-client-modules/client.js&rev=432f0c05a570\",\"rev\":\"432f0c05a570\",\"inject\":[],\"immediately\":true},{\"id\":\"@deepseek-ai/dsh-client-script-realm\",\"url\":\"plugins/??@deepseek-ai/dsh-client-script-realm/client.js&rev=c2acf8e72c47\",\"rev\":\"c2acf8e72c47\"},{\"id\":\"@deepseek-ai/dsh-client-script-realm-iframe\",\"url\":\"plugins/??@deepseek-ai/dsh-client-script-realm-iframe/client.js&rev=df4f935a2a14\",\"rev\":\"df4f935a2a14\",\"external\":[\"@deepseek-ai/dsh-client-script-realm/client\"]},{\"id\":\"@deepseek-ai/dsh-client-ui-layout\",\"url\":\"plugins/??@deepseek-ai/dsh-client-ui-layout/client.js&rev=885f370f23b9\",\"rev\":\"885f370f23b9\",\"inject\":[\"@deepseek-ai/dsh-client-locale\",\"@deepseek-ai/dsh-client-ui-renderer\",\"@deepseek-ai/dsh-client-ui-session\",\"@deepseek-ai/dsh-client-ui-theme\",\"@deepseek-ai/dsh-client-shortcuts\"]},{\"id\":\"@deepseek-ai/dsh-client-ui-react\",\"url\":\"plugins/??@deepseek-ai/dsh-client-ui-react/client.js&rev=4c5398d6298f\",\"rev\":\"4c5398d6298f\",\"immediately\":true},{\"id\":\"@deepseek-ai/dsh-client-ui-slots\",\"url\":\"plugins/??@deepseek-ai/dsh-client-ui-slots/client.js&rev=43a7efc74f47\",\"rev\":\"43a7efc74f47\",\"inject\":[],\"immediately\":true},{\"id\":\"@deepseek-ai/dsh-client-ui-renderer\",\"url\":\"plugins/??@deepseek-ai/dsh-client-ui-renderer/client.js&rev=254326aacfe2\",\"rev\":\"254326aacfe2\",\"inject\":[\"@deepseek-ai/dsh-client-modules\"],\"immediately\":true}],\"batches\":[{\"phase\":\"bootstrap\",\"url\":\"plugins/??@deepseek-ai/dsh-client-modules/client.js&rev=f40ffbdb89b3\",\"rev\":\"f40ffbdb89b3\",\"entries\":[\"@deepseek-ai/dsh-client-modules\"]},{\"phase\":\"application\",\"url\":\"plugins/??@deepseek-ai/dsh-client-script-realm/client.js,@deepseek-ai/dsh-client-script-realm-iframe/client.js,@deepseek-ai/dsh-client-ui-layout/client.js,@deepseek-ai/dsh-client-ui-react/client.js,@deepseek-ai/dsh-client-ui-slots/client.js,@deepseek-ai/dsh-client-ui-renderer/client.js&rev=2d498f4ecff4\",\"rev\":\"2d498f4ecff4\",\"entries\":[\"@deepseek-ai/dsh-client-script-realm\",\"@deepseek-ai/dsh-client-script-realm-iframe\",\"@deepseek-ai/dsh-client-ui-layout\",\"@deepseek-ai/dsh-client-ui-react\",\"@deepseek-ai/dsh-client-ui-slots\",\"@deepseek-ai/dsh-client-ui-renderer\"]}]}"
                                         value_32 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_877____a1ad7b7e93(4, (value_31,))
                                         value_33 = _Cell(value_32)
                                         value_34 = _Vector([value_33], 1)
@@ -149,7 +149,7 @@ def fn_boot_2_global_mjs_t2p_top_0____a923f6238e(state) -> None:
                                     value_37 = value_36
                                 value_38 = _Cell(value_37)
                                 _stmt_stack[-1].append(value_38)
-                                value_39 = unit_73e301235121.fn_t2p_rt_core_ts_jsCallPropertyMember_1265_009f422039(state, value_26, value_28, value_30, value_38)
+                                value_39 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsCallPropertyMember_1288_4bc2357a5f(state, value_26, value_28, value_30, value_38)
                                 _stmt_stack[-1].append(value_39)
                                 value_40 = value_39
                             local_t2p_l7_cf2c831fd4_40 = value_40
@@ -177,7 +177,7 @@ def fn_boot_2_global_mjs_t2p_top_0____a923f6238e(state) -> None:
                             _stmt_stack[-1].append(value_47)
                             value_48 = _Cell(True)
                             _stmt_stack[-1].append(value_48)
-                            value_49 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsSetKeyMode_340855____b3916c04c8(state, value_43, value_45, value_47, value_48)
+                            value_49 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsSetKeyMode_343174____3c1e598593(state, value_43, value_45, value_47, value_48)
                         except (_Return, _Thrown) as _stmt_error:
                             if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                 _stmt_stack[-2].append(_stmt_error.value)

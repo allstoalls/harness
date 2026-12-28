@@ -55,10 +55,10 @@ def fn_vendor_loader_src_config_group_ts_t2p_me_b908c1c24c(state, local_t2p_l19_
 _linked_fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e = False
 def fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e(state, local_t2p_l38_1ba6fabe56_0, local_t2p_l39_f5e4bdac94_1) -> None:
     "Generated function: fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e"
-    global _linked_fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e, unit_259fa5880ff7, unit_51fda80c043a, unit_a28d0c353178, unit_d79bc5f7d0bd
+    global _linked_fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e, unit_259fa5880ff7, unit_8bbb157562b1, unit_a28d0c353178, unit_d79bc5f7d0bd
     if not _linked_fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e:
         from harness._translated.units.vendor.loader.src.config.group_07bf516404.functions import part_1 as unit_259fa5880ff7
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         _linked_fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e = True
@@ -135,7 +135,7 @@ def fn_vendor_loader_src_config_group_ts_t2p_as_fa26b3192e(state, local_t2p_l38_
                             _stmt_stack[-1].append(value_20)
                             value_21 = _Cell(True)
                             _stmt_stack[-1].append(value_21)
-                            value_22 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsSetKeyMode_340855____b3916c04c8(state, value_16, value_18, value_20, value_21)
+                            value_22 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsSetKeyMode_343174____3c1e598593(state, value_16, value_18, value_20, value_21)
                         except (_Return, _Thrown) as _stmt_error:
                             if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                 _stmt_stack[-2].append(_stmt_error.value)
@@ -255,10 +255,10 @@ def fn_vendor_loader_src_config_group_ts_t2p_ge_911de3fbde(state, local_t2p_l410
 _linked_fn_vendor_loader_src_config_group_ts_t2p_ca_70c4074a15 = False
 def fn_vendor_loader_src_config_group_ts_t2p_ca_70c4074a15(state, local_t2p_l450_ac16e4845a_0, local_t2p_l451_be64301109_1, local_t2p_l452_bb5b1c697e_2, local_t2p_l453_89415d9cf4_3, local_t2p_l454_5c168e2a85_4, local_t2p_l455_0676711305_5):
     "Generated function: fn_vendor_loader_src_config_group_ts_t2p_ca_70c4074a15"
-    global _linked_fn_vendor_loader_src_config_group_ts_t2p_ca_70c4074a15, unit_22183e80031a, unit_8bbb157562b1
+    global _linked_fn_vendor_loader_src_config_group_ts_t2p_ca_70c4074a15, unit_22183e80031a, unit_f27a6b9cd6f7
     if not _linked_fn_vendor_loader_src_config_group_ts_t2p_ca_70c4074a15:
         from harness._translated.units.vendor.loader.src.config.group_07bf516404.functions import part_b as unit_22183e80031a
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         _linked_fn_vendor_loader_src_config_group_ts_t2p_ca_70c4074a15 = True
     with state._heap.frame(state, (local_t2p_l450_ac16e4845a_0, local_t2p_l451_be64301109_1, local_t2p_l452_bb5b1c697e_2, local_t2p_l453_89415d9cf4_3, local_t2p_l454_5c168e2a85_4, local_t2p_l455_0676711305_5,)) as _roots:
         _stmt_stack = _roots.operands
@@ -292,7 +292,7 @@ def fn_vendor_loader_src_config_group_ts_t2p_ca_70c4074a15(state, local_t2p_l450
                 _stmt_stack[-1].append(value_18)
                 value_19 = _Cell(0.0)
                 _stmt_stack[-1].append(value_19)
-                value_20 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsArg_100822____cadc64296b(state, value_18, value_19)
+                value_20 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsArg_101113____812f4b770f(state, value_18, value_19)
                 _stmt_stack[-1].append(value_20)
                 value_21 = _Cell(value_20)
                 _stmt_stack[-1].append(value_21)

@@ -127,12 +127,12 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_2_4e19587658(state, local_t2p_l171
 _linked_fn_vendor_loader_src_resolve_ts_t2p_async_2_aece28f8c8 = False
 def fn_vendor_loader_src_resolve_ts_t2p_async_2_aece28f8c8(state, local_t2p_l202_29620d5fd4_0) -> None:
     "Generated function: fn_vendor_loader_src_resolve_ts_t2p_async_2_aece28f8c8"
-    global _linked_fn_vendor_loader_src_resolve_ts_t2p_async_2_aece28f8c8, unit_09df672743ae, unit_8cb2786f2d0d, unit_a28d0c353178, unit_de618a50001c
+    global _linked_fn_vendor_loader_src_resolve_ts_t2p_async_2_aece28f8c8, unit_09df672743ae, unit_8cb2786f2d0d, unit_a28d0c353178, unit_ac2a4879f67a
     if not _linked_fn_vendor_loader_src_resolve_ts_t2p_async_2_aece28f8c8:
         from harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions import part_d as unit_09df672743ae
         from harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions import part_a as unit_8cb2786f2d0d
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
         _linked_fn_vendor_loader_src_resolve_ts_t2p_async_2_aece28f8c8 = True
     with state._heap.frame(state, (local_t2p_l202_29620d5fd4_0,)) as _roots:
         _stmt_stack = _roots.operands
@@ -154,7 +154,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_2_aece28f8c8(state, local_t2p_l202
                 _stmt_stack[-1].append(value_7)
                 value_8 = _Cell(value_7)
                 _stmt_stack[-1].append(value_8)
-                value_9 = unit_de618a50001c.fn_t2p_rt_core_ts_jsArrayOf_382501____b1ccc45502(state, value_8)
+                value_9 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsArrayOf_384820____65bca7602d(state, value_8)
                 _stmt_stack[-1].append(value_9)
                 value_10 = _Cell(value_9)
                 _stmt_stack[-1].append(value_10)

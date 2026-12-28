@@ -31,7 +31,7 @@ class WorkspaceSource(unittest.TestCase):
         self.assertFalse(boot['full_profile'])
         resources = boot['resources']
         batch, = [item for item in resources if 'chunk' not in item]
-        for entry in ('ui-react', 'ui-slots', 'ui-renderer'):
+        for entry in ('ui-react', 'ui-slots', 'ui-renderer', 'ui-layout'):
             self.assertIn('@deepseek-ai/dsh-client-' + entry, batch['entries'])
         chunks = [item for item in resources if 'chunk' in item]
         self.assertCountEqual(
@@ -48,6 +48,13 @@ class WorkspaceSource(unittest.TestCase):
             self.assertIn('?rev=' if 'chunk' in item else '&rev=', item['url'])
             self.assertGreater(item['bytes'], 0)
             self.assertEqual(len(item['sha256']), 64)
+
+    def test_original_layout_includes_the_frame_and_registration_sources(self):
+        record = json.loads((runner.WORKSPACE / 'upstream.json').read_bytes())
+        layout = 'packages/client/ui-layout/src/client/'
+        for source in ('index.ts', 'AppFrame.tsx', 'AppFrame.module.css', 'service.ts',
+                       'stores.ts', 'theme-presenter.ts'):
+            self.assertEqual(len(record['sources'][layout + source]), 64)
 
     def test_browser_provider_notices_match_the_source_inventory(self):
         workspace = runner.WORKSPACE

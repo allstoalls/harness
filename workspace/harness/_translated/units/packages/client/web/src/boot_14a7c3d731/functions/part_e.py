@@ -69,11 +69,10 @@ def fn_packages_client_web_src_boot_ts_t2p_modu_5c2102435c(state):
 _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_f0d2318a24 = False
 def fn_packages_client_web_src_boot_ts_t2p_asyn_f0d2318a24(state, local_t2p_l40_8779ef86a9_0, local_t2p_l41_2e65edf862_1) -> None:
     "Generated function: fn_packages_client_web_src_boot_ts_t2p_asyn_f0d2318a24"
-    global _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_f0d2318a24, unit_02b11a81b8a3, unit_5f1acd6a945c, unit_73e301235121, unit_9c5df2260528, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_f3e69b8f1871
+    global _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_f0d2318a24, unit_02b11a81b8a3, unit_5f1acd6a945c, unit_9c5df2260528, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_f3e69b8f1871
     if not _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_f0d2318a24:
         from harness._translated.units.packages.client.web.src.boot_14a7c3d731.functions import part_5 as unit_02b11a81b8a3
         from pcc_js.runtime.units.runtime_source import module_exports_bf3d6de1a5 as unit_5f1acd6a945c
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_7 as unit_73e301235121
         from harness._translated.units.packages.client.web.src import mount_5baeb50588 as unit_9c5df2260528
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
@@ -152,7 +151,7 @@ def fn_packages_client_web_src_boot_ts_t2p_asyn_f0d2318a24(state, local_t2p_l40_
                 _stmt_stack[-1].append(value_30)
                 value_31 = _Cell(True)
                 _stmt_stack[-1].append(value_31)
-                value_32 = unit_73e301235121.fn_t2p_rt_core_ts_jsCallSource_89356____12dd39f000(state, value_10, value_12, value_29, value_30, value_31)
+                value_32 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsCallSource_89504____8545d7eeeb(state, value_10, value_12, value_29, value_30, value_31)
                 _stmt_stack[-1].append(value_32)
                 value_33 = _Cell(value_32)
                 _stmt_stack[-1].append(value_33)
