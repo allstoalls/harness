@@ -45,8 +45,11 @@ conversation composer, chat renderer, sidebar and workspace picker are
 included in the same application graph. The checked-in source is pinned
 to the revision in the upstream record.
 
-The translated application has not yet mounted the conversation. A
-working credential service, successful send and visible reply remain
+The preview uses the reserved origin `https://workspace.invalid/` and
+serves only the linked assets. It cannot connect to a live Host. The
+original client starts a settings request, but initialization stops at
+`SVGElement.prototype.style` before the workspace renders. The original
+credential service, message submission and visible replies remain
 unverified. Keep real credentials out of this preview.
 
 ## Agent model routing
