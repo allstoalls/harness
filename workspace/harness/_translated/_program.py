@@ -26,7 +26,6 @@ from harness._translated.units.vendor.cosmokit.src import array_0db72910a2 as un
 from harness._translated.units.apps.web.bootstrap.boot_1_script_src_3ee88ba89b.functions import part_7 as unit_2a1fc5025fbf
 from harness._translated.units.vendor.loader.src.config.entry_b2658ad0dc.functions import part_1 as unit_2ba5cc3acfc5
 from harness._translated.units.packages.client.store.lib.index_80d77dc70a.functions import part_1 as unit_36328be6458a
-from harness._translated.units.apps.web.bootstrap.resource_0_db51a99638.functions import part_1 as unit_36522bb3f655
 from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_c as unit_38893bb4b46f
 from harness._translated.units.vendor.loader.src.config.entry_b2658ad0dc.functions import part_f as unit_40369aa6799f
 from harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions import part_5 as unit_4d00454b338b
@@ -62,6 +61,7 @@ from harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions im
 from harness._translated.units.compiler import vite_external_9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec_b397ea5dd3 as unit_8cf71d0a5c1d
 from harness._translated.units.apps.web.bootstrap import chunk_rolldown_runtime_0d2841b8bd as unit_8dcae54a4582
 from harness._translated.units.apps.web.bootstrap import boot_0_script_4a730e9bb1 as unit_91049fe1db08
+from harness._translated.units.apps.web.bootstrap.resource_0_db51a99638.functions import part_79 as unit_92acebb02250
 from harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions import part_6 as unit_940be905919c
 from harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions import part_1 as unit_963808828b0a
 from harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions import part_2 as unit_968afcee9ac7
@@ -98,7 +98,6 @@ from harness._translated.units.vendor.loader.src.config.isolate_6513197081.funct
 from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_7 as unit_e1a6172a35cc
 from harness._translated.units.packages.client.web.lib import boot_page_module_cb8ed1033d as unit_e7460e670f93
 from harness._translated.units.vendor.cordis.src.utils_462e68b147.functions import part_d as unit_e747652a7159
-from harness._translated.units.apps.web.bootstrap.resource_0_db51a99638.functions import part_7 as unit_ea6b3ecffbf5
 from harness._translated.units.vendor.loader.src.config import utils_f1a458bdbd as unit_f0ba9b9a908a
 from harness._translated.units.packages.client.web.src import platform_0875dea7e8 as unit_f0d83459cae0
 from harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions import part_7 as unit_f12dc68dab1e
@@ -111,6 +110,7 @@ from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functio
 from harness._translated.units.vendor.loader.src.config.entry_b2658ad0dc.functions import part_7 as unit_fab99a42d54c
 from harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions import part_7 as unit_fabee925a72d
 from harness._translated.units.apps.web.bootstrap import boot_2_global_5cd367c43e as unit_fb9171952b47
+from harness._translated.units.apps.web.bootstrap.resource_0_db51a99638.functions import part_10 as unit_fd53ac921e78
 from harness._translated.units.packages.client.web.src.boot_14a7c3d731.functions import part_7 as unit_ff604e797b52
 from pcc_electron.runtime._program import _initialize as initialize_pcc_electron
 from pcc_js.runtime._program import _initialize as initialize_pcc_js
@@ -1077,10 +1077,10 @@ def _initialize_globals(state):
         state.global_boot_4_ready_mjs_t2p_module_record____d43407b8c1.value = value_332
         value_333 = unit_a33bea6812e1.fn_boot_4_ready_mjs__initialization_cell____a1672a5765(state)
         state.global_boot_4_ready_mjs__initialization_cell____9af91aae0f.value = value_333
-        value_334 = unit_36522bb3f655.fn_resource_0_mjs_t2p_module_record___initi_7999263dc3(state)
+        value_334 = unit_fd53ac921e78.fn_resource_0_mjs_t2p_module_record___initi_7999263dc3(state)
         _roots.operands[-1].append(value_334)
         state.global_resource_0_mjs_t2p_module_record____0362386b04.value = value_334
-        value_335 = unit_ea6b3ecffbf5.fn_resource_0_mjs__initialization_cell____i_7809260fd4(state)
+        value_335 = unit_92acebb02250.fn_resource_0_mjs__initialization_cell____i_7809260fd4(state)
         state.global_resource_0_mjs__initialization_cell_____efa7661cbf.value = value_335
         value_336 = unit_17b1a78e7b29.fn_chunk_react_dom_client_mjs_t2p_module_re_fdabcdd8f2(state)
         _roots.operands[-1].append(value_336)

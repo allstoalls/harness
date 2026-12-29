@@ -8,11 +8,10 @@ from harness._translated import _values as _storage
 _linked_fn_vendor_loader_src_config_tree_ts_parseNo_ae9534b261 = False
 def fn_vendor_loader_src_config_tree_ts_parseNo_ae9534b261(state, local_t2p_l1_135d58562b_0, local_t2p_l2_2f5406a576_1, local_t2p_l3_4724bf89c3_2, local_t2p_l4_683efe3e44_3):
     "Generated function: fn_vendor_loader_src_config_tree_ts_parseNo_ae9534b261"
-    global _linked_fn_vendor_loader_src_config_tree_ts_parseNo_ae9534b261, unit_232313f05355, unit_3d0c4d3b503e, unit_4f482208d373, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6768f26563
+    global _linked_fn_vendor_loader_src_config_tree_ts_parseNo_ae9534b261, unit_232313f05355, unit_3d0c4d3b503e, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6768f26563, unit_fa6d08b650da
     if not _linked_fn_vendor_loader_src_config_tree_ts_parseNo_ae9534b261:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
-        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_8 as unit_4f482208d373
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
@@ -23,6 +22,7 @@ def fn_vendor_loader_src_config_tree_ts_parseNo_ae9534b261(state, local_t2p_l1_1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
+        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_5 as unit_fa6d08b650da
         _linked_fn_vendor_loader_src_config_tree_ts_parseNo_ae9534b261 = True
     with state._heap.frame(state, (local_t2p_l1_135d58562b_0, local_t2p_l2_2f5406a576_1, local_t2p_l3_4724bf89c3_2, local_t2p_l4_683efe3e44_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -679,7 +679,7 @@ def fn_vendor_loader_src_config_tree_ts_parseNo_ae9534b261(state, local_t2p_l1_1
                         try:
                             value_183 = _Cell("/^(Cannot find (?:module|package) '.*') imported from (.*)$/")
                             _stmt_stack[-1].append(value_183)
-                            value_184 = unit_4f482208d373.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46652___13fc0da4bd(state, value_183)
+                            value_184 = unit_fa6d08b650da.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46709___a2263e0b68(state, value_183)
                             _stmt_stack[-1].append(value_184)
                             value_185 = _Cell(value_184)
                             _stmt_stack[-1].append(value_185)

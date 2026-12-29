@@ -31,11 +31,14 @@ class WorkspaceSource(unittest.TestCase):
         self.assertFalse(boot['full_profile'])
         resources = boot['resources']
         batch, = [item for item in resources if 'chunk' not in item]
-        self.assertEqual(len(set(batch['entries'])), 20)
+        self.assertEqual(len(set(batch['entries'])), 31)
         self.assertIn('@deepseek-ai/dsh-api-session-controller', batch['entries'])
         for entry in ('ui-react', 'ui-slots', 'ui-renderer', 'ui-layout', 'ui-session',
-                      'ui-primitives', 'ui-theme', 'locale', 'shortcuts', 'connection'):
+                      'ui-primitives', 'ui-theme', 'locale', 'shortcuts', 'connection',
+                      'ui-workspace', 'ui-settings-models', 'ui-chat', 'ui-conversation',
+                      'ui-session-status', 'ui-file-drag', 'ui-sidebar-right'):
             self.assertIn('@deepseek-ai/dsh-client-' + entry, batch['entries'])
+        self.assertIn('@deepseek-ai/dsh-api-workspace-controller', batch['entries'])
         chunks = [item for item in resources if 'chunk' in item]
         self.assertCountEqual(
             [item['chunk'] for item in chunks],
@@ -70,16 +73,28 @@ class WorkspaceSource(unittest.TestCase):
                      'client/ui-primitives/src/client/index.ts'):
             self.assertRegex(sources['packages/' + path], '^[0-9a-f]{64}$')
 
+    def test_workspace_includes_original_key_editor_and_conversation_sources(self):
+        record = json.loads((runner.WORKSPACE / 'upstream.json').read_bytes())
+        for path in ('ui-settings-models/src/client/ApiKeyInput.tsx',
+                     'ui-settings-models/src/client/DeepSeekOnboardingDialog.tsx',
+                     'ui-settings-models/src/client/operations.ts',
+                     'ui-conversation/src/client/apply.ts',
+                     'ui-conversation/src/client/input/editor/DraftEditor.tsx',
+                     'ui-conversation/src/client/input/editor/ComposerContentEditable.tsx',
+                     'ui-chat/src/client/apply.ts', 'ui-chat/src/client/chat/ChatView.tsx',
+                     'ui-workspace/src/client/index.ts'):
+            self.assertRegex(record['sources']['packages/client/' + path], '^[0-9a-f]{64}$')
+
     def test_browser_provider_notices_match_the_source_inventory(self):
         workspace = runner.WORKSPACE
         record = json.loads((workspace / 'upstream.json').read_bytes())
         providers = record['browser_boot']['providers']
         expected = {name.lstrip('@').split('@', 1)[0].replace('/', '-') for name in providers}
-        self.assertEqual(len(expected), 72)
+        self.assertEqual(len(expected), 84)
         self.assertTrue({'react', 'react-dom', 'scheduler', 'tanstack-virtual-core', 'katex',
                          'tanstack-react-virtual', 'use-sync-external-store', 'oniguruma-to-es',
-                         'simple-icons', 'diff'} <= expected)
-        self.assertEqual(sum(len(item['files']) for item in providers.values()), 160)
+                         'simple-icons', 'diff', 'lexical', 'lexical-history', 'picomatch'} <= expected)
+        self.assertEqual(sum(len(item['files']) for item in providers.values()), 180)
         for name in expected:
             notice = 'harness/_translated/licenses/browser/' + name + '/LICENSE'
             self.assertIn(notice, record['generated'])

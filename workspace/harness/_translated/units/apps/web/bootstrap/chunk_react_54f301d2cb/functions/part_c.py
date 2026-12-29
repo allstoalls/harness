@@ -353,11 +353,10 @@ def fn_chunk_react_mjs_t2p_fn_2423____bb72e4f1a2(state, local_t2p_l63_db453540ac
 _linked_fn_chunk_react_mjs_t2p_fn_3307____93f25f452f = False
 def fn_chunk_react_mjs_t2p_fn_3307____93f25f452f(state, local_t2p_l150_e87f8ce08f_0, local_t2p_l151_9fc4f6207a_1, local_t2p_l152_3241db987f_2, local_t2p_l153_32630c5be0_3, local_t2p_l154_d6377fcd0c_4):
     "Generated function: fn_chunk_react_mjs_t2p_fn_3307____93f25f452f"
-    global _linked_fn_chunk_react_mjs_t2p_fn_3307____93f25f452f, unit_1cfbceb24bad, unit_3d0c4d3b503e, unit_4f482208d373, unit_51fda80c043a, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_a28d0c353178, unit_ac73ed8aef22, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_fa6768f26563
+    global _linked_fn_chunk_react_mjs_t2p_fn_3307____93f25f452f, unit_1cfbceb24bad, unit_3d0c4d3b503e, unit_51fda80c043a, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_a28d0c353178, unit_ac73ed8aef22, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_fa6768f26563, unit_fa6d08b650da
     if not _linked_fn_chunk_react_mjs_t2p_fn_3307____93f25f452f:
         from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_3 as unit_1cfbceb24bad
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
-        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_8 as unit_4f482208d373
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
@@ -366,6 +365,7 @@ def fn_chunk_react_mjs_t2p_fn_3307____93f25f452f(state, local_t2p_l150_e87f8ce08
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
+        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_5 as unit_fa6d08b650da
         _linked_fn_chunk_react_mjs_t2p_fn_3307____93f25f452f = True
     with state._heap.frame(state, (local_t2p_l150_e87f8ce08f_0, local_t2p_l151_9fc4f6207a_1, local_t2p_l152_3241db987f_2, local_t2p_l153_32630c5be0_3, local_t2p_l154_d6377fcd0c_4,)) as _roots:
         _stmt_stack = _roots.operands
@@ -571,7 +571,7 @@ def fn_chunk_react_mjs_t2p_fn_3307____93f25f452f(state, local_t2p_l150_e87f8ce08
                         try:
                             value_61 = _Cell("/[=:]/g")
                             _stmt_stack[-1].append(value_61)
-                            value_62 = unit_4f482208d373.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46652___13fc0da4bd(state, value_61)
+                            value_62 = unit_fa6d08b650da.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46709___a2263e0b68(state, value_61)
                             _stmt_stack[-1].append(value_62)
                             value_63 = _Cell(value_62)
                             _stmt_stack[-1].append(value_63)

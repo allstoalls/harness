@@ -33,17 +33,21 @@ python3.15 -I tools/build_direct_preview.py --workspace --out "build/Harness Wor
 open "build/Harness Workspace.app"
 ```
 
-The workspace includes the original module loader and 20 application
+The workspace includes the original module loader and 31 application
 plugins from the upstream web profile. It loads the served theme, browser
 readiness script, Vite stylesheet and six React chunks. The session
 provider, session controller, layout, locale and shortcuts are in the
 generated source tree. The upstream record also identifies the browser
 dependencies and the corresponding license files.
 
-The current workspace stops before its first frame when the Markdown
-renderer requests Unicode script properties. The conversation editor,
-chat view, model settings and credential service are still outside this
-startup graph. Keep real credentials out of the preview.
+The original workspace controller, model settings, credential editor,
+conversation composer, chat renderer, sidebar and workspace picker are
+included in the same application graph. The checked-in source is pinned
+to the revision in the upstream record.
+
+The translated application has not yet mounted the conversation. A
+working credential service, successful send and visible reply remain
+unverified. Keep real credentials out of this preview.
 
 ## Agent model routing
 

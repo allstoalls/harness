@@ -745,7 +745,7 @@ def fn_vendor_loader_src_config_tree_ts_members_6fbd0fd69f(state, local_t2p_l41_
 _linked_fn_vendor_loader_src_config_tree_ts_t2p_mod_1da01f771f = False
 def fn_vendor_loader_src_config_tree_ts_t2p_mod_1da01f771f(state) -> None:
     "Generated function: fn_vendor_loader_src_config_tree_ts_t2p_mod_1da01f771f"
-    global _linked_fn_vendor_loader_src_config_tree_ts_t2p_mod_1da01f771f, unit_015e0cf98f5c, unit_02e8c38ac988, unit_1aaeea0ca1e1, unit_3828966b44ff, unit_3839177a7474, unit_3d0c4d3b503e, unit_4389df72674e, unit_4d89f1d7a209, unit_4f482208d373, unit_4ff413ae5149, unit_76d469c7caf5, unit_8bbb157562b1, unit_940be905919c, unit_9c1b629d12e9, unit_9cf40e83cb9a, unit_a3f5c78ce292, unit_ac2a4879f67a, unit_ac73ed8aef22, unit_b3bec980459e, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_ebc3f4144a38, unit_f30d94d6f390, unit_fa6768f26563
+    global _linked_fn_vendor_loader_src_config_tree_ts_t2p_mod_1da01f771f, unit_015e0cf98f5c, unit_02e8c38ac988, unit_1aaeea0ca1e1, unit_3828966b44ff, unit_3839177a7474, unit_3d0c4d3b503e, unit_4389df72674e, unit_4d89f1d7a209, unit_4ff413ae5149, unit_76d469c7caf5, unit_8bbb157562b1, unit_940be905919c, unit_9c1b629d12e9, unit_9cf40e83cb9a, unit_a3f5c78ce292, unit_ac2a4879f67a, unit_ac73ed8aef22, unit_b3bec980459e, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_ebc3f4144a38, unit_f30d94d6f390, unit_fa6768f26563, unit_fa6d08b650da
     if not _linked_fn_vendor_loader_src_config_tree_ts_t2p_mod_1da01f771f:
         from harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions import part_a as unit_015e0cf98f5c
         from harness._translated.units.vendor.loader.src.config import tree_3c01bcbe09 as unit_02e8c38ac988
@@ -755,7 +755,6 @@ def fn_vendor_loader_src_config_tree_ts_t2p_mod_1da01f771f(state) -> None:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
         from harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions import part_c as unit_4389df72674e
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
-        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_8 as unit_4f482208d373
         from harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions import part_d as unit_4ff413ae5149
         from harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions import part_2 as unit_76d469c7caf5
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
@@ -772,6 +771,7 @@ def fn_vendor_loader_src_config_tree_ts_t2p_mod_1da01f771f(state) -> None:
         from harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions import part_4 as unit_ebc3f4144a38
         from harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions import part_5 as unit_f30d94d6f390
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
+        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_5 as unit_fa6d08b650da
         _linked_fn_vendor_loader_src_config_tree_ts_t2p_mod_1da01f771f = True
     with state._heap.frame(state, ()) as _roots:
         _stmt_stack = _roots.operands
@@ -785,7 +785,7 @@ def fn_vendor_loader_src_config_tree_ts_t2p_mod_1da01f771f(state) -> None:
                 _stmt_stack[-1].append(value_2)
                 value_3 = _Cell("/^[A-Za-z]:[\\\\/]/")
                 _stmt_stack[-1].append(value_3)
-                value_4 = unit_4f482208d373.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46652___13fc0da4bd(state, value_3)
+                value_4 = unit_fa6d08b650da.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46709___a2263e0b68(state, value_3)
                 _stmt_stack[-1].append(value_4)
                 value_5 = _Cell(value_4)
                 _stmt_stack[-1].append(value_5)

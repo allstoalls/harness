@@ -610,13 +610,13 @@ def fn_vendor_cosmokit_src_string_ts_uncapitali_21e54a34b1(state, local_t2p_l17_
 _linked_fn_vendor_cosmokit_src_string_ts_camelCase__7419f5edd7 = False
 def fn_vendor_cosmokit_src_string_ts_camelCase__7419f5edd7(state, local_t2p_l33_2273933e52_0, local_t2p_l34_ff37ecc8ca_1, local_t2p_l35_b2aa569bbd_2, local_t2p_l36_817f2a98e4_3):
     "Generated function: fn_vendor_cosmokit_src_string_ts_camelCase__7419f5edd7"
-    global _linked_fn_vendor_cosmokit_src_string_ts_camelCase__7419f5edd7, unit_4f482208d373, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_c5fed1039dd5, unit_d79bc5f7d0bd
+    global _linked_fn_vendor_cosmokit_src_string_ts_camelCase__7419f5edd7, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_fa6d08b650da
     if not _linked_fn_vendor_cosmokit_src_string_ts_camelCase__7419f5edd7:
-        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_8 as unit_4f482208d373
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
+        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_5 as unit_fa6d08b650da
         _linked_fn_vendor_cosmokit_src_string_ts_camelCase__7419f5edd7 = True
     with state._heap.frame(state, (local_t2p_l33_2273933e52_0, local_t2p_l34_ff37ecc8ca_1, local_t2p_l35_b2aa569bbd_2, local_t2p_l36_817f2a98e4_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -694,7 +694,7 @@ def fn_vendor_cosmokit_src_string_ts_camelCase__7419f5edd7(state, local_t2p_l33_
                         try:
                             value_26 = _Cell("/[_-][a-z]/g")
                             _stmt_stack[-1].append(value_26)
-                            value_27 = unit_4f482208d373.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46652___13fc0da4bd(state, value_26)
+                            value_27 = unit_fa6d08b650da.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46709___a2263e0b68(state, value_26)
                             _stmt_stack[-1].append(value_27)
                             value_28 = _Cell(value_27)
                             _stmt_stack[-1].append(value_28)
@@ -2609,9 +2609,8 @@ def fn_vendor_cosmokit_src_string_ts_snakeCase__e619f78be4(state, local_t2p_l112
 _linked_fn_vendor_cosmokit_src_string_ts_formatProp_cf4972a3bc = False
 def fn_vendor_cosmokit_src_string_ts_formatProp_cf4972a3bc(state, local_t2p_l118_0f6ac37989_0, local_t2p_l119_ee62bc8e3f_1, local_t2p_l120_83e9545801_2, local_t2p_l121_e79894b9e9_3):
     "Generated function: fn_vendor_cosmokit_src_string_ts_formatProp_cf4972a3bc"
-    global _linked_fn_vendor_cosmokit_src_string_ts_formatProp_cf4972a3bc, unit_4f482208d373, unit_51fda80c043a, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_9cf40e83cb9a, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7
+    global _linked_fn_vendor_cosmokit_src_string_ts_formatProp_cf4972a3bc, unit_51fda80c043a, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_9cf40e83cb9a, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6d08b650da
     if not _linked_fn_vendor_cosmokit_src_string_ts_formatProp_cf4972a3bc:
-        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_8 as unit_4f482208d373
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
@@ -2620,6 +2619,7 @@ def fn_vendor_cosmokit_src_string_ts_formatProp_cf4972a3bc(state, local_t2p_l118
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_5 as unit_fa6d08b650da
         _linked_fn_vendor_cosmokit_src_string_ts_formatProp_cf4972a3bc = True
     with state._heap.frame(state, (local_t2p_l118_0f6ac37989_0, local_t2p_l119_ee62bc8e3f_1, local_t2p_l120_83e9545801_2, local_t2p_l121_e79894b9e9_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -2787,7 +2787,7 @@ def fn_vendor_cosmokit_src_string_ts_formatProp_cf4972a3bc(state, local_t2p_l118
                     try:
                         value_60 = _Cell("/^[a-z_$][\\w$]*$/i")
                         _stmt_stack[-1].append(value_60)
-                        value_61 = unit_4f482208d373.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46652___13fc0da4bd(state, value_60)
+                        value_61 = unit_fa6d08b650da.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46709___a2263e0b68(state, value_60)
                         _stmt_stack[-1].append(value_61)
                         local_t2p_l126_a538c967b7_61 = value_61
                         _roots.scopes[-1].append(local_t2p_l126_a538c967b7_61)
@@ -3049,12 +3049,12 @@ def fn_vendor_cosmokit_src_string_ts_formatProp_cf4972a3bc(state, local_t2p_l118
 _linked_fn_vendor_cosmokit_src_string_ts_trimSlash__941bc4fb16 = False
 def fn_vendor_cosmokit_src_string_ts_trimSlash__941bc4fb16(state, local_t2p_l134_a802cd0be7_0, local_t2p_l135_096085a258_1, local_t2p_l136_ae846fa7aa_2, local_t2p_l137_81d478ef98_3):
     "Generated function: fn_vendor_cosmokit_src_string_ts_trimSlash__941bc4fb16"
-    global _linked_fn_vendor_cosmokit_src_string_ts_trimSlash__941bc4fb16, unit_4f482208d373, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_d79bc5f7d0bd
+    global _linked_fn_vendor_cosmokit_src_string_ts_trimSlash__941bc4fb16, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_d79bc5f7d0bd, unit_fa6d08b650da
     if not _linked_fn_vendor_cosmokit_src_string_ts_trimSlash__941bc4fb16:
-        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_8 as unit_4f482208d373
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
+        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_5 as unit_fa6d08b650da
         _linked_fn_vendor_cosmokit_src_string_ts_trimSlash__941bc4fb16 = True
     with state._heap.frame(state, (local_t2p_l134_a802cd0be7_0, local_t2p_l135_096085a258_1, local_t2p_l136_ae846fa7aa_2, local_t2p_l137_81d478ef98_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -3132,7 +3132,7 @@ def fn_vendor_cosmokit_src_string_ts_trimSlash__941bc4fb16(state, local_t2p_l134
                         try:
                             value_26 = _Cell("/\\/$/")
                             _stmt_stack[-1].append(value_26)
-                            value_27 = unit_4f482208d373.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46652___13fc0da4bd(state, value_26)
+                            value_27 = unit_fa6d08b650da.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46709___a2263e0b68(state, value_26)
                             _stmt_stack[-1].append(value_27)
                             value_28 = _Cell(value_27)
                             _stmt_stack[-1].append(value_28)

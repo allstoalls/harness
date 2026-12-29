@@ -211,12 +211,11 @@ def fn_vendor_cordis_src_logger_ts_t2p_call_136_bbbcd4b8a0(state, local_t2p_l39_
 _linked_fn_vendor_cordis_src_logger_ts_t2p_method_3_8d11a4b2ae = False
 def fn_vendor_cordis_src_logger_ts_t2p_method_3_8d11a4b2ae(state, local_t2p_l204_5d2babe075_0, local_t2p_l205_1523613f66_1, local_t2p_l206_5d7f623191_2, local_t2p_l207_f203ca8f52_3):
     "Generated function: fn_vendor_cordis_src_logger_ts_t2p_method_3_8d11a4b2ae"
-    global _linked_fn_vendor_cordis_src_logger_ts_t2p_method_3_8d11a4b2ae, unit_232313f05355, unit_276400ce220d, unit_3d0c4d3b503e, unit_4f482208d373, unit_51fda80c043a, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a28d0c353178, unit_ac2a4879f67a, unit_ac73ed8aef22, unit_c5fed1039dd5, unit_cf188636877f, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563
+    global _linked_fn_vendor_cordis_src_logger_ts_t2p_method_3_8d11a4b2ae, unit_232313f05355, unit_276400ce220d, unit_3d0c4d3b503e, unit_51fda80c043a, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a28d0c353178, unit_ac2a4879f67a, unit_ac73ed8aef22, unit_c5fed1039dd5, unit_cf188636877f, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563, unit_fa6d08b650da
     if not _linked_fn_vendor_cordis_src_logger_ts_t2p_method_3_8d11a4b2ae:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from harness._translated.units.vendor.cordis.src import logger_b7ebe7944b as unit_276400ce220d
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
-        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_8 as unit_4f482208d373
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
@@ -233,6 +232,7 @@ def fn_vendor_cordis_src_logger_ts_t2p_method_3_8d11a4b2ae(state, local_t2p_l204
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
+        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_5 as unit_fa6d08b650da
         _linked_fn_vendor_cordis_src_logger_ts_t2p_method_3_8d11a4b2ae = True
     with state._heap.frame(state, (local_t2p_l204_5d2babe075_0, local_t2p_l205_1523613f66_1, local_t2p_l206_5d7f623191_2, local_t2p_l207_f203ca8f52_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -1037,7 +1037,7 @@ def fn_vendor_cordis_src_logger_ts_t2p_method_3_8d11a4b2ae(state, local_t2p_l204
                                     try:
                                         value_267 = _Cell("/%([a-zA-Z%])/g")
                                         _stmt_stack[-1].append(value_267)
-                                        value_268 = unit_4f482208d373.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46652___13fc0da4bd(state, value_267)
+                                        value_268 = unit_fa6d08b650da.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46709___a2263e0b68(state, value_267)
                                         _stmt_stack[-1].append(value_268)
                                         value_269 = _Cell(value_268)
                                         _stmt_stack[-1].append(value_269)
@@ -1722,7 +1722,7 @@ def fn_vendor_cordis_src_logger_ts_t2p_method_3_8d11a4b2ae(state, local_t2p_l204
                                         with _roots.heap.statement_context:
                                             value_513 = _Cell("/\\r?\\n/g")
                                             _stmt_stack[-1].append(value_513)
-                                            value_514 = unit_4f482208d373.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46652___13fc0da4bd(state, value_513)
+                                            value_514 = unit_fa6d08b650da.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46709___a2263e0b68(state, value_513)
                                             _stmt_stack[-1].append(value_514)
                                             value_515 = _Cell(value_514)
                                             _stmt_stack[-1].append(value_515)

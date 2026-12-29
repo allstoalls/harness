@@ -2157,14 +2157,13 @@ def fn_chunk_react_mjs_t2p_fn_12165____8d000575b1(state, local_t2p_l997_2b492acd
 _linked_fn_chunk_react_mjs_t2p_fn_556____6ae7645be1 = False
 def fn_chunk_react_mjs_t2p_fn_556____6ae7645be1(state, local_t2p_l1288_bb17b16ab2_0, local_t2p_l1289_4acf7b4858_1, local_t2p_l1290_1f4f246d68_2, local_t2p_l1291_6c83bfb5c3_3):
     "Generated function: fn_chunk_react_mjs_t2p_fn_556____6ae7645be1"
-    global _linked_fn_chunk_react_mjs_t2p_fn_556____6ae7645be1, unit_18aded78191e, unit_1cfbceb24bad, unit_32c13d1df817, unit_3d0c4d3b503e, unit_448534836553, unit_4f482208d373, unit_7b3fe7ddb961, unit_83e8e62558a4, unit_89aeb181ab20, unit_8bbb157562b1, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a0352038d6de, unit_a28d0c353178, unit_a3766c3ec32f, unit_a3f5c78ce292, unit_a50ec028897b, unit_ac2a4879f67a, unit_ac73ed8aef22, unit_b52cec155b0d, unit_bf63f832f1f1, unit_c5fed1039dd5, unit_c6ab4ad0ba78, unit_caee31b77d92, unit_d79bc5f7d0bd, unit_de618a50001c, unit_e7882a700f67, unit_eb829ee37b31, unit_f7fbc2355203, unit_fa6768f26563
+    global _linked_fn_chunk_react_mjs_t2p_fn_556____6ae7645be1, unit_18aded78191e, unit_1cfbceb24bad, unit_32c13d1df817, unit_3d0c4d3b503e, unit_448534836553, unit_7b3fe7ddb961, unit_83e8e62558a4, unit_89aeb181ab20, unit_8bbb157562b1, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a0352038d6de, unit_a28d0c353178, unit_a3766c3ec32f, unit_a3f5c78ce292, unit_a50ec028897b, unit_ac2a4879f67a, unit_ac73ed8aef22, unit_b52cec155b0d, unit_bf63f832f1f1, unit_c5fed1039dd5, unit_c6ab4ad0ba78, unit_caee31b77d92, unit_d79bc5f7d0bd, unit_de618a50001c, unit_e7882a700f67, unit_eb829ee37b31, unit_f7fbc2355203, unit_fa6768f26563, unit_fa6d08b650da
     if not _linked_fn_chunk_react_mjs_t2p_fn_556____6ae7645be1:
         from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_1 as unit_18aded78191e
         from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_3 as unit_1cfbceb24bad
         from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_6 as unit_32c13d1df817
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
         from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_5 as unit_448534836553
-        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_8 as unit_4f482208d373
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_4 as unit_83e8e62558a4
         from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_b as unit_89aeb181ab20
@@ -2189,6 +2188,7 @@ def fn_chunk_react_mjs_t2p_fn_556____6ae7645be1(state, local_t2p_l1288_bb17b16ab
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
         from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_7 as unit_f7fbc2355203
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
+        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_5 as unit_fa6d08b650da
         _linked_fn_chunk_react_mjs_t2p_fn_556____6ae7645be1 = True
     with state._heap.frame(state, (local_t2p_l1288_bb17b16ab2_0, local_t2p_l1289_4acf7b4858_1, local_t2p_l1290_1f4f246d68_2, local_t2p_l1291_6c83bfb5c3_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -7326,7 +7326,7 @@ def fn_chunk_react_mjs_t2p_fn_556____6ae7645be1(state, local_t2p_l1288_bb17b16ab
                 _stmt_stack[-1].append(value_1540)
                 value_1541 = _Cell("/\\/+/g")
                 _stmt_stack[-1].append(value_1541)
-                value_1542 = unit_4f482208d373.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46652___13fc0da4bd(state, value_1541)
+                value_1542 = unit_fa6d08b650da.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46709___a2263e0b68(state, value_1541)
                 _stmt_stack[-1].append(value_1542)
                 value_1543 = _Cell(value_1542)
                 _stmt_stack[-1].append(value_1543)

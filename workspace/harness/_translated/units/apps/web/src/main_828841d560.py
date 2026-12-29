@@ -4882,7 +4882,7 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_50)
                 value_51 = _Cell(value_50)
                 _stmt_stack[-1].append(value_51)
-                value_52 = _Cell("plugins/??@deepseek-ai/dsh-typert-registry/client.js,@deepseek-ai/dsh-api-gateway/client.js,@deepseek-ai/dsh-api-remote-access/client.js,@deepseek-ai/dsh-api-session-controller/client.js,@deepseek-ai/dsh-client-script-realm/client.js,@deepseek-ai/dsh-client-script-realm-iframe/client.js,@deepseek-ai/dsh-client-connection/client.js,@deepseek-ai/dsh-client-file-upload/client.js,@deepseek-ai/dsh-api-remotes/client.js,@deepseek-ai/dsh-client-ui-theme/client.js,@deepseek-ai/dsh-client-locale/client.js,@deepseek-ai/dsh-client-shortcuts/client.js,@deepseek-ai/dsh-client-ui-layout/client.js,@deepseek-ai/dsh-client-ui-responsive/client.js,@deepseek-ai/dsh-client-ui-react/client.js,@deepseek-ai/dsh-client-ui-slots/client.js,@deepseek-ai/dsh-client-ui-primitives/client.js,@deepseek-ai/dsh-client-ui-renderer/client.js,@deepseek-ai/dsh-client-ui-session/client.js,@deepseek-ai/dsh-client-ui-settings/client.js&rev=437aa2c17a36")
+                value_52 = _Cell("plugins/??@deepseek-ai/dsh-typert-registry/client.js,@deepseek-ai/dsh-api-gateway/client.js,@deepseek-ai/dsh-api-remote-access/client.js,@deepseek-ai/dsh-client-ui-context-menu/client.js,@deepseek-ai/dsh-api-session-controller/client.js,@deepseek-ai/dsh-api-workspace-controller/client.js,@deepseek-ai/dsh-client-script-realm/client.js,@deepseek-ai/dsh-client-script-realm-iframe/client.js,@deepseek-ai/dsh-client-connection/client.js,@deepseek-ai/dsh-client-file-upload/client.js,@deepseek-ai/dsh-api-remotes/client.js,@deepseek-ai/dsh-client-ui-theme/client.js,@deepseek-ai/dsh-client-locale/client.js,@deepseek-ai/dsh-client-shortcuts/client.js,@deepseek-ai/dsh-client-ui-layout/client.js,@deepseek-ai/dsh-client-ui-responsive/client.js,@deepseek-ai/dsh-client-ui-react/client.js,@deepseek-ai/dsh-client-ui-slots/client.js,@deepseek-ai/dsh-client-ui-primitives/client.js,@deepseek-ai/dsh-client-ui-dockkit/client.js,@deepseek-ai/dsh-client-ui-renderer/client.js,@deepseek-ai/dsh-client-ui-session/client.js,@deepseek-ai/dsh-client-ui-session-status/client.js,@deepseek-ai/dsh-client-resources/client.js,@deepseek-ai/dsh-client-ui-sidebar-right/client.js,@deepseek-ai/dsh-client-ui-settings/client.js,@deepseek-ai/dsh-client-ui-settings-models/client.js,@deepseek-ai/dsh-client-ui-conversation/client.js,@deepseek-ai/dsh-client-ui-chat/client.js,@deepseek-ai/dsh-client-ui-file-drag/client.js,@deepseek-ai/dsh-client-ui-workspace/client.js&rev=c739ede0791b")
                 _stmt_stack[-1].append(value_52)
                 value_53 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_49, value_51, value_52)
             except (_Return, _Thrown) as _stmt_error:
@@ -4905,7 +4905,7 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_56)
                 value_57 = _Cell(value_56)
                 _stmt_stack[-1].append(value_57)
-                value_58 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react-dom-client.js?rev=4c5398d6298f")
+                value_58 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react-dom-client.js?rev=35c35e16a594")
                 _stmt_stack[-1].append(value_58)
                 value_59 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_55, value_57, value_58)
             except (_Return, _Thrown) as _stmt_error:
@@ -4928,7 +4928,7 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_62)
                 value_63 = _Cell(value_62)
                 _stmt_stack[-1].append(value_63)
-                value_64 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react-dom.js?rev=4c5398d6298f")
+                value_64 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react-dom.js?rev=35c35e16a594")
                 _stmt_stack[-1].append(value_64)
                 value_65 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_61, value_63, value_64)
             except (_Return, _Thrown) as _stmt_error:
@@ -4951,7 +4951,7 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_68)
                 value_69 = _Cell(value_68)
                 _stmt_stack[-1].append(value_69)
-                value_70 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react-jsx-runtime.js?rev=4c5398d6298f")
+                value_70 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react-jsx-runtime.js?rev=35c35e16a594")
                 _stmt_stack[-1].append(value_70)
                 value_71 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_67, value_69, value_70)
             except (_Return, _Thrown) as _stmt_error:
@@ -4974,7 +4974,7 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_74)
                 value_75 = _Cell(value_74)
                 _stmt_stack[-1].append(value_75)
-                value_76 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react-virtual.js?rev=4c5398d6298f")
+                value_76 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react-virtual.js?rev=35c35e16a594")
                 _stmt_stack[-1].append(value_76)
                 value_77 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_73, value_75, value_76)
             except (_Return, _Thrown) as _stmt_error:
@@ -4997,7 +4997,7 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_80)
                 value_81 = _Cell(value_80)
                 _stmt_stack[-1].append(value_81)
-                value_82 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react.js?rev=4c5398d6298f")
+                value_82 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.react.js?rev=35c35e16a594")
                 _stmt_stack[-1].append(value_82)
                 value_83 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_79, value_81, value_82)
             except (_Return, _Thrown) as _stmt_error:
@@ -5020,7 +5020,7 @@ def fn_apps_web_src_main_ts__initialization_____1a51b694f5(state) -> None:
                 _stmt_stack[-1].append(value_86)
                 value_87 = _Cell(value_86)
                 _stmt_stack[-1].append(value_87)
-                value_88 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.rolldown-runtime.js?rev=4c5398d6298f")
+                value_88 = _Cell("plugins/@deepseek-ai/dsh-client-ui-react/client.rolldown-runtime.js?rev=35c35e16a594")
                 _stmt_stack[-1].append(value_88)
                 value_89 = unit_b534c5afe96c.fn_t2p_rt_browser_program_ts_jsBrowserAddSc_c5c4f28849(state, value_85, value_87, value_88)
             except (_Return, _Thrown) as _stmt_error:

@@ -663,9 +663,8 @@ def fn_chunk_react_virtual_mjs_t2p_fn_1555____cb3dcab4b3(state, local_t2p_l620_e
 _linked_fn_chunk_react_virtual_mjs_t2p_fn_1861____1750293061 = False
 def fn_chunk_react_virtual_mjs_t2p_fn_1861____1750293061(state, local_t2p_l707_808941561b_0, local_t2p_l708_5e30f2c0b4_1, local_t2p_l709_b1faa52625_2, local_t2p_l710_4392852b6a_3):
     "Generated function: fn_chunk_react_virtual_mjs_t2p_fn_1861____1750293061"
-    global _linked_fn_chunk_react_virtual_mjs_t2p_fn_1861____1750293061, unit_4f482208d373, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_9cf40e83cb9a, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_fa6768f26563
+    global _linked_fn_chunk_react_virtual_mjs_t2p_fn_1861____1750293061, unit_7b3fe7ddb961, unit_8bbb157562b1, unit_9cf40e83cb9a, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_fa6768f26563, unit_fa6d08b650da
     if not _linked_fn_chunk_react_virtual_mjs_t2p_fn_1861____1750293061:
-        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_8 as unit_4f482208d373
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
@@ -674,6 +673,7 @@ def fn_chunk_react_virtual_mjs_t2p_fn_1861____1750293061(state, local_t2p_l707_8
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
+        from pcc_js.runtime.units.runtime_source.regexp_691c9c7739.functions import part_5 as unit_fa6d08b650da
         _linked_fn_chunk_react_virtual_mjs_t2p_fn_1861____1750293061 = True
     with state._heap.frame(state, (local_t2p_l707_808941561b_0, local_t2p_l708_5e30f2c0b4_1, local_t2p_l709_b1faa52625_2, local_t2p_l710_4392852b6a_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -856,7 +856,7 @@ def fn_chunk_react_virtual_mjs_t2p_fn_1861____1750293061(state, local_t2p_l707_8
                     try:
                         value_52 = _Cell("/iP(hone|od|ad)/")
                         _stmt_stack[-1].append(value_52)
-                        value_53 = unit_4f482208d373.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46652___13fc0da4bd(state, value_52)
+                        value_53 = unit_fa6d08b650da.fn_t2p_rt_regexp_ts_jsRegExpLiteral_46709___a2263e0b68(state, value_52)
                         _stmt_stack[-1].append(value_53)
                         local_t2p_l713_5ca124dbfe_53 = value_53
                         _roots.scopes[-1].append(local_t2p_l713_5ca124dbfe_53)
