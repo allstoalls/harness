@@ -28,6 +28,7 @@ DOCUMENT_APP = {
 WORKSPACE_APP = {
     'name': 'Harness Workspace Preview',
     'executable': 'HarnessWorkspace',
+    'layout': True,
     'identifier': 'org.allstoalls.harness-workspace-preview',
 }
 
@@ -86,6 +87,30 @@ def write_launcher(resources, python):
                         'if [ ! -x "$python" ]; then python=python3.15; fi\n'
                         'exec "$python" -I "$(dirname "$0")/renderer.py"\n')
     launcher.chmod(0o755)
+
+
+def stage_desktop(resources, root, manifest):
+    """Keep the Host opt-in. No user profile, data or secret is packaged."""
+    parent = root / "workspace/desktop-parent"
+    upstream = json.loads((parent / "upstream.json").read_bytes())
+    if upstream["commit"] != manifest["upstream"]:
+        raise ValueError("Desktop parent and web entry use different source revisions")
+    for name, digest in upstream["generated"].items():
+        source = parent / name
+        if source.name != name or source.is_symlink() or hashlib.sha256(source.read_bytes()).hexdigest() != digest:
+            raise ValueError("Changed desktop parent module")
+    (resources / "desktop-parent").mkdir()
+    for name in [*upstream["generated"], "upstream.json"]:
+        shutil.copy2(parent / name, resources / "desktop-parent" / name)
+    desktop = root.parent / "pcc-electron/desktop"
+    (resources / "desktop").mkdir()
+    for name in ["owned-session.mjs", "document-channel.mjs", "pcc_desktop_session.py"]:
+        shutil.copy2(desktop / name, resources / "desktop" / name)
+    for name in ["workspace_host.py", "workspace_host.mjs"]:
+        shutil.copy2(root / "tools" / name, resources / name)
+    shutil.copy2(root / "tools/workspace_entry.py", resources / "renderer.py")
+    manifest["installed_host_optional"] = True
+    manifest["native_box_readback"] = True
 
 
 def compile_renderer(site, *, include_libraries=False):
@@ -151,6 +176,8 @@ def build(args):
         compile_renderer(site, include_libraries=args.workspace)
         manifest['interpreter'] = 'python3.15'
         write_launcher(resources, python)
+        if args.workspace:
+            stage_desktop(resources, root, manifest)
         (resources / 'direct-preview.json').write_text(json.dumps(manifest, indent=2) + '\n')
         if args.renderer_only:
             resources.rename(output)

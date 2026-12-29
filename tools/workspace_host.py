@@ -4,6 +4,8 @@ from contextlib import contextmanager
 import importlib.util
 from pathlib import Path
 import tempfile
+import os
+from contextlib import nullcontext
 
 
 @contextmanager
@@ -24,3 +26,18 @@ def workspace_host(electron, resources, library, parent, *, credentials=None):
             env["PCC_CREDENTIAL_DOCUMENT"] = str(Path(credentials).resolve(strict=True))
         with session.document_session(command, env=env, cwd=root):
             yield
+
+
+def configured_host(library, parent):
+    """Without the explicit desktop switch the document keeps its offline policy."""
+    if os.environ.get("PCC_WORKSPACE_HOST") != "1":
+        return nullcontext()
+    executable = os.environ.get("PCC_DESKTOP_ELECTRON")
+    if not executable:
+        raise RuntimeError("Set PCC_DESKTOP_ELECTRON to an Electron executable with Node mode")
+    resources = os.environ.get("PCC_DESKTOP_RESOURCES",
+                               "/Applications/DeepSeek Harness.app/Contents/Resources")
+    credential = None
+    if os.environ.get("PCC_USE_STORED_KEY") == "1":
+        credential = Path.home() / ".dsh/.credentials.yaml"
+    return workspace_host(executable, resources, library, parent, credentials=credential)

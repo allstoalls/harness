@@ -4,6 +4,8 @@ import os
 from pathlib import Path
 import struct
 import sys
+import tempfile
+from unittest.mock import patch
 import unittest
 from uuid import uuid4
 
@@ -35,6 +37,30 @@ def rpc(method,args):
     if code != 200 or envelope.get('rpcId') != tag or not envelope.get('result',{}).get('ok'):
         raise ValueError('Desktop RPC did not complete')
     return envelope['result']['value']
+
+
+class DesktopPackaging(unittest.TestCase):
+    def test_staged_execution_is_opt_in(self):
+        import build_direct_preview as pack
+        from workspace_host import configured_host
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {}, clear=True):
+            resources = Path(tmp)
+            marker = json.loads((ROOT/'workspace/upstream.json').read_bytes())
+            with self.assertRaisesRegex(ValueError, 'different source revisions'):
+                pack.stage_desktop(resources, ROOT, {'upstream': 'different'})
+            if not (ROOT.parent/'pcc-electron/desktop/document-channel.mjs').is_file():
+                self.skipTest('requires pcc-electron checkout')
+            manifest = {'upstream':marker['commit']}
+            pack.stage_desktop(resources,ROOT,manifest)
+            self.assertEqual((resources/'renderer.py').read_bytes(),(ROOT/'tools/workspace_entry.py').read_bytes())
+            self.assertTrue(manifest['native_box_readback'])
+            self.assertTrue(pack.WORKSPACE_APP['layout'])
+            self.assertFalse(list(resources.rglob('.credentials.yaml')))
+            with configured_host(None,None):
+                self.assertNotIn('PCC_DOCUMENT_RX',os.environ)
+            os.environ['PCC_WORKSPACE_HOST']='1'
+            with self.assertRaisesRegex(RuntimeError, 'PCC_DESKTOP_ELECTRON'):
+                configured_host(None,None)
 
 
 @unittest.skipUnless(sys.platform=='darwin' and os.environ.get('PCC_DESKTOP_ELECTRON') and

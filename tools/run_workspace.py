@@ -108,8 +108,11 @@ def main():
     entry = importlib.util.find_spec('harness._translated.__main__')
     if not entry or Path(entry.origin).resolve() != WORKSPACE / 'harness/_translated/__main__.py':
         raise RuntimeError('Expected the workspace renderer from this checkout')
-    from harness._translated.__main__ import main as run
-    return run()
+    sys.path.insert(0, str(ROOT / 'tools'))
+    from workspace_host import configured_host
+    with configured_host(ROOT.parent / 'pcc-electron/desktop', WORKSPACE / 'desktop-parent'):
+        from harness._translated.__main__ import main as run
+        return run()
 
 
 if __name__ == '__main__':
