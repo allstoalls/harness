@@ -51,10 +51,10 @@ def fn_vendor_cordis_src_logger_ts_t2p_call_159_957650b916(state, local_t2p_l105
 _linked_fn_vendor_cordis_src_logger_ts_t2p_call_279_25f998072b = False
 def fn_vendor_cordis_src_logger_ts_t2p_call_279_25f998072b(state, local_t2p_l159_6525af1b89_0, local_t2p_l160_dba3228c45_1, local_t2p_l161_56399994a4_2):
     "Generated function: fn_vendor_cordis_src_logger_ts_t2p_call_279_25f998072b"
-    global _linked_fn_vendor_cordis_src_logger_ts_t2p_call_279_25f998072b, unit_360b8c955253, unit_4d89f1d7a209
+    global _linked_fn_vendor_cordis_src_logger_ts_t2p_call_279_25f998072b, unit_360b8c955253, unit_c5fed1039dd5
     if not _linked_fn_vendor_cordis_src_logger_ts_t2p_call_279_25f998072b:
         from harness._translated.units.vendor.cordis.src.logger_b7ebe7944b.functions import part_9 as unit_360b8c955253
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         _linked_fn_vendor_cordis_src_logger_ts_t2p_call_279_25f998072b = True
     with state._heap.frame(state, (local_t2p_l159_6525af1b89_0, local_t2p_l160_dba3228c45_1, local_t2p_l161_56399994a4_2,)) as _roots:
         _stmt_stack = _roots.operands
@@ -76,7 +76,7 @@ def fn_vendor_cordis_src_logger_ts_t2p_call_279_25f998072b(state, local_t2p_l159
                 _stmt_stack[-1].append(value_9)
                 value_10 = _Cell(0.0)
                 _stmt_stack[-1].append(value_10)
-                value_11 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_9, value_10)
+                value_11 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_9, value_10)
                 _stmt_stack[-1].append(value_11)
                 value_12 = _Cell(value_11)
                 _stmt_stack[-1].append(value_12)
@@ -86,7 +86,7 @@ def fn_vendor_cordis_src_logger_ts_t2p_call_279_25f998072b(state, local_t2p_l159
                 _stmt_stack[-1].append(value_14)
                 value_15 = _Cell(1.0)
                 _stmt_stack[-1].append(value_15)
-                value_16 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_14, value_15)
+                value_16 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_14, value_15)
                 _stmt_stack[-1].append(value_16)
                 value_17 = _Cell(value_16)
                 _stmt_stack[-1].append(value_17)

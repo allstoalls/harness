@@ -8,16 +8,16 @@ from harness._translated import _values as _storage
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d = False
 def fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d(state) -> None:
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d, unit_3d0c4d3b503e, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a3f5c78ce292, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f27a6b9cd6f7
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d, unit_3d0c4d3b503e, unit_4d89f1d7a209, unit_9cf40e83cb9a, unit_a3f5c78ce292, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f3e69b8f1871
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d = True
     with state._heap.frame(state, ()) as _roots:
         _stmt_stack = _roots.operands
@@ -38,7 +38,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d(state) -> None:
                         _stmt_stack[-1].append(value_4)
                         value_5 = _Cell("__ModuleLoader__")
                         _stmt_stack[-1].append(value_5)
-                        value_6 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_4, value_5)
+                        value_6 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_4, value_5)
                         _stmt_stack[-1].append(value_6)
                         local_t2p_l1_135d58562b_6 = value_6
                         _roots.scopes[-1].append(local_t2p_l1_135d58562b_6)
@@ -62,7 +62,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d(state) -> None:
                         _stmt_stack[-1].append(value_11)
                         value_12 = _Cell(value_11)
                         _stmt_stack[-1].append(value_12)
-                        value_13 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_2959aa86f3(state, value_9, value_12)
+                        value_13 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_9, value_12)
                         _stmt_stack[-1].append(value_13)
                         local_t2p_l2_2f5406a576_13 = value_13
                         _roots.scopes[-1].append(local_t2p_l2_2f5406a576_13)
@@ -84,7 +84,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d(state) -> None:
                         value_17 = local_t2p_l2_2f5406a576_13
                         value_18 = _Cell(value_17)
                         _stmt_stack[-1].append(value_18)
-                        value_19 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsGetProperty_39229____052027f0e0(state, value_16, value_18)
+                        value_19 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_16, value_18)
                         _stmt_stack[-1].append(value_19)
                         local_t2p_l3_4724bf89c3_19 = value_19
                         _roots.scopes[-1].append(local_t2p_l3_4724bf89c3_19)
@@ -139,7 +139,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d(state) -> None:
                                     _stmt_stack[-1].append(value_33)
                                     value_34 = _Cell(value_33)
                                     _stmt_stack[-1].append(value_34)
-                                    value_35 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_30, value_31, value_34)
+                                    value_35 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_30, value_31, value_34)
                                 except (_Return, _Thrown) as _stmt_error:
                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                         _stmt_stack[-2].append(_stmt_error.value)
@@ -162,7 +162,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d(state) -> None:
                                     _stmt_stack[-1].append(value_40)
                                     value_41 = _Cell(value_40)
                                     _stmt_stack[-1].append(value_41)
-                                    value_42 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_37, value_38, value_41)
+                                    value_42 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_37, value_38, value_41)
                                 except (_Return, _Thrown) as _stmt_error:
                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                         _stmt_stack[-2].append(_stmt_error.value)
@@ -199,11 +199,11 @@ def fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d(state) -> None:
                                     value_52 = _roots.keep(value_51())
                                     value_53 = _Cell(value_52)
                                     _stmt_stack[-1].append(value_53)
-                                    value_54 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsSourceCallable_69247____948cef9c8f(state, value_46, value_47, value_48, value_49, value_50, value_53)
+                                    value_54 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsSourceCallable_69742____9385e20999(state, value_46, value_47, value_48, value_49, value_50, value_53)
                                     _stmt_stack[-1].append(value_54)
                                     value_55 = _Cell(value_54)
                                     _stmt_stack[-1].append(value_55)
-                                    value_56 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_44, value_45, value_55)
+                                    value_56 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_44, value_45, value_55)
                                 except (_Return, _Thrown) as _stmt_error:
                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                         _stmt_stack[-2].append(_stmt_error.value)
@@ -234,7 +234,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_top_1____c9a442ef4d(state) -> None:
                         value_63 = value_62
                     value_64 = _Cell(value_63)
                     _stmt_stack[-1].append(value_64)
-                    value_65 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_e1a53335a3(state, value_22, value_24, value_26, value_64)
+                    value_65 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_22, value_24, value_26, value_64)
                     _stmt_stack[-1].append(value_65)
                     value_66 = value_65
             except (_Return, _Thrown) as _stmt_error:
@@ -450,13 +450,14 @@ def fn_chunk_rolldown_runtime_mjs_t2p_module_im_418536e4fa(state):
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_454____64c8d54787 = False
 def fn_chunk_rolldown_runtime_mjs_t2p_fn_454____64c8d54787(state, local_t2p_l11_3de17e38ad_0, local_t2p_l12_ce5cecb714_1, local_t2p_l13_7c5e0b83ce_2, local_t2p_l14_1e0578a88a_3, local_t2p_l15_c11a0aeb31_4):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_fn_454____64c8d54787"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_454____64c8d54787, unit_3d0c4d3b503e, unit_a3f5c78ce292, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_f27a6b9cd6f7
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_454____64c8d54787, unit_232313f05355, unit_3d0c4d3b503e, unit_978244ecfe9e, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_f3e69b8f1871
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_454____64c8d54787:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_454____64c8d54787 = True
     with state._heap.frame(state, (local_t2p_l11_3de17e38ad_0, local_t2p_l12_ce5cecb714_1, local_t2p_l13_7c5e0b83ce_2, local_t2p_l14_1e0578a88a_3, local_t2p_l15_c11a0aeb31_4,)) as _roots:
         _stmt_stack = _roots.operands
@@ -481,7 +482,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_454____64c8d54787(state, local_t2p_l11_
                             value_9 = local_t2p_l16_0ee134e0ea_7
                             value_10 = _Cell(value_9)
                             _stmt_stack[-1].append(value_10)
-                            value_11 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_10)
+                            value_11 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_10)
                             if value_11:
                                 value_13 = local_t2p_l16_0ee134e0ea_7
                                 value_12 = value_13
@@ -528,7 +529,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_454____64c8d54787(state, local_t2p_l11_
                                                                             value_28 = value_27
                                                                         value_29 = _Cell(value_28)
                                                                         _stmt_stack[-1].append(value_29)
-                                                                        value_30 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_23, value_24, value_29)
+                                                                        value_30 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_23, value_24, value_29)
                                                                     value_31 = local_t2p_l17_abcbcd630c_20
                                                                     value_32 = value_31
                                                                 local_t2p_l19_4c1a73dcb3_32 = value_32
@@ -551,7 +552,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_454____64c8d54787(state, local_t2p_l11_
                                                     _stmt_stack[-1].append(value_39)
                                                     value_40 = _Cell("exports")
                                                     _stmt_stack[-1].append(value_40)
-                                                    value_41 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_39, value_40)
+                                                    value_41 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_39, value_40)
                                                     _stmt_stack[-1].append(value_41)
                                                     value_42 = _Cell(value_41)
                                                     _stmt_stack[-1].append(value_42)
@@ -575,7 +576,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_454____64c8d54787(state, local_t2p_l11_
                                         _stmt_stack[-1].append(value_52)
                                         value_53 = _Cell(True)
                                         _stmt_stack[-1].append(value_53)
-                                        value_54 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallSource_90212____7ac7db4136(state, value_16, value_18, value_51, value_52, value_53)
+                                        value_54 = unit_232313f05355.fn_t2p_rt_core_ts_jsCallSource_90707____6305037eaa(state, value_16, value_18, value_51, value_52, value_53)
                                         _stmt_stack[-1].append(value_54)
                                     with _roots.heap.scope_context:
                                         def value_55():
@@ -618,7 +619,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_454____64c8d54787(state, local_t2p_l11_
                     _stmt_stack[-1].append(value_68)
                     value_69 = _Cell("exports")
                     _stmt_stack[-1].append(value_69)
-                    value_70 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_68, value_69)
+                    value_70 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_68, value_69)
                     _stmt_stack[-1].append(value_70)
                     value_71 = value_70
                 _roots.operands[0].append(value_71)
@@ -676,9 +677,9 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_454__f2e88eb578(state, local_t2p_l22_
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_444____baa769dc8e = False
 def fn_chunk_rolldown_runtime_mjs_t2p_fn_444____baa769dc8e(state, local_t2p_l28_fa5f01525c_0, local_t2p_l29_4c5d1997b2_1, local_t2p_l30_f4b3324412_2, local_t2p_l31_c45a39a612_3, local_t2p_l32_adacdc6612_4):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_fn_444____baa769dc8e"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_444____baa769dc8e, unit_978244ecfe9e
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_444____baa769dc8e, unit_4d89f1d7a209
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_444____baa769dc8e:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_444____baa769dc8e = True
     with state._heap.frame(state, (local_t2p_l28_fa5f01525c_0, local_t2p_l29_4c5d1997b2_1, local_t2p_l30_f4b3324412_2, local_t2p_l31_c45a39a612_3, local_t2p_l32_adacdc6612_4,)) as _roots:
         _stmt_stack = _roots.operands
@@ -715,7 +716,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_444____baa769dc8e(state, local_t2p_l28_
                 value_20 = _roots.keep(value_15(value_12, value_14))
                 value_21 = _Cell(value_20)
                 _stmt_stack[-1].append(value_21)
-                value_22 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsSourceCallable_69247____948cef9c8f(state, value_6, value_7, value_8, value_9, value_10, value_21)
+                value_22 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsSourceCallable_69742____9385e20999(state, value_6, value_7, value_8, value_9, value_10, value_21)
                 _stmt_stack[-1].append(value_22)
                 _roots.operands[0].append(value_22)
                 return value_22
@@ -736,9 +737,9 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_444____baa769dc8e(state, local_t2p_l28_
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_444__c76e71b0f9 = False
 def fn_chunk_rolldown_runtime_mjs_t2p_call_444__c76e71b0f9(state, local_t2p_l33_2273933e52_0, local_t2p_l34_ff37ecc8ca_1, local_t2p_l35_b2aa569bbd_2, local_t2p_l36_817f2a98e4_3):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_call_444__c76e71b0f9"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_444__c76e71b0f9, unit_4d89f1d7a209
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_444__c76e71b0f9, unit_c5fed1039dd5
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_444__c76e71b0f9:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_444__c76e71b0f9 = True
     with state._heap.frame(state, (local_t2p_l33_2273933e52_0, local_t2p_l34_ff37ecc8ca_1, local_t2p_l35_b2aa569bbd_2, local_t2p_l36_817f2a98e4_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -764,7 +765,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_444__c76e71b0f9(state, local_t2p_l33_
                 _stmt_stack[-1].append(value_12)
                 value_13 = _Cell(0.0)
                 _stmt_stack[-1].append(value_13)
-                value_14 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_12, value_13)
+                value_14 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_12, value_13)
                 _stmt_stack[-1].append(value_14)
                 value_15 = _Cell(value_14)
                 _stmt_stack[-1].append(value_15)
@@ -774,7 +775,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_444__c76e71b0f9(state, local_t2p_l33_
                 _stmt_stack[-1].append(value_17)
                 value_18 = _Cell(1.0)
                 _stmt_stack[-1].append(value_18)
-                value_19 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_17, value_18)
+                value_19 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_17, value_18)
                 _stmt_stack[-1].append(value_19)
                 value_20 = _Cell(value_19)
                 _stmt_stack[-1].append(value_20)
@@ -799,18 +800,20 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_444__c76e71b0f9(state, local_t2p_l33_
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624 = False
 def fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624(state, local_t2p_l37_91a9f6584d_0, local_t2p_l38_1ba6fabe56_1, local_t2p_l39_f5e4bdac94_2, local_t2p_l40_8779ef86a9_3, local_t2p_l41_2e65edf862_4, local_t2p_l42_cf6373f4d7_5):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624, unit_3d0c4d3b503e, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a28d0c353178, unit_a3f5c78ce292, unit_ac2a4879f67a, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6768f26563
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624, unit_232313f05355, unit_3d0c4d3b503e, unit_51fda80c043a, unit_8bbb157562b1, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a28d0c353178, unit_ac2a4879f67a, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_de618a50001c, unit_f3e69b8f1871, unit_fa6768f26563
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624 = True
     with state._heap.frame(state, (local_t2p_l37_91a9f6584d_0, local_t2p_l38_1ba6fabe56_1, local_t2p_l39_f5e4bdac94_2, local_t2p_l40_8779ef86a9_3, local_t2p_l41_2e65edf862_4, local_t2p_l42_cf6373f4d7_5,)) as _roots:
@@ -922,7 +925,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624(state, local_t2p_l37_
                         _stmt_stack[-1].append(value_28)
                         value_29 = _Cell(value_28)
                         _stmt_stack[-1].append(value_29)
-                        value_30 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsForInStart_310600____99544bdf2b(state, value_29)
+                        value_30 = unit_de618a50001c.fn_t2p_rt_core_ts_jsForInStart_311467____f42141f7ad(state, value_29)
                         _stmt_stack[-1].append(value_30)
                         local_t2p_l46_1d7e83e9bb_30 = value_30
                         _roots.scopes[-1].append(local_t2p_l46_1d7e83e9bb_30)
@@ -943,7 +946,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624(state, local_t2p_l37_
                                 value_32 = local_t2p_l46_1d7e83e9bb_30
                                 value_33 = _Cell(value_32)
                                 _stmt_stack[-1].append(value_33)
-                                value_34 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsForInNext_314402____784dd14a36(state, value_33)
+                                value_34 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsForInNext_315269____5691483638(state, value_33)
                                 value_35 = value_34
                             except (_Return, _Thrown) as _stmt_error:
                                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
@@ -967,7 +970,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624(state, local_t2p_l37_
                                     value_38 = local_t2p_l46_1d7e83e9bb_30
                                     value_39 = _Cell(value_38)
                                     _stmt_stack[-1].append(value_39)
-                                    value_40 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsForInValue_314978____16844fb493(state, value_39)
+                                    value_40 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsForInValue_315845____2378904798(state, value_39)
                                     _stmt_stack[-1].append(value_40)
                                     value_41 = _Cell(value_40)
                                     _stmt_stack[-1].append(value_41)
@@ -1037,11 +1040,11 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624(state, local_t2p_l37_
                                                         _stmt_stack[-1].append(value_67)
                                                         value_68 = _Cell(value_67)
                                                         _stmt_stack[-1].append(value_68)
-                                                        value_69 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsGetKey_352536____6b528d1819(state, value_64, value_68)
+                                                        value_69 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetKey_354607____529dbf8150(state, value_64, value_68)
                                                         _stmt_stack[-1].append(value_69)
                                                         value_70 = _Cell(value_69)
                                                         _stmt_stack[-1].append(value_70)
-                                                        value_71 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_61, value_62, value_70)
+                                                        value_71 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_61, value_62, value_70)
                                                     with _roots.heap.statement_context:
                                                         value_72 = local_t2p_l47_e24738c294_58
                                                         value_73 = _Cell(value_72)
@@ -1053,7 +1056,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624(state, local_t2p_l37_
                                                         _stmt_stack[-1].append(value_76)
                                                         value_77 = _Cell(value_76)
                                                         _stmt_stack[-1].append(value_77)
-                                                        value_78 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_73, value_74, value_77)
+                                                        value_78 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_73, value_74, value_77)
                                                     value_79 = local_t2p_l47_e24738c294_58
                                                     value_80 = value_79
                                                 return value_80
@@ -1070,7 +1073,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624(state, local_t2p_l37_
                                     _stmt_stack[-1].append(value_88)
                                     value_89 = _Cell(True)
                                     _stmt_stack[-1].append(value_89)
-                                    value_90 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallSource_90212____7ac7db4136(state, value_46, value_48, value_87, value_88, value_89)
+                                    value_90 = unit_232313f05355.fn_t2p_rt_core_ts_jsCallSource_90707____6305037eaa(state, value_46, value_48, value_87, value_88, value_89)
                                     _stmt_stack[-1].append(value_90)
                             except _Continue:
                                 pass
@@ -1088,14 +1091,14 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624(state, local_t2p_l37_
                 _stmt_stack[-1].append(value_91)
                 value_92 = _Cell(value_91)
                 _stmt_stack[-1].append(value_92)
-                value_93 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_92)
+                value_93 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_92)
                 value_94 = not (value_93)
                 value_95 = value_94
                 value_96 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_95,))
                 _stmt_stack[-1].append(value_96)
                 value_97 = _Cell(value_96)
                 _stmt_stack[-1].append(value_97)
-                value_98 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_97)
+                value_98 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_97)
                 if value_98:
                     _stmt_stack.append([])
                     try:
@@ -1131,7 +1134,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624(state, local_t2p_l37_
                                 _stmt_stack[-1].append(value_112)
                                 value_113 = _Cell("toStringTag")
                                 _stmt_stack[-1].append(value_113)
-                                value_114 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_112, value_113)
+                                value_114 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_112, value_113)
                                 _stmt_stack[-1].append(value_114)
                                 value_115 = _Cell(value_114)
                                 _stmt_stack[-1].append(value_115)
@@ -1152,7 +1155,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624(state, local_t2p_l37_
                                         _stmt_stack[-1].append(value_122)
                                         value_123 = _Cell(value_122)
                                         _stmt_stack[-1].append(value_123)
-                                        value_124 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_119, value_120, value_123)
+                                        value_124 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_119, value_120, value_123)
                                     value_125 = local_t2p_l49_dfa465f779_116
                                     value_126 = value_125
                                 value_127 = _Cell(value_126)
@@ -1177,7 +1180,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624(state, local_t2p_l37_
                         _stmt_stack[-1].append(value_133)
                         value_134 = _Cell(True)
                         _stmt_stack[-1].append(value_134)
-                        value_135 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallSource_90212____7ac7db4136(state, value_102, value_104, value_132, value_133, value_134)
+                        value_135 = unit_232313f05355.fn_t2p_rt_core_ts_jsCallSource_90707____6305037eaa(state, value_102, value_104, value_132, value_133, value_134)
                         _stmt_stack[-1].append(value_135)
                     except (_Return, _Thrown) as _stmt_error:
                         if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
@@ -1236,9 +1239,9 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_538____478f437624(state, local_t2p_l37_
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_538__34cbe24405 = False
 def fn_chunk_rolldown_runtime_mjs_t2p_call_538__34cbe24405(state, local_t2p_l51_495981ac44_0, local_t2p_l52_4223434bf1_1, local_t2p_l53_5fc9cb59f5_2, local_t2p_l54_0591951947_3, local_t2p_l55_88de113ff7_4):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_call_538__34cbe24405"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_538__34cbe24405, unit_4d89f1d7a209
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_538__34cbe24405, unit_c5fed1039dd5
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_538__34cbe24405:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_538__34cbe24405 = True
     with state._heap.frame(state, (local_t2p_l51_495981ac44_0, local_t2p_l52_4223434bf1_1, local_t2p_l53_5fc9cb59f5_2, local_t2p_l54_0591951947_3, local_t2p_l55_88de113ff7_4,)) as _roots:
         _stmt_stack = _roots.operands
@@ -1268,7 +1271,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_538__34cbe24405(state, local_t2p_l51_
                 _stmt_stack[-1].append(value_15)
                 value_16 = _Cell(0.0)
                 _stmt_stack[-1].append(value_16)
-                value_17 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_15, value_16)
+                value_17 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_15, value_16)
                 _stmt_stack[-1].append(value_17)
                 value_18 = _Cell(value_17)
                 _stmt_stack[-1].append(value_18)
@@ -1278,7 +1281,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_538__34cbe24405(state, local_t2p_l51_
                 _stmt_stack[-1].append(value_20)
                 value_21 = _Cell(1.0)
                 _stmt_stack[-1].append(value_21)
-                value_22 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_20, value_21)
+                value_22 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_20, value_21)
                 _stmt_stack[-1].append(value_22)
                 value_23 = _Cell(value_22)
                 _stmt_stack[-1].append(value_23)
@@ -1303,9 +1306,9 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_538__34cbe24405(state, local_t2p_l51_
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_979____756685c7c4 = False
 def fn_chunk_rolldown_runtime_mjs_t2p_fn_979____756685c7c4(state, local_t2p_l56_3eec12e389_0, local_t2p_l57_b6d032597d_1, local_t2p_l58_6c79e4146d_2, local_t2p_l59_1390630493_3, local_t2p_l60_9f8a8b22eb_4):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_fn_979____756685c7c4"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_979____756685c7c4, unit_a3f5c78ce292
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_979____756685c7c4, unit_8bbb157562b1
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_979____756685c7c4:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_979____756685c7c4 = True
     with state._heap.frame(state, (local_t2p_l56_3eec12e389_0, local_t2p_l57_b6d032597d_1, local_t2p_l58_6c79e4146d_2, local_t2p_l59_1390630493_3, local_t2p_l60_9f8a8b22eb_4,)) as _roots:
         _stmt_stack = _roots.operands
@@ -1321,7 +1324,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_979____756685c7c4(state, local_t2p_l56_
                 _stmt_stack[-1].append(value_8)
                 value_9 = _Cell(value_8)
                 _stmt_stack[-1].append(value_9)
-                value_10 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsGetKey_352536____6b528d1819(state, value_7, value_9)
+                value_10 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetKey_354607____529dbf8150(state, value_7, value_9)
                 _stmt_stack[-1].append(value_10)
                 _roots.operands[0].append(value_10)
                 return value_10
@@ -1342,9 +1345,9 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_979____756685c7c4(state, local_t2p_l56_
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_979__a3ee638006 = False
 def fn_chunk_rolldown_runtime_mjs_t2p_call_979__a3ee638006(state, local_t2p_l61_2f58a2b6a6_0, local_t2p_l62_b3013a9588_1, local_t2p_l63_db453540ac_2, local_t2p_l64_adcd6ff785_3, local_t2p_l65_f9c133897b_4):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_call_979__a3ee638006"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_979__a3ee638006, unit_4d89f1d7a209
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_979__a3ee638006, unit_c5fed1039dd5
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_979__a3ee638006:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_979__a3ee638006 = True
     with state._heap.frame(state, (local_t2p_l61_2f58a2b6a6_0, local_t2p_l62_b3013a9588_1, local_t2p_l63_db453540ac_2, local_t2p_l64_adcd6ff785_3, local_t2p_l65_f9c133897b_4,)) as _roots:
         _stmt_stack = _roots.operands
@@ -1374,7 +1377,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_979__a3ee638006(state, local_t2p_l61_
                 _stmt_stack[-1].append(value_15)
                 value_16 = _Cell(0.0)
                 _stmt_stack[-1].append(value_16)
-                value_17 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_15, value_16)
+                value_17 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_15, value_16)
                 _stmt_stack[-1].append(value_17)
                 value_18 = _Cell(value_17)
                 _stmt_stack[-1].append(value_18)
@@ -1399,21 +1402,21 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_979__a3ee638006(state, local_t2p_l61_
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e = False
 def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_5e235f308e_0, local_t2p_l67_c324e1f797_1, local_t2p_l68_7c1e8a52bd_2, local_t2p_l69_b7c6e616fa_3, local_t2p_l70_df915044d4_4, local_t2p_l71_410ee583b3_5, local_t2p_l72_8a8b358134_6, local_t2p_l73_0c46b7f83c_7, local_t2p_l74_dfd2936577_8, local_t2p_l75_8904cfc5f1_9, local_t2p_l76_7abea40ec6_10):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e, unit_232313f05355, unit_3d0c4d3b503e, unit_4d89f1d7a209, unit_51fda80c043a, unit_978244ecfe9e, unit_a28d0c353178, unit_a3f5c78ce292, unit_ac73ed8aef22, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_de618a50001c, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6768f26563
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e, unit_232313f05355, unit_3d0c4d3b503e, unit_4d89f1d7a209, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_a3f5c78ce292, unit_ac2a4879f67a, unit_ac73ed8aef22, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f3e69b8f1871, unit_fa6768f26563
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e = True
     with state._heap.frame(state, (local_t2p_l66_5e235f308e_0, local_t2p_l67_c324e1f797_1, local_t2p_l68_7c1e8a52bd_2, local_t2p_l69_b7c6e616fa_3, local_t2p_l70_df915044d4_4, local_t2p_l71_410ee583b3_5, local_t2p_l72_8a8b358134_6, local_t2p_l73_0c46b7f83c_7, local_t2p_l74_dfd2936577_8, local_t2p_l75_8904cfc5f1_9, local_t2p_l76_7abea40ec6_10,)) as _roots:
@@ -1597,13 +1600,13 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                             value_50 = local_t2p_l81_ac80d6242e_48
                             value_51 = _Cell(value_50)
                             _stmt_stack[-1].append(value_51)
-                            value_52 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_51)
+                            value_52 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_51)
                             if value_52:
                                 value_54 = local_t2p_l74_dfd2936577_8.get()
                                 _stmt_stack[-1].append(value_54)
                                 value_55 = _Cell(value_54)
                                 _stmt_stack[-1].append(value_55)
-                                value_56 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsTypeof_132111____8a12ae327f(state, value_55)
+                                value_56 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsTypeof_132606____0bac68399c(state, value_55)
                                 value_57 = value_56
                                 value_58 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_57,))
                                 _stmt_stack[-1].append(value_58)
@@ -1614,7 +1617,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                 _stmt_stack[-1].append(value_61)
                                 value_62 = _Cell(value_61)
                                 _stmt_stack[-1].append(value_62)
-                                value_63 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsStrictEqual_116566____0f31831115(state, value_59, value_62)
+                                value_63 = unit_232313f05355.fn_t2p_rt_core_ts_jsStrictEqual_117061____1e7d8e9286(state, value_59, value_62)
                                 value_64 = value_63
                                 value_65 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_64,))
                                 _stmt_stack[-1].append(value_65)
@@ -1638,7 +1641,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                     value_69 = local_t2p_l82_620cd159b2_67
                     value_70 = _Cell(value_69)
                     _stmt_stack[-1].append(value_70)
-                    value_71 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_70)
+                    value_71 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_70)
                     if value_71:
                         value_73 = local_t2p_l82_620cd159b2_67
                         value_72 = value_73
@@ -1647,7 +1650,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                         _stmt_stack[-1].append(value_74)
                         value_75 = _Cell(value_74)
                         _stmt_stack[-1].append(value_75)
-                        value_76 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsTypeof_132111____8a12ae327f(state, value_75)
+                        value_76 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsTypeof_132606____0bac68399c(state, value_75)
                         value_77 = value_76
                         value_78 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_77,))
                         _stmt_stack[-1].append(value_78)
@@ -1658,7 +1661,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                         _stmt_stack[-1].append(value_81)
                         value_82 = _Cell(value_81)
                         _stmt_stack[-1].append(value_82)
-                        value_83 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsStrictEqual_116566____0f31831115(state, value_79, value_82)
+                        value_83 = unit_232313f05355.fn_t2p_rt_core_ts_jsStrictEqual_117061____1e7d8e9286(state, value_79, value_82)
                         value_84 = value_83
                         value_85 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_84,))
                         _stmt_stack[-1].append(value_85)
@@ -1666,7 +1669,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                     value_86 = _roots.keep(value_72)
                 value_87 = _Cell(value_86)
                 _stmt_stack[-1].append(value_87)
-                value_88 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_87)
+                value_88 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_87)
                 if value_88:
                     with _roots.heap.statement_context:
                         _stmt_stack.append([])
@@ -1706,7 +1709,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                             _stmt_stack[-1].append(value_104)
                             value_105 = _Cell(True)
                             _stmt_stack[-1].append(value_105)
-                            value_106 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallSource_90212____7ac7db4136(state, value_94, value_96, value_103, value_104, value_105)
+                            value_106 = unit_232313f05355.fn_t2p_rt_core_ts_jsCallSource_90707____6305037eaa(state, value_94, value_96, value_103, value_104, value_105)
                             _stmt_stack[-1].append(value_106)
                             value_107 = _Cell(value_106)
                             _stmt_stack[-1].append(value_107)
@@ -1758,7 +1761,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                             _stmt_stack[-1].append(value_120)
                             value_121 = _Cell("length")
                             _stmt_stack[-1].append(value_121)
-                            value_122 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_120, value_121)
+                            value_122 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_120, value_121)
                             _stmt_stack[-1].append(value_122)
                             value_123 = _Cell(value_122)
                             _stmt_stack[-1].append(value_123)
@@ -1794,13 +1797,13 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                     _stmt_stack[-1].append(value_132)
                                     value_133 = _Cell("Lt")
                                     _stmt_stack[-1].append(value_133)
-                                    value_134 = unit_de618a50001c.fn_t2p_rt_core_ts_jsRelational_365140____715cd701ef(state, value_128, value_132, value_133)
+                                    value_134 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsRelational_367211____fb2c8eb75e(state, value_128, value_132, value_133)
                                     value_135 = value_134
                                     value_136 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_135,))
                                     _stmt_stack[-1].append(value_136)
                                     value_137 = _Cell(value_136)
                                     _stmt_stack[-1].append(value_137)
-                                    value_138 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_137)
+                                    value_138 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_137)
                                     value_139 = value_138
                                 except (_Return, _Thrown) as _stmt_error:
                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
@@ -1836,7 +1839,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                         _stmt_stack[-1].append(value_147)
                                                         value_148 = _Cell(value_147)
                                                         _stmt_stack[-1].append(value_148)
-                                                        value_149 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsGetKey_352536____6b528d1819(state, value_144, value_148)
+                                                        value_149 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetKey_354607____529dbf8150(state, value_144, value_148)
                                                         _stmt_stack[-1].append(value_149)
                                                         local_t2p_l84_b80febd6a6_149 = value_149
                                                         _roots.scopes[-1].append(local_t2p_l84_b80febd6a6_149)
@@ -1877,7 +1880,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                             _stmt_stack[-1].append(value_168)
                                                             value_169 = _Cell(value_168)
                                                             _stmt_stack[-1].append(value_169)
-                                                            value_170 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_2959aa86f3(state, value_166, value_169)
+                                                            value_170 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_166, value_169)
                                                             _stmt_stack[-1].append(value_170)
                                                             local_t2p_l86_e42fdd540d_170 = value_170
                                                             _roots.scopes[-1].append(local_t2p_l86_e42fdd540d_170)
@@ -1888,7 +1891,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                             value_174 = local_t2p_l86_e42fdd540d_170
                                                             value_175 = _Cell(value_174)
                                                             _stmt_stack[-1].append(value_175)
-                                                            value_176 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsGetProperty_39229____052027f0e0(state, value_173, value_175)
+                                                            value_176 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_173, value_175)
                                                             _stmt_stack[-1].append(value_176)
                                                             local_t2p_l87_b8501ed3b0_176 = value_176
                                                             _roots.scopes[-1].append(local_t2p_l87_b8501ed3b0_176)
@@ -1921,12 +1924,12 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                             value_193 = value_192
                                                         value_194 = _Cell(value_193)
                                                         _stmt_stack[-1].append(value_194)
-                                                        value_195 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_e1a53335a3(state, value_179, value_181, value_183, value_194)
+                                                        value_195 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_179, value_181, value_183, value_194)
                                                         _stmt_stack[-1].append(value_195)
                                                         value_196 = value_195
                                                     value_197 = _Cell(value_196)
                                                     _stmt_stack[-1].append(value_197)
-                                                    value_198 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_197)
+                                                    value_198 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_197)
                                                     value_199 = not (value_198)
                                                     value_200 = value_199
                                                     value_201 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_200,))
@@ -1936,7 +1939,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                 value_203 = local_t2p_l89_8ab40717a2_201
                                                 value_204 = _Cell(value_203)
                                                 _stmt_stack[-1].append(value_204)
-                                                value_205 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_204)
+                                                value_205 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_204)
                                                 if value_205:
                                                     value_207 = local_t2p_l80_57d75c6e32_41.get()
                                                     _stmt_stack[-1].append(value_207)
@@ -1950,7 +1953,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                     _stmt_stack[-1].append(value_211)
                                                     value_212 = _Cell(value_211)
                                                     _stmt_stack[-1].append(value_212)
-                                                    value_213 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsStrictEqual_116566____0f31831115(state, value_210, value_212)
+                                                    value_213 = unit_232313f05355.fn_t2p_rt_core_ts_jsStrictEqual_117061____1e7d8e9286(state, value_210, value_212)
                                                     value_214 = not (value_213)
                                                     value_215 = value_214
                                                     value_216 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_215,))
@@ -1964,7 +1967,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                         value_219 = _roots.keep(value_160())
                                         value_220 = _Cell(value_219)
                                         _stmt_stack[-1].append(value_220)
-                                        value_221 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_220)
+                                        value_221 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_220)
                                         if value_221:
                                             def value_222():
                                                 with _roots.heap.statement_context:
@@ -2034,7 +2037,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                                             value_251 = _roots.keep(value_247(value_246))
                                                                             value_252 = _Cell(value_251)
                                                                             _stmt_stack[-1].append(value_252)
-                                                                            value_253 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsSourceCallable_69247____948cef9c8f(state, value_240, value_241, value_242, value_243, value_244, value_252)
+                                                                            value_253 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsSourceCallable_69742____9385e20999(state, value_240, value_241, value_242, value_243, value_244, value_252)
                                                                             _stmt_stack[-1].append(value_253)
                                                                             local_t2p_l91_73f9084c56_253 = value_253
                                                                             _roots.scopes[-1].append(local_t2p_l91_73f9084c56_253)
@@ -2047,7 +2050,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                                             _stmt_stack[-1].append(value_258)
                                                                             value_259 = _Cell(value_258)
                                                                             _stmt_stack[-1].append(value_259)
-                                                                            value_260 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_2959aa86f3(state, value_256, value_259)
+                                                                            value_260 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_256, value_259)
                                                                             _stmt_stack[-1].append(value_260)
                                                                             local_t2p_l92_887e886a3b_260 = value_260
                                                                             _roots.scopes[-1].append(local_t2p_l92_887e886a3b_260)
@@ -2058,7 +2061,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                                             value_264 = local_t2p_l92_887e886a3b_260
                                                                             value_265 = _Cell(value_264)
                                                                             _stmt_stack[-1].append(value_265)
-                                                                            value_266 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsGetProperty_39229____052027f0e0(state, value_263, value_265)
+                                                                            value_266 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_263, value_265)
                                                                             _stmt_stack[-1].append(value_266)
                                                                             local_t2p_l93_bae8f70828_266 = value_266
                                                                             _roots.scopes[-1].append(local_t2p_l93_bae8f70828_266)
@@ -2091,12 +2094,12 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                                             value_283 = value_282
                                                                         value_284 = _Cell(value_283)
                                                                         _stmt_stack[-1].append(value_284)
-                                                                        value_285 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_e1a53335a3(state, value_269, value_271, value_273, value_284)
+                                                                        value_285 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_269, value_271, value_273, value_284)
                                                                         _stmt_stack[-1].append(value_285)
                                                                         value_286 = value_285
                                                                     value_287 = _Cell(value_286)
                                                                     _stmt_stack[-1].append(value_287)
-                                                                    value_288 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_238, value_239, value_287)
+                                                                    value_288 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_238, value_239, value_287)
                                                                 with _roots.heap.statement_context:
                                                                     value_289 = local_t2p_l90_7eadb0def4_235
                                                                     value_290 = _Cell(value_289)
@@ -2147,7 +2150,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                                                         _stmt_stack[-1].append(value_311)
                                                                                         value_312 = _Cell(True)
                                                                                         _stmt_stack[-1].append(value_312)
-                                                                                        value_313 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallSource_90212____7ac7db4136(state, value_295, value_297, value_310, value_311, value_312)
+                                                                                        value_313 = unit_232313f05355.fn_t2p_rt_core_ts_jsCallSource_90707____6305037eaa(state, value_295, value_297, value_310, value_311, value_312)
                                                                                         _stmt_stack[-1].append(value_313)
                                                                                         local_t2p_l96_15cb31a92e_313 = value_313
                                                                                         _roots.scopes[-1].append(local_t2p_l96_15cb31a92e_313)
@@ -2164,7 +2167,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                                                 value_318 = _roots.keep(value_317)
                                                                             value_319 = _Cell(value_318)
                                                                             _stmt_stack[-1].append(value_319)
-                                                                            value_320 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_319)
+                                                                            value_320 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_319)
                                                                             value_321 = not (value_320)
                                                                             value_322 = value_321
                                                                             value_323 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_322,))
@@ -2174,7 +2177,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                                         value_325 = local_t2p_l97_710aa6b62f_323
                                                                         value_326 = _Cell(value_325)
                                                                         _stmt_stack[-1].append(value_326)
-                                                                        value_327 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_326)
+                                                                        value_327 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_326)
                                                                         if value_327:
                                                                             value_329 = local_t2p_l97_710aa6b62f_323
                                                                             value_328 = value_329
@@ -2185,13 +2188,13 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                                             _stmt_stack[-1].append(value_331)
                                                                             value_332 = _Cell("enumerable")
                                                                             _stmt_stack[-1].append(value_332)
-                                                                            value_333 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_331, value_332)
+                                                                            value_333 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_331, value_332)
                                                                             _stmt_stack[-1].append(value_333)
                                                                             value_328 = value_333
                                                                         value_334 = _roots.keep(value_328)
                                                                     value_335 = _Cell(value_334)
                                                                     _stmt_stack[-1].append(value_335)
-                                                                    value_336 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_290, value_291, value_335)
+                                                                    value_336 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_290, value_291, value_335)
                                                                 value_337 = local_t2p_l90_7eadb0def4_235
                                                                 value_338 = value_337
                                                             value_339 = _Cell(value_338)
@@ -2206,7 +2209,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                     _stmt_stack[-1].append(value_345)
                                                     value_346 = _Cell(True)
                                                     _stmt_stack[-1].append(value_346)
-                                                    value_347 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallSource_90212____7ac7db4136(state, value_226, value_228, value_344, value_345, value_346)
+                                                    value_347 = unit_232313f05355.fn_t2p_rt_core_ts_jsCallSource_90707____6305037eaa(state, value_226, value_228, value_344, value_345, value_346)
                                                     _stmt_stack[-1].append(value_347)
                                             value_222()
                                         else:
@@ -2232,7 +2235,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                     _stmt_stack[-1].append(value_352)
                                                     value_353 = _Cell(value_352)
                                                     _stmt_stack[-1].append(value_353)
-                                                    value_354 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsToNumeric_155146____68cc8367a6(state, value_353)
+                                                    value_354 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsToNumeric_155641____364f041e44(state, value_353)
                                                     _stmt_stack[-1].append(value_354)
                                                     local_t2p_l99_92f082e013_354 = value_354
                                                     _roots.scopes[-1].append(local_t2p_l99_92f082e013_354)
@@ -2253,7 +2256,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
                                                     _stmt_stack[-1].append(value_357)
                                                     value_358 = _Cell(1.0)
                                                     _stmt_stack[-1].append(value_358)
-                                                    value_359 = unit_232313f05355.fn_t2p_rt_core_ts_jsNumericStep_156341____ce6a4a83f1(state, value_357, value_358)
+                                                    value_359 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsNumericStep_156836____94fb08fec5(state, value_357, value_358)
                                                     _stmt_stack[-1].append(value_359)
                                                     local_t2p_l100_b145b592de_359 = value_359
                                                     _roots.scopes[-1].append(local_t2p_l100_b145b592de_359)
@@ -2332,9 +2335,9 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_748____b201b4bd5e(state, local_t2p_l66_
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_748__9466577a7e = False
 def fn_chunk_rolldown_runtime_mjs_t2p_call_748__9466577a7e(state, local_t2p_l101_11840e347f_0, local_t2p_l102_cfdbf1cea5_1, local_t2p_l103_c6600a5705_2, local_t2p_l104_7e36effbcb_3, local_t2p_l105_94afa48e74_4, local_t2p_l106_ce297db04e_5, local_t2p_l107_4e12ac27c8_6, local_t2p_l108_d9cd7b3475_7):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_call_748__9466577a7e"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_748__9466577a7e, unit_4d89f1d7a209
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_748__9466577a7e, unit_c5fed1039dd5
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_748__9466577a7e:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_748__9466577a7e = True
     with state._heap.frame(state, (local_t2p_l101_11840e347f_0, local_t2p_l102_cfdbf1cea5_1, local_t2p_l103_c6600a5705_2, local_t2p_l104_7e36effbcb_3, local_t2p_l105_94afa48e74_4, local_t2p_l106_ce297db04e_5, local_t2p_l107_4e12ac27c8_6, local_t2p_l108_d9cd7b3475_7,)) as _roots:
         _stmt_stack = _roots.operands
@@ -2376,7 +2379,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_748__9466577a7e(state, local_t2p_l101
                 _stmt_stack[-1].append(value_24)
                 value_25 = _Cell(0.0)
                 _stmt_stack[-1].append(value_25)
-                value_26 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_24, value_25)
+                value_26 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_24, value_25)
                 _stmt_stack[-1].append(value_26)
                 value_27 = _Cell(value_26)
                 _stmt_stack[-1].append(value_27)
@@ -2386,7 +2389,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_748__9466577a7e(state, local_t2p_l101
                 _stmt_stack[-1].append(value_29)
                 value_30 = _Cell(1.0)
                 _stmt_stack[-1].append(value_30)
-                value_31 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_29, value_30)
+                value_31 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_29, value_30)
                 _stmt_stack[-1].append(value_31)
                 value_32 = _Cell(value_31)
                 _stmt_stack[-1].append(value_32)
@@ -2396,7 +2399,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_748__9466577a7e(state, local_t2p_l101
                 _stmt_stack[-1].append(value_34)
                 value_35 = _Cell(2.0)
                 _stmt_stack[-1].append(value_35)
-                value_36 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_34, value_35)
+                value_36 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_34, value_35)
                 _stmt_stack[-1].append(value_36)
                 value_37 = _Cell(value_36)
                 _stmt_stack[-1].append(value_37)
@@ -2406,7 +2409,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_748__9466577a7e(state, local_t2p_l101
                 _stmt_stack[-1].append(value_39)
                 value_40 = _Cell(3.0)
                 _stmt_stack[-1].append(value_40)
-                value_41 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_39, value_40)
+                value_41 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_39, value_40)
                 _stmt_stack[-1].append(value_41)
                 value_42 = _Cell(value_41)
                 _stmt_stack[-1].append(value_42)
@@ -2431,14 +2434,16 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_748__9466577a7e(state, local_t2p_l101
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a = False
 def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109_9cb708f1bd_0, local_t2p_l110_ea352cdc7a_1, local_t2p_l111_90fcc95819_2, local_t2p_l112_d2555c70f0_3, local_t2p_l113_2af19f2002_4, local_t2p_l114_c1b047f1d0_5, local_t2p_l115_7d3eede67d_6, local_t2p_l116_1b5eaeac14_7, local_t2p_l117_eddef7ff3e_8, local_t2p_l118_0f6ac37989_9):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a, unit_3d0c4d3b503e, unit_a28d0c353178, unit_a3f5c78ce292, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_f27a6b9cd6f7
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a, unit_232313f05355, unit_3d0c4d3b503e, unit_51fda80c043a, unit_978244ecfe9e, unit_a28d0c353178, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_f3e69b8f1871
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a = True
     with state._heap.frame(state, (local_t2p_l109_9cb708f1bd_0, local_t2p_l110_ea352cdc7a_1, local_t2p_l111_90fcc95819_2, local_t2p_l112_d2555c70f0_3, local_t2p_l113_2af19f2002_4, local_t2p_l114_c1b047f1d0_5, local_t2p_l115_7d3eede67d_6, local_t2p_l116_1b5eaeac14_7, local_t2p_l117_eddef7ff3e_8, local_t2p_l118_0f6ac37989_9,)) as _roots:
         _stmt_stack = _roots.operands
@@ -2458,14 +2463,14 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
                                     _stmt_stack[-1].append(value_13)
                                     value_14 = _Cell(value_13)
                                     _stmt_stack[-1].append(value_14)
-                                    value_15 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsLooseEqual_116917____e1189bfbcc(state, value_12, value_14)
+                                    value_15 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsLooseEqual_117412____4d80f3138b(state, value_12, value_14)
                                     value_16 = not (value_15)
                                     value_17 = value_16
                                     value_18 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_17,))
                                     _stmt_stack[-1].append(value_18)
                                     value_19 = _Cell(value_18)
                                     _stmt_stack[-1].append(value_19)
-                                    value_20 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_19)
+                                    value_20 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_19)
                                     if value_20:
                                         value_22 = local_t2p_l109_9cb708f1bd_0.get()
                                         _stmt_stack[-1].append(value_22)
@@ -2513,7 +2518,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
                                                     _stmt_stack[-1].append(value_42)
                                                     value_43 = _Cell(True)
                                                     _stmt_stack[-1].append(value_43)
-                                                    value_44 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallSource_90212____7ac7db4136(state, value_32, value_34, value_41, value_42, value_43)
+                                                    value_44 = unit_232313f05355.fn_t2p_rt_core_ts_jsCallSource_90707____6305037eaa(state, value_32, value_34, value_41, value_42, value_43)
                                                     _stmt_stack[-1].append(value_44)
                                                     value_45 = _Cell(value_44)
                                                     _stmt_stack[-1].append(value_45)
@@ -2529,7 +2534,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
                                         _stmt_stack[-1].append(value_52)
                                         value_53 = _Cell(True)
                                         _stmt_stack[-1].append(value_53)
-                                        value_54 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallSource_90212____7ac7db4136(state, value_25, value_27, value_51, value_52, value_53)
+                                        value_54 = unit_232313f05355.fn_t2p_rt_core_ts_jsCallSource_90707____6305037eaa(state, value_25, value_27, value_51, value_52, value_53)
                                         _stmt_stack[-1].append(value_54)
                                         value_21 = value_54
                                     else:
@@ -2610,7 +2615,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
                                                     _stmt_stack[-1].append(value_76)
                                                     value_77 = _Cell(value_76)
                                                     _stmt_stack[-1].append(value_77)
-                                                    value_78 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_77)
+                                                    value_78 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_77)
                                                     value_79 = not (value_78)
                                                     if value_79:
                                                         with _roots.heap.statement_context:
@@ -2618,7 +2623,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
                                                             _stmt_stack[-1].append(value_80)
                                                             value_81 = _Cell(value_80)
                                                             _stmt_stack[-1].append(value_81)
-                                                            value_82 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_81)
+                                                            value_82 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_81)
                                                             value_83 = not (value_82)
                                                             value_84 = value_83
                                                             value_85 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_84,))
@@ -2632,7 +2637,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
                                                     _stmt_stack[-1].append(value_86)
                                                     value_87 = _Cell(value_86)
                                                     _stmt_stack[-1].append(value_87)
-                                                    value_88 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_87)
+                                                    value_88 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_87)
                                                     value_89 = not (value_88)
                                                     if value_89:
                                                         with _roots.heap.statement_context:
@@ -2642,11 +2647,11 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
                                                             _stmt_stack[-1].append(value_91)
                                                             value_92 = _Cell("__esModule")
                                                             _stmt_stack[-1].append(value_92)
-                                                            value_93 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_91, value_92)
+                                                            value_93 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_91, value_92)
                                                             _stmt_stack[-1].append(value_93)
                                                             value_94 = _Cell(value_93)
                                                             _stmt_stack[-1].append(value_94)
-                                                            value_95 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_94)
+                                                            value_95 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_94)
                                                             value_96 = not (value_95)
                                                             value_97 = value_96
                                                             value_98 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_97,))
@@ -2684,7 +2689,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
                                 value_100 = value_99
                             value_101 = _Cell(value_100)
                             _stmt_stack[-1].append(value_101)
-                            value_102 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsTruthy_133328____bd14c9e5fd(state, value_101)
+                            value_102 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_101)
                             if value_102:
                                 value_104 = local_t2p_l110_ea352cdc7a_1.get()
                                 _stmt_stack[-1].append(value_104)
@@ -2739,7 +2744,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
                                                     _stmt_stack[-1].append(value_121)
                                                     value_122 = _Cell(value_121)
                                                     _stmt_stack[-1].append(value_122)
-                                                    value_123 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_119, value_120, value_122)
+                                                    value_123 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_119, value_120, value_122)
                                                 except (_Return, _Thrown) as _stmt_error:
                                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                                         _stmt_stack[-2].append(_stmt_error.value)
@@ -2762,7 +2767,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
                                                     _stmt_stack[-1].append(value_128)
                                                     value_129 = _Cell(value_128)
                                                     _stmt_stack[-1].append(value_129)
-                                                    value_130 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_125, value_126, value_129)
+                                                    value_130 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_125, value_126, value_129)
                                                 except (_Return, _Thrown) as _stmt_error:
                                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                                         _stmt_stack[-2].append(_stmt_error.value)
@@ -2799,7 +2804,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
                                 _stmt_stack[-1].append(value_140)
                                 value_141 = _Cell(True)
                                 _stmt_stack[-1].append(value_141)
-                                value_142 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallSource_90212____7ac7db4136(state, value_107, value_109, value_139, value_140, value_141)
+                                value_142 = unit_232313f05355.fn_t2p_rt_core_ts_jsCallSource_90707____6305037eaa(state, value_107, value_109, value_139, value_140, value_141)
                                 _stmt_stack[-1].append(value_142)
                                 value_103 = value_142
                             else:
@@ -2822,7 +2827,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
                     _stmt_stack[-1].append(value_152)
                     value_153 = _Cell(True)
                     _stmt_stack[-1].append(value_153)
-                    value_154 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsCallSource_90212____7ac7db4136(state, value_69, value_71, value_151, value_152, value_153)
+                    value_154 = unit_232313f05355.fn_t2p_rt_core_ts_jsCallSource_90707____6305037eaa(state, value_69, value_71, value_151, value_152, value_153)
                     _stmt_stack[-1].append(value_154)
                     value_155 = value_154
                 _roots.operands[0].append(value_155)
@@ -2834,9 +2839,9 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_1096___366e10311a(state, local_t2p_l109
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_1096_78016ed117 = False
 def fn_chunk_rolldown_runtime_mjs_t2p_call_1096_78016ed117(state, local_t2p_l127_ca7e0756c7_0, local_t2p_l128_3a025aedb1_1, local_t2p_l129_56603719a4_2, local_t2p_l130_57da4bd172_3, local_t2p_l131_8161343142_4, local_t2p_l132_5f21fb8a24_5, local_t2p_l133_93c8fd8dd5_6, local_t2p_l134_a802cd0be7_7):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_call_1096_78016ed117"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_1096_78016ed117, unit_4d89f1d7a209
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_1096_78016ed117, unit_c5fed1039dd5
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_1096_78016ed117:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_1096_78016ed117 = True
     with state._heap.frame(state, (local_t2p_l127_ca7e0756c7_0, local_t2p_l128_3a025aedb1_1, local_t2p_l129_56603719a4_2, local_t2p_l130_57da4bd172_3, local_t2p_l131_8161343142_4, local_t2p_l132_5f21fb8a24_5, local_t2p_l133_93c8fd8dd5_6, local_t2p_l134_a802cd0be7_7,)) as _roots:
         _stmt_stack = _roots.operands
@@ -2878,7 +2883,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_1096_78016ed117(state, local_t2p_l127
                 _stmt_stack[-1].append(value_24)
                 value_25 = _Cell(0.0)
                 _stmt_stack[-1].append(value_25)
-                value_26 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_24, value_25)
+                value_26 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_24, value_25)
                 _stmt_stack[-1].append(value_26)
                 value_27 = _Cell(value_26)
                 _stmt_stack[-1].append(value_27)
@@ -2888,7 +2893,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_1096_78016ed117(state, local_t2p_l127
                 _stmt_stack[-1].append(value_29)
                 value_30 = _Cell(1.0)
                 _stmt_stack[-1].append(value_30)
-                value_31 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_29, value_30)
+                value_31 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_29, value_30)
                 _stmt_stack[-1].append(value_31)
                 value_32 = _Cell(value_31)
                 _stmt_stack[-1].append(value_32)
@@ -2898,7 +2903,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_1096_78016ed117(state, local_t2p_l127
                 _stmt_stack[-1].append(value_34)
                 value_35 = _Cell(2.0)
                 _stmt_stack[-1].append(value_35)
-                value_36 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_34, value_35)
+                value_36 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_34, value_35)
                 _stmt_stack[-1].append(value_36)
                 value_37 = _Cell(value_36)
                 _stmt_stack[-1].append(value_37)
@@ -3196,17 +3201,17 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_1512_bd6583fc2e(state, local_t2p_l160
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a = False
 def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165_e9f40e69ab_0, local_t2p_l166_17780fbaaa_1, local_t2p_l167_539316a31d_2, local_t2p_l168_b0cb593167_3):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a, unit_3d0c4d3b503e, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a28d0c353178, unit_a3f5c78ce292, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f27a6b9cd6f7, unit_fa6768f26563
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a, unit_3d0c4d3b503e, unit_4d89f1d7a209, unit_9cf40e83cb9a, unit_a28d0c353178, unit_a3f5c78ce292, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f3e69b8f1871, unit_fa6768f26563
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a = True
     with state._heap.frame(state, (local_t2p_l165_e9f40e69ab_0, local_t2p_l166_17780fbaaa_1, local_t2p_l167_539316a31d_2, local_t2p_l168_b0cb593167_3,)) as _roots:
@@ -3743,7 +3748,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                             value_123 = value_122
                         value_124 = _Cell(value_123)
                         _stmt_stack[-1].append(value_124)
-                        value_125 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_118, value_119, value_124)
+                        value_125 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_118, value_119, value_124)
                     except (_Return, _Thrown) as _stmt_error:
                         if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                             _stmt_stack[-2].append(_stmt_error.value)
@@ -3783,7 +3788,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                 _stmt_stack[-1].append(value_135)
                 value_136 = _Cell("exports")
                 _stmt_stack[-1].append(value_136)
-                value_137 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_135, value_136)
+                value_137 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_135, value_136)
                 _stmt_stack[-1].append(value_137)
                 value_138 = _Cell(value_137)
                 _stmt_stack[-1].append(value_138)
@@ -3813,7 +3818,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                 _stmt_stack[-1].append(value_145)
                 value_146 = _Cell("create")
                 _stmt_stack[-1].append(value_146)
-                value_147 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_145, value_146)
+                value_147 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_145, value_146)
                 _stmt_stack[-1].append(value_147)
                 value_148 = _Cell(value_147)
                 _stmt_stack[-1].append(value_148)
@@ -3843,7 +3848,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                 _stmt_stack[-1].append(value_155)
                 value_156 = _Cell("defineProperty")
                 _stmt_stack[-1].append(value_156)
-                value_157 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_155, value_156)
+                value_157 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_155, value_156)
                 _stmt_stack[-1].append(value_157)
                 value_158 = _Cell(value_157)
                 _stmt_stack[-1].append(value_158)
@@ -3873,7 +3878,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                 _stmt_stack[-1].append(value_165)
                 value_166 = _Cell("getOwnPropertyDescriptor")
                 _stmt_stack[-1].append(value_166)
-                value_167 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_165, value_166)
+                value_167 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_165, value_166)
                 _stmt_stack[-1].append(value_167)
                 value_168 = _Cell(value_167)
                 _stmt_stack[-1].append(value_168)
@@ -3903,7 +3908,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                 _stmt_stack[-1].append(value_175)
                 value_176 = _Cell("getOwnPropertyNames")
                 _stmt_stack[-1].append(value_176)
-                value_177 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_175, value_176)
+                value_177 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_175, value_176)
                 _stmt_stack[-1].append(value_177)
                 value_178 = _Cell(value_177)
                 _stmt_stack[-1].append(value_178)
@@ -3933,7 +3938,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                 _stmt_stack[-1].append(value_185)
                 value_186 = _Cell("getPrototypeOf")
                 _stmt_stack[-1].append(value_186)
-                value_187 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_185, value_186)
+                value_187 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_185, value_186)
                 _stmt_stack[-1].append(value_187)
                 value_188 = _Cell(value_187)
                 _stmt_stack[-1].append(value_188)
@@ -3963,13 +3968,13 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                 _stmt_stack[-1].append(value_195)
                 value_196 = _Cell("prototype")
                 _stmt_stack[-1].append(value_196)
-                value_197 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_195, value_196)
+                value_197 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_195, value_196)
                 _stmt_stack[-1].append(value_197)
                 value_198 = _Cell(value_197)
                 _stmt_stack[-1].append(value_198)
                 value_199 = _Cell("hasOwnProperty")
                 _stmt_stack[-1].append(value_199)
-                value_200 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_198, value_199)
+                value_200 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_198, value_199)
                 _stmt_stack[-1].append(value_200)
                 value_201 = _Cell(value_200)
                 _stmt_stack[-1].append(value_201)
@@ -4008,7 +4013,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                 value_211 = _roots.keep(value_210())
                 value_212 = _Cell(value_211)
                 _stmt_stack[-1].append(value_212)
-                value_213 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsSourceCallable_69247____948cef9c8f(state, value_205, value_206, value_207, value_208, value_209, value_212)
+                value_213 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsSourceCallable_69742____9385e20999(state, value_205, value_206, value_207, value_208, value_209, value_212)
                 _stmt_stack[-1].append(value_213)
                 value_214 = _Cell(value_213)
                 _stmt_stack[-1].append(value_214)
@@ -4052,7 +4057,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                 value_228 = _roots.keep(value_225(value_224))
                 value_229 = _Cell(value_228)
                 _stmt_stack[-1].append(value_229)
-                value_230 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsSourceCallable_69247____948cef9c8f(state, value_218, value_219, value_220, value_221, value_222, value_229)
+                value_230 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsSourceCallable_69742____9385e20999(state, value_218, value_219, value_220, value_221, value_222, value_229)
                 _stmt_stack[-1].append(value_230)
                 value_231 = _Cell(value_230)
                 _stmt_stack[-1].append(value_231)
@@ -4111,7 +4116,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                 value_257 = _roots.keep(value_248(value_241, value_243, value_245, value_247))
                 value_258 = _Cell(value_257)
                 _stmt_stack[-1].append(value_258)
-                value_259 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsSourceCallable_69247____948cef9c8f(state, value_235, value_236, value_237, value_238, value_239, value_258)
+                value_259 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsSourceCallable_69742____9385e20999(state, value_235, value_236, value_237, value_238, value_239, value_258)
                 _stmt_stack[-1].append(value_259)
                 value_260 = _Cell(value_259)
                 _stmt_stack[-1].append(value_260)
@@ -4170,7 +4175,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                 value_286 = _roots.keep(value_277(value_270, value_272, value_274, value_276))
                 value_287 = _Cell(value_286)
                 _stmt_stack[-1].append(value_287)
-                value_288 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsSourceCallable_69247____948cef9c8f(state, value_264, value_265, value_266, value_267, value_268, value_287)
+                value_288 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsSourceCallable_69742____9385e20999(state, value_264, value_265, value_266, value_267, value_268, value_287)
                 _stmt_stack[-1].append(value_288)
                 value_289 = _Cell(value_288)
                 _stmt_stack[-1].append(value_289)
@@ -4218,7 +4223,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                         _stmt_stack[-1].append(value_298)
                         value_299 = _Cell(value_298)
                         _stmt_stack[-1].append(value_299)
-                        value_300 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_2959aa86f3(state, value_296, value_299)
+                        value_300 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_296, value_299)
                         _stmt_stack[-1].append(value_300)
                         local_t2p_l184_b59a86a168_300 = value_300
                         _roots.scopes[-1].append(local_t2p_l184_b59a86a168_300)
@@ -4240,7 +4245,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                         value_304 = local_t2p_l184_b59a86a168_300
                         value_305 = _Cell(value_304)
                         _stmt_stack[-1].append(value_305)
-                        value_306 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsGetProperty_39229____052027f0e0(state, value_303, value_305)
+                        value_306 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_303, value_305)
                         _stmt_stack[-1].append(value_306)
                         local_t2p_l185_cf50a3ed13_306 = value_306
                         _roots.scopes[-1].append(local_t2p_l185_cf50a3ed13_306)
@@ -4307,7 +4312,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                                     _stmt_stack[-1].append(value_327)
                                     value_328 = _Cell(value_327)
                                     _stmt_stack[-1].append(value_328)
-                                    value_329 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_324, value_325, value_328)
+                                    value_329 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_324, value_325, value_328)
                                 except (_Return, _Thrown) as _stmt_error:
                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                         _stmt_stack[-2].append(_stmt_error.value)
@@ -4349,11 +4354,11 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                                     value_343 = _roots.keep(value_340(value_339))
                                     value_344 = _Cell(value_343)
                                     _stmt_stack[-1].append(value_344)
-                                    value_345 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsSourceCallable_69247____948cef9c8f(state, value_333, value_334, value_335, value_336, value_337, value_344)
+                                    value_345 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsSourceCallable_69742____9385e20999(state, value_333, value_334, value_335, value_336, value_337, value_344)
                                     _stmt_stack[-1].append(value_345)
                                     value_346 = _Cell(value_345)
                                     _stmt_stack[-1].append(value_346)
-                                    value_347 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_331, value_332, value_346)
+                                    value_347 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_331, value_332, value_346)
                                 except (_Return, _Thrown) as _stmt_error:
                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                         _stmt_stack[-2].append(_stmt_error.value)
@@ -4384,7 +4389,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                         value_354 = value_353
                     value_355 = _Cell(value_354)
                     _stmt_stack[-1].append(value_355)
-                    value_356 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_e1a53335a3(state, value_309, value_311, value_313, value_355)
+                    value_356 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_309, value_311, value_313, value_355)
                     _stmt_stack[-1].append(value_356)
                     value_357 = value_356
             except (_Return, _Thrown) as _stmt_error:
@@ -4430,7 +4435,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                         _stmt_stack[-1].append(value_365)
                         value_366 = _Cell(value_365)
                         _stmt_stack[-1].append(value_366)
-                        value_367 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_2959aa86f3(state, value_363, value_366)
+                        value_367 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_363, value_366)
                         _stmt_stack[-1].append(value_367)
                         local_t2p_l189_8a5c294126_367 = value_367
                         _roots.scopes[-1].append(local_t2p_l189_8a5c294126_367)
@@ -4452,7 +4457,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                         value_371 = local_t2p_l189_8a5c294126_367
                         value_372 = _Cell(value_371)
                         _stmt_stack[-1].append(value_372)
-                        value_373 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsGetProperty_39229____052027f0e0(state, value_370, value_372)
+                        value_373 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_370, value_372)
                         _stmt_stack[-1].append(value_373)
                         local_t2p_l190_f685e4f0ec_373 = value_373
                         _roots.scopes[-1].append(local_t2p_l190_f685e4f0ec_373)
@@ -4519,7 +4524,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                                     _stmt_stack[-1].append(value_394)
                                     value_395 = _Cell(value_394)
                                     _stmt_stack[-1].append(value_395)
-                                    value_396 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_391, value_392, value_395)
+                                    value_396 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_391, value_392, value_395)
                                 except (_Return, _Thrown) as _stmt_error:
                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                         _stmt_stack[-2].append(_stmt_error.value)
@@ -4561,11 +4566,11 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                                     value_410 = _roots.keep(value_407(value_406))
                                     value_411 = _Cell(value_410)
                                     _stmt_stack[-1].append(value_411)
-                                    value_412 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsSourceCallable_69247____948cef9c8f(state, value_400, value_401, value_402, value_403, value_404, value_411)
+                                    value_412 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsSourceCallable_69742____9385e20999(state, value_400, value_401, value_402, value_403, value_404, value_411)
                                     _stmt_stack[-1].append(value_412)
                                     value_413 = _Cell(value_412)
                                     _stmt_stack[-1].append(value_413)
-                                    value_414 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_398, value_399, value_413)
+                                    value_414 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_398, value_399, value_413)
                                 except (_Return, _Thrown) as _stmt_error:
                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                         _stmt_stack[-2].append(_stmt_error.value)
@@ -4596,7 +4601,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                         value_421 = value_420
                     value_422 = _Cell(value_421)
                     _stmt_stack[-1].append(value_422)
-                    value_423 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_e1a53335a3(state, value_376, value_378, value_380, value_422)
+                    value_423 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_376, value_378, value_380, value_422)
                     _stmt_stack[-1].append(value_423)
                     value_424 = value_423
             except (_Return, _Thrown) as _stmt_error:
@@ -4642,7 +4647,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                         _stmt_stack[-1].append(value_432)
                         value_433 = _Cell(value_432)
                         _stmt_stack[-1].append(value_433)
-                        value_434 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_2959aa86f3(state, value_430, value_433)
+                        value_434 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_430, value_433)
                         _stmt_stack[-1].append(value_434)
                         local_t2p_l194_cfeac37c04_434 = value_434
                         _roots.scopes[-1].append(local_t2p_l194_cfeac37c04_434)
@@ -4664,7 +4669,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                         value_438 = local_t2p_l194_cfeac37c04_434
                         value_439 = _Cell(value_438)
                         _stmt_stack[-1].append(value_439)
-                        value_440 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsGetProperty_39229____052027f0e0(state, value_437, value_439)
+                        value_440 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_437, value_439)
                         _stmt_stack[-1].append(value_440)
                         local_t2p_l195_c327a541d6_440 = value_440
                         _roots.scopes[-1].append(local_t2p_l195_c327a541d6_440)
@@ -4731,7 +4736,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                                     _stmt_stack[-1].append(value_461)
                                     value_462 = _Cell(value_461)
                                     _stmt_stack[-1].append(value_462)
-                                    value_463 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_458, value_459, value_462)
+                                    value_463 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_458, value_459, value_462)
                                 except (_Return, _Thrown) as _stmt_error:
                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                         _stmt_stack[-2].append(_stmt_error.value)
@@ -4773,11 +4778,11 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                                     value_477 = _roots.keep(value_474(value_473))
                                     value_478 = _Cell(value_477)
                                     _stmt_stack[-1].append(value_478)
-                                    value_479 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsSourceCallable_69247____948cef9c8f(state, value_467, value_468, value_469, value_470, value_471, value_478)
+                                    value_479 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsSourceCallable_69742____9385e20999(state, value_467, value_468, value_469, value_470, value_471, value_478)
                                     _stmt_stack[-1].append(value_479)
                                     value_480 = _Cell(value_479)
                                     _stmt_stack[-1].append(value_480)
-                                    value_481 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDefine_35773____cf604130ea(state, value_465, value_466, value_480)
+                                    value_481 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_465, value_466, value_480)
                                 except (_Return, _Thrown) as _stmt_error:
                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                         _stmt_stack[-2].append(_stmt_error.value)
@@ -4808,7 +4813,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                         value_488 = value_487
                     value_489 = _Cell(value_488)
                     _stmt_stack[-1].append(value_489)
-                    value_490 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_e1a53335a3(state, value_443, value_445, value_447, value_489)
+                    value_490 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_443, value_445, value_447, value_489)
                     _stmt_stack[-1].append(value_490)
                     value_491 = value_490
             except (_Return, _Thrown) as _stmt_error:
@@ -4832,7 +4837,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
                 _stmt_stack[-1].append(value_495)
                 value_496 = _Cell("exports")
                 _stmt_stack[-1].append(value_496)
-                value_497 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsGet_39012____fd669cfbf1(state, value_495, value_496)
+                value_497 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_495, value_496)
                 _stmt_stack[-1].append(value_497)
                 _roots.operands[0].append(value_497)
                 return value_497
@@ -4862,9 +4867,9 @@ def fn_chunk_rolldown_runtime_mjs_t2p_fn_112____2cbafc2c8a(state, local_t2p_l165
 _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_112__846c43f737 = False
 def fn_chunk_rolldown_runtime_mjs_t2p_call_112__846c43f737(state, local_t2p_l198_da5bf2b888_0, local_t2p_l199_7c77063e68_1, local_t2p_l200_41909c15b8_2, local_t2p_l201_6cec617665_3):
     "Generated function: fn_chunk_rolldown_runtime_mjs_t2p_call_112__846c43f737"
-    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_112__846c43f737, unit_4d89f1d7a209
+    global _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_112__846c43f737, unit_c5fed1039dd5
     if not _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_112__846c43f737:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         _linked_fn_chunk_rolldown_runtime_mjs_t2p_call_112__846c43f737 = True
     with state._heap.frame(state, (local_t2p_l198_da5bf2b888_0, local_t2p_l199_7c77063e68_1, local_t2p_l200_41909c15b8_2, local_t2p_l201_6cec617665_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -4890,7 +4895,7 @@ def fn_chunk_rolldown_runtime_mjs_t2p_call_112__846c43f737(state, local_t2p_l198
                 _stmt_stack[-1].append(value_12)
                 value_13 = _Cell(0.0)
                 _stmt_stack[-1].append(value_13)
-                value_14 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_12, value_13)
+                value_14 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_12, value_13)
                 _stmt_stack[-1].append(value_14)
                 value_15 = _Cell(value_14)
                 _stmt_stack[-1].append(value_15)

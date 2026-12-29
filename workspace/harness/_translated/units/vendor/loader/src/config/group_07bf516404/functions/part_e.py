@@ -166,11 +166,11 @@ def fn_vendor_loader_src_config_group_ts_t2p_as_a2fc7ac8bf(state, local_t2p_l43_
 _linked_fn_vendor_loader_src_config_group_ts_t2p_as_602a2d7b38 = False
 def fn_vendor_loader_src_config_group_ts_t2p_as_602a2d7b38(state, local_t2p_l276_55f02fefb6_0, local_t2p_l277_0aa4415d08_1, local_t2p_l278_ed361bf816_2, local_t2p_l279_6d31a1df08_3, local_t2p_l280_ccb2842d97_4):
     "Generated function: fn_vendor_loader_src_config_group_ts_t2p_as_602a2d7b38"
-    global _linked_fn_vendor_loader_src_config_group_ts_t2p_as_602a2d7b38, unit_4d89f1d7a209, unit_8667e5abd78d, unit_a28d0c353178
+    global _linked_fn_vendor_loader_src_config_group_ts_t2p_as_602a2d7b38, unit_8667e5abd78d, unit_a28d0c353178, unit_c5fed1039dd5
     if not _linked_fn_vendor_loader_src_config_group_ts_t2p_as_602a2d7b38:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from harness._translated.units.vendor.loader.src.config.group_07bf516404.functions import part_4 as unit_8667e5abd78d
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         _linked_fn_vendor_loader_src_config_group_ts_t2p_as_602a2d7b38 = True
     with state._heap.frame(state, (local_t2p_l276_55f02fefb6_0, local_t2p_l277_0aa4415d08_1, local_t2p_l278_ed361bf816_2, local_t2p_l279_6d31a1df08_3, local_t2p_l280_ccb2842d97_4,)) as _roots:
         _stmt_stack = _roots.operands
@@ -218,7 +218,7 @@ def fn_vendor_loader_src_config_group_ts_t2p_as_602a2d7b38(state, local_t2p_l276
                             _stmt_stack[-1].append(value_18)
                             value_19 = _Cell(0.0)
                             _stmt_stack[-1].append(value_19)
-                            value_20 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_18, value_19)
+                            value_20 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_18, value_19)
                             _stmt_stack[-1].append(value_20)
                             value_21 = _Cell(value_20)
                             _stmt_stack[-1].append(value_21)

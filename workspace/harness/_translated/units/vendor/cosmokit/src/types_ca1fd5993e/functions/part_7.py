@@ -119,10 +119,10 @@ def fn_vendor_cosmokit_src_types_ts_t2p_module__28096d2844(state):
 _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_24_b23099e680 = False
 def fn_vendor_cosmokit_src_types_ts_t2p_call_24_b23099e680(state, local_t2p_l225_a8efe57cb0_0, local_t2p_l226_6c9e9c148d_1, local_t2p_l227_2d4d13c241_2, local_t2p_l228_6a7fb1bc94_3):
     "Generated function: fn_vendor_cosmokit_src_types_ts_t2p_call_24_b23099e680"
-    global _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_24_b23099e680, unit_4d89f1d7a209, unit_5f3557233179
+    global _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_24_b23099e680, unit_5f3557233179, unit_c5fed1039dd5
     if not _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_24_b23099e680:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions import part_9 as unit_5f3557233179
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_24_b23099e680 = True
     with state._heap.frame(state, (local_t2p_l225_a8efe57cb0_0, local_t2p_l226_6c9e9c148d_1, local_t2p_l227_2d4d13c241_2, local_t2p_l228_6a7fb1bc94_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -148,7 +148,7 @@ def fn_vendor_cosmokit_src_types_ts_t2p_call_24_b23099e680(state, local_t2p_l225
                 _stmt_stack[-1].append(value_12)
                 value_13 = _Cell(0.0)
                 _stmt_stack[-1].append(value_13)
-                value_14 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_12, value_13)
+                value_14 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_12, value_13)
                 _stmt_stack[-1].append(value_14)
                 value_15 = _Cell(value_14)
                 _stmt_stack[-1].append(value_15)
@@ -173,9 +173,9 @@ def fn_vendor_cosmokit_src_types_ts_t2p_call_24_b23099e680(state, local_t2p_l225
 _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_22_0573cdc9e2 = False
 def fn_vendor_cosmokit_src_types_ts_t2p_call_22_0573cdc9e2(state, local_t2p_l245_2dbae27358_0, local_t2p_l246_0cb76d6b74_1, local_t2p_l247_8ba40fafca_2, local_t2p_l248_babe08786a_3, local_t2p_l249_fdaedc4341_4):
     "Generated function: fn_vendor_cosmokit_src_types_ts_t2p_call_22_0573cdc9e2"
-    global _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_22_0573cdc9e2, unit_4d89f1d7a209, unit_cf49a410868e
+    global _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_22_0573cdc9e2, unit_c5fed1039dd5, unit_cf49a410868e
     if not _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_22_0573cdc9e2:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         from harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions import part_e as unit_cf49a410868e
         _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_22_0573cdc9e2 = True
     with state._heap.frame(state, (local_t2p_l245_2dbae27358_0, local_t2p_l246_0cb76d6b74_1, local_t2p_l247_8ba40fafca_2, local_t2p_l248_babe08786a_3, local_t2p_l249_fdaedc4341_4,)) as _roots:
@@ -210,7 +210,7 @@ def fn_vendor_cosmokit_src_types_ts_t2p_call_22_0573cdc9e2(state, local_t2p_l245
                 _stmt_stack[-1].append(value_17)
                 value_18 = _Cell(0.0)
                 _stmt_stack[-1].append(value_18)
-                value_19 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_17, value_18)
+                value_19 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_17, value_18)
                 _stmt_stack[-1].append(value_19)
                 value_20 = _Cell(value_19)
                 _stmt_stack[-1].append(value_20)
@@ -235,13 +235,13 @@ def fn_vendor_cosmokit_src_types_ts_t2p_call_22_0573cdc9e2(state, local_t2p_l245
 _linked_fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c = False
 def fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c(state, local_t2p_l389_3da7494dc8_0, local_t2p_l390_a7b6cdc305_1, local_t2p_l391_0a6d4143c5_2, local_t2p_l392_0156687b58_3, local_t2p_l393_684f42a4bb_4):
     "Generated function: fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c"
-    global _linked_fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c, unit_51fda80c043a, unit_a3f5c78ce292, unit_c5fed1039dd5, unit_d79bc5f7d0bd, unit_eb829ee37b31
+    global _linked_fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c, unit_232313f05355, unit_a3f5c78ce292, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f3e69b8f1871
     if not _linked_fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         _linked_fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c = True
     with state._heap.frame(state, (local_t2p_l389_3da7494dc8_0, local_t2p_l390_a7b6cdc305_1, local_t2p_l391_0a6d4143c5_2, local_t2p_l392_0156687b58_3, local_t2p_l393_684f42a4bb_4,)) as _roots:
         _stmt_stack = _roots.operands
@@ -269,7 +269,7 @@ def fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c(state, local_t2p_l389
                         _stmt_stack[-1].append(value_11)
                         value_12 = _Cell(value_11)
                         _stmt_stack[-1].append(value_12)
-                        value_13 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_2959aa86f3(state, value_9, value_12)
+                        value_13 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_9, value_12)
                         _stmt_stack[-1].append(value_13)
                         local_t2p_l395_a63f6b0a08_13 = value_13
                         _roots.scopes[-1].append(local_t2p_l395_a63f6b0a08_13)
@@ -291,7 +291,7 @@ def fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c(state, local_t2p_l389
                         value_17 = local_t2p_l395_a63f6b0a08_13
                         value_18 = _Cell(value_17)
                         _stmt_stack[-1].append(value_18)
-                        value_19 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsGetProperty_39229____052027f0e0(state, value_16, value_18)
+                        value_19 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_16, value_18)
                         _stmt_stack[-1].append(value_19)
                         local_t2p_l396_9ca710b6bd_19 = value_19
                         _roots.scopes[-1].append(local_t2p_l396_9ca710b6bd_19)
@@ -327,7 +327,7 @@ def fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c(state, local_t2p_l389
                         value_30 = value_29
                     value_31 = _Cell(value_30)
                     _stmt_stack[-1].append(value_31)
-                    value_32 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_e1a53335a3(state, value_22, value_24, value_26, value_31)
+                    value_32 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_22, value_24, value_26, value_31)
                     _stmt_stack[-1].append(value_32)
                     value_33 = value_32
                 value_34 = _Cell(value_33)
@@ -352,7 +352,7 @@ def fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c(state, local_t2p_l389
                         _stmt_stack[-1].append(value_40)
                         value_41 = _Cell(value_40)
                         _stmt_stack[-1].append(value_41)
-                        value_42 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsPreparePropertyKey_1256_2959aa86f3(state, value_38, value_41)
+                        value_42 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_38, value_41)
                         _stmt_stack[-1].append(value_42)
                         local_t2p_l399_3667e9a70a_42 = value_42
                         _roots.scopes[-1].append(local_t2p_l399_3667e9a70a_42)
@@ -374,7 +374,7 @@ def fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c(state, local_t2p_l389
                         value_46 = local_t2p_l399_3667e9a70a_42
                         value_47 = _Cell(value_46)
                         _stmt_stack[-1].append(value_47)
-                        value_48 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsGetProperty_39229____052027f0e0(state, value_45, value_47)
+                        value_48 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_45, value_47)
                         _stmt_stack[-1].append(value_48)
                         local_t2p_l400_502dc902b0_48 = value_48
                         _roots.scopes[-1].append(local_t2p_l400_502dc902b0_48)
@@ -410,12 +410,12 @@ def fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c(state, local_t2p_l389
                         value_59 = value_58
                     value_60 = _Cell(value_59)
                     _stmt_stack[-1].append(value_60)
-                    value_61 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsCallPropertyMember_1296_e1a53335a3(state, value_51, value_53, value_55, value_60)
+                    value_61 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_51, value_53, value_55, value_60)
                     _stmt_stack[-1].append(value_61)
                     value_62 = value_61
                 value_63 = _Cell(value_62)
                 _stmt_stack[-1].append(value_63)
-                value_64 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsStrictEqual_116566____0f31831115(state, value_34, value_63)
+                value_64 = unit_232313f05355.fn_t2p_rt_core_ts_jsStrictEqual_117061____1e7d8e9286(state, value_34, value_63)
                 value_65 = value_64
                 value_66 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_65,))
                 _stmt_stack[-1].append(value_66)
@@ -438,9 +438,9 @@ def fn_vendor_cosmokit_src_types_ts_t2p_fn_6221_419ace0c5c(state, local_t2p_l389
 _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_62_4b8864508e = False
 def fn_vendor_cosmokit_src_types_ts_t2p_call_62_4b8864508e(state, local_t2p_l402_f15f260e94_0, local_t2p_l403_6b35d8057f_1, local_t2p_l404_5f22ac6c13_2, local_t2p_l405_1e5446f27f_3):
     "Generated function: fn_vendor_cosmokit_src_types_ts_t2p_call_62_4b8864508e"
-    global _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_62_4b8864508e, unit_4d89f1d7a209
+    global _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_62_4b8864508e, unit_c5fed1039dd5
     if not _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_62_4b8864508e:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         _linked_fn_vendor_cosmokit_src_types_ts_t2p_call_62_4b8864508e = True
     with state._heap.frame(state, (local_t2p_l402_f15f260e94_0, local_t2p_l403_6b35d8057f_1, local_t2p_l404_5f22ac6c13_2, local_t2p_l405_1e5446f27f_3,)) as _roots:
         _stmt_stack = _roots.operands
@@ -466,7 +466,7 @@ def fn_vendor_cosmokit_src_types_ts_t2p_call_62_4b8864508e(state, local_t2p_l402
                 _stmt_stack[-1].append(value_12)
                 value_13 = _Cell(0.0)
                 _stmt_stack[-1].append(value_13)
-                value_14 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_12, value_13)
+                value_14 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_12, value_13)
                 _stmt_stack[-1].append(value_14)
                 value_15 = _Cell(value_14)
                 _stmt_stack[-1].append(value_15)
@@ -476,7 +476,7 @@ def fn_vendor_cosmokit_src_types_ts_t2p_call_62_4b8864508e(state, local_t2p_l402
                 _stmt_stack[-1].append(value_17)
                 value_18 = _Cell(1.0)
                 _stmt_stack[-1].append(value_18)
-                value_19 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsArg_101821____add279c5ed(state, value_17, value_18)
+                value_19 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_17, value_18)
                 _stmt_stack[-1].append(value_19)
                 value_20 = _Cell(value_19)
                 _stmt_stack[-1].append(value_20)
@@ -501,10 +501,10 @@ def fn_vendor_cosmokit_src_types_ts_t2p_call_62_4b8864508e(state, local_t2p_l402
 _linked_fn_vendor_cosmokit_src_types_ts_t2p_export__817a422821 = False
 def fn_vendor_cosmokit_src_types_ts_t2p_export__817a422821(state):
     "Generated function: fn_vendor_cosmokit_src_types_ts_t2p_export__817a422821"
-    global _linked_fn_vendor_cosmokit_src_types_ts_t2p_export__817a422821, unit_63eca28218a2, unit_f27a6b9cd6f7
+    global _linked_fn_vendor_cosmokit_src_types_ts_t2p_export__817a422821, unit_63eca28218a2, unit_8bbb157562b1
     if not _linked_fn_vendor_cosmokit_src_types_ts_t2p_export__817a422821:
         from harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions import part_4 as unit_63eca28218a2
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         _linked_fn_vendor_cosmokit_src_types_ts_t2p_export__817a422821 = True
     with state._heap.frame(state, ()) as _roots:
         _stmt_stack = _roots.operands
@@ -533,7 +533,7 @@ def fn_vendor_cosmokit_src_types_ts_t2p_export__817a422821(state):
                 value_8 = _roots.keep(value_7())
                 value_9 = _Cell(value_8)
                 _stmt_stack[-1].append(value_9)
-                value_10 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsModuleSourceCallable_70_e64255e319(state, value_1, value_2, value_3, value_4, value_5, value_6, value_9)
+                value_10 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsModuleSourceCallable_70_a11e3bfdc4(state, value_1, value_2, value_3, value_4, value_5, value_6, value_9)
                 _stmt_stack[-1].append(value_10)
                 _roots.operands[0].append(value_10)
                 return value_10

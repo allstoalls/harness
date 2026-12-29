@@ -3,8 +3,13 @@ from pcc_js.runtime._support import _Context, PortableFault, _Exit, _Thrown
 import sys
 
 def main():
+    # A single translated call includes multiple Python dispatch frames.
+    # Use the same implementation allowance as the portable source evaluator.
+    previous = sys.getrecursionlimit()
     context = _Context(entry_mode=True)
     try:
+        if previous < 16384:
+            sys.setrecursionlimit(16384)
         result = Program(context).run()
         return 0 if result is None else int(result)
     except _Exit as error:
@@ -19,7 +24,11 @@ def main():
             print(diagnostic, file=sys.stderr)
         return 1
     finally:
-        context.close()
+        try:
+            context.close()
+        finally:
+            if previous < 16384:
+                sys.setrecursionlimit(previous)
 
 if __name__ == '__main__':
     sys.exit(main())

@@ -45,12 +45,17 @@ conversation composer, chat renderer, sidebar and workspace picker are
 included in the same application graph. The checked-in source is pinned
 to the revision in the upstream record.
 
-The preview uses the reserved origin `https://workspace.invalid/` and
-serves only the linked assets. It cannot connect to a live Host. The
-original client starts a settings request, but initialization stops at
-`SVGElement.prototype.style` before the workspace renders. The original
-credential service, message submission and visible replies remain
-unverified. Keep real credentials out of this preview.
+The generated workspace displays the upstream plugin loader, then emits
+a second document frame with the workspace picker and conversation
+composer. It installs the original SVG icon sprite and passes inline
+styles and supported live stylesheet rules to the document host.
+
+Startup still stops when the composer measures the space required by its
+controls. The native host does not yet reproduce the full browser layout.
+The preview serves linked assets at the reserved origin
+`https://workspace.invalid/`. Its settings request has no live Host.
+Credential storage, message submission and visible replies are unavailable
+in this preview. Keep real credentials out of it.
 
 ## Agent model routing
 
