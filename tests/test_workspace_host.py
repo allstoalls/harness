@@ -1,0 +1,65 @@
+"""Optional macOS check of a fresh desktop child and the document protocol."""
+import json
+import os
+from pathlib import Path
+import struct
+import sys
+import unittest
+from uuid import uuid4
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))
+from workspace_host import workspace_host
+
+
+def request(op, channel=0, path='', text=''):
+    route = path.encode('utf-16le')
+    content = text.encode('utf-16le')
+    packet = struct.pack('<4I', op, channel, len(route)//2, len(content)//2) + route + content
+    with open('/dev/fd/' + os.environ['PCC_DOCUMENT_TX'], 'wb', buffering=0) as tx:
+        view = memoryview(packet)
+        while view:
+            view = view[tx.write(view):]
+    with open('/dev/fd/' + os.environ['PCC_DOCUMENT_RX'], 'rb') as rx:
+        code, size = struct.unpack('<2I',rx.read(8))
+        if size > 4*1024*1024:
+            raise ValueError('Response too large')
+        return code, rx.read(size*2).decode('utf-16le')
+
+
+def rpc(method,args):
+    tag = str(uuid4())
+    code, text = request(1, path='/api/'+method, text=json.dumps(
+        dict(type='client-request',rpcId=tag,method=method,payload=dict(args=args))))
+    envelope = json.loads(text)
+    if code != 200 or envelope.get('rpcId') != tag or not envelope.get('result',{}).get('ok'):
+        raise ValueError('Desktop RPC did not complete')
+    return envelope['result']['value']
+
+
+@unittest.skipUnless(sys.platform=='darwin' and os.environ.get('PCC_DESKTOP_ELECTRON') and
+                     os.environ.get('PCC_DESKTOP_RESOURCES'), 'Requires the local desktop installation')
+class DesktopSession(unittest.TestCase):
+    def test_fresh_profile(self):
+        with workspace_host(os.environ['PCC_DESKTOP_ELECTRON'], os.environ['PCC_DESKTOP_RESOURCES'],
+                            ROOT.parent/'pcc-electron/desktop', ROOT/'workspace/desktop-parent'):
+            self.assertTrue(rpc('settings/describe',{})['namespaces'])
+            status = rpc('credentials/describe',{'refs':['DEEPSEEK_API_KEY']})
+            self.assertFalse(status['DEEPSEEK_API_KEY']['configured'])
+            self.assertEqual(request(2,1,'/api/remote.mux'), (1,''))
+            sid = str(uuid4())
+            message = dict(type='open',streamId=sid,endpoint='$events',payload=dict(args={}))
+            self.assertEqual(request(3,1,text=json.dumps(message)), (1,''))
+            for _ in range(100):
+                code,message = request(4,1)
+                if code:
+                    break
+            self.assertEqual(code,1)
+            item = json.loads(message)
+            self.assertTrue(item['streamId']==sid and item['value']['type']=='ready')
+            self.assertEqual(request(5,1), (1,''))
+        self.assertNotIn('PCC_DOCUMENT_RX',os.environ)
+
+
+if __name__=='__main__':
+    unittest.main()
