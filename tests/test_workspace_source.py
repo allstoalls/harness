@@ -134,6 +134,27 @@ class WorkspaceSource(unittest.TestCase):
         self.assertIn(b'@font-face', css)
         self.assertIn(b'--dsh-boot-label-primary', css)
 
+    def test_library_profile_rejects_untracked_modules_and_changed_files(self):
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp) / 'demo'
+            folder.mkdir()
+            file = folder / '__init__.py'
+            file.write_text('value = 1')
+            marker = dict(schema='workspace-libraries-v1', abi_sha256='profile',
+                          packages=['demo'], generated={'demo/__init__.py':
+                          hashlib.sha256(file.read_bytes()).hexdigest()})
+            (folder.parent/'profile.json').write_text(json.dumps(marker))
+            runner.verify_profile(folder.parent, ['demo'], 'profile')
+            with self.assertRaisesRegex(ValueError, 'Incompatible workspace profile'):
+                runner.verify_profile(folder.parent, ['demo'], 'other')
+            (folder/'extra.py').write_text('')
+            with self.assertRaisesRegex(ValueError, 'files differ'):
+                runner.verify_profile(folder.parent, ['demo'], 'profile')
+            (folder/'extra.py').unlink()
+            file.write_text('changed')
+            with self.assertRaisesRegex(ValueError, 'files differ'):
+                runner.verify_profile(folder.parent, ['demo'], 'profile')
+
     def test_missing_or_foreign_dependencies_never_fall_back_to_welcome(self):
         with TemporaryDirectory() as raw:
             packages = Path(raw)

@@ -15,9 +15,12 @@ page, source digests and generated file hashes. The welcome renderer below
 keeps its own package and library versions.
 
 Run the workspace from this checkout with Python 3.15.3. The seven translated
-libraries must match the recorded ABI. By default the launcher reads them
-from `build/workspace/<abi_sha256>/`. Use `--packages DIR` for an existing
-matching library directory. A clean checkout needs these dependencies.
+libraries must match the recorded ABI. Check out `pcc-js`, `pcc-node`,
+`pcc-web` and `pcc-electron` beside this repository. Each checkout supplies
+its own `workspace/` profile, separate from the welcome renderer. The other
+three packages are under `workspace/dependencies/`. The launcher checks
+file digests and package identities before import. Use `--packages DIR`
+for an explicit staging directory with all seven matching libraries.
 
 ```sh
 python3.15 -I tools/run_workspace.py --verify

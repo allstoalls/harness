@@ -46,7 +46,7 @@ def stage_workspace(site, libraries):
     ignore = shutil.ignore_patterns('__pycache__', '*.pyc')
     shutil.copytree(source / 'harness', site / 'harness', ignore=ignore)
     for name in record['dependencies']:
-        shutil.copytree(packages / name, site / name, ignore=ignore)
+        shutil.copytree(packages[name] / name, site / name, ignore=ignore)
     return {'schema': 'direct-workspace-preview-v1', 'upstream': revision,
             'abi_sha256': record['abi_sha256'], 'live_frame': True,
             'credential_storage_connected': False, 'interactive_application': False}
