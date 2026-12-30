@@ -1,7 +1,7 @@
 from ._program import Program
 from ._support import PortableFault, _default_context
 _default_program = None
-__version__ = "0.23.2"
+__version__ = "0.28.0"
 
 def _initialize_default():
     global _default_program

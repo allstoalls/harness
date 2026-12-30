@@ -10,8 +10,8 @@ dependencies = [
     "pcc-js==0.1.0a0",
     "pcc-node-runtime==0.1.0a0",
     "pcc-npm-clsx==2.1.1",
-    "pcc-npm-react-dom==18.3.1",
-    "pcc-npm-react==18.3.1",
+    "pcc-npm-react-dom==19.3.1",
+    "pcc-npm-react==19.3.1",
     "pcc-web==0.1.0a0",
 ]
 

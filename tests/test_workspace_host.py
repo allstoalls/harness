@@ -151,10 +151,20 @@ class DesktopSession(unittest.TestCase):
             document = Path(directory)/'.dsh/.credentials.yaml'
             with welcome_host(*args, credentials=document) as backend:
                 self.assertFalse(backend.read()['hasApiKey'])
+            # The original Host initializes its browser session record at
+            # startup, before the user decides whether to save a model key.
+            initial = document.stat()
+            self.assertEqual(initial.st_mode & 0o777, 0o600)
+            self.assertGreater(initial.st_size, 0)
             with workspace_host(*args, credentials=document):
                 state = rpc('credentials/describe', {'refs':['DEEPSEEK_API_KEY']})
                 self.assertFalse(state['DEEPSEEK_API_KEY']['configured'])
-            self.assertFalse(document.exists())
+            with welcome_host(*args, credentials=document) as restarted:
+                self.assertFalse(restarted.read()['hasApiKey'])
+            final = document.stat()
+            self.assertEqual(final.st_mode & 0o777, 0o600)
+            self.assertEqual((initial.st_ino, initial.st_size, initial.st_mtime_ns),
+                             (final.st_ino, final.st_size, final.st_mtime_ns))
 
     def test_welcome_save_and_restart_in_a_new_profile(self):
         args = (os.environ['PCC_DESKTOP_ELECTRON'], os.environ['PCC_DESKTOP_RESOURCES'],

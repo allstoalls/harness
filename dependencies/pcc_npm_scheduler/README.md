@@ -1,7 +1,7 @@
 # pcc-npm-scheduler
 
 This package contains a Python translation of
-[scheduler 0.23.2](https://www.npmjs.com/package/scheduler/v/0.23.2)
+[scheduler 0.28.0](https://www.npmjs.com/package/scheduler/v/0.28.0)
 used by the [PCC Harness renderer](https://github.com/allstoalls/harness).
 It supplies the linked modules imported by that renderer. The generated
 `pcc_npm_scheduler` package uses the PCC JavaScript and Node compatibility

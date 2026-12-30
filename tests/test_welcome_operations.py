@@ -4,8 +4,8 @@ import sys
 import unittest
 from unittest.mock import Mock
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
-from welcome_entry import original_operations
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from harness.desktop_welcome import original_operations
 
 
 class RecordingRealm:

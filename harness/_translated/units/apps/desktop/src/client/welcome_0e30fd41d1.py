@@ -13,9 +13,22 @@ def fn_browser_replay_driver__startup__initiali_f6543048ca(state) -> None:
         from harness._translated.units.apps.desktop.src.client import welcome_517e1afd1c as unit_f09360b452b5
         _linked_fn_browser_replay_driver__startup__initiali_f6543048ca = True
     with state._heap.frame(state, ()) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
         try:
-            with _roots.heap.statement_context:
+            _stmt_stack.append([])
+            try:
                 value_1 = unit_f09360b452b5.fn_browser_replay_driver_main____18883fe984(state)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
             return None
         except _Return as returned:
             return returned.value
@@ -23,10 +36,23 @@ def fn_browser_replay_driver__startup__initiali_f6543048ca(state) -> None:
 def fn_browser_replay_driver__startup__initiali_395ddb9abb(state) -> None:
     "Generated function: fn_browser_replay_driver__startup__initiali_395ddb9abb"
     with state._heap.frame(state, ()) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
         try:
-            with _roots.heap.statement_context:
+            _stmt_stack.append([])
+            try:
                 value_1 = fn_browser_replay_driver__startup__initiali_f6543048ca(state)
                 return value_1
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
             return None
         except _Return as returned:
             return returned.value
@@ -34,10 +60,23 @@ def fn_browser_replay_driver__startup__initiali_395ddb9abb(state) -> None:
 def fn_browser_replay_driver__startup_t2p_init__2859343d45(state) -> None:
     "Generated function: fn_browser_replay_driver__startup_t2p_init__2859343d45"
     with state._heap.frame(state, ()) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
         try:
-            with _roots.heap.statement_context:
+            _stmt_stack.append([])
+            try:
                 value_1 = fn_browser_replay_driver__startup__initiali_395ddb9abb(state)
                 return value_1
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
             return None
         except _Return as returned:
             return returned.value

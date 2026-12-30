@@ -62,6 +62,7 @@ class PackageTests(unittest.TestCase):
                 files = {module+'/_link.json':hashlib.sha256(data).hexdigest()}
                 record['packages'][name] = dict(files=files)
             (root / 'harness/__init__.py').write_bytes(b'')
+            (root / 'harness/desktop_welcome.py').write_bytes(b'# desktop service bindings\n')
             (root / 'harness/other.py').write_text('other')
             (root / 'welcome').mkdir()
             (root / 'welcome/upstream.json').write_text(json.dumps(record))
@@ -72,6 +73,8 @@ class PackageTests(unittest.TestCase):
             self.assertEqual(result['windows'], record['windows'])
             self.assertTrue((site/'pcc_js/linked.py').is_file())
             self.assertTrue((site/'pcc_electron/services.py').is_file())
+            self.assertEqual((site/'harness/desktop_welcome.py').read_bytes(),
+                             (root/'harness/desktop_welcome.py').read_bytes())
             self.assertFalse((site/'harness/other.py').exists())
             self.assertEqual(len(list(site.rglob('LICENSE'))), 9)
 

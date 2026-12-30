@@ -1,14 +1,15 @@
 # PCC Harness
 
-The macOS workspace runs the generated Python edition of the original
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) web
-application. To chat with a configured provider, build the workspace with
-[the desktop Host](#optional-desktop-host) and the stored-key option.
+The macOS app runs Python generated from the original
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
+desktop welcome page and web workspace. Each document keeps its original
+components, scripts and styles. The [welcome record](welcome/upstream.json)
+and [workspace record](workspace/upstream.json) identify the upstream revision
+and the files that belong to each document.
 
-The separate welcome preview handles sign-in navigation, masked sample
-input, validation and the failure shown when the credential service is
-offline. It does not persist credentials or connect to a model. Use sample
-values only in that preview.
+For API key setup and chat, prepare the [desktop Host](#optional-desktop-host)
+and build the [two-window app](#welcome-and-workspace). The separate
+[offline welcome check](#try-the-welcome-renderer) uses sample values.
 
 ## Original web workspace
 
@@ -95,23 +96,34 @@ channel with read-only credential metadata. The focused
 `tests/test_workspace_host.py` restart check writes a sample value in a
 temporary directory, then opens a new workspace child on that directory.
 
-To launch with the Host and an existing managed key from Finder, build a
-separate local app. The default executable location is
+### Welcome and workspace
+
+Build a new local app with the prepared Host. The default Electron location is
 `~/.local/share/pcc-harness/electron-44.7.0/Electron.app/Contents/MacOS/Electron`.
 For another location set `PCC_DESKTOP_ELECTRON` when launching from a shell.
 Use the matching prepared Host directory described above.
 
 ```sh
 python3.15 -I tools/build_direct_preview.py --workspace --desktop-host \
-  --use-stored-key --out "build/Harness Chat.app"
+  --with-welcome --use-stored-key --out "build/Harness Chat.app"
 open "build/Harness Chat.app"
 ```
 
-This stores the two launch switches in the bundle. The Host reads the
-managed credential at run time. To disable one of these defaults for a
-single launch, set `PCC_WORKSPACE_HOST=0` or `PCC_USE_STORED_KEY=0` when
-running the app executable. The original conversation shows the user
-message and assistant response. Sending a message can incur provider charges.
+The original desktop startup check runs before the first window appears.
+With an existing login or a configured API key, the app opens the workspace.
+Otherwise choose **Add API Key**. **Save and continue** checks the input
+format and asks the original desktop service to save the supplied key
+at `~/.dsh/.credentials.yaml`. **Set up later** opens the workspace without
+setting an API key. With the managed store enabled, the original Host can
+create this file on first launch for its own browser session record.
+Sending a message can incur provider charges.
+
+The bundle stores launch options only. To disable access to the managed
+credential for a single launch, set `PCC_USE_STORED_KEY=0` when running
+the executable. Use `PCC_WORKSPACE_HOST=0` for the offline path. External
+browser sign-in and account monitoring still require additional services.
+The original desktop parent and Host run in Node mode. The translated
+entry includes selected original window callbacks and the preload script.
 
 ## Agent model routing
 
@@ -127,20 +139,23 @@ The desktop preview has no connection to this registry yet.
 
 ## Try the welcome renderer
 
-Use a clean Python 3.15 virtual environment. The distribution name is
-`pcc-harness` and the Python import is `harness`. Keep it in a separate
-environment from any other distribution that provides that import.
+Build the local welcome wheels with a Python 3.15 installation that includes
+pip. This checks the sources in the current sibling checkouts, including the
+four compatibility libraries. The output directory must be new.
 
 ```sh
-python3.15 -m venv .venv
-.venv/bin/python -m pip install pcc-harness==0.1.0
-.venv/bin/python -I tools/check_welcome_flow.py --save-flow
+python3.15 -I tools/build_direct_preview.py --renderer-only --out build/welcome-offline
+python3.15 -I tools/check_welcome_flow.py --save-flow \
+  --renderer build/welcome-offline/translated-renderer
 ```
 
-Run the last command from a checkout of this repository. The check starts
-the installed renderer in a temporary home and exercises eight document frames.
-To inspect the first frame directly, run
-`TAGC_PRESENTATION=1 .venv/bin/python -u -m harness._translated`.
+The check starts the installed renderer in a temporary home, exercises
+eight original states and checks focus across window activation. It covers
+masked sample input, invalid input, a failed offline save and navigation.
+No model connection or managed credential is needed. The offline launcher
+uses `harness.desktop_welcome` to bind the original window callbacks to
+the generated program. The signed welcome entry uses the same bindings and
+can supply a desktop service.
 
 ## Components
 

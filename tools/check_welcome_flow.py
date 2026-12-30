@@ -70,6 +70,44 @@ def compare_frame(actual, expected, generation):
     return dict(exact_dom=actual == expected, phase_ms=phase, reference_phase_ms=reference_phase)
 
 
+def read_frame(stream, generation, allow_transition=False):
+    transitions = 0
+    while True:
+        line = stream.readline(16 * 1024 * 1024 + 1)
+        if not line:
+            raise RuntimeError(f'Renderer stopped before frame {generation}')
+        if len(line) > 16 * 1024 * 1024:
+            raise ValueError('Oversize document frame')
+        if line == b'PCC_DOCUMENT_NEXT\n':
+            if not allow_transition or transitions:
+                raise ValueError('Unexpected window transition')
+            transitions += 1
+        if line.startswith(b'T2_BROWSER_FRAME '):
+            if b'fixture-value-only' in line or b'SAMPLE=invalid' in line:
+                raise ValueError('Unmasked credential in frame')
+            return json.loads(line.partition(b' ')[2]), transitions
+
+
+def exercise_activation(child, generation, field):
+    """Deliver a stale message, activate and deactivate without changing the selection."""
+    child.stdin.write(struct.pack('<II', generation - 1, 0x7ffffffe))
+    borders = []
+    for active in (True, False):
+        child.stdin.write(struct.pack('<II', generation, 0x7fffffff if active else 0x7ffffffe))
+        child.stdin.flush()
+        generation += 1
+        frame, _ = read_frame(child.stdout, generation)
+        if frame.get('focus') != dict(node=field, active=active):
+            raise ValueError('Logical input focus changed with window activation')
+        node = frame['nodes'][field]
+        if node['attributes'].get('value') or node['attributes'].get('id') != 'key-input':
+            raise ValueError('Unexpected secure control after window activation')
+        borders.append([s for s in node['styles'] if not s.get('pseudo') and s['name']=='border-color'])
+    if not borders[0] or borders[0]==borders[1]:
+        raise ValueError('Missing original active border declaration')
+    return generation
+
+
 def check(output, reference=None, renderer=None, save_flow=False, saved_flow=False):
     expected = json.loads(reference.read_bytes()) if reference else None
     pages = ('entry','key','edited','invalid','edited','failed','entry','key') if save_flow else ('entry','key','edited','entry','key')
@@ -83,7 +121,7 @@ def check(output, reference=None, renderer=None, save_flow=False, saved_flow=Fal
         actions = actions[:2] + [('save-key', None)]
     if expected is not None and len(expected) != len(pages):
         raise ValueError('Reference frame count differs from the selected exercise')
-    command = [str(renderer.resolve())] if renderer else [sys.executable, '-B', '-u', '-m', 'harness._translated']
+    command = [str(renderer.resolve())] if renderer else [sys.executable, '-B', '-u', '-m', 'harness.desktop_welcome']
     states = []
     with tempfile.TemporaryDirectory(prefix='harness-welcome-check-') as home:
         env = dict(os.environ, HOME=home, DSH_HOME=home, TMPDIR=home, TAGC_PRESENTATION='1',
@@ -98,22 +136,11 @@ def check(output, reference=None, renderer=None, save_flow=False, saved_flow=Fal
             timer = threading.Timer(180, child.kill)
             timer.start()
             try:
+                sequence = 0
                 for generation, page in enumerate(pages, 1):
-                    while True:
-                        line = child.stdout.readline(16 * 1024 * 1024 + 1)
-                        if not line:
-                            raise RuntimeError(f'Renderer stopped before frame {generation}')
-                        if len(line) > 16 * 1024 * 1024:
-                            raise ValueError('Oversize document frame')
-                        if line == b'PCC_DOCUMENT_NEXT\n':
-                            if page != 'saved' or transitions:
-                                raise ValueError('Unexpected window transition')
-                            transitions += 1
-                        if line.startswith(b'T2_BROWSER_FRAME '):
-                            break
-                    if b'fixture-value-only' in line or b'SAMPLE=invalid' in line:
-                        raise ValueError('Unmasked credential in frame')
-                    frame = json.loads(line.partition(b' ')[2])
+                    sequence += 1
+                    frame, requested = read_frame(child.stdout, sequence, page=='saved')
+                    transitions += requested
                     nodes = frame['nodes']
                     ids = {n['attributes']['id']: n for n in nodes if 'id' in n['attributes']}
                     if ('hidden' in ids['key-form']['attributes']) != (page=='entry'):
@@ -126,7 +153,18 @@ def check(output, reference=None, renderer=None, save_flow=False, saved_flow=Fal
                         raise ValueError('Original form stayed busy after the checkpoint')
                     if ids['key-input']['attributes'].get('value'):
                         raise ValueError('Password must remain redacted')
-                    state = {'frame':generation,'page':page,'nodes':len(nodes)}
+                    selected = None
+                    if page in ('key','edited','invalid'):
+                        selected = 'key-input'
+                    if page=='entry' and generation>1:
+                        selected = 'api-key'
+                    if page!='saved' and frame.get('focus') != dict(
+                            node=ids[selected]['index'] if selected else -1, active=False):
+                        raise ValueError(f'Unexpected logical focus in frame {generation}')
+                    state = {'frame':generation,'page':page,'nodes':len(nodes),'selected':selected}
+                    if save_flow and generation==2:
+                        sequence = exercise_activation(child,sequence,ids['key-input']['index'])
+                        state['activation_checked'] = True
                     if expected is not None:
                         def visit(i):
                             n = nodes[i]
@@ -145,7 +183,7 @@ def check(output, reference=None, renderer=None, save_flow=False, saved_flow=Fal
                         value = replacement.encode('utf-16le')
                         tag |= 0x80000000
                         data = struct.pack('<I',len(value)) + value
-                    child.stdin.write(struct.pack('<II',generation,tag)+data)
+                    child.stdin.write(struct.pack('<II',sequence,tag)+data)
                     child.stdin.flush()
                 child.stdin.close()
                 for line in child.stdout:

@@ -80,13 +80,6 @@ def write_launcher(resources, python, *, desktop_host=False, use_stored_key=Fals
         interpreter = '"$HOME"/' + shlex.quote(str(python.relative_to(home)))
     elif python.is_relative_to('/usr') or python.is_relative_to('/opt'):
         interpreter = shlex.quote(str(python))
-    renderer = resources / 'renderer.py'
-    renderer.write_text('import sys\nfrom pathlib import Path\n'
-                        'sys.dont_write_bytecode = True\n'
-                        'sys.stdout.reconfigure(line_buffering=True)\n'
-                        'sys.path.insert(0, str(Path(__file__).resolve().parent / "packages"))\n'
-                        'from harness._translated.__main__ import main\n'
-                        'raise SystemExit(main())\n')
     # Local launch defaults contain switches only. Explicit environment
     # values (including 0) still override them for one invocation.
     defaults = ''
@@ -218,6 +211,14 @@ def build(args):
             manifest['use_stored_key_default'] = args.use_stored_key
             if args.with_welcome:
                 stage_entry(resources, root, manifest, python, use_stored_key=args.use_stored_key)
+        else:
+            (resources / 'renderer.py').write_text(
+                'import sys\nfrom pathlib import Path\n'
+                'sys.dont_write_bytecode = True\n'
+                'sys.stdout.reconfigure(line_buffering=True)\n'
+                'sys.path.insert(0, str(Path(__file__).resolve().parent / "packages"))\n'
+                'from harness.desktop_welcome import main\n'
+                'raise SystemExit(main())\n')
         (resources / 'direct-preview.json').write_text(json.dumps(manifest, indent=2) + '\n')
         if args.renderer_only:
             resources.rename(output)
@@ -248,7 +249,7 @@ if __name__ == '__main__':
                         help='Run the original desktop welcome decision before the workspace')
     parser.add_argument('--desktop-host', action='store_true', help='Use the installed desktop Host on launch')
     parser.add_argument('--use-stored-key', action='store_true',
-                        help='Allow the desktop Host to use its existing managed key on launch')
+                        help='Use managed credentials and allow saving a key from the welcome window')
     parser.add_argument('--packages', type=Path, help='Directory of matched workspace libraries')
     parser.add_argument('--wheels', type=Path, help='Use an existing matching wheelhouse')
     parser.add_argument('--renderer-only', action='store_true', help='Build a runnable renderer directory without a desktop host')

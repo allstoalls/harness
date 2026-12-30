@@ -1,7 +1,7 @@
 # pcc-npm-react
 
 This package contains a Python translation of
-[react 18.3.1](https://www.npmjs.com/package/react/v/18.3.1)
+[react 19.3.1](https://www.npmjs.com/package/react/v/19.3.1)
 used by the [PCC Harness renderer](https://github.com/allstoalls/harness).
 It supplies the linked modules imported by that renderer. The generated
 `pcc_npm_react` package uses the PCC JavaScript and Node compatibility

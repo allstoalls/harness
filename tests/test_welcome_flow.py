@@ -1,12 +1,43 @@
+from io import BytesIO
+import json
 from pathlib import Path
+import struct
 import sys
+from types import SimpleNamespace
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
-from check_welcome_flow import compare_frame, first_difference
+from check_welcome_flow import compare_frame, exercise_activation, first_difference, read_frame
 
 
 class WelcomeComparison(unittest.TestCase):
+    def test_window_focus_does_not_move_the_secure_selection(self):
+        def emit(active, field=1, paint=True):
+            styles = [dict(name='border-color',value='red')] if active and paint else []
+            node = dict(attributes=dict(id='key-input'),styles=styles)
+            frame = dict(focus=dict(node=field,active=active),nodes=[{},node])
+            return b'T2_BROWSER_FRAME ' + json.dumps(frame).encode() + b'\n'
+        def transport(payload):
+            return SimpleNamespace(stdin=BytesIO(),stdout=BytesIO(payload))
+        child = transport(emit(True)+emit(False))
+        self.assertEqual(exercise_activation(child,2,1),4)
+        self.assertEqual(struct.unpack('<6I',child.stdin.getvalue()),
+                         (1,0x7ffffffe,2,0x7fffffff,3,0x7ffffffe))
+        with self.assertRaisesRegex(ValueError,'Logical input focus'):
+            exercise_activation(transport(emit(True,-1)),2,1)
+        with self.assertRaisesRegex(ValueError,'active border'):
+            exercise_activation(transport(emit(True,paint=False)+emit(False)),2,1)
+
+    def test_intermediate_frames_guard_transitions_and_password_values(self):
+        route = b'PCC_DOCUMENT_NEXT\n'
+        frame = b'T2_BROWSER_FRAME {}\n'
+        self.assertEqual(read_frame(BytesIO(route+frame),4,True),({},1))
+        for data, allowed in ((route+frame,False),(route+route+frame, True)):
+            with self.assertRaisesRegex(ValueError,'transition'):
+                read_frame(BytesIO(data),4,allowed)
+        with self.assertRaisesRegex(ValueError,'Unmasked'):
+            read_frame(BytesIO(b'T2_BROWSER_FRAME "fixture-value-only"\n'),3)
+
     @staticmethod
     def frame(delay, width=16):
         style = f'width: {width}px; --dsh-state-dot-phase: {delay}ms;'

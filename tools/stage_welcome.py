@@ -53,6 +53,7 @@ def stage_packages(root, site, revision):
     # Parent namespaces for the libraries are isolated by the -I -S launcher.
     # Their independent public scalar APIs have a different execution context.
     copy_member(root, site, 'harness/__init__.py', 'harness')
+    copy_member(root, site, 'harness/desktop_welcome.py', 'harness')
     for name, project in record['packages'].items():
         if name == 'harness':
             source, prefix = root, 'harness/_translated'

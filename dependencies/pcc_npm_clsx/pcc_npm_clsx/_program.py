@@ -6,29 +6,29 @@ import sys
 from pcc_npm_clsx._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from pcc_npm_clsx import _values as _storage
 from pcc_js.runtime._support import _Context, _default_context
-from pcc_npm_clsx.units.dist import clsx_08fd0e77b1 as unit_5802a2340d8b
+from pcc_npm_clsx.units.dist import clsx_b905da9638 as unit_d0941e90767a
 from pcc_js.runtime._program import _initialize as initialize_pcc_js
-from pcc_node_runtime.runtime._program import _initialize as initialize_pcc_node
+from pcc_node_runtime.runtime._program import _initialize as initialize_pcc_node_runtime
 def _initialize_globals(state):
     with state._heap.frame(state, ()) as _roots:
         pass
         value_1 = _roots.keep(None)
-        state.global____locked_npm_cc3d3f8f82 = _Cell(value_1, True)
-        state._global_roots.append(state.global____locked_npm_cc3d3f8f82)
+        state.global____npm_cache_packages_7989b441606d52b056_522a31b105 = _Cell(value_1, True)
+        state._global_roots.append(state.global____npm_cache_packages_7989b441606d52b056_522a31b105)
         value_2 = _roots.keep(None)
-        state.global____locked_npm_4aa34823ae = _Cell(value_2, True)
-        state._global_roots.append(state.global____locked_npm_4aa34823ae)
+        state.global____npm_cache_packages_7989b441606d52b056_9c6841c317 = _Cell(value_2, True)
+        state._global_roots.append(state.global____npm_cache_packages_7989b441606d52b056_9c6841c317)
         value_3 = _roots.keep(None)
-        state.global____locked_npm_eca8a0c500 = _Cell(value_3, True)
-        state._global_roots.append(state.global____locked_npm_eca8a0c500)
-        value_4 = unit_5802a2340d8b.fn____locked_npm_95e8a754f9(state)
+        state.global____npm_cache_packages_7989b441606d52b056_036057d115 = _Cell(value_3, True)
+        state._global_roots.append(state.global____npm_cache_packages_7989b441606d52b056_036057d115)
+        value_4 = unit_d0941e90767a.fn____npm_cache_packages_7989b441606d52b056_aa5217227a(state)
         _roots.operands[-1].append(value_4)
-        state.global____locked_npm_cc3d3f8f82.value = value_4
-        value_5 = unit_5802a2340d8b.fn____locked_npm_8bce23d92c(state)
+        state.global____npm_cache_packages_7989b441606d52b056_522a31b105.value = value_4
+        value_5 = unit_d0941e90767a.fn____npm_cache_packages_7989b441606d52b056_7d1e09f578(state)
         _roots.operands[-1].append(value_5)
-        state.global____locked_npm_4aa34823ae.value = value_5
-        value_6 = unit_5802a2340d8b.fn____locked_npm_9fbc72bde4(state)
-        state.global____locked_npm_eca8a0c500.value = value_6
+        state.global____npm_cache_packages_7989b441606d52b056_9c6841c317.value = value_5
+        value_6 = unit_d0941e90767a.fn____npm_cache_packages_7989b441606d52b056_2aad0e768f(state)
+        state.global____npm_cache_packages_7989b441606d52b056_036057d115.value = value_6
 
 def _initialize(state):
     with state._lock:
@@ -36,7 +36,7 @@ def _initialize(state):
         if "pcc_npm_clsx" in state._packages: return
         if "pcc_npm_clsx" in state._package_errors: raise state._package_errors["pcc_npm_clsx"]
         initialize_pcc_js(state)
-        initialize_pcc_node(state)
+        initialize_pcc_node_runtime(state)
         try:
             _initialize_globals(state)
         except BaseException as error:
