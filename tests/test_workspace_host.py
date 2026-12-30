@@ -108,6 +108,11 @@ class DesktopPackaging(unittest.TestCase):
                 os.environ['PCC_USE_STORED_KEY']='1'
                 configured_host(root,root)
                 connect.assert_called_with(installed,root,root,root,credentials=root/'.dsh/.credentials.yaml')
+                with patch('workspace_host.welcome_host') as welcome:
+                    configured_host(root,root,welcome=True)
+                    welcome.assert_called_once_with(installed,root,root,root,
+                                                    credentials=root/'.dsh/.credentials.yaml')
+                self.assertFalse((root/'.dsh').exists())
             self.assertTrue(pack.WORKSPACE_APP['events'])
             self.assertTrue(pack.WORKSPACE_APP['scroll'])
             self.assertNotIn('status',pack.WORKSPACE_APP)
@@ -139,6 +144,18 @@ class DesktopPackaging(unittest.TestCase):
 @unittest.skipUnless(sys.platform=='darwin' and os.environ.get('PCC_DESKTOP_ELECTRON') and
                      os.environ.get('PCC_DESKTOP_RESOURCES'), 'Requires the local desktop installation')
 class DesktopSession(unittest.TestCase):
+    def test_skip_before_first_save(self):
+        args = (os.environ['PCC_DESKTOP_ELECTRON'], os.environ['PCC_DESKTOP_RESOURCES'],
+                ROOT.parent/'pcc-electron/desktop', ROOT/'workspace/desktop-parent')
+        with tempfile.TemporaryDirectory() as directory:
+            document = Path(directory)/'.dsh/.credentials.yaml'
+            with welcome_host(*args, credentials=document) as backend:
+                self.assertFalse(backend.read()['hasApiKey'])
+            with workspace_host(*args, credentials=document):
+                state = rpc('credentials/describe', {'refs':['DEEPSEEK_API_KEY']})
+                self.assertFalse(state['DEEPSEEK_API_KEY']['configured'])
+            self.assertFalse(document.exists())
+
     def test_welcome_save_and_restart_in_a_new_profile(self):
         args = (os.environ['PCC_DESKTOP_ELECTRON'], os.environ['PCC_DESKTOP_RESOURCES'],
                 ROOT.parent/'pcc-electron/desktop', ROOT/'workspace/desktop-parent')

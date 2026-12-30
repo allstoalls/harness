@@ -64,7 +64,9 @@ def _owned_host(electron, resources, library, parent, credentials, *, welcome):
         env = dict(HOME=root, TMPDIR=root, DSH_HOME=str(Path(root) / "home"),
                    ELECTRON_RUN_AS_NODE="1", PATH="/usr/bin:/bin")
         if credentials is not None:
-            env["PCC_CREDENTIAL_DOCUMENT"] = str(Path(credentials).resolve(strict=not welcome))
+            # The original store admits a missing document. A user who chose
+            # Skip may reach the workspace before the first successful save.
+            env["PCC_CREDENTIAL_DOCUMENT"] = str(Path(credentials).resolve(strict=False))
         if welcome:
             env['PCC_PARENT_SERVICE'] = 'welcome'
             with session.parent_session(command, env=env, cwd=root) as post:
@@ -87,7 +89,7 @@ def desktop_resources(parent):
     return Path("/Applications/DeepSeek Harness.app/Contents/Resources")
 
 
-def configured_host(library, parent):
+def configured_host(library, parent, *, welcome=False):
     """Without the explicit desktop switch the document keeps its offline policy."""
     if os.environ.get("PCC_WORKSPACE_HOST") != "1":
         return nullcontext()
@@ -101,4 +103,5 @@ def configured_host(library, parent):
     credential = None
     if os.environ.get("PCC_USE_STORED_KEY") == "1":
         credential = Path.home() / ".dsh/.credentials.yaml"
-    return workspace_host(executable, resources, library, parent, credentials=credential)
+    connect = welcome_host if welcome else workspace_host
+    return connect(executable, resources, library, parent, credentials=credential)

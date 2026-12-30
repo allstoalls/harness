@@ -1,18 +1,58 @@
 """Launch selection through the translated main declaration."""
 import os
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
 import sys
 import tempfile
 import unittest
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / 'tools'), str(ROOT),
                 *(str(ROOT.parent / name) for name in ('pcc-js','pcc-web','pcc-node','pcc-electron')),
                 *map(str,sorted((ROOT/'dependencies').glob('pcc_npm_*')))]
 from pcc_js.linked import linked_calls
-from welcome_entry import initial_window, needs_welcome
+from welcome_entry import dispatch, initial_window, needs_welcome
 from workspace_host import welcome_host
+
+
+class DocumentRoute(unittest.TestCase):
+    def test_preconfigured_workspace_skips_form(self):
+        backend = Mock()
+        with patch('welcome_entry.initial_window', return_value='workspace') as select, \
+                patch('welcome_entry.render') as render, redirect_stdout(StringIO()) as output:
+            self.assertEqual(dispatch(backend, [], writable=True), 42)
+        self.assertEqual(output.getvalue(), 'PCC_DOCUMENT_NEXT\n')
+        select.assert_called_once_with(backend)
+        render.assert_not_called()
+
+    def test_service_owns_navigation(self):
+        for write, requests, status, expected in [(False, 0, None, 0), (False, 1, 0, 42),
+                                                   (True, 0, 0, 0), (True, 2, None, 42),
+                                                   (True, 1, 42, 1)]:
+            backend = Mock()
+
+            def render(service, enter, argv):
+                self.assertIs(service, backend if write else None)
+                self.assertEqual(argv, ['--credentials-reset'])
+                for _ in range(requests):
+                    enter()
+                return status
+
+            with patch('welcome_entry.initial_window', return_value='welcome'), \
+                    patch('welcome_entry.render', render), redirect_stdout(StringIO()) as output:
+                self.assertEqual(dispatch(backend, ['--credentials-reset'], writable=write), expected)
+            self.assertEqual(output.getvalue(), 'PCC_DOCUMENT_NEXT\n' if requests else '')
+
+    def test_closed_store_never_selects_a_route(self):
+        backend = Mock()
+        backend.read.side_effect = RuntimeError('unavailable')
+        with patch('welcome_entry.render') as render, redirect_stdout(StringIO()) as output:
+            with self.assertRaises(RuntimeError):
+                dispatch(backend, [], writable=True)
+        self.assertEqual(output.getvalue(), '')
+        render.assert_not_called()
 
 
 class WelcomeEntry(unittest.TestCase):
