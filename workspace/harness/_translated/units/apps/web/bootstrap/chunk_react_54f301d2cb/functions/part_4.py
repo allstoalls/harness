@@ -233,3 +233,71 @@ def fn_chunk_react_mjs_t2p_fn_11633____eb4aee5623(state, local_t2p_l934_aad8be63
             return None
         except _Return as returned:
             return returned.value
+
+_linked_fn_chunk_react_mjs_t2p_call_14146____bd61911a0f = False
+def fn_chunk_react_mjs_t2p_call_14146____bd61911a0f(state, local_t2p_l1559_4bd30f882e_0, local_t2p_l1560_43509ccb20_1, local_t2p_l1561_edcb7472f4_2, local_t2p_l1562_371ed14b4b_3, local_t2p_l1563_0b31a137e5_4):
+    "Generated function: fn_chunk_react_mjs_t2p_call_14146____bd61911a0f"
+    global _linked_fn_chunk_react_mjs_t2p_call_14146____bd61911a0f, unit_bf63f832f1f1, unit_c5fed1039dd5
+    if not _linked_fn_chunk_react_mjs_t2p_call_14146____bd61911a0f:
+        from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_2 as unit_bf63f832f1f1
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
+        _linked_fn_chunk_react_mjs_t2p_call_14146____bd61911a0f = True
+    with state._heap.frame(state, (local_t2p_l1559_4bd30f882e_0, local_t2p_l1560_43509ccb20_1, local_t2p_l1561_edcb7472f4_2, local_t2p_l1562_371ed14b4b_3, local_t2p_l1563_0b31a137e5_4,)) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
+        try:
+            _stmt_stack.append([])
+            try:
+                value_6 = local_t2p_l1559_4bd30f882e_0.get()
+                _stmt_stack[-1].append(value_6)
+                value_7 = _Cell(value_6)
+                _stmt_stack[-1].append(value_7)
+                value_8 = local_t2p_l1563_0b31a137e5_4.get()
+                _stmt_stack[-1].append(value_8)
+                value_9 = _Cell(value_8)
+                _stmt_stack[-1].append(value_9)
+                value_10 = local_t2p_l1560_43509ccb20_1.get()
+                _stmt_stack[-1].append(value_10)
+                value_11 = _Cell(value_10)
+                _stmt_stack[-1].append(value_11)
+                value_12 = local_t2p_l1561_edcb7472f4_2.get()
+                _stmt_stack[-1].append(value_12)
+                value_13 = _Cell(value_12)
+                _stmt_stack[-1].append(value_13)
+                value_14 = local_t2p_l1563_0b31a137e5_4.get()
+                _stmt_stack[-1].append(value_14)
+                value_15 = _Cell(value_14)
+                _stmt_stack[-1].append(value_15)
+                value_16 = _Cell(0.0)
+                _stmt_stack[-1].append(value_16)
+                value_17 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_15, value_16)
+                _stmt_stack[-1].append(value_17)
+                value_18 = _Cell(value_17)
+                _stmt_stack[-1].append(value_18)
+                value_19 = local_t2p_l1563_0b31a137e5_4.get()
+                _stmt_stack[-1].append(value_19)
+                value_20 = _Cell(value_19)
+                _stmt_stack[-1].append(value_20)
+                value_21 = _Cell(1.0)
+                _stmt_stack[-1].append(value_21)
+                value_22 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsArg_102316____c35f883b5c(state, value_20, value_21)
+                _stmt_stack[-1].append(value_22)
+                value_23 = _Cell(value_22)
+                _stmt_stack[-1].append(value_23)
+                value_24 = unit_bf63f832f1f1.fn_chunk_react_mjs_t2p_fn_14146____ecc4725570(state, value_7, value_9, value_11, value_13, value_18, value_23)
+                _stmt_stack[-1].append(value_24)
+                _roots.operands[0].append(value_24)
+                return value_24
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            return None
+        except _Return as returned:
+            return returned.value

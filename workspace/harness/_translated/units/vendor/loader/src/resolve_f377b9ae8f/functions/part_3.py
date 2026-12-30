@@ -73,6 +73,22 @@ def fn_vendor_loader_src_resolve_ts_t2p_module__126f28d485(state) -> None:
         except _Return as returned:
             return returned.value
 
+_linked_fn_vendor_loader_src_resolve_ts_t2p_module__2af57775d0 = False
+def fn_vendor_loader_src_resolve_ts_t2p_module__2af57775d0(state):
+    "Generated function: fn_vendor_loader_src_resolve_ts_t2p_module__2af57775d0"
+    global _linked_fn_vendor_loader_src_resolve_ts_t2p_module__2af57775d0, unit_fed040b8f04d
+    if not _linked_fn_vendor_loader_src_resolve_ts_t2p_module__2af57775d0:
+        from harness._translated.units.compiler import vite_external_9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec_c585472cee as unit_fed040b8f04d
+        _linked_fn_vendor_loader_src_resolve_ts_t2p_module__2af57775d0 = True
+    with state._heap.lock:
+        _leaf_result = None
+        try:
+            value_1 = state.global____vite_external_9aeb8d59b4d483ca6298e9a_a38878e1ee.get()
+            _leaf_result = value_1
+            return _leaf_result
+        finally:
+            state._heap.poll((state, _leaf_result))
+
 _linked_fn_vendor_loader_src_resolve_ts_t2p_async_1_cf84773897 = False
 def fn_vendor_loader_src_resolve_ts_t2p_async_1_cf84773897(state, local_t2p_l109_9cb708f1bd_0) -> None:
     "Generated function: fn_vendor_loader_src_resolve_ts_t2p_async_1_cf84773897"

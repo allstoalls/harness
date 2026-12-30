@@ -1,11 +1,13 @@
 {
   "remote": "https://github.com/deepseek-ai/deepseek-harness.git",
-  "commit": "5cbf6b8d614020bb10f4c1343b0f26c61a40767f",
+  "commit": "c66d0951286d8351e85186dc50d660ae2703ba4c",
+  "hostVersion": "0.4.1-alpha.1",
   "engine": "Electron Node mode",
   "compiler": "TypeScript 6.0.3",
   "sources": {
-    "apps/desktop/src/host-process.ts": "7b07699286c3f67a64dc8b9242f10cfd3633d856c0b37315cee2839cdc7df305",
-    "apps/desktop/src/project-manager.ts": "dec78a0bea660867e9f5edc58552ff3d93728419c28cf293925536e46121e086",
+    "apps/desktop-host/package.json": "18ebb2591d62e25946f1a96b8666917df16929656dae4e22d83fa428e88347a6",
+    "apps/desktop/src/host-process.ts": "13cc109e4365d9c621723f22c05fce1621e8a9a29e93f8e7e0ea185de02b1058",
+    "apps/desktop/src/project-manager.ts": "e7d426d1ae865f7a772d47f2696f59b927845410a7628ce76dfdeec845dee234",
     "apps/desktop/src/welcome-backend.ts": "c0b1d988ae7aac8b600c4f4c7c9538f56ba63eb605a57c47cb42f4cd74b7e66c",
     "apps/desktop/src/parent-authentication.ts": "1f186827200efeb047288fc96968db49b9530cdee2e3181414ded26de104576a",
     "apps/desktop/src/node-environment.ts": "cd760fede0ea4838269b09f9d68fd95dde2956d3542f16ed2a6b9629b02339bf",
@@ -15,11 +17,11 @@
     "apps/desktop/src/release.ts": "ab4c40200893effa8e3ea0840c43630ba10403242f90ecccba49ae9a11c82140",
     "apps/desktop/src/host-protocol.ts": "215d8f4e5dcc962e2c85e24e82efae599db728bf103cd5e075b539e3011d8674",
     "LICENSE": "ebb4f09972aee8608be255debaf78451a68e95c290f55c240dec2ecfa16ea6be",
-    "THIRD_PARTY_NOTICES.md": "92c4db431ad25abec4ec7217ac7710b555eede0eb23bd34608df20bf485c8b43"
+    "THIRD_PARTY_NOTICES.md": "6f23a18034ed8260efbf96c96fe6816c36f88b546266941a9573490b8878e38b"
   },
   "generated": {
-    "host-process.js": "51e67cd399037bca5e547b9b5cb5b63f747687b257f2e13e11735ab67b97c338",
-    "project-manager.js": "4df37291f028eba2ccd4317f1cede67006b3aa1895d84b0cf2dda5d956a23d7a",
+    "host-process.js": "0deeea3269ad60d59a8c6ea4b31c270dec3fcc1351f8e4ca66fa40e93e543fc4",
+    "project-manager.js": "dfcf60c97076c9eb1013710f6d10cdfc314d7fa121a29b80de066fd41132c8a7",
     "welcome-backend.js": "8e07b4f26a862c222f94311f74bed18711173aa813852312b5c2370cfe0bf0dc",
     "parent-authentication.js": "78e8d61629091ead55e99305d23f53393b60388fe76d0a92061d7673a7f5f813",
     "node-environment.js": "4778e5e40cd2952f8157af223ee777387614dd67677db1acd54441461b1e438e",
@@ -29,7 +31,7 @@
     "release.js": "cf4b47ac46713626d3d26aa74f84e7e6056b1c1783393981ebb34e03fea98687",
     "host-protocol.js": "3df5113e1cbcf18df85ad1e630dff5445eb8d633bd805aa43d2a5ea003667733",
     "LICENSE": "ebb4f09972aee8608be255debaf78451a68e95c290f55c240dec2ecfa16ea6be",
-    "THIRD_PARTY_NOTICES.md": "92c4db431ad25abec4ec7217ac7710b555eede0eb23bd34608df20bf485c8b43",
+    "THIRD_PARTY_NOTICES.md": "6f23a18034ed8260efbf96c96fe6816c36f88b546266941a9573490b8878e38b",
     "package.json": "a90fc33418afa2b9cbf4768524b021135b965ecdf993457505bfae3ac44a8428"
   }
 }

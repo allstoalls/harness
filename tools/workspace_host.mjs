@@ -2,16 +2,29 @@
 // parent sees the authentication handshake. No UI or API keys travel in argv.
 import {createRequire, registerHooks} from 'node:module'
 import {pathToFileURL} from 'node:url'
-import {createReadStream, createWriteStream, mkdirSync, readFileSync, writeFileSync} from 'node:fs'
+import {createReadStream, createWriteStream, existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs'
 import {join, resolve} from 'node:path'
 import {createHash} from 'node:crypto'
 
 async function run(){
   const [source, library, resources, reply] = process.argv.slice(2)
-  const runtime = join(resources,'app.asar/dsh')
-  const base = pathToFileURL(join(runtime,'node_modules/@deepseek-ai/dsh-desktop-host/lib/index.js')).href
+  const metadata = join(resources,'desktop-host.json')
+  const prepared = existsSync(metadata) ? JSON.parse(readFileSync(metadata)) : null
+  const runtime = join(resources,prepared ? 'dsh' : 'app.asar/dsh')
+  const host = join(runtime,'node_modules/@deepseek-ai/dsh-desktop-host')
+  const base = pathToFileURL(join(host,'lib/index.js')).href
   const record = JSON.parse(readFileSync(join(source,'upstream.json')))
   const hash = bytes => createHash('sha256').update(bytes).digest('hex')
+  const version = JSON.parse(readFileSync(join(host,'package.json'))).version
+  if(version!==record.hostVersion)throw Error('Incompatible workspace Host protocol')
+  if(prepared){
+    if(prepared.commit!==record.commit || prepared.version!==version || !prepared.generated['lib/index.js'])
+      throw Error('Incompatible desktop Host source')
+    for(const [name,digest] of Object.entries(prepared.generated)){
+      if(!/^(?:lib\/)?[\w.-]+$/.test(name) || hash(readFileSync(join(host,name)))!==digest)
+        throw Error('Changed desktop Host module')
+    }
+  }
   for(const [name,digest] of Object.entries(record.generated)){
     if(!/^[\w.-]+$/.test(name) || hash(readFileSync(join(source,name)))!==digest)
       throw Error('Unexpected desktop parent source')
@@ -28,16 +41,15 @@ async function run(){
   const {withDesktopSession} = await import(pathToFileURL(join(library,'owned-session.mjs')))
   const {serveDocument} = await import(pathToFileURL(join(library,'document-channel.mjs')))
   const WebSocket = createRequire(base)('ws')
-  const version = JSON.parse(readFileSync(join(runtime,'node_modules/@deepseek-ai/dsh-desktop-host/package.json'))).version
   const profile = join(process.env.DSH_HOME,'profiles/desktop')
   mkdirSync(join(process.env.DSH_HOME,'profiles'),{recursive:true,mode:0o700})
   mkdirSync(profile,{mode:0o700})
   createPluginProfile(profile)
   const {PCC_CREDENTIAL_DOCUMENT, ...environment} = process.env
-  if(PCC_CREDENTIAL_DOCUMENT){
-    const patch=[{id:'credentials',config:{path:PCC_CREDENTIAL_DOCUMENT,watch:false}}]
-    writeFileSync(join(profile,'cordis.patch.yml'),JSON.stringify(patch)+'\n',{mode:0o600})
-  }
+  const patch=[{id:'workspace-controller',config:{documentsDirectory:join(process.env.DSH_HOME,'documents')}}]
+  if(PCC_CREDENTIAL_DOCUMENT)
+    patch.push({id:'credentials',config:{path:PCC_CREDENTIAL_DOCUMENT,watch:false}})
+  writeFileSync(join(profile,'cordis.patch.yml'),JSON.stringify(patch)+'\n',{mode:0o600})
   const child = new DesktopHostProcess(process.execPath,runtime,profile,{
     primaryRuntime:join(resources,'runtime/primary-runtime'),
     environment:{...environment,DSH_CLIENT_VERSION:version}

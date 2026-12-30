@@ -1,6 +1,6 @@
 # PCC Harness
 
-This Python preview renders the welcome screen of
+The standalone welcome preview renders the sign-in screen of
 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).
 It handles navigation, masked sample input, validation and the failure shown
 when the credential service is offline. The preview does not save credentials
@@ -48,17 +48,41 @@ conversation composer, chat renderer, sidebar and workspace picker are
 included in the same application graph. The checked-in source is pinned
 to the revision in the upstream record.
 
-The generated workspace displays the upstream plugin loader, then emits
-a second document frame with the workspace picker and conversation
-composer. It installs the original SVG icon sprite and passes inline
-styles and supported live stylesheet rules to the document host.
+The workspace uses the original components and reads geometry back from
+the live macOS document host. It is a read-only preview. The presence of
+the composer and send button does not establish interactive typing or
+message delivery. The native window runs the generated Python on CPython
+3.15.3. Its first frame can take several minutes even with precompiled
+modules.
 
-Startup still stops when the composer measures the space required by its
-controls. The native host does not yet reproduce the full browser layout.
-The preview serves linked assets at the reserved origin
-`https://workspace.invalid/`. Its settings request has no live Host.
-Credential storage, message submission and visible replies are unavailable
-in this preview. Keep real credentials out of it.
+### Optional desktop Host
+
+The workspace defaults to offline mode. To exercise the original desktop
+service, use a matching upstream checkout with TypeScript 6.0.3 installed
+and an Electron 44.7.0 executable supporting Node mode. The helper reads
+the pinned Git objects even if the checkout is on a different revision.
+It installs locked npm dependencies without lifecycle scripts into a new
+directory. Set `PCC_DESKTOP_RESOURCES` to use another prepared directory.
+The installed application is only compatible if its Host version matches
+the [parent record](workspace/desktop-parent/upstream.json).
+
+```sh
+export PCC_DESKTOP_ELECTRON="/path/to/Electron.app/Contents/MacOS/Electron"
+host="$HOME/.local/share/pcc-harness/desktop-host-0.4.1-alpha.1"
+mkdir -p "$(dirname "$host")"
+ELECTRON_RUN_AS_NODE=1 "$PCC_DESKTOP_ELECTRON" tools/prepare_workspace_host.mjs \
+  /path/to/deepseek-harness "$host"
+PCC_WORKSPACE_HOST=1 "build/Harness Workspace.app/Contents/MacOS/HarnessWorkspace"
+```
+
+The parent creates a temporary profile and workspace. The Host and its
+parent run upstream JavaScript in Node mode. The page runs the generated
+Python in `workspace/harness/_translated`. The session uses private pipes.
+Only the owner handles the desktop authentication handshake. To let the
+Host use its existing managed credential document, also set
+`PCC_USE_STORED_KEY=1` when starting the process. Keep keys out of the
+command line, the preview and the repository. Temporary session data is
+discarded when the renderer exits.
 
 ## Agent model routing
 

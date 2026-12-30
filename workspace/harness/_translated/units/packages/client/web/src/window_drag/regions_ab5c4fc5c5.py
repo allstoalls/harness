@@ -5,17 +5,16 @@ import sys
 
 from harness._translated._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from harness._translated import _values as _storage
-_linked_fn_packages_client_web_src_window_drag_regi_e762c4bc32 = False
-def fn_packages_client_web_src_window_drag_regi_e762c4bc32(state, local_t2p_l1_135d58562b_0, local_t2p_l2_2f5406a576_1, local_t2p_l3_4724bf89c3_2, local_t2p_l4_683efe3e44_3, local_t2p_l5_b0cb50bf84_4, local_t2p_l6_67104717c4_5):
-    "Generated function: fn_packages_client_web_src_window_drag_regi_e762c4bc32"
-    global _linked_fn_packages_client_web_src_window_drag_regi_e762c4bc32, unit_3d0c4d3b503e, unit_978244ecfe9e, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_f3e69b8f1871
-    if not _linked_fn_packages_client_web_src_window_drag_regi_e762c4bc32:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
+_linked_fn_packages_client_web_src_window_drag_regi_881f1bbf2c = False
+def fn_packages_client_web_src_window_drag_regi_881f1bbf2c(state, local_t2p_l1_135d58562b_0, local_t2p_l2_2f5406a576_1, local_t2p_l3_4724bf89c3_2, local_t2p_l4_683efe3e44_3, local_t2p_l5_b0cb50bf84_4, local_t2p_l6_67104717c4_5):
+    "Generated function: fn_packages_client_web_src_window_drag_regi_881f1bbf2c"
+    global _linked_fn_packages_client_web_src_window_drag_regi_881f1bbf2c, unit_232313f05355, unit_978244ecfe9e, unit_ac73ed8aef22, unit_d79bc5f7d0bd
+    if not _linked_fn_packages_client_web_src_window_drag_regi_881f1bbf2c:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
-        _linked_fn_packages_client_web_src_window_drag_regi_e762c4bc32 = True
+        _linked_fn_packages_client_web_src_window_drag_regi_881f1bbf2c = True
     with state._heap.frame(state, (local_t2p_l1_135d58562b_0, local_t2p_l2_2f5406a576_1, local_t2p_l3_4724bf89c3_2, local_t2p_l4_683efe3e44_3, local_t2p_l5_b0cb50bf84_4, local_t2p_l6_67104717c4_5,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
@@ -41,7 +40,7 @@ def fn_packages_client_web_src_window_drag_regi_e762c4bc32(state, local_t2p_l1_1
                         _stmt_stack[-1].append(value_13)
                         value_14 = _Cell("Ge")
                         _stmt_stack[-1].append(value_14)
-                        value_15 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsRelational_367211____fb2c8eb75e(state, value_8, value_13, value_14)
+                        value_15 = unit_232313f05355.fn_t2p_rt_core_ts_jsRelational_367694____976b4adf7a(state, value_8, value_13, value_14)
                         value_16 = value_15
                         value_17 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_16,))
                         _stmt_stack[-1].append(value_17)
@@ -103,13 +102,13 @@ def fn_packages_client_web_src_window_drag_regi_e762c4bc32(state, local_t2p_l1_1
                                                 _stmt_stack[-1].append(value_34)
                                                 value_35 = _Cell(value_34)
                                                 _stmt_stack[-1].append(value_35)
-                                                value_36 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsAdd_364686____2f524fcd58(state, value_30, value_35)
+                                                value_36 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsAdd_365169____4a9a81983c(state, value_30, value_35)
                                                 _stmt_stack[-1].append(value_36)
                                                 value_37 = _Cell(value_36)
                                                 _stmt_stack[-1].append(value_37)
                                                 value_38 = _Cell("Lt")
                                                 _stmt_stack[-1].append(value_38)
-                                                value_39 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsRelational_367211____fb2c8eb75e(state, value_25, value_37, value_38)
+                                                value_39 = unit_232313f05355.fn_t2p_rt_core_ts_jsRelational_367694____976b4adf7a(state, value_25, value_37, value_38)
                                                 value_40 = value_39
                                                 value_41 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_40,))
                                                 _stmt_stack[-1].append(value_41)
@@ -156,7 +155,7 @@ def fn_packages_client_web_src_window_drag_regi_e762c4bc32(state, local_t2p_l1_1
                                                 _stmt_stack[-1].append(value_53)
                                                 value_54 = _Cell("Ge")
                                                 _stmt_stack[-1].append(value_54)
-                                                value_55 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsRelational_367211____fb2c8eb75e(state, value_48, value_53, value_54)
+                                                value_55 = unit_232313f05355.fn_t2p_rt_core_ts_jsRelational_367694____976b4adf7a(state, value_48, value_53, value_54)
                                                 value_56 = value_55
                                                 value_57 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_56,))
                                                 _stmt_stack[-1].append(value_57)
@@ -211,13 +210,13 @@ def fn_packages_client_web_src_window_drag_regi_e762c4bc32(state, local_t2p_l1_1
                                                 _stmt_stack[-1].append(value_73)
                                                 value_74 = _Cell(value_73)
                                                 _stmt_stack[-1].append(value_74)
-                                                value_75 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsAdd_364686____2f524fcd58(state, value_69, value_74)
+                                                value_75 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsAdd_365169____4a9a81983c(state, value_69, value_74)
                                                 _stmt_stack[-1].append(value_75)
                                                 value_76 = _Cell(value_75)
                                                 _stmt_stack[-1].append(value_76)
                                                 value_77 = _Cell("Lt")
                                                 _stmt_stack[-1].append(value_77)
-                                                value_78 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsRelational_367211____fb2c8eb75e(state, value_64, value_76, value_77)
+                                                value_78 = unit_232313f05355.fn_t2p_rt_core_ts_jsRelational_367694____976b4adf7a(state, value_64, value_76, value_77)
                                                 value_79 = value_78
                                                 value_80 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_79,))
                                                 _stmt_stack[-1].append(value_80)
@@ -299,20 +298,22 @@ def fn_packages_client_web_src_window_drag_regi_e762c4bc32(state, local_t2p_l1_1
         except _Return as returned:
             return returned.value
 
-_linked_fn_packages_client_web_src_window_drag_regi_38441140ad = False
-def fn_packages_client_web_src_window_drag_regi_38441140ad(state, local_t2p_l8_73d7c64049_0, local_t2p_l9_48b1474cb7_1, local_t2p_l10_bfb1783f2d_2, local_t2p_l11_3de17e38ad_3, local_t2p_l12_ce5cecb714_4, local_t2p_l13_7c5e0b83ce_5):
-    "Generated function: fn_packages_client_web_src_window_drag_regi_38441140ad"
-    global _linked_fn_packages_client_web_src_window_drag_regi_38441140ad, unit_232313f05355, unit_4d89f1d7a209, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_fa6768f26563
-    if not _linked_fn_packages_client_web_src_window_drag_regi_38441140ad:
+_linked_fn_packages_client_web_src_window_drag_regi_e40a5a9297 = False
+def fn_packages_client_web_src_window_drag_regi_e40a5a9297(state, local_t2p_l8_73d7c64049_0, local_t2p_l9_48b1474cb7_1, local_t2p_l10_bfb1783f2d_2, local_t2p_l11_3de17e38ad_3, local_t2p_l12_ce5cecb714_4, local_t2p_l13_7c5e0b83ce_5):
+    "Generated function: fn_packages_client_web_src_window_drag_regi_e40a5a9297"
+    global _linked_fn_packages_client_web_src_window_drag_regi_e40a5a9297, unit_232313f05355, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_de618a50001c, unit_f27a6b9cd6f7, unit_f3e69b8f1871, unit_fa6768f26563
+    if not _linked_fn_packages_client_web_src_window_drag_regi_e40a5a9297:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_f as unit_de618a50001c
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_b as unit_f27a6b9cd6f7
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn_packages_client_web_src_window_drag_regi_38441140ad = True
+        _linked_fn_packages_client_web_src_window_drag_regi_e40a5a9297 = True
     with state._heap.frame(state, (local_t2p_l8_73d7c64049_0, local_t2p_l9_48b1474cb7_1, local_t2p_l10_bfb1783f2d_2, local_t2p_l11_3de17e38ad_3, local_t2p_l12_ce5cecb714_4, local_t2p_l13_7c5e0b83ce_5,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
@@ -366,7 +367,7 @@ def fn_packages_client_web_src_window_drag_regi_38441140ad(state, local_t2p_l8_7
                         _stmt_stack[-1].append(value_17)
                         value_18 = _Cell(value_17)
                         _stmt_stack[-1].append(value_18)
-                        value_19 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsForOfStart_282171____ad3381fc82(state, value_18)
+                        value_19 = unit_de618a50001c.fn_t2p_rt_core_ts_jsForOfStart_282654____0e673d8674(state, value_18)
                         _stmt_stack[-1].append(value_19)
                         local_t2p_l15_c11a0aeb31_19 = _roots.bind(_Cell(value_19))
                     except (_Return, _Thrown) as _stmt_error:
@@ -387,7 +388,7 @@ def fn_packages_client_web_src_window_drag_regi_38441140ad(state, local_t2p_l8_7
                         _stmt_stack[-1].append(value_22)
                         value_23 = _Cell(0.0)
                         _stmt_stack[-1].append(value_23)
-                        value_24 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsForOfNext_285485____39aeb43045(state, value_22, value_23)
+                        value_24 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsForOfNext_285968____797d5c4ddc(state, value_22, value_23)
                         local_t2p_l16_0ee134e0ea_24 = value_24
                     except (_Return, _Thrown) as _stmt_error:
                         if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
@@ -428,12 +429,12 @@ def fn_packages_client_web_src_window_drag_regi_38441140ad(state, local_t2p_l8_7
                                                         value_34 = local_t2p_l16_0ee134e0ea_24
                                                         value_35 = _Cell(value_34)
                                                         _stmt_stack[-1].append(value_35)
-                                                        value_36 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsForOfAt_287012____0c06e1dc07(state, value_33, value_35)
+                                                        value_36 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsForOfAt_287495____d78341d09b(state, value_33, value_35)
                                                         _stmt_stack[-1].append(value_36)
                                                         local_t2p_l17_abcbcd630c_36 = value_36
                                                         _roots.scopes[-1].append(local_t2p_l17_abcbcd630c_36)
                                                     with _roots.heap.statement_context:
-                                                        value_38 = _Cell("packages_client_web_src_window_drag_regions_ts:3314")
+                                                        value_38 = _Cell("packages_client_web_src_window_drag_regions_ts:2659")
                                                         _stmt_stack[-1].append(value_38)
                                                         value_39 = _Cell("containsPoint")
                                                         _stmt_stack[-1].append(value_39)
@@ -447,10 +448,10 @@ def fn_packages_client_web_src_window_drag_regi_38441140ad(state, local_t2p_l8_7
                                                         _stmt_stack[-1].append(value_43)
                                                         def value_44():
                                                             def invoke(argument0, argument1, argument2, argument3):
-                                                                return fn_packages_client_web_src_window_drag_regi_528819cec8(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                                                                return fn_packages_client_web_src_window_drag_regi_9055c5ff5c(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                                                             def clone():
                                                                 return value_44()
-                                                            return _Function(fn_packages_client_web_src_window_drag_regi_528819cec8, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_528819cec8), (state, ))
+                                                            return _Function(fn_packages_client_web_src_window_drag_regi_9055c5ff5c, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_9055c5ff5c), (state, ))
                                                         value_45 = _roots.keep(value_44())
                                                         value_46 = _Cell(value_45)
                                                         _stmt_stack[-1].append(value_46)
@@ -536,7 +537,7 @@ def fn_packages_client_web_src_window_drag_regi_38441140ad(state, local_t2p_l8_7
                                                     value_84 = value_83 + 1.0
                                                     value_85 = _Cell(value_84)
                                                     _stmt_stack[-1].append(value_85)
-                                                    value_86 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsForOfNext_285485____39aeb43045(state, value_82, value_85)
+                                                    value_86 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsForOfNext_285968____797d5c4ddc(state, value_82, value_85)
                                                     local_t2p_l16_0ee134e0ea_24 = value_86
                                                 except (_Return, _Thrown) as _stmt_error:
                                                     if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
@@ -568,7 +569,7 @@ def fn_packages_client_web_src_window_drag_regi_38441140ad(state, local_t2p_l8_7
                                                             _stmt_stack[-1].append(value_91)
                                                             value_92 = _Cell(value_91)
                                                             _stmt_stack[-1].append(value_92)
-                                                            value_93 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsForOfClose_284633____76ff77c29e(state, value_92)
+                                                            value_93 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsForOfClose_285116____88fcd48c70(state, value_92)
                                                     value_90()
                                                 except _Thrown as value_89:
                                                     if value_89.type_key == "_exception_e18b50ad06c684":
@@ -614,7 +615,7 @@ def fn_packages_client_web_src_window_drag_regi_38441140ad(state, local_t2p_l8_7
                                         _stmt_stack[-1].append(value_96)
                                         value_97 = _Cell(value_96)
                                         _stmt_stack[-1].append(value_97)
-                                        value_98 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsForOfClose_284633____76ff77c29e(state, value_97)
+                                        value_98 = unit_f27a6b9cd6f7.fn_t2p_rt_core_ts_jsForOfClose_285116____88fcd48c70(state, value_97)
                                     except (_Return, _Thrown) as _stmt_error:
                                         if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                             _stmt_stack[-2].append(_stmt_error.value)
@@ -686,7 +687,7 @@ def fn_packages_client_web_src_window_drag_regi_368dd8d7ef(state) -> None:
         try:
             _stmt_stack.append([])
             try:
-                value_1 = state.global_packages_client_web_src_window_drag_regi_e2fe69e513.get()
+                value_1 = state.global_packages_client_web_src_window_drag_regi_ec9b50165a.get()
                 _stmt_stack[-1].append(value_1)
                 value_2 = _Cell(value_1)
                 _stmt_stack[-1].append(value_2)
@@ -708,7 +709,7 @@ def fn_packages_client_web_src_window_drag_regi_368dd8d7ef(state) -> None:
                         _stmt_heap.collect()
             _stmt_stack.append([])
             try:
-                value_7 = state.global_packages_client_web_src_window_drag_regi_5f799400ee.get()
+                value_7 = state.global_packages_client_web_src_window_drag_regi_2954ff1ddc.get()
                 _stmt_stack[-1].append(value_7)
                 value_8 = _Cell(value_7)
                 _stmt_stack[-1].append(value_8)
@@ -730,7 +731,7 @@ def fn_packages_client_web_src_window_drag_regi_368dd8d7ef(state) -> None:
                         _stmt_heap.collect()
             _stmt_stack.append([])
             try:
-                value_13 = state.global_packages_client_web_src_window_drag_regi_d88a27cd3c.get()
+                value_13 = state.global_packages_client_web_src_window_drag_regi_98c8ef3e4d.get()
                 _stmt_stack[-1].append(value_13)
                 value_14 = _Cell(value_13)
                 _stmt_stack[-1].append(value_14)
@@ -1052,14 +1053,14 @@ def fn_packages_client_web_src_window_drag_regi_b3930ab59d(state):
                 _stmt_stack[-1].append(value_2)
                 value_3 = _Cell(value_2)
                 _stmt_stack[-1].append(value_3)
-                value_4 = _Cell("DRAG_MARK_1699")
+                value_4 = _Cell("DRAG_MARK_1044")
                 _stmt_stack[-1].append(value_4)
                 def value_5():
                     def invoke():
-                        return fn_packages_client_web_src_window_drag_regi_ed3ca0d596(state)
+                        return fn_packages_client_web_src_window_drag_regi_8212624f36(state)
                     def clone():
                         return value_5()
-                    return _Function(fn_packages_client_web_src_window_drag_regi_ed3ca0d596, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_ed3ca0d596), (state, ))
+                    return _Function(fn_packages_client_web_src_window_drag_regi_8212624f36, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_8212624f36), (state, ))
                 value_6 = _roots.keep(value_5())
                 value_7 = _Cell(value_6)
                 _stmt_stack[-1].append(value_7)
@@ -1073,14 +1074,14 @@ def fn_packages_client_web_src_window_drag_regi_b3930ab59d(state):
                 _stmt_stack[-1].append(value_11)
                 value_12 = _Cell(value_11)
                 _stmt_stack[-1].append(value_12)
-                value_13 = _Cell("RECALL_MARK_2068")
+                value_13 = _Cell("RECALL_MARK_1413")
                 _stmt_stack[-1].append(value_13)
                 def value_14():
                     def invoke():
-                        return fn_packages_client_web_src_window_drag_regi_87001041d8(state)
+                        return fn_packages_client_web_src_window_drag_regi_a4123c458d(state)
                     def clone():
                         return value_14()
-                    return _Function(fn_packages_client_web_src_window_drag_regi_87001041d8, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_87001041d8), (state, ))
+                    return _Function(fn_packages_client_web_src_window_drag_regi_a4123c458d, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_a4123c458d), (state, ))
                 value_15 = _roots.keep(value_14())
                 value_16 = _Cell(value_15)
                 _stmt_stack[-1].append(value_16)
@@ -1094,14 +1095,14 @@ def fn_packages_client_web_src_window_drag_regi_b3930ab59d(state):
                 _stmt_stack[-1].append(value_20)
                 value_21 = _Cell(value_20)
                 _stmt_stack[-1].append(value_21)
-                value_22 = _Cell("INTERACTIVE_SELECTOR_2476")
+                value_22 = _Cell("INTERACTIVE_SELECTOR_1821")
                 _stmt_stack[-1].append(value_22)
                 def value_23():
                     def invoke():
-                        return fn_packages_client_web_src_window_drag_regi_ec79a8fce6(state)
+                        return fn_packages_client_web_src_window_drag_regi_8abe90e8ff(state)
                     def clone():
                         return value_23()
-                    return _Function(fn_packages_client_web_src_window_drag_regi_ec79a8fce6, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_ec79a8fce6), (state, ))
+                    return _Function(fn_packages_client_web_src_window_drag_regi_8abe90e8ff, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_8abe90e8ff), (state, ))
                 value_24 = _roots.keep(value_23())
                 value_25 = _Cell(value_24)
                 _stmt_stack[-1].append(value_25)
@@ -1115,14 +1116,14 @@ def fn_packages_client_web_src_window_drag_regi_b3930ab59d(state):
                 _stmt_stack[-1].append(value_29)
                 value_30 = _Cell(value_29)
                 _stmt_stack[-1].append(value_30)
-                value_31 = _Cell("containsPoint_3314")
+                value_31 = _Cell("containsPoint_2659")
                 _stmt_stack[-1].append(value_31)
                 def value_32():
                     def invoke():
-                        return fn_packages_client_web_src_window_drag_regi_f4cf142bb5(state)
+                        return fn_packages_client_web_src_window_drag_regi_4e9bfc4837(state)
                     def clone():
                         return value_32()
-                    return _Function(fn_packages_client_web_src_window_drag_regi_f4cf142bb5, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_f4cf142bb5), (state, ))
+                    return _Function(fn_packages_client_web_src_window_drag_regi_4e9bfc4837, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_4e9bfc4837), (state, ))
                 value_33 = _roots.keep(value_32())
                 value_34 = _Cell(value_33)
                 _stmt_stack[-1].append(value_34)
@@ -1136,14 +1137,14 @@ def fn_packages_client_web_src_window_drag_regi_b3930ab59d(state):
                 _stmt_stack[-1].append(value_38)
                 value_39 = _Cell(value_38)
                 _stmt_stack[-1].append(value_39)
-                value_40 = _Cell("isDraggableAt_3827")
+                value_40 = _Cell("isDraggableAt_3172")
                 _stmt_stack[-1].append(value_40)
                 def value_41():
                     def invoke():
-                        return fn_packages_client_web_src_window_drag_regi_283cddb696(state)
+                        return fn_packages_client_web_src_window_drag_regi_36b9039071(state)
                     def clone():
                         return value_41()
-                    return _Function(fn_packages_client_web_src_window_drag_regi_283cddb696, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_283cddb696), (state, ))
+                    return _Function(fn_packages_client_web_src_window_drag_regi_36b9039071, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_36b9039071), (state, ))
                 value_42 = _roots.keep(value_41())
                 value_43 = _Cell(value_42)
                 _stmt_stack[-1].append(value_43)
@@ -1203,13 +1204,13 @@ def fn_packages_client_web_src_window_drag_regi_c82e27a9c6(state):
         except _Return as returned:
             return returned.value
 
-_linked_fn_packages_client_web_src_window_drag_regi_528819cec8 = False
-def fn_packages_client_web_src_window_drag_regi_528819cec8(state, local_t2p_l30_f4b3324412_0, local_t2p_l31_c45a39a612_1, local_t2p_l32_adacdc6612_2, local_t2p_l33_2273933e52_3):
-    "Generated function: fn_packages_client_web_src_window_drag_regi_528819cec8"
-    global _linked_fn_packages_client_web_src_window_drag_regi_528819cec8, unit_c5fed1039dd5
-    if not _linked_fn_packages_client_web_src_window_drag_regi_528819cec8:
+_linked_fn_packages_client_web_src_window_drag_regi_9055c5ff5c = False
+def fn_packages_client_web_src_window_drag_regi_9055c5ff5c(state, local_t2p_l30_f4b3324412_0, local_t2p_l31_c45a39a612_1, local_t2p_l32_adacdc6612_2, local_t2p_l33_2273933e52_3):
+    "Generated function: fn_packages_client_web_src_window_drag_regi_9055c5ff5c"
+    global _linked_fn_packages_client_web_src_window_drag_regi_9055c5ff5c, unit_c5fed1039dd5
+    if not _linked_fn_packages_client_web_src_window_drag_regi_9055c5ff5c:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
-        _linked_fn_packages_client_web_src_window_drag_regi_528819cec8 = True
+        _linked_fn_packages_client_web_src_window_drag_regi_9055c5ff5c = True
     with state._heap.frame(state, (local_t2p_l30_f4b3324412_0, local_t2p_l31_c45a39a612_1, local_t2p_l32_adacdc6612_2, local_t2p_l33_2273933e52_3,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
@@ -1258,7 +1259,7 @@ def fn_packages_client_web_src_window_drag_regi_528819cec8(state, local_t2p_l30_
                 _stmt_stack[-1].append(value_24)
                 value_25 = _Cell(value_24)
                 _stmt_stack[-1].append(value_25)
-                value_26 = fn_packages_client_web_src_window_drag_regi_e762c4bc32(state, value_6, value_8, value_10, value_15, value_20, value_25)
+                value_26 = fn_packages_client_web_src_window_drag_regi_881f1bbf2c(state, value_6, value_8, value_10, value_15, value_20, value_25)
                 _stmt_stack[-1].append(value_26)
                 _roots.operands[0].append(value_26)
                 return value_26
@@ -1287,53 +1288,53 @@ def fn_packages_client_web_src_window_drag_regi_fb6161a583(state):
         finally:
             state._heap.poll((state, _leaf_result))
 
-def fn_packages_client_web_src_window_drag_regi_ed3ca0d596(state):
-    "Generated function: fn_packages_client_web_src_window_drag_regi_ed3ca0d596"
+def fn_packages_client_web_src_window_drag_regi_8212624f36(state):
+    "Generated function: fn_packages_client_web_src_window_drag_regi_8212624f36"
     with state._heap.lock:
         _leaf_result = None
         try:
-            value_1 = state.global_packages_client_web_src_window_drag_regi_e2fe69e513.get()
+            value_1 = state.global_packages_client_web_src_window_drag_regi_ec9b50165a.get()
             _leaf_result = value_1
             return _leaf_result
         finally:
             state._heap.poll((state, _leaf_result))
 
-def fn_packages_client_web_src_window_drag_regi_87001041d8(state):
-    "Generated function: fn_packages_client_web_src_window_drag_regi_87001041d8"
+def fn_packages_client_web_src_window_drag_regi_a4123c458d(state):
+    "Generated function: fn_packages_client_web_src_window_drag_regi_a4123c458d"
     with state._heap.lock:
         _leaf_result = None
         try:
-            value_1 = state.global_packages_client_web_src_window_drag_regi_5f799400ee.get()
+            value_1 = state.global_packages_client_web_src_window_drag_regi_2954ff1ddc.get()
             _leaf_result = value_1
             return _leaf_result
         finally:
             state._heap.poll((state, _leaf_result))
 
-def fn_packages_client_web_src_window_drag_regi_ec79a8fce6(state):
-    "Generated function: fn_packages_client_web_src_window_drag_regi_ec79a8fce6"
+def fn_packages_client_web_src_window_drag_regi_8abe90e8ff(state):
+    "Generated function: fn_packages_client_web_src_window_drag_regi_8abe90e8ff"
     with state._heap.lock:
         _leaf_result = None
         try:
-            value_1 = state.global_packages_client_web_src_window_drag_regi_d88a27cd3c.get()
+            value_1 = state.global_packages_client_web_src_window_drag_regi_98c8ef3e4d.get()
             _leaf_result = value_1
             return _leaf_result
         finally:
             state._heap.poll((state, _leaf_result))
 
-_linked_fn_packages_client_web_src_window_drag_regi_f4cf142bb5 = False
-def fn_packages_client_web_src_window_drag_regi_f4cf142bb5(state):
-    "Generated function: fn_packages_client_web_src_window_drag_regi_f4cf142bb5"
-    global _linked_fn_packages_client_web_src_window_drag_regi_f4cf142bb5, unit_8bbb157562b1
-    if not _linked_fn_packages_client_web_src_window_drag_regi_f4cf142bb5:
+_linked_fn_packages_client_web_src_window_drag_regi_4e9bfc4837 = False
+def fn_packages_client_web_src_window_drag_regi_4e9bfc4837(state):
+    "Generated function: fn_packages_client_web_src_window_drag_regi_4e9bfc4837"
+    global _linked_fn_packages_client_web_src_window_drag_regi_4e9bfc4837, unit_8bbb157562b1
+    if not _linked_fn_packages_client_web_src_window_drag_regi_4e9bfc4837:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
-        _linked_fn_packages_client_web_src_window_drag_regi_f4cf142bb5 = True
+        _linked_fn_packages_client_web_src_window_drag_regi_4e9bfc4837 = True
     with state._heap.frame(state, ()) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
             _stmt_stack.append([])
             try:
-                value_1 = _Cell("packages_client_web_src_window_drag_regions_ts:3314")
+                value_1 = _Cell("packages_client_web_src_window_drag_regions_ts:2659")
                 _stmt_stack[-1].append(value_1)
                 value_2 = _Cell("containsPoint")
                 _stmt_stack[-1].append(value_2)
@@ -1347,10 +1348,10 @@ def fn_packages_client_web_src_window_drag_regi_f4cf142bb5(state):
                 _stmt_stack[-1].append(value_6)
                 def value_7():
                     def invoke(argument0, argument1, argument2, argument3):
-                        return fn_packages_client_web_src_window_drag_regi_528819cec8(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                        return fn_packages_client_web_src_window_drag_regi_9055c5ff5c(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                     def clone():
                         return value_7()
-                    return _Function(fn_packages_client_web_src_window_drag_regi_528819cec8, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_528819cec8), (state, ))
+                    return _Function(fn_packages_client_web_src_window_drag_regi_9055c5ff5c, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_9055c5ff5c), (state, ))
                 value_8 = _roots.keep(value_7())
                 value_9 = _Cell(value_8)
                 _stmt_stack[-1].append(value_9)
@@ -1372,13 +1373,13 @@ def fn_packages_client_web_src_window_drag_regi_f4cf142bb5(state):
         except _Return as returned:
             return returned.value
 
-_linked_fn_packages_client_web_src_window_drag_regi_202c391160 = False
-def fn_packages_client_web_src_window_drag_regi_202c391160(state, local_t2p_l34_ff37ecc8ca_0, local_t2p_l35_b2aa569bbd_1, local_t2p_l36_817f2a98e4_2, local_t2p_l37_91a9f6584d_3):
-    "Generated function: fn_packages_client_web_src_window_drag_regi_202c391160"
-    global _linked_fn_packages_client_web_src_window_drag_regi_202c391160, unit_c5fed1039dd5
-    if not _linked_fn_packages_client_web_src_window_drag_regi_202c391160:
+_linked_fn_packages_client_web_src_window_drag_regi_417c168d8c = False
+def fn_packages_client_web_src_window_drag_regi_417c168d8c(state, local_t2p_l34_ff37ecc8ca_0, local_t2p_l35_b2aa569bbd_1, local_t2p_l36_817f2a98e4_2, local_t2p_l37_91a9f6584d_3):
+    "Generated function: fn_packages_client_web_src_window_drag_regi_417c168d8c"
+    global _linked_fn_packages_client_web_src_window_drag_regi_417c168d8c, unit_c5fed1039dd5
+    if not _linked_fn_packages_client_web_src_window_drag_regi_417c168d8c:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
-        _linked_fn_packages_client_web_src_window_drag_regi_202c391160 = True
+        _linked_fn_packages_client_web_src_window_drag_regi_417c168d8c = True
     with state._heap.frame(state, (local_t2p_l34_ff37ecc8ca_0, local_t2p_l35_b2aa569bbd_1, local_t2p_l36_817f2a98e4_2, local_t2p_l37_91a9f6584d_3,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
@@ -1427,7 +1428,7 @@ def fn_packages_client_web_src_window_drag_regi_202c391160(state, local_t2p_l34_
                 _stmt_stack[-1].append(value_24)
                 value_25 = _Cell(value_24)
                 _stmt_stack[-1].append(value_25)
-                value_26 = fn_packages_client_web_src_window_drag_regi_38441140ad(state, value_6, value_8, value_10, value_15, value_20, value_25)
+                value_26 = fn_packages_client_web_src_window_drag_regi_e40a5a9297(state, value_6, value_8, value_10, value_15, value_20, value_25)
                 _stmt_stack[-1].append(value_26)
                 _roots.operands[0].append(value_26)
                 return value_26
@@ -1445,20 +1446,20 @@ def fn_packages_client_web_src_window_drag_regi_202c391160(state, local_t2p_l34_
         except _Return as returned:
             return returned.value
 
-_linked_fn_packages_client_web_src_window_drag_regi_283cddb696 = False
-def fn_packages_client_web_src_window_drag_regi_283cddb696(state):
-    "Generated function: fn_packages_client_web_src_window_drag_regi_283cddb696"
-    global _linked_fn_packages_client_web_src_window_drag_regi_283cddb696, unit_8bbb157562b1
-    if not _linked_fn_packages_client_web_src_window_drag_regi_283cddb696:
+_linked_fn_packages_client_web_src_window_drag_regi_36b9039071 = False
+def fn_packages_client_web_src_window_drag_regi_36b9039071(state):
+    "Generated function: fn_packages_client_web_src_window_drag_regi_36b9039071"
+    global _linked_fn_packages_client_web_src_window_drag_regi_36b9039071, unit_8bbb157562b1
+    if not _linked_fn_packages_client_web_src_window_drag_regi_36b9039071:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
-        _linked_fn_packages_client_web_src_window_drag_regi_283cddb696 = True
+        _linked_fn_packages_client_web_src_window_drag_regi_36b9039071 = True
     with state._heap.frame(state, ()) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
             _stmt_stack.append([])
             try:
-                value_1 = _Cell("packages_client_web_src_window_drag_regions_ts:3827")
+                value_1 = _Cell("packages_client_web_src_window_drag_regions_ts:3172")
                 _stmt_stack[-1].append(value_1)
                 value_2 = _Cell("isDraggableAt")
                 _stmt_stack[-1].append(value_2)
@@ -1472,10 +1473,10 @@ def fn_packages_client_web_src_window_drag_regi_283cddb696(state):
                 _stmt_stack[-1].append(value_6)
                 def value_7():
                     def invoke(argument0, argument1, argument2, argument3):
-                        return fn_packages_client_web_src_window_drag_regi_202c391160(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                        return fn_packages_client_web_src_window_drag_regi_417c168d8c(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
                     def clone():
                         return value_7()
-                    return _Function(fn_packages_client_web_src_window_drag_regi_202c391160, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_202c391160), (state, ))
+                    return _Function(fn_packages_client_web_src_window_drag_regi_417c168d8c, invoke, clone, state._function_code(fn_packages_client_web_src_window_drag_regi_417c168d8c), (state, ))
                 value_8 = _roots.keep(value_7())
                 value_9 = _Cell(value_8)
                 _stmt_stack[-1].append(value_9)
@@ -1603,13 +1604,13 @@ def fn_packages_client_web_src_window_drag_regi_118b141a05(state) -> None:
         except _Return as returned:
             return returned.value
 
-_linked_fn_packages_client_web_src_window_drag_regi_837e91f8aa = False
-def fn_packages_client_web_src_window_drag_regi_837e91f8aa(state):
-    "Generated function: fn_packages_client_web_src_window_drag_regi_837e91f8aa"
-    global _linked_fn_packages_client_web_src_window_drag_regi_837e91f8aa, unit_fa6768f26563
-    if not _linked_fn_packages_client_web_src_window_drag_regi_837e91f8aa:
+_linked_fn_packages_client_web_src_window_drag_regi_8673e64fd1 = False
+def fn_packages_client_web_src_window_drag_regi_8673e64fd1(state):
+    "Generated function: fn_packages_client_web_src_window_drag_regi_8673e64fd1"
+    global _linked_fn_packages_client_web_src_window_drag_regi_8673e64fd1, unit_fa6768f26563
+    if not _linked_fn_packages_client_web_src_window_drag_regi_8673e64fd1:
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn_packages_client_web_src_window_drag_regi_837e91f8aa = True
+        _linked_fn_packages_client_web_src_window_drag_regi_8673e64fd1 = True
     with state._heap.frame(state, ()) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
@@ -1638,13 +1639,13 @@ def fn_packages_client_web_src_window_drag_regi_837e91f8aa(state):
         except _Return as returned:
             return returned.value
 
-_linked_fn_packages_client_web_src_window_drag_regi_9fd7c02dd6 = False
-def fn_packages_client_web_src_window_drag_regi_9fd7c02dd6(state):
-    "Generated function: fn_packages_client_web_src_window_drag_regi_9fd7c02dd6"
-    global _linked_fn_packages_client_web_src_window_drag_regi_9fd7c02dd6, unit_fa6768f26563
-    if not _linked_fn_packages_client_web_src_window_drag_regi_9fd7c02dd6:
+_linked_fn_packages_client_web_src_window_drag_regi_3923a20b90 = False
+def fn_packages_client_web_src_window_drag_regi_3923a20b90(state):
+    "Generated function: fn_packages_client_web_src_window_drag_regi_3923a20b90"
+    global _linked_fn_packages_client_web_src_window_drag_regi_3923a20b90, unit_fa6768f26563
+    if not _linked_fn_packages_client_web_src_window_drag_regi_3923a20b90:
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn_packages_client_web_src_window_drag_regi_9fd7c02dd6 = True
+        _linked_fn_packages_client_web_src_window_drag_regi_3923a20b90 = True
     with state._heap.frame(state, ()) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
@@ -1673,13 +1674,13 @@ def fn_packages_client_web_src_window_drag_regi_9fd7c02dd6(state):
         except _Return as returned:
             return returned.value
 
-_linked_fn_packages_client_web_src_window_drag_regi_2c28681411 = False
-def fn_packages_client_web_src_window_drag_regi_2c28681411(state):
-    "Generated function: fn_packages_client_web_src_window_drag_regi_2c28681411"
-    global _linked_fn_packages_client_web_src_window_drag_regi_2c28681411, unit_fa6768f26563
-    if not _linked_fn_packages_client_web_src_window_drag_regi_2c28681411:
+_linked_fn_packages_client_web_src_window_drag_regi_ece40384d1 = False
+def fn_packages_client_web_src_window_drag_regi_ece40384d1(state):
+    "Generated function: fn_packages_client_web_src_window_drag_regi_ece40384d1"
+    global _linked_fn_packages_client_web_src_window_drag_regi_ece40384d1, unit_fa6768f26563
+    if not _linked_fn_packages_client_web_src_window_drag_regi_ece40384d1:
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn_packages_client_web_src_window_drag_regi_2c28681411 = True
+        _linked_fn_packages_client_web_src_window_drag_regi_ece40384d1 = True
     with state._heap.frame(state, ()) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap

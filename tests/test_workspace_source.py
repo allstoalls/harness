@@ -90,11 +90,12 @@ class WorkspaceSource(unittest.TestCase):
         record = json.loads((workspace / 'upstream.json').read_bytes())
         providers = record['browser_boot']['providers']
         expected = {name.lstrip('@').split('@', 1)[0].replace('/', '-') for name in providers}
-        self.assertEqual(len(expected), 84)
+        self.assertEqual(len(expected), 89)
         self.assertTrue({'react', 'react-dom', 'scheduler', 'tanstack-virtual-core', 'katex',
                          'tanstack-react-virtual', 'use-sync-external-store', 'oniguruma-to-es',
-                         'simple-icons', 'diff', 'lexical', 'lexical-history', 'picomatch'} <= expected)
-        self.assertEqual(sum(len(item['files']) for item in providers.values()), 180)
+                         'simple-icons', 'diff', 'lexical', 'lexical-history', 'picomatch',
+                         'mdast-util-to-markdown', 'markdown-table'} <= expected)
+        self.assertEqual(sum(len(item['files']) for item in providers.values()), 238)
         for name in expected:
             notice = 'harness/_translated/licenses/browser/' + name + '/LICENSE'
             self.assertIn(notice, record['generated'])

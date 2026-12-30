@@ -29,6 +29,8 @@ WORKSPACE_APP = {
     'name': 'Harness Workspace Preview',
     'executable': 'HarnessWorkspace',
     'layout': True,
+    'opening_label': 'Loading the workspace…',
+    'status': 'Read-only workspace preview',
     'identifier': 'org.allstoalls.harness-workspace-preview',
 }
 

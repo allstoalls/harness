@@ -8,10 +8,10 @@ from harness._translated import _values as _storage
 _linked_fn_chunk_react_mjs_t2p_fn_3396____8b99d799b3 = False
 def fn_chunk_react_mjs_t2p_fn_3396____8b99d799b3(state, local_t2p_l139_5521bc3a57_0, local_t2p_l140_e536a2cffc_1, local_t2p_l141_870182163f_2, local_t2p_l142_7614050236_3, local_t2p_l143_6d81c35155_4, local_t2p_l144_afba9a0f90_5):
     "Generated function: fn_chunk_react_mjs_t2p_fn_3396____8b99d799b3"
-    global _linked_fn_chunk_react_mjs_t2p_fn_3396____8b99d799b3, unit_8bbb157562b1, unit_a28d0c353178, unit_d79bc5f7d0bd
+    global _linked_fn_chunk_react_mjs_t2p_fn_3396____8b99d799b3, unit_a28d0c353178, unit_ac73ed8aef22, unit_d79bc5f7d0bd
     if not _linked_fn_chunk_react_mjs_t2p_fn_3396____8b99d799b3:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         _linked_fn_chunk_react_mjs_t2p_fn_3396____8b99d799b3 = True
     with state._heap.frame(state, (local_t2p_l139_5521bc3a57_0, local_t2p_l140_e536a2cffc_1, local_t2p_l141_870182163f_2, local_t2p_l142_7614050236_3, local_t2p_l143_6d81c35155_4, local_t2p_l144_afba9a0f90_5,)) as _roots:
@@ -32,7 +32,7 @@ def fn_chunk_react_mjs_t2p_fn_3396____8b99d799b3(state, local_t2p_l139_5521bc3a5
                 _stmt_stack[-1].append(value_11)
                 value_12 = _Cell(value_11)
                 _stmt_stack[-1].append(value_12)
-                value_13 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetKey_354607____529dbf8150(state, value_10, value_12)
+                value_13 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGetKey_355090____bdef24c7ca(state, value_10, value_12)
                 _stmt_stack[-1].append(value_13)
                 _roots.operands[0].append(value_13)
                 return value_13

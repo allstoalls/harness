@@ -189,10 +189,10 @@ def fn_packages_client_store_lib_index_js_t2p_c_52f3edef52(state, local_t2p_l357
 _linked_fn_packages_client_store_lib_index_js_t2p_f_7c03a887f0 = False
 def fn_packages_client_store_lib_index_js_t2p_f_7c03a887f0(state, local_t2p_l384_0b8bfe78f7_0, local_t2p_l385_56d5c46ce1_1, local_t2p_l386_24bcf44e94_2, local_t2p_l387_4172b1a838_3, local_t2p_l388_6f31287587_4):
     "Generated function: fn_packages_client_store_lib_index_js_t2p_f_7c03a887f0"
-    global _linked_fn_packages_client_store_lib_index_js_t2p_f_7c03a887f0, unit_232313f05355, unit_3c42c83b68ad, unit_4d89f1d7a209, unit_59687d4ca41b, unit_5f1acd6a945c, unit_a28d0c353178, unit_a3f5c78ce292, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f3e69b8f1871
+    global _linked_fn_packages_client_store_lib_index_js_t2p_f_7c03a887f0, unit_014911dcc996, unit_232313f05355, unit_4d89f1d7a209, unit_59687d4ca41b, unit_5f1acd6a945c, unit_a28d0c353178, unit_a3f5c78ce292, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f3e69b8f1871
     if not _linked_fn_packages_client_store_lib_index_js_t2p_f_7c03a887f0:
+        from pcc_npm_immer.units.dist import immer_de4d652390 as unit_014911dcc996
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
-        from pcc_npm_immer.units.dist import immer_5af9cbcc5a as unit_3c42c83b68ad
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from harness._translated.units.packages.client.store.lib.index_80d77dc70a.functions import part_0 as unit_59687d4ca41b
         from pcc_js.runtime.units.runtime_source import module_exports_bf3d6de1a5 as unit_5f1acd6a945c
@@ -287,7 +287,7 @@ def fn_packages_client_store_lib_index_js_t2p_f_7c03a887f0(state, local_t2p_l384
                     with _roots.heap.scope_context:
                         _stmt_stack.append([])
                         try:
-                            value_29 = state.global____locked_npm_e7708c86d2.get()
+                            value_29 = state.global____npm_cache_packages_77ff974cddf37ce0f2_7ecbc2fbd6.get()
                             _stmt_stack[-1].append(value_29)
                             value_30 = _Cell(value_29)
                             _stmt_stack[-1].append(value_30)

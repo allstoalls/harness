@@ -204,6 +204,22 @@ def fn_packages_client_store_lib_index_js_t2p_m_7a30e6a5d5(state) -> None:
         except _Return as returned:
             return returned.value
 
+_linked_fn_packages_client_store_lib_index_js_t2p_m_d0262b6ab9 = False
+def fn_packages_client_store_lib_index_js_t2p_m_d0262b6ab9(state):
+    "Generated function: fn_packages_client_store_lib_index_js_t2p_m_d0262b6ab9"
+    global _linked_fn_packages_client_store_lib_index_js_t2p_m_d0262b6ab9, unit_014911dcc996
+    if not _linked_fn_packages_client_store_lib_index_js_t2p_m_d0262b6ab9:
+        from pcc_npm_immer.units.dist import immer_de4d652390 as unit_014911dcc996
+        _linked_fn_packages_client_store_lib_index_js_t2p_m_d0262b6ab9 = True
+    with state._heap.lock:
+        _leaf_result = None
+        try:
+            value_1 = state.global____npm_cache_packages_77ff974cddf37ce0f2_7ecbc2fbd6.get()
+            _leaf_result = value_1
+            return _leaf_result
+        finally:
+            state._heap.poll((state, _leaf_result))
+
 _linked_fn_packages_client_store_lib_index_js_t2p_c_75e112c9be = False
 def fn_packages_client_store_lib_index_js_t2p_c_75e112c9be(state, local_t2p_l175_9a4619eb6b_0, local_t2p_l176_e12fe5541c_1, local_t2p_l177_6943ff4e80_2, local_t2p_l178_3fae759af4_3):
     "Generated function: fn_packages_client_store_lib_index_js_t2p_c_75e112c9be"

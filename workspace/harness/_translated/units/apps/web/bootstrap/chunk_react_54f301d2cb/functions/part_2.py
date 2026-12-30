@@ -396,3 +396,135 @@ def fn_chunk_react_mjs_t2p_call_13535____1388e32925(state, local_t2p_l1222_94c65
             return None
         except _Return as returned:
             return returned.value
+
+_linked_fn_chunk_react_mjs_t2p_fn_14146____ecc4725570 = False
+def fn_chunk_react_mjs_t2p_fn_14146____ecc4725570(state, local_t2p_l1549_3e30524fd5_0, local_t2p_l1550_3ce6083f5f_1, local_t2p_l1551_ca47dee3aa_2, local_t2p_l1552_aea2c7e525_3, local_t2p_l1553_65593a3de1_4, local_t2p_l1554_cf2f9aaa97_5):
+    "Generated function: fn_chunk_react_mjs_t2p_fn_14146____ecc4725570"
+    global _linked_fn_chunk_react_mjs_t2p_fn_14146____ecc4725570, unit_232313f05355, unit_7b3fe7ddb961, unit_a28d0c353178, unit_d79bc5f7d0bd
+    if not _linked_fn_chunk_react_mjs_t2p_fn_14146____ecc4725570:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
+        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
+        _linked_fn_chunk_react_mjs_t2p_fn_14146____ecc4725570 = True
+    with state._heap.frame(state, (local_t2p_l1549_3e30524fd5_0, local_t2p_l1550_3ce6083f5f_1, local_t2p_l1551_ca47dee3aa_2, local_t2p_l1552_aea2c7e525_3, local_t2p_l1553_65593a3de1_4, local_t2p_l1554_cf2f9aaa97_5,)) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
+        try:
+            _stmt_stack.append([])
+            try:
+                with _roots.heap.scope_context:
+                    try:
+                        value_7 = local_t2p_l1554_cf2f9aaa97_5.get()
+                        local_t2p_l1555_c640b6518d_7 = value_7
+                        _roots.scopes[-1].append(local_t2p_l1555_c640b6518d_7)
+                    finally:
+                        if _stmt_heap.tables:
+                            _stmt_heap.work += 1
+                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                _stmt_heap.collect()
+                    try:
+                        value_9 = "exports"
+                        value_10 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_9,))
+                        local_t2p_l1556_7a531d00b9_10 = value_10
+                        _roots.scopes[-1].append(local_t2p_l1556_7a531d00b9_10)
+                    finally:
+                        if _stmt_heap.tables:
+                            _stmt_heap.work += 1
+                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                _stmt_heap.collect()
+                    with _roots.heap.scope_context:
+                        _stmt_stack.append([])
+                        try:
+                            value_12 = local_t2p_l1549_3e30524fd5_0.get()
+                            _stmt_stack[-1].append(value_12)
+                            value_13 = _Cell(value_12)
+                            _stmt_stack[-1].append(value_13)
+                            value_14 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncReadCell_5943____57f157d117(state, value_13)
+                            _stmt_stack[-1].append(value_14)
+                            value_15 = _Cell(value_14)
+                            _stmt_stack[-1].append(value_15)
+                            value_16 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
+                            _stmt_stack[-1].append(value_16)
+                            value_17 = _Cell(value_16)
+                            _stmt_stack[-1].append(value_17)
+                            with _roots.heap.scope_context:
+                                try:
+                                    value_18 = _Vector([], 0)
+                                    local_t2p_l1557_d39b357e03_18 = _roots.bind(_Cell(value_18))
+                                finally:
+                                    if _stmt_heap.tables:
+                                        _stmt_heap.work += 1
+                                        if _stmt_heap.work >= _stmt_heap._poll_at:
+                                            _stmt_heap.collect()
+                                value_20 = _roots.keep(local_t2p_l1557_d39b357e03_18)
+                                value_21 = value_20
+                            value_22 = _Cell(value_21)
+                            _stmt_stack[-1].append(value_22)
+                            value_23 = _Cell("require_react_production")
+                            _stmt_stack[-1].append(value_23)
+                            value_24 = _Cell(True)
+                            _stmt_stack[-1].append(value_24)
+                            value_25 = unit_232313f05355.fn_t2p_rt_core_ts_jsCallSource_90707____6305037eaa(state, value_15, value_17, value_22, value_23, value_24)
+                            _stmt_stack[-1].append(value_25)
+                            local_t2p_l1558_54aa10e485_25 = value_25
+                            _roots.scopes[-1].append(local_t2p_l1558_54aa10e485_25)
+                        except (_Return, _Thrown) as _stmt_error:
+                            if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                                _stmt_stack[-2].append(_stmt_error.value)
+                            raise
+                        finally:
+                            _stmt_stack.pop()
+                            if _stmt_heap.tables:
+                                _stmt_heap.work += 1
+                                if _stmt_heap.work >= _stmt_heap._poll_at:
+                                    _stmt_heap.collect()
+                        _stmt_stack.append([])
+                        try:
+                            value_27 = local_t2p_l1555_c640b6518d_7
+                            value_28 = _Cell(value_27)
+                            _stmt_stack[-1].append(value_28)
+                            value_29 = local_t2p_l1556_7a531d00b9_10
+                            value_30 = _Cell(value_29)
+                            _stmt_stack[-1].append(value_30)
+                            value_31 = local_t2p_l1558_54aa10e485_25
+                            value_32 = _Cell(value_31)
+                            _stmt_stack[-1].append(value_32)
+                            value_33 = _Cell(True)
+                            _stmt_stack[-1].append(value_33)
+                            value_34 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsSetKeyMode_350822____ffe83925bb(state, value_28, value_30, value_32, value_33)
+                        except (_Return, _Thrown) as _stmt_error:
+                            if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                                _stmt_stack[-2].append(_stmt_error.value)
+                            raise
+                        finally:
+                            _stmt_stack.pop()
+                            if _stmt_heap.tables:
+                                _stmt_heap.work += 1
+                                if _stmt_heap.work >= _stmt_heap._poll_at:
+                                    _stmt_heap.collect()
+                        value_35 = local_t2p_l1558_54aa10e485_25
+                        value_36 = value_35
+                    value_37 = _roots.keep(value_36)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            try:
+                value_38 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
+                _roots.operands[0].append(value_38)
+                return value_38
+            finally:
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            return None
+        except _Return as returned:
+            return returned.value

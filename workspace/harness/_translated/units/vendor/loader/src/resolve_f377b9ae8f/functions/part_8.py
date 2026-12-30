@@ -5,22 +5,6 @@ import sys
 
 from harness._translated._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from harness._translated import _values as _storage
-_linked_fn_vendor_loader_src_resolve_ts_t2p_module__84ccbdea92 = False
-def fn_vendor_loader_src_resolve_ts_t2p_module__84ccbdea92(state):
-    "Generated function: fn_vendor_loader_src_resolve_ts_t2p_module__84ccbdea92"
-    global _linked_fn_vendor_loader_src_resolve_ts_t2p_module__84ccbdea92, unit_8cf71d0a5c1d
-    if not _linked_fn_vendor_loader_src_resolve_ts_t2p_module__84ccbdea92:
-        from harness._translated.units.compiler import vite_external_9aeb8d59b4d483ca6298e9a450fbf37dfd2b4c63990135ab1d040d76314087ec_b397ea5dd3 as unit_8cf71d0a5c1d
-        _linked_fn_vendor_loader_src_resolve_ts_t2p_module__84ccbdea92 = True
-    with state._heap.lock:
-        _leaf_result = None
-        try:
-            value_1 = state.global_______harness_draftmap_5fe3743e_20261227_9084d1a4bf.get()
-            _leaf_result = value_1
-            return _leaf_result
-        finally:
-            state._heap.poll((state, _leaf_result))
-
 _linked_fn_vendor_loader_src_resolve_ts_t2p_async_1_0641c4f43a = False
 def fn_vendor_loader_src_resolve_ts_t2p_async_1_0641c4f43a(state, local_t2p_l68_7c1e8a52bd_0) -> None:
     "Generated function: fn_vendor_loader_src_resolve_ts_t2p_async_1_0641c4f43a"
@@ -89,7 +73,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_1_0641c4f43a(state, local_t2p_l68_
 _linked_fn_vendor_loader_src_resolve_ts_t2p_async_1_23148989f3 = False
 def fn_vendor_loader_src_resolve_ts_t2p_async_1_23148989f3(state, local_t2p_l106_ce297db04e_0) -> None:
     "Generated function: fn_vendor_loader_src_resolve_ts_t2p_async_1_23148989f3"
-    global _linked_fn_vendor_loader_src_resolve_ts_t2p_async_1_23148989f3, unit_18fc1bd940ca, unit_232313f05355, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_bc0d81d1db26, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_fa6768f26563
+    global _linked_fn_vendor_loader_src_resolve_ts_t2p_async_1_23148989f3, unit_18fc1bd940ca, unit_232313f05355, unit_8bbb157562b1, unit_978244ecfe9e, unit_a28d0c353178, unit_bc0d81d1db26, unit_d79bc5f7d0bd, unit_fa6768f26563
     if not _linked_fn_vendor_loader_src_resolve_ts_t2p_async_1_23148989f3:
         from harness._translated.units.vendor.loader.src import resolve_f377b9ae8f as unit_18fc1bd940ca
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
@@ -98,7 +82,6 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_1_23148989f3(state, local_t2p_l106
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions import part_4 as unit_bc0d81d1db26
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
         _linked_fn_vendor_loader_src_resolve_ts_t2p_async_1_23148989f3 = True
     with state._heap.frame(state, (local_t2p_l106_ce297db04e_0,)) as _roots:
@@ -136,7 +119,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_1_23148989f3(state, local_t2p_l106
                         _stmt_stack[-1].append(value_13)
                         value_14 = _Cell("Ge")
                         _stmt_stack[-1].append(value_14)
-                        value_15 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsRelational_367211____fb2c8eb75e(state, value_8, value_13, value_14)
+                        value_15 = unit_232313f05355.fn_t2p_rt_core_ts_jsRelational_367694____976b4adf7a(state, value_8, value_13, value_14)
                         value_16 = value_15
                         value_17 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_16,))
                         _stmt_stack[-1].append(value_17)

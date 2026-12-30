@@ -323,11 +323,12 @@ def fn_packages_client_web_src_boot_ts_t2p_asyn_4e046048f7(state, local_t2p_l26_
 _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_667d9919f3 = False
 def fn_packages_client_web_src_boot_ts_t2p_asyn_667d9919f3(state, local_t2p_l43_afdf41e8b9_0, local_t2p_l44_98e87f3811_1) -> None:
     "Generated function: fn_packages_client_web_src_boot_ts_t2p_asyn_667d9919f3"
-    global _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_667d9919f3, unit_232313f05355, unit_3d0c4d3b503e, unit_5f1acd6a945c, unit_a28d0c353178, unit_ac73ed8aef22, unit_cddec741b7ca, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_f7c13dabac4e
+    global _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_667d9919f3, unit_232313f05355, unit_3d0c4d3b503e, unit_5f1acd6a945c, unit_7b3fe7ddb961, unit_a28d0c353178, unit_ac73ed8aef22, unit_cddec741b7ca, unit_d79bc5f7d0bd, unit_f3e69b8f1871, unit_f7c13dabac4e
     if not _linked_fn_packages_client_web_src_boot_ts_t2p_asyn_667d9919f3:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
         from pcc_js.runtime.units.runtime_source import module_exports_bf3d6de1a5 as unit_5f1acd6a945c
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from harness._translated.units.packages.client.web.src.boot_14a7c3d731.functions import part_e as unit_cddec741b7ca
@@ -478,7 +479,7 @@ def fn_packages_client_web_src_boot_ts_t2p_asyn_667d9919f3(state, local_t2p_l43_
                             _stmt_stack[-1].append(value_51)
                             value_52 = _Cell(True)
                             _stmt_stack[-1].append(value_52)
-                            value_53 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsSetKeyMode_350339____2fb91fc3d3(state, value_47, value_49, value_51, value_52)
+                            value_53 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsSetKeyMode_350822____ffe83925bb(state, value_47, value_49, value_51, value_52)
                         except (_Return, _Thrown) as _stmt_error:
                             if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                 _stmt_stack[-2].append(_stmt_error.value)

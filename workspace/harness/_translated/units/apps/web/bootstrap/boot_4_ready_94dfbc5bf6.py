@@ -8,9 +8,9 @@ from harness._translated import _values as _storage
 _linked_fn_boot_4_ready_mjs_t2p_top_0____718fb758d4 = False
 def fn_boot_4_ready_mjs_t2p_top_0____718fb758d4(state) -> None:
     "Generated function: fn_boot_4_ready_mjs_t2p_top_0____718fb758d4"
-    global _linked_fn_boot_4_ready_mjs_t2p_top_0____718fb758d4, unit_8bbb157562b1, unit_9cf40e83cb9a, unit_a3f5c78ce292, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f3e69b8f1871
+    global _linked_fn_boot_4_ready_mjs_t2p_top_0____718fb758d4, unit_7b3fe7ddb961, unit_9cf40e83cb9a, unit_a3f5c78ce292, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f3e69b8f1871
     if not _linked_fn_boot_4_ready_mjs_t2p_top_0____718fb758d4:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_a as unit_7b3fe7ddb961
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
@@ -65,7 +65,7 @@ def fn_boot_4_ready_mjs_t2p_top_0____718fb758d4(state) -> None:
                                     value_10 = local_t2p_l2_2f5406a576_6
                                     value_11 = _Cell(value_10)
                                     _stmt_stack[-1].append(value_11)
-                                    value_12 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetKey_354607____529dbf8150(state, value_9, value_11)
+                                    value_12 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGetKey_355090____bdef24c7ca(state, value_9, value_11)
                                     _stmt_stack[-1].append(value_12)
                                     local_t2p_l3_4724bf89c3_12 = value_12
                                     _roots.scopes[-1].append(local_t2p_l3_4724bf89c3_12)
@@ -168,7 +168,7 @@ def fn_boot_4_ready_mjs_t2p_top_0____718fb758d4(state) -> None:
                                             _stmt_stack[-1].append(value_60)
                                             value_61 = _Cell(True)
                                             _stmt_stack[-1].append(value_61)
-                                            value_62 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsSetKeyMode_350339____2fb91fc3d3(state, value_56, value_58, value_60, value_61)
+                                            value_62 = unit_7b3fe7ddb961.fn_t2p_rt_core_ts_jsSetKeyMode_350822____ffe83925bb(state, value_56, value_58, value_60, value_61)
                                         except (_Return, _Thrown) as _stmt_error:
                                             if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                                                 _stmt_stack[-2].append(_stmt_error.value)

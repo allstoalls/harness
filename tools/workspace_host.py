@@ -2,7 +2,9 @@
 
 from contextlib import contextmanager
 import importlib.util
+import json
 from pathlib import Path
+import re
 import tempfile
 import os
 from contextlib import nullcontext
@@ -28,6 +30,19 @@ def workspace_host(electron, resources, library, parent, *, credentials=None):
             yield
 
 
+def desktop_resources(parent):
+    explicit = os.environ.get("PCC_DESKTOP_RESOURCES")
+    if explicit:
+        return Path(explicit)
+    version = json.loads((Path(parent) / "upstream.json").read_bytes())["hostVersion"]
+    if not re.fullmatch(r"[0-9]+[.][0-9]+[.][0-9]+(?:-[a-z]+[.][0-9]+)?", version):
+        raise ValueError("Unexpected desktop release identifier")
+    prepared = Path.home() / ".local/share/pcc-harness" / ("desktop-host-" + version)
+    if (prepared / "desktop-host.json").is_file():
+        return prepared
+    return Path("/Applications/DeepSeek Harness.app/Contents/Resources")
+
+
 def configured_host(library, parent):
     """Without the explicit desktop switch the document keeps its offline policy."""
     if os.environ.get("PCC_WORKSPACE_HOST") != "1":
@@ -35,8 +50,7 @@ def configured_host(library, parent):
     executable = os.environ.get("PCC_DESKTOP_ELECTRON")
     if not executable:
         raise RuntimeError("Set PCC_DESKTOP_ELECTRON to an Electron executable with Node mode")
-    resources = os.environ.get("PCC_DESKTOP_RESOURCES",
-                               "/Applications/DeepSeek Harness.app/Contents/Resources")
+    resources = desktop_resources(parent)
     credential = None
     if os.environ.get("PCC_USE_STORED_KEY") == "1":
         credential = Path.home() / ".dsh/.credentials.yaml"

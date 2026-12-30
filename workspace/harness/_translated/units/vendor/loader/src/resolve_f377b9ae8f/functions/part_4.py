@@ -155,11 +155,11 @@ def fn_vendor_loader_src_resolve_ts_t2p_call_ve_773a9d22f4(state, local_t2p_l102
 _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571 = False
 def fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571(state, local_t2p_l232_30d45adcf1_0) -> None:
     "Generated function: fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571"
-    global _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571, unit_18fc1bd940ca, unit_3d0c4d3b503e, unit_46acd96066bc, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_fa6768f26563
+    global _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571, unit_18fc1bd940ca, unit_46acd96066bc, unit_73e301235121, unit_a28d0c353178, unit_d79bc5f7d0bd, unit_fa6768f26563
     if not _linked_fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571:
         from harness._translated.units.vendor.loader.src import resolve_f377b9ae8f as unit_18fc1bd940ca
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
         from harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions import part_9 as unit_46acd96066bc
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_7 as unit_73e301235121
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
         from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
@@ -192,7 +192,7 @@ def fn_vendor_loader_src_resolve_ts_t2p_async_3_660bda3571(state, local_t2p_l232
                 _stmt_stack[-1].append(value_11)
                 value_12 = _Cell(True)
                 _stmt_stack[-1].append(value_12)
-                value_13 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsDeleteKeyMode_350814____3123093f2e(state, value_6, value_11, value_12)
+                value_13 = unit_73e301235121.fn_t2p_rt_core_ts_jsDeleteKeyMode_351297____f2c2de7101(state, value_6, value_11, value_12)
                 value_14 = value_13
                 value_15 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_14,))
                 _stmt_stack[-1].append(value_15)

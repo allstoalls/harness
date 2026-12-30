@@ -5,731 +5,29 @@ import sys
 
 from harness._translated._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from harness._translated import _values as _storage
-_linked_fn_packages_client_web_src_boot_client_ts_t_7d47a86aee = False
-def fn_packages_client_web_src_boot_client_ts_t_7d47a86aee(state, local_t2p_l59_1390630493_0) -> None:
-    "Generated function: fn_packages_client_web_src_boot_client_ts_t_7d47a86aee"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_7d47a86aee, unit_a28d0c353178, unit_e1a6172a35cc, unit_e5795a3a2abf
-    if not _linked_fn_packages_client_web_src_boot_client_ts_t_7d47a86aee:
+_linked_fn_packages_client_web_src_boot_client_ts_t_f5fcadcd41 = False
+def fn_packages_client_web_src_boot_client_ts_t_f5fcadcd41(state, local_t2p_l61_2f58a2b6a6_0) -> None:
+    "Generated function: fn_packages_client_web_src_boot_client_ts_t_f5fcadcd41"
+    global _linked_fn_packages_client_web_src_boot_client_ts_t_f5fcadcd41, unit_a28d0c353178, unit_cfff9b7372dd
+    if not _linked_fn_packages_client_web_src_boot_client_ts_t_f5fcadcd41:
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_7 as unit_e1a6172a35cc
-        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_0 as unit_e5795a3a2abf
-        _linked_fn_packages_client_web_src_boot_client_ts_t_7d47a86aee = True
-    with state._heap.frame(state, (local_t2p_l59_1390630493_0,)) as _roots:
+        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_f as unit_cfff9b7372dd
+        _linked_fn_packages_client_web_src_boot_client_ts_t_f5fcadcd41 = True
+    with state._heap.frame(state, (local_t2p_l61_2f58a2b6a6_0,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
             _stmt_stack.append([])
             try:
-                value_2 = local_t2p_l59_1390630493_0.get()
+                value_2 = local_t2p_l61_2f58a2b6a6_0.get()
                 _stmt_stack[-1].append(value_2)
                 value_3 = _Cell(value_2)
                 _stmt_stack[-1].append(value_3)
-                value_4 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncNextForOf_17823___6432ac7f3d(state, value_3)
-                if value_4:
-                    _stmt_stack.append([])
-                    try:
-                        value_5 = local_t2p_l59_1390630493_0.get()
-                        _stmt_stack[-1].append(value_5)
-                        value_6 = _Cell(value_5)
-                        _stmt_stack[-1].append(value_6)
-                        def value_7():
-                            def invoke(argument0):
-                                return unit_e1a6172a35cc.fn_packages_client_web_src_boot_client_ts_t_fec2536930(state, _Cell(argument0))
-                            def clone():
-                                return value_7()
-                            return _Function(unit_e1a6172a35cc.fn_packages_client_web_src_boot_client_ts_t_fec2536930, invoke, clone, state._function_code(unit_e1a6172a35cc.fn_packages_client_web_src_boot_client_ts_t_fec2536930), (state, ))
-                        value_8 = _roots.keep(value_7())
-                        value_9 = _Cell(value_8)
-                        _stmt_stack[-1].append(value_9)
-                        value_10 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_6, value_9)
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    _stmt_stack.append([])
-                    try:
-                        value_11 = local_t2p_l59_1390630493_0.get()
-                        _stmt_stack[-1].append(value_11)
-                        value_12 = _Cell(value_11)
-                        _stmt_stack[-1].append(value_12)
-                        def value_13():
-                            def invoke(argument0):
-                                return unit_e5795a3a2abf.fn_packages_client_web_src_boot_client_ts_t_9edc676e8e(state, _Cell(argument0))
-                            def clone():
-                                return value_13()
-                            return _Function(unit_e5795a3a2abf.fn_packages_client_web_src_boot_client_ts_t_9edc676e8e, invoke, clone, state._function_code(unit_e5795a3a2abf.fn_packages_client_web_src_boot_client_ts_t_9edc676e8e), (state, ))
-                        value_14 = _roots.keep(value_13())
-                        value_15 = _Cell(value_14)
-                        _stmt_stack[-1].append(value_15)
-                        value_16 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_12, value_15)
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
-
-_linked_fn_packages_client_web_src_boot_client_ts_t_96c872eeea = False
-def fn_packages_client_web_src_boot_client_ts_t_96c872eeea(state, local_t2p_l207_f203ca8f52_0, local_t2p_l208_22c452a454_1, local_t2p_l209_724b6680cc_2, local_t2p_l210_0f00f135c2_3):
-    "Generated function: fn_packages_client_web_src_boot_client_ts_t_96c872eeea"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_96c872eeea, unit_a3f5c78ce292, unit_b302c8ce0eaa, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f3e69b8f1871, unit_fa6768f26563
-    if not _linked_fn_packages_client_web_src_boot_client_ts_t_96c872eeea:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
-        from harness._translated.units.packages.client.web.src import boot_client_bc70d6baf0 as unit_b302c8ce0eaa
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
-        from pcc_js.runtime.units.runtime_source import module_9a188926e6 as unit_fa6768f26563
-        _linked_fn_packages_client_web_src_boot_client_ts_t_96c872eeea = True
-    with state._heap.frame(state, (local_t2p_l207_f203ca8f52_0, local_t2p_l208_22c452a454_1, local_t2p_l209_724b6680cc_2, local_t2p_l210_0f00f135c2_3,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                with _roots.heap.scope_context:
-                    _stmt_stack.append([])
-                    try:
-                        value_5 = state.global_packages_client_web_src_boot_client_ts_r_6fcc22ec10.get()
-                        _stmt_stack[-1].append(value_5)
-                        value_6 = _Cell(value_5)
-                        _stmt_stack[-1].append(value_6)
-                        value_7 = _Cell("requiredClientEntryNames")
-                        _stmt_stack[-1].append(value_7)
-                        value_8 = unit_fa6768f26563.fn_t2p_rt_module_ts_jsModuleReadNamed_7739__19bfa08d20(state, value_6, value_7)
-                        _stmt_stack[-1].append(value_8)
-                        local_t2p_l211_804722c2e7_8 = value_8
-                        _roots.scopes[-1].append(local_t2p_l211_804722c2e7_8)
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                    _stmt_stack.append([])
-                    try:
-                        value_10 = local_t2p_l211_804722c2e7_8
-                        value_11 = _Cell(value_10)
-                        _stmt_stack[-1].append(value_11)
-                        value_12 = "has"
-                        value_13 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_12,))
-                        _stmt_stack[-1].append(value_13)
-                        value_14 = _Cell(value_13)
-                        _stmt_stack[-1].append(value_14)
-                        value_15 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_11, value_14)
-                        _stmt_stack[-1].append(value_15)
-                        local_t2p_l212_c44a312e45_15 = value_15
-                        _roots.scopes[-1].append(local_t2p_l212_c44a312e45_15)
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                    _stmt_stack.append([])
-                    try:
-                        value_17 = local_t2p_l211_804722c2e7_8
-                        value_18 = _Cell(value_17)
-                        _stmt_stack[-1].append(value_18)
-                        value_19 = local_t2p_l212_c44a312e45_15
-                        value_20 = _Cell(value_19)
-                        _stmt_stack[-1].append(value_20)
-                        value_21 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_18, value_20)
-                        _stmt_stack[-1].append(value_21)
-                        local_t2p_l213_82c75efeee_21 = value_21
-                        _roots.scopes[-1].append(local_t2p_l213_82c75efeee_21)
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                    value_23 = local_t2p_l213_82c75efeee_21
-                    value_24 = _Cell(value_23)
-                    _stmt_stack[-1].append(value_24)
-                    value_25 = local_t2p_l211_804722c2e7_8
-                    value_26 = _Cell(value_25)
-                    _stmt_stack[-1].append(value_26)
-                    value_27 = local_t2p_l212_c44a312e45_15
-                    value_28 = _Cell(value_27)
-                    _stmt_stack[-1].append(value_28)
-                    with _roots.heap.scope_context:
-                        try:
-                            value_29 = local_t2p_l210_0f00f135c2_3.get()
-                            value_30 = _Cell(value_29)
-                            value_31 = _Vector([value_30], 1)
-                            local_t2p_l214_0cab2ba1c0_31 = _roots.bind(_Cell(value_31))
-                        finally:
-                            if _stmt_heap.tables:
-                                _stmt_heap.work += 1
-                                if _stmt_heap.work >= _stmt_heap._poll_at:
-                                    _stmt_heap.collect()
-                        value_33 = _roots.keep(local_t2p_l214_0cab2ba1c0_31)
-                        value_34 = value_33
-                    value_35 = _Cell(value_34)
-                    _stmt_stack[-1].append(value_35)
-                    value_36 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_24, value_26, value_28, value_35)
-                    _stmt_stack[-1].append(value_36)
-                    value_37 = value_36
-                _roots.operands[0].append(value_37)
-                return value_37
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
-
-_linked_fn_packages_client_web_src_boot_client_ts_t_5bc3cd5e22 = False
-def fn_packages_client_web_src_boot_client_ts_t_5bc3cd5e22(state, local_t2p_l221_d6c300ab65_0) -> None:
-    "Generated function: fn_packages_client_web_src_boot_client_ts_t_5bc3cd5e22"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_5bc3cd5e22, unit_888e6706d892, unit_978244ecfe9e, unit_a28d0c353178, unit_d2858cf93062
-    if not _linked_fn_packages_client_web_src_boot_client_ts_t_5bc3cd5e22:
-        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_b as unit_888e6706d892
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_4 as unit_d2858cf93062
-        _linked_fn_packages_client_web_src_boot_client_ts_t_5bc3cd5e22 = True
-    with state._heap.frame(state, (local_t2p_l221_d6c300ab65_0,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_2 = local_t2p_l221_d6c300ab65_0.get()
-                _stmt_stack[-1].append(value_2)
-                value_3 = _Cell(value_2)
-                _stmt_stack[-1].append(value_3)
-                value_4 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncValue_8697____add93f7c70(state, value_3)
+                value_4 = local_t2p_l61_2f58a2b6a6_0.get()
                 _stmt_stack[-1].append(value_4)
                 value_5 = _Cell(value_4)
                 _stmt_stack[-1].append(value_5)
-                value_6 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_5)
-                if value_6:
-                    _stmt_stack.append([])
-                    try:
-                        value_7 = local_t2p_l221_d6c300ab65_0.get()
-                        _stmt_stack[-1].append(value_7)
-                        value_8 = _Cell(value_7)
-                        _stmt_stack[-1].append(value_8)
-                        def value_9():
-                            def invoke(argument0):
-                                return unit_d2858cf93062.fn_packages_client_web_src_boot_client_ts_t_a64e3fd6ab(state, _Cell(argument0))
-                            def clone():
-                                return value_9()
-                            return _Function(unit_d2858cf93062.fn_packages_client_web_src_boot_client_ts_t_a64e3fd6ab, invoke, clone, state._function_code(unit_d2858cf93062.fn_packages_client_web_src_boot_client_ts_t_a64e3fd6ab), (state, ))
-                        value_10 = _roots.keep(value_9())
-                        value_11 = _Cell(value_10)
-                        _stmt_stack[-1].append(value_11)
-                        value_12 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_8, value_11)
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    _stmt_stack.append([])
-                    try:
-                        value_13 = local_t2p_l221_d6c300ab65_0.get()
-                        _stmt_stack[-1].append(value_13)
-                        value_14 = _Cell(value_13)
-                        _stmt_stack[-1].append(value_14)
-                        def value_15():
-                            def invoke(argument0):
-                                return unit_888e6706d892.fn_packages_client_web_src_boot_client_ts_t_96359336eb(state, _Cell(argument0))
-                            def clone():
-                                return value_15()
-                            return _Function(unit_888e6706d892.fn_packages_client_web_src_boot_client_ts_t_96359336eb, invoke, clone, state._function_code(unit_888e6706d892.fn_packages_client_web_src_boot_client_ts_t_96359336eb), (state, ))
-                        value_16 = _roots.keep(value_15())
-                        value_17 = _Cell(value_16)
-                        _stmt_stack[-1].append(value_17)
-                        value_18 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_14, value_17)
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
-
-_linked_fn_packages_client_web_src_boot_client_ts_t_96059c1a70 = False
-def fn_packages_client_web_src_boot_client_ts_t_96059c1a70(state, local_t2p_l260_14554628c3_0) -> None:
-    "Generated function: fn_packages_client_web_src_boot_client_ts_t_96059c1a70"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_96059c1a70, unit_a28d0c353178, unit_e1a6172a35cc, unit_eb829ee37b31
-    if not _linked_fn_packages_client_web_src_boot_client_ts_t_96059c1a70:
-        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_7 as unit_e1a6172a35cc
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
-        _linked_fn_packages_client_web_src_boot_client_ts_t_96059c1a70 = True
-    with state._heap.frame(state, (local_t2p_l260_14554628c3_0,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_2 = local_t2p_l260_14554628c3_0.get()
-                _stmt_stack[-1].append(value_2)
-                value_3 = _Cell(value_2)
-                _stmt_stack[-1].append(value_3)
-                value_4 = _Cell("@t2:async:5771:5827:result")
-                _stmt_stack[-1].append(value_4)
-                value_5 = local_t2p_l260_14554628c3_0.get()
-                _stmt_stack[-1].append(value_5)
-                value_6 = _Cell(value_5)
-                _stmt_stack[-1].append(value_6)
-                value_7 = _Cell("@t2:async:5766:5771:result")
-                _stmt_stack[-1].append(value_7)
-                value_8 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncRead_7238____71252ce387(state, value_6, value_7)
-                _stmt_stack[-1].append(value_8)
-                value_9 = _Cell(value_8)
-                _stmt_stack[-1].append(value_9)
-                value_10 = local_t2p_l260_14554628c3_0.get()
-                _stmt_stack[-1].append(value_10)
-                value_11 = _Cell(value_10)
-                _stmt_stack[-1].append(value_11)
-                value_12 = _Cell("@t2:async:5758:5766:head")
-                _stmt_stack[-1].append(value_12)
-                value_13 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncRead_7238____71252ce387(state, value_11, value_12)
-                _stmt_stack[-1].append(value_13)
-                value_14 = _Cell(value_13)
-                _stmt_stack[-1].append(value_14)
-                value_15 = local_t2p_l260_14554628c3_0.get()
-                _stmt_stack[-1].append(value_15)
-                value_16 = _Cell(value_15)
-                _stmt_stack[-1].append(value_16)
-                value_17 = _Cell("@t2:async:5766:5771:property")
-                _stmt_stack[-1].append(value_17)
-                value_18 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncRead_7238____71252ce387(state, value_16, value_17)
-                _stmt_stack[-1].append(value_18)
-                value_19 = _Cell(value_18)
-                _stmt_stack[-1].append(value_19)
-                value_20 = local_t2p_l260_14554628c3_0.get()
-                _stmt_stack[-1].append(value_20)
-                value_21 = _Cell(value_20)
-                _stmt_stack[-1].append(value_21)
-                value_22 = _Cell("@t2:async:5771:5827:arguments")
-                _stmt_stack[-1].append(value_22)
-                value_23 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncArguments_7973____2cfd68f65b(state, value_21, value_22)
-                _stmt_stack[-1].append(value_23)
-                value_24 = _Cell(value_23)
-                _stmt_stack[-1].append(value_24)
-                value_25 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_9, value_14, value_19, value_24)
-                _stmt_stack[-1].append(value_25)
-                value_26 = _Cell(value_25)
-                _stmt_stack[-1].append(value_26)
-                value_27 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncTemp_7517____62f75387a0(state, value_3, value_4, value_26)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_28 = local_t2p_l260_14554628c3_0.get()
-                _stmt_stack[-1].append(value_28)
-                value_29 = _Cell(value_28)
-                _stmt_stack[-1].append(value_29)
-                def value_30():
-                    def invoke(argument0):
-                        return unit_e1a6172a35cc.fn_packages_client_web_src_boot_client_ts_t_704c4fafc6(state, _Cell(argument0))
-                    def clone():
-                        return value_30()
-                    return _Function(unit_e1a6172a35cc.fn_packages_client_web_src_boot_client_ts_t_704c4fafc6, invoke, clone, state._function_code(unit_e1a6172a35cc.fn_packages_client_web_src_boot_client_ts_t_704c4fafc6), (state, ))
-                value_31 = _roots.keep(value_30())
-                value_32 = _Cell(value_31)
-                _stmt_stack[-1].append(value_32)
-                value_33 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_29, value_32)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
-
-_linked_fn_packages_client_web_src_boot_client_ts_t_4488af3ee6 = False
-def fn_packages_client_web_src_boot_client_ts_t_4488af3ee6(state, local_t2p_l285_2425caa580_0) -> None:
-    "Generated function: fn_packages_client_web_src_boot_client_ts_t_4488af3ee6"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_4488af3ee6, unit_5235196eaa86, unit_a28d0c353178
-    if not _linked_fn_packages_client_web_src_boot_client_ts_t_4488af3ee6:
-        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_e as unit_5235196eaa86
-        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        _linked_fn_packages_client_web_src_boot_client_ts_t_4488af3ee6 = True
-    with state._heap.frame(state, (local_t2p_l285_2425caa580_0,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_2 = local_t2p_l285_2425caa580_0.get()
-                _stmt_stack[-1].append(value_2)
-                value_3 = _Cell(value_2)
-                _stmt_stack[-1].append(value_3)
-                def value_4():
-                    def invoke(argument0):
-                        return unit_5235196eaa86.fn_packages_client_web_src_boot_client_ts_t_0eee2cce28(state, _Cell(argument0))
-                    def clone():
-                        return value_4()
-                    return _Function(unit_5235196eaa86.fn_packages_client_web_src_boot_client_ts_t_0eee2cce28, invoke, clone, state._function_code(unit_5235196eaa86.fn_packages_client_web_src_boot_client_ts_t_0eee2cce28), (state, ))
-                value_5 = _roots.keep(value_4())
-                value_6 = _Cell(value_5)
-                _stmt_stack[-1].append(value_6)
-                value_7 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_3, value_6)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
-
-_linked_fn_packages_client_web_src_boot_client_ts_t_282ecfe777 = False
-def fn_packages_client_web_src_boot_client_ts_t_282ecfe777(state, local_t2p_l315_124c45f2b1_0) -> None:
-    "Generated function: fn_packages_client_web_src_boot_client_ts_t_282ecfe777"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_282ecfe777, unit_a28d0c353178, unit_f14490d39ac4
-    if not _linked_fn_packages_client_web_src_boot_client_ts_t_282ecfe777:
-        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_8 as unit_f14490d39ac4
-        _linked_fn_packages_client_web_src_boot_client_ts_t_282ecfe777 = True
-    with state._heap.frame(state, (local_t2p_l315_124c45f2b1_0,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_2 = local_t2p_l315_124c45f2b1_0.get()
-                _stmt_stack[-1].append(value_2)
-                value_3 = _Cell(value_2)
-                _stmt_stack[-1].append(value_3)
-                value_4 = _Cell("entry_4970")
-                _stmt_stack[-1].append(value_4)
-                value_5 = _Cell("entry")
-                _stmt_stack[-1].append(value_5)
-                value_6 = _Cell(False)
-                _stmt_stack[-1].append(value_6)
-                value_7 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncFresh_5308____4cc5b81616(state, value_3, value_4, value_5, value_6)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_8 = local_t2p_l315_124c45f2b1_0.get()
-                _stmt_stack[-1].append(value_8)
-                value_9 = _Cell(value_8)
-                _stmt_stack[-1].append(value_9)
-                def value_10():
-                    def invoke(argument0):
-                        return unit_f14490d39ac4.fn_packages_client_web_src_boot_client_ts_t_cedc5f1415(state, _Cell(argument0))
-                    def clone():
-                        return value_10()
-                    return _Function(unit_f14490d39ac4.fn_packages_client_web_src_boot_client_ts_t_cedc5f1415, invoke, clone, state._function_code(unit_f14490d39ac4.fn_packages_client_web_src_boot_client_ts_t_cedc5f1415), (state, ))
-                value_11 = _roots.keep(value_10())
-                value_12 = _Cell(value_11)
-                _stmt_stack[-1].append(value_12)
-                value_13 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_9, value_12)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
-
-_linked_fn_packages_client_web_src_boot_client_ts_t_74c1bf42f2 = False
-def fn_packages_client_web_src_boot_client_ts_t_74c1bf42f2(state, local_t2p_l316_152145f1e3_0) -> None:
-    "Generated function: fn_packages_client_web_src_boot_client_ts_t_74c1bf42f2"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_74c1bf42f2, unit_888e6706d892, unit_a28d0c353178
-    if not _linked_fn_packages_client_web_src_boot_client_ts_t_74c1bf42f2:
-        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_b as unit_888e6706d892
-        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        _linked_fn_packages_client_web_src_boot_client_ts_t_74c1bf42f2 = True
-    with state._heap.frame(state, (local_t2p_l316_152145f1e3_0,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_2 = local_t2p_l316_152145f1e3_0.get()
-                _stmt_stack[-1].append(value_2)
-                value_3 = _Cell(value_2)
-                _stmt_stack[-1].append(value_3)
-                value_4 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncNextForOf_17823___6432ac7f3d(state, value_3)
-                if value_4:
-                    _stmt_stack.append([])
-                    try:
-                        value_5 = local_t2p_l316_152145f1e3_0.get()
-                        _stmt_stack[-1].append(value_5)
-                        value_6 = _Cell(value_5)
-                        _stmt_stack[-1].append(value_6)
-                        def value_7():
-                            def invoke(argument0):
-                                return fn_packages_client_web_src_boot_client_ts_t_282ecfe777(state, _Cell(argument0))
-                            def clone():
-                                return value_7()
-                            return _Function(fn_packages_client_web_src_boot_client_ts_t_282ecfe777, invoke, clone, state._function_code(fn_packages_client_web_src_boot_client_ts_t_282ecfe777), (state, ))
-                        value_8 = _roots.keep(value_7())
-                        value_9 = _Cell(value_8)
-                        _stmt_stack[-1].append(value_9)
-                        value_10 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_6, value_9)
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    _stmt_stack.append([])
-                    try:
-                        value_11 = local_t2p_l316_152145f1e3_0.get()
-                        _stmt_stack[-1].append(value_11)
-                        value_12 = _Cell(value_11)
-                        _stmt_stack[-1].append(value_12)
-                        def value_13():
-                            def invoke(argument0):
-                                return unit_888e6706d892.fn_packages_client_web_src_boot_client_ts_t_de6fd04eef(state, _Cell(argument0))
-                            def clone():
-                                return value_13()
-                            return _Function(unit_888e6706d892.fn_packages_client_web_src_boot_client_ts_t_de6fd04eef, invoke, clone, state._function_code(unit_888e6706d892.fn_packages_client_web_src_boot_client_ts_t_de6fd04eef), (state, ))
-                        value_14 = _roots.keep(value_13())
-                        value_15 = _Cell(value_14)
-                        _stmt_stack[-1].append(value_15)
-                        value_16 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_12, value_15)
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
-
-_linked_fn_packages_client_web_src_boot_client_ts_t_df10683646 = False
-def fn_packages_client_web_src_boot_client_ts_t_df10683646(state, local_t2p_l342_b343c6b969_0) -> None:
-    "Generated function: fn_packages_client_web_src_boot_client_ts_t_df10683646"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_df10683646, unit_38893bb4b46f, unit_a28d0c353178, unit_d79bc5f7d0bd
-    if not _linked_fn_packages_client_web_src_boot_client_ts_t_df10683646:
-        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_c as unit_38893bb4b46f
-        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
-        _linked_fn_packages_client_web_src_boot_client_ts_t_df10683646 = True
-    with state._heap.frame(state, (local_t2p_l342_b343c6b969_0,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_2 = local_t2p_l342_b343c6b969_0.get()
-                _stmt_stack[-1].append(value_2)
-                value_3 = _Cell(value_2)
-                _stmt_stack[-1].append(value_3)
-                value_4 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncValue_8697____add93f7c70(state, value_3)
-                _stmt_stack[-1].append(value_4)
-                value_5 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428._empty_0
-                _stmt_stack[-1].append(value_5)
-                value_6 = _storage._equal_e18b50ad06c684(value_4, value_5)
-                if value_6:
-                    _stmt_stack.append([])
-                    try:
-                        value_7 = local_t2p_l342_b343c6b969_0.get()
-                        _stmt_stack[-1].append(value_7)
-                        value_8 = _Cell(value_7)
-                        _stmt_stack[-1].append(value_8)
-                        def value_9():
-                            def invoke(argument0):
-                                return unit_38893bb4b46f.fn_packages_client_web_src_boot_client_ts_t_823d244783(state, _Cell(argument0))
-                            def clone():
-                                return value_9()
-                            return _Function(unit_38893bb4b46f.fn_packages_client_web_src_boot_client_ts_t_823d244783, invoke, clone, state._function_code(unit_38893bb4b46f.fn_packages_client_web_src_boot_client_ts_t_823d244783), (state, ))
-                        value_10 = _roots.keep(value_9())
-                        value_11 = _Cell(value_10)
-                        _stmt_stack[-1].append(value_11)
-                        value_12 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_8, value_11)
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    _stmt_stack.append([])
-                    try:
-                        value_13 = local_t2p_l342_b343c6b969_0.get()
-                        _stmt_stack[-1].append(value_13)
-                        value_14 = _Cell(value_13)
-                        _stmt_stack[-1].append(value_14)
-                        def value_15():
-                            def invoke(argument0):
-                                return unit_38893bb4b46f.fn_packages_client_web_src_boot_client_ts_t_2333c3da8c(state, _Cell(argument0))
-                            def clone():
-                                return value_15()
-                            return _Function(unit_38893bb4b46f.fn_packages_client_web_src_boot_client_ts_t_2333c3da8c, invoke, clone, state._function_code(unit_38893bb4b46f.fn_packages_client_web_src_boot_client_ts_t_2333c3da8c), (state, ))
-                        value_16 = _roots.keep(value_15())
-                        value_17 = _Cell(value_16)
-                        _stmt_stack[-1].append(value_17)
-                        value_18 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_14, value_17)
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
-
-_linked_fn_packages_client_web_src_boot_client_ts_t_8c265272d2 = False
-def fn_packages_client_web_src_boot_client_ts_t_8c265272d2(state, local_t2p_l343_a5205c3b57_0) -> None:
-    "Generated function: fn_packages_client_web_src_boot_client_ts_t_8c265272d2"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_8c265272d2, unit_a28d0c353178
-    if not _linked_fn_packages_client_web_src_boot_client_ts_t_8c265272d2:
-        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        _linked_fn_packages_client_web_src_boot_client_ts_t_8c265272d2 = True
-    with state._heap.frame(state, (local_t2p_l343_a5205c3b57_0,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_2 = local_t2p_l343_a5205c3b57_0.get()
-                _stmt_stack[-1].append(value_2)
-                value_3 = _Cell(value_2)
-                _stmt_stack[-1].append(value_3)
-                value_4 = local_t2p_l343_a5205c3b57_0.get()
-                _stmt_stack[-1].append(value_4)
-                value_5 = _Cell(value_4)
-                _stmt_stack[-1].append(value_5)
-                value_6 = _Cell("@t2:async:4806:4878:parameterInput")
+                value_6 = _Cell("rows_2848")
                 _stmt_stack[-1].append(value_6)
                 value_7 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncRead_7238____71252ce387(state, value_5, value_6)
                 _stmt_stack[-1].append(value_7)
@@ -748,16 +46,16 @@ def fn_packages_client_web_src_boot_client_ts_t_8c265272d2(state, local_t2p_l343
                         _stmt_heap.collect()
             _stmt_stack.append([])
             try:
-                value_10 = local_t2p_l343_a5205c3b57_0.get()
+                value_10 = local_t2p_l61_2f58a2b6a6_0.get()
                 _stmt_stack[-1].append(value_10)
                 value_11 = _Cell(value_10)
                 _stmt_stack[-1].append(value_11)
                 def value_12():
                     def invoke(argument0):
-                        return fn_packages_client_web_src_boot_client_ts_t_df10683646(state, _Cell(argument0))
+                        return unit_cfff9b7372dd.fn_packages_client_web_src_boot_client_ts_t_250babc1f5(state, _Cell(argument0))
                     def clone():
                         return value_12()
-                    return _Function(fn_packages_client_web_src_boot_client_ts_t_df10683646, invoke, clone, state._function_code(fn_packages_client_web_src_boot_client_ts_t_df10683646), (state, ))
+                    return _Function(unit_cfff9b7372dd.fn_packages_client_web_src_boot_client_ts_t_250babc1f5, invoke, clone, state._function_code(unit_cfff9b7372dd.fn_packages_client_web_src_boot_client_ts_t_250babc1f5), (state, ))
                 value_13 = _roots.keep(value_12())
                 value_14 = _Cell(value_13)
                 _stmt_stack[-1].append(value_14)
@@ -776,151 +74,50 @@ def fn_packages_client_web_src_boot_client_ts_t_8c265272d2(state, local_t2p_l343
         except _Return as returned:
             return returned.value
 
-_linked_fn_packages_client_web_src_boot_client_ts_t_8598a57a1a = False
-def fn_packages_client_web_src_boot_client_ts_t_8598a57a1a(state, local_t2p_l355_f589554cb5_0) -> None:
-    "Generated function: fn_packages_client_web_src_boot_client_ts_t_8598a57a1a"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_8598a57a1a, unit_a28d0c353178, unit_ea5f73aae547
-    if not _linked_fn_packages_client_web_src_boot_client_ts_t_8598a57a1a:
-        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_3 as unit_ea5f73aae547
-        _linked_fn_packages_client_web_src_boot_client_ts_t_8598a57a1a = True
-    with state._heap.frame(state, (local_t2p_l355_f589554cb5_0,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_2 = local_t2p_l355_f589554cb5_0.get()
-                _stmt_stack[-1].append(value_2)
-                value_3 = _Cell(value_2)
-                _stmt_stack[-1].append(value_3)
-                def value_4():
-                    def invoke(argument0):
-                        return unit_ea5f73aae547.fn_packages_client_web_src_boot_client_ts_t_0cae5ca2a8(state, _Cell(argument0))
-                    def clone():
-                        return value_4()
-                    return _Function(unit_ea5f73aae547.fn_packages_client_web_src_boot_client_ts_t_0cae5ca2a8, invoke, clone, state._function_code(unit_ea5f73aae547.fn_packages_client_web_src_boot_client_ts_t_0cae5ca2a8), (state, ))
-                value_5 = _roots.keep(value_4())
-                value_6 = _Cell(value_5)
-                _stmt_stack[-1].append(value_6)
-                value_7 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_3, value_6)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
-
-_linked_fn_packages_client_web_src_boot_client_ts_t_35b6fffabb = False
-def fn_packages_client_web_src_boot_client_ts_t_35b6fffabb(state, local_t2p_l356_bd67c8ae33_0) -> None:
-    "Generated function: fn_packages_client_web_src_boot_client_ts_t_35b6fffabb"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_35b6fffabb, unit_a28d0c353178
-    if not _linked_fn_packages_client_web_src_boot_client_ts_t_35b6fffabb:
-        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
-        _linked_fn_packages_client_web_src_boot_client_ts_t_35b6fffabb = True
-    with state._heap.frame(state, (local_t2p_l356_bd67c8ae33_0,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_2 = local_t2p_l356_bd67c8ae33_0.get()
-                _stmt_stack[-1].append(value_2)
-                value_3 = _Cell(value_2)
-                _stmt_stack[-1].append(value_3)
-                value_4 = _Cell("error_6947")
-                _stmt_stack[-1].append(value_4)
-                value_5 = local_t2p_l356_bd67c8ae33_0.get()
-                _stmt_stack[-1].append(value_5)
-                value_6 = _Cell(value_5)
-                _stmt_stack[-1].append(value_6)
-                value_7 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncValue_8697____add93f7c70(state, value_6)
-                _stmt_stack[-1].append(value_7)
-                value_8 = _Cell(value_7)
-                _stmt_stack[-1].append(value_8)
-                value_9 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncInitialize_6860___c134219cba(state, value_3, value_4, value_8)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_10 = local_t2p_l356_bd67c8ae33_0.get()
-                _stmt_stack[-1].append(value_10)
-                value_11 = _Cell(value_10)
-                _stmt_stack[-1].append(value_11)
-                def value_12():
-                    def invoke(argument0):
-                        return fn_packages_client_web_src_boot_client_ts_t_8598a57a1a(state, _Cell(argument0))
-                    def clone():
-                        return value_12()
-                    return _Function(fn_packages_client_web_src_boot_client_ts_t_8598a57a1a, invoke, clone, state._function_code(fn_packages_client_web_src_boot_client_ts_t_8598a57a1a), (state, ))
-                value_13 = _roots.keep(value_12())
-                value_14 = _Cell(value_13)
-                _stmt_stack[-1].append(value_14)
-                value_15 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_11, value_14)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
-
-_linked_fn_packages_client_web_src_boot_client_ts_t_638686790f = False
-def fn_packages_client_web_src_boot_client_ts_t_638686790f(state, local_t2p_l359_4d42653e51_0) -> None:
-    "Generated function: fn_packages_client_web_src_boot_client_ts_t_638686790f"
-    global _linked_fn_packages_client_web_src_boot_client_ts_t_638686790f, unit_5235196eaa86, unit_a28d0c353178, unit_a3f5c78ce292, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f3e69b8f1871
-    if not _linked_fn_packages_client_web_src_boot_client_ts_t_638686790f:
-        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_e as unit_5235196eaa86
+_linked_fn_packages_client_web_src_boot_client_ts_t_8f20f24913 = False
+def fn_packages_client_web_src_boot_client_ts_t_8f20f24913(state, local_t2p_l72_8a8b358134_0) -> None:
+    "Generated function: fn_packages_client_web_src_boot_client_ts_t_8f20f24913"
+    global _linked_fn_packages_client_web_src_boot_client_ts_t_8f20f24913, unit_4d89f1d7a209, unit_a28d0c353178, unit_a3f5c78ce292, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_e5795a3a2abf, unit_eb829ee37b31, unit_f31d911e58cc, unit_f3e69b8f1871
+    if not _linked_fn_packages_client_web_src_boot_client_ts_t_8f20f24913:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
+        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_0 as unit_e5795a3a2abf
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
+        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_d as unit_f31d911e58cc
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
-        _linked_fn_packages_client_web_src_boot_client_ts_t_638686790f = True
-    with state._heap.frame(state, (local_t2p_l359_4d42653e51_0,)) as _roots:
+        _linked_fn_packages_client_web_src_boot_client_ts_t_8f20f24913 = True
+    with state._heap.frame(state, (local_t2p_l72_8a8b358134_0,)) as _roots:
         _stmt_stack = _roots.operands
         _stmt_heap = _roots.heap
         try:
             _stmt_stack.append([])
             try:
-                value_2 = local_t2p_l359_4d42653e51_0.get()
+                value_2 = local_t2p_l72_8a8b358134_0.get()
                 _stmt_stack[-1].append(value_2)
                 value_3 = _Cell(value_2)
                 _stmt_stack[-1].append(value_3)
                 with _roots.heap.scope_context:
                     _stmt_stack.append([])
                     try:
-                        value_4 = local_t2p_l359_4d42653e51_0.get()
+                        value_4 = local_t2p_l72_8a8b358134_0.get()
                         _stmt_stack[-1].append(value_4)
                         value_5 = _Cell(value_4)
                         _stmt_stack[-1].append(value_5)
-                        value_6 = _Cell("fiber_6856")
+                        value_6 = _Cell("manifest_2493")
                         _stmt_stack[-1].append(value_6)
                         value_7 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncRead_7238____71252ce387(state, value_5, value_6)
                         _stmt_stack[-1].append(value_7)
-                        local_t2p_l360_0fb3d2e78f_7 = value_7
-                        _roots.scopes[-1].append(local_t2p_l360_0fb3d2e78f_7)
+                        value_8 = _Cell(value_7)
+                        _stmt_stack[-1].append(value_8)
+                        value_9 = _Cell("plugins")
+                        _stmt_stack[-1].append(value_9)
+                        value_10 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_8, value_9)
+                        _stmt_stack[-1].append(value_10)
+                        local_t2p_l73_0c46b7f83c_10 = value_10
+                        _roots.scopes[-1].append(local_t2p_l73_0c46b7f83c_10)
                     except (_Return, _Thrown) as _stmt_error:
                         if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                             _stmt_stack[-2].append(_stmt_error.value)
@@ -933,18 +130,18 @@ def fn_packages_client_web_src_boot_client_ts_t_638686790f(state, local_t2p_l359
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_9 = local_t2p_l360_0fb3d2e78f_7
-                        value_10 = _Cell(value_9)
-                        _stmt_stack[-1].append(value_10)
-                        value_11 = "await"
-                        value_12 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_11,))
-                        _stmt_stack[-1].append(value_12)
+                        value_12 = local_t2p_l73_0c46b7f83c_10
                         value_13 = _Cell(value_12)
                         _stmt_stack[-1].append(value_13)
-                        value_14 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_10, value_13)
-                        _stmt_stack[-1].append(value_14)
-                        local_t2p_l361_5f6d7b4964_14 = value_14
-                        _roots.scopes[-1].append(local_t2p_l361_5f6d7b4964_14)
+                        value_14 = "map"
+                        value_15 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_14,))
+                        _stmt_stack[-1].append(value_15)
+                        value_16 = _Cell(value_15)
+                        _stmt_stack[-1].append(value_16)
+                        value_17 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_13, value_16)
+                        _stmt_stack[-1].append(value_17)
+                        local_t2p_l74_dfd2936577_17 = value_17
+                        _roots.scopes[-1].append(local_t2p_l74_dfd2936577_17)
                     except (_Return, _Thrown) as _stmt_error:
                         if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                             _stmt_stack[-2].append(_stmt_error.value)
@@ -957,16 +154,16 @@ def fn_packages_client_web_src_boot_client_ts_t_638686790f(state, local_t2p_l359
                                 _stmt_heap.collect()
                     _stmt_stack.append([])
                     try:
-                        value_16 = local_t2p_l360_0fb3d2e78f_7
-                        value_17 = _Cell(value_16)
-                        _stmt_stack[-1].append(value_17)
-                        value_18 = local_t2p_l361_5f6d7b4964_14
-                        value_19 = _Cell(value_18)
-                        _stmt_stack[-1].append(value_19)
-                        value_20 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_17, value_19)
+                        value_19 = local_t2p_l73_0c46b7f83c_10
+                        value_20 = _Cell(value_19)
                         _stmt_stack[-1].append(value_20)
-                        local_t2p_l362_879b73cb89_20 = value_20
-                        _roots.scopes[-1].append(local_t2p_l362_879b73cb89_20)
+                        value_21 = local_t2p_l74_dfd2936577_17
+                        value_22 = _Cell(value_21)
+                        _stmt_stack[-1].append(value_22)
+                        value_23 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_20, value_22)
+                        _stmt_stack[-1].append(value_23)
+                        local_t2p_l75_8904cfc5f1_23 = value_23
+                        _roots.scopes[-1].append(local_t2p_l75_8904cfc5f1_23)
                     except (_Return, _Thrown) as _stmt_error:
                         if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                             _stmt_stack[-2].append(_stmt_error.value)
@@ -977,34 +174,63 @@ def fn_packages_client_web_src_boot_client_ts_t_638686790f(state, local_t2p_l359
                             _stmt_heap.work += 1
                             if _stmt_heap.work >= _stmt_heap._poll_at:
                                 _stmt_heap.collect()
-                    value_22 = local_t2p_l362_879b73cb89_20
-                    value_23 = _Cell(value_22)
-                    _stmt_stack[-1].append(value_23)
-                    value_24 = local_t2p_l360_0fb3d2e78f_7
-                    value_25 = _Cell(value_24)
-                    _stmt_stack[-1].append(value_25)
-                    value_26 = local_t2p_l361_5f6d7b4964_14
-                    value_27 = _Cell(value_26)
-                    _stmt_stack[-1].append(value_27)
+                    value_25 = local_t2p_l75_8904cfc5f1_23
+                    value_26 = _Cell(value_25)
+                    _stmt_stack[-1].append(value_26)
+                    value_27 = local_t2p_l73_0c46b7f83c_10
+                    value_28 = _Cell(value_27)
+                    _stmt_stack[-1].append(value_28)
+                    value_29 = local_t2p_l74_dfd2936577_17
+                    value_30 = _Cell(value_29)
+                    _stmt_stack[-1].append(value_30)
                     with _roots.heap.scope_context:
+                        _stmt_stack.append([])
                         try:
-                            value_28 = _Vector([], 0)
-                            local_t2p_l363_609a962c3d_28 = _roots.bind(_Cell(value_28))
+                            value_31 = _Cell("")
+                            _stmt_stack[-1].append(value_31)
+                            value_32 = _Cell(1.0)
+                            _stmt_stack[-1].append(value_32)
+                            value_33 = _Cell("")
+                            _stmt_stack[-1].append(value_33)
+                            value_34 = _Cell(False)
+                            _stmt_stack[-1].append(value_34)
+                            value_35 = _Cell(True)
+                            _stmt_stack[-1].append(value_35)
+                            def value_36():
+                                def invoke(argument0, argument1, argument2, argument3):
+                                    return unit_e5795a3a2abf.fn_packages_client_web_src_boot_client_ts_t_fcc48fd13d(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                                def clone():
+                                    return value_36()
+                                return _Function(unit_e5795a3a2abf.fn_packages_client_web_src_boot_client_ts_t_fcc48fd13d, invoke, clone, state._function_code(unit_e5795a3a2abf.fn_packages_client_web_src_boot_client_ts_t_fcc48fd13d), (state, ))
+                            value_37 = _roots.keep(value_36())
+                            value_38 = _Cell(value_37)
+                            _stmt_stack[-1].append(value_38)
+                            value_39 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsSourceCallable_69742____9385e20999(state, value_31, value_32, value_33, value_34, value_35, value_38)
+                            _stmt_stack[-1].append(value_39)
+                            value_40 = _Cell(value_39)
+                            _stmt_stack[-1].append(value_40)
+                            value_41 = _roots.keep(_Vector([value_40], 1))
+                            local_t2p_l76_7abea40ec6_41 = _roots.bind(_Cell(value_41))
+                        except (_Return, _Thrown) as _stmt_error:
+                            if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                                _stmt_stack[-2].append(_stmt_error.value)
+                            raise
                         finally:
+                            _stmt_stack.pop()
                             if _stmt_heap.tables:
                                 _stmt_heap.work += 1
                                 if _stmt_heap.work >= _stmt_heap._poll_at:
                                     _stmt_heap.collect()
-                        value_30 = _roots.keep(local_t2p_l363_609a962c3d_28)
-                        value_31 = value_30
-                    value_32 = _Cell(value_31)
-                    _stmt_stack[-1].append(value_32)
-                    value_33 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_23, value_25, value_27, value_32)
-                    _stmt_stack[-1].append(value_33)
-                    value_34 = value_33
-                value_35 = _Cell(value_34)
-                _stmt_stack[-1].append(value_35)
-                value_36 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncSetValue_8875____c00cfb70de(state, value_3, value_35)
+                        value_43 = _roots.keep(local_t2p_l76_7abea40ec6_41)
+                        value_44 = value_43
+                    value_45 = _Cell(value_44)
+                    _stmt_stack[-1].append(value_45)
+                    value_46 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_26, value_28, value_30, value_45)
+                    _stmt_stack[-1].append(value_46)
+                    value_47 = value_46
+                value_48 = _Cell(value_47)
+                _stmt_stack[-1].append(value_48)
+                value_49 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncSetValue_8875____c00cfb70de(state, value_3, value_48)
             except (_Return, _Thrown) as _stmt_error:
                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                     _stmt_stack[-2].append(_stmt_error.value)
@@ -1017,20 +243,634 @@ def fn_packages_client_web_src_boot_client_ts_t_638686790f(state, local_t2p_l359
                         _stmt_heap.collect()
             _stmt_stack.append([])
             try:
-                value_37 = local_t2p_l359_4d42653e51_0.get()
-                _stmt_stack[-1].append(value_37)
-                value_38 = _Cell(value_37)
-                _stmt_stack[-1].append(value_38)
-                def value_39():
+                value_50 = local_t2p_l72_8a8b358134_0.get()
+                _stmt_stack[-1].append(value_50)
+                value_51 = _Cell(value_50)
+                _stmt_stack[-1].append(value_51)
+                def value_52():
                     def invoke(argument0):
-                        return unit_5235196eaa86.fn_packages_client_web_src_boot_client_ts_t_b06003393e(state, _Cell(argument0))
+                        return unit_f31d911e58cc.fn_packages_client_web_src_boot_client_ts_t_af3e21ad2d(state, _Cell(argument0))
                     def clone():
-                        return value_39()
-                    return _Function(unit_5235196eaa86.fn_packages_client_web_src_boot_client_ts_t_b06003393e, invoke, clone, state._function_code(unit_5235196eaa86.fn_packages_client_web_src_boot_client_ts_t_b06003393e), (state, ))
-                value_40 = _roots.keep(value_39())
-                value_41 = _Cell(value_40)
-                _stmt_stack[-1].append(value_41)
-                value_42 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_38, value_41)
+                        return value_52()
+                    return _Function(unit_f31d911e58cc.fn_packages_client_web_src_boot_client_ts_t_af3e21ad2d, invoke, clone, state._function_code(unit_f31d911e58cc.fn_packages_client_web_src_boot_client_ts_t_af3e21ad2d), (state, ))
+                value_53 = _roots.keep(value_52())
+                value_54 = _Cell(value_53)
+                _stmt_stack[-1].append(value_54)
+                value_55 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_51, value_54)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            return None
+        except _Return as returned:
+            return returned.value
+
+_linked_fn_packages_client_web_src_boot_client_ts_t_8eb47fc8bd = False
+def fn_packages_client_web_src_boot_client_ts_t_8eb47fc8bd(state, local_t2p_l113_2af19f2002_0) -> None:
+    "Generated function: fn_packages_client_web_src_boot_client_ts_t_8eb47fc8bd"
+    global _linked_fn_packages_client_web_src_boot_client_ts_t_8eb47fc8bd, unit_232313f05355, unit_a28d0c353178, unit_ea5f73aae547, unit_f3e69b8f1871
+    if not _linked_fn_packages_client_web_src_boot_client_ts_t_8eb47fc8bd:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
+        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
+        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_3 as unit_ea5f73aae547
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
+        _linked_fn_packages_client_web_src_boot_client_ts_t_8eb47fc8bd = True
+    with state._heap.frame(state, (local_t2p_l113_2af19f2002_0,)) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
+        try:
+            _stmt_stack.append([])
+            try:
+                value_2 = local_t2p_l113_2af19f2002_0.get()
+                _stmt_stack[-1].append(value_2)
+                value_3 = _Cell(value_2)
+                _stmt_stack[-1].append(value_3)
+                value_4 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncValue_8697____add93f7c70(state, value_3)
+                _stmt_stack[-1].append(value_4)
+                value_5 = _Cell(value_4)
+                _stmt_stack[-1].append(value_5)
+                value_6 = unit_232313f05355.fn_t2p_rt_core_ts_jsToOwnKey_125877____571d12850b(state, value_5)
+                _stmt_stack[-1].append(value_6)
+                local_t2p_l114_c1b047f1d0_6 = value_6
+                _roots.scopes[-1].append(local_t2p_l114_c1b047f1d0_6)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_8 = local_t2p_l113_2af19f2002_0.get()
+                _stmt_stack[-1].append(value_8)
+                value_9 = _Cell(value_8)
+                _stmt_stack[-1].append(value_9)
+                value_10 = _Cell("@t2:async:2486:2517:excludedKeys")
+                _stmt_stack[-1].append(value_10)
+                value_11 = local_t2p_l114_c1b047f1d0_6
+                value_12 = _Cell(value_11)
+                _stmt_stack[-1].append(value_12)
+                value_13 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncArgument_8269____5a30abf791(state, value_9, value_10, value_12)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_14 = local_t2p_l113_2af19f2002_0.get()
+                _stmt_stack[-1].append(value_14)
+                value_15 = _Cell(value_14)
+                _stmt_stack[-1].append(value_15)
+                value_16 = local_t2p_l113_2af19f2002_0.get()
+                _stmt_stack[-1].append(value_16)
+                value_17 = _Cell(value_16)
+                _stmt_stack[-1].append(value_17)
+                value_18 = _Cell("@t2:async:2486:2517:objectPattern")
+                _stmt_stack[-1].append(value_18)
+                value_19 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncRead_7238____71252ce387(state, value_17, value_18)
+                _stmt_stack[-1].append(value_19)
+                value_20 = _Cell(value_19)
+                _stmt_stack[-1].append(value_20)
+                value_21 = local_t2p_l114_c1b047f1d0_6
+                value_22 = _Cell(value_21)
+                _stmt_stack[-1].append(value_22)
+                value_23 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_20, value_22)
+                _stmt_stack[-1].append(value_23)
+                value_24 = _Cell(value_23)
+                _stmt_stack[-1].append(value_24)
+                value_25 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncSetValue_8875____c00cfb70de(state, value_15, value_24)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_26 = local_t2p_l113_2af19f2002_0.get()
+                _stmt_stack[-1].append(value_26)
+                value_27 = _Cell(value_26)
+                _stmt_stack[-1].append(value_27)
+                def value_28():
+                    def invoke(argument0):
+                        return unit_ea5f73aae547.fn_packages_client_web_src_boot_client_ts_t_f801ebd32b(state, _Cell(argument0))
+                    def clone():
+                        return value_28()
+                    return _Function(unit_ea5f73aae547.fn_packages_client_web_src_boot_client_ts_t_f801ebd32b, invoke, clone, state._function_code(unit_ea5f73aae547.fn_packages_client_web_src_boot_client_ts_t_f801ebd32b), (state, ))
+                value_29 = _roots.keep(value_28())
+                value_30 = _Cell(value_29)
+                _stmt_stack[-1].append(value_30)
+                value_31 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_27, value_30)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            return None
+        except _Return as returned:
+            return returned.value
+
+_linked_fn_packages_client_web_src_boot_client_ts_t_219dc02c4a = False
+def fn_packages_client_web_src_boot_client_ts_t_219dc02c4a(state, local_t2p_l150_e87f8ce08f_0) -> None:
+    "Generated function: fn_packages_client_web_src_boot_client_ts_t_219dc02c4a"
+    global _linked_fn_packages_client_web_src_boot_client_ts_t_219dc02c4a, unit_4d89f1d7a209, unit_a28d0c353178, unit_a3f5c78ce292, unit_cfff9b7372dd, unit_d79bc5f7d0bd, unit_e5795a3a2abf, unit_eb829ee37b31, unit_f3e69b8f1871
+    if not _linked_fn_packages_client_web_src_boot_client_ts_t_219dc02c4a:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
+        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
+        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_f as unit_cfff9b7372dd
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
+        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_0 as unit_e5795a3a2abf
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
+        _linked_fn_packages_client_web_src_boot_client_ts_t_219dc02c4a = True
+    with state._heap.frame(state, (local_t2p_l150_e87f8ce08f_0,)) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
+        try:
+            _stmt_stack.append([])
+            try:
+                value_2 = local_t2p_l150_e87f8ce08f_0.get()
+                _stmt_stack[-1].append(value_2)
+                value_3 = _Cell(value_2)
+                _stmt_stack[-1].append(value_3)
+                with _roots.heap.scope_context:
+                    _stmt_stack.append([])
+                    try:
+                        value_4 = local_t2p_l150_e87f8ce08f_0.get()
+                        _stmt_stack[-1].append(value_4)
+                        value_5 = _Cell(value_4)
+                        _stmt_stack[-1].append(value_5)
+                        value_6 = _Cell("failures_4483")
+                        _stmt_stack[-1].append(value_6)
+                        value_7 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncRead_7238____71252ce387(state, value_5, value_6)
+                        _stmt_stack[-1].append(value_7)
+                        local_t2p_l151_9fc4f6207a_7 = value_7
+                        _roots.scopes[-1].append(local_t2p_l151_9fc4f6207a_7)
+                    except (_Return, _Thrown) as _stmt_error:
+                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                            _stmt_stack[-2].append(_stmt_error.value)
+                        raise
+                    finally:
+                        _stmt_stack.pop()
+                        if _stmt_heap.tables:
+                            _stmt_heap.work += 1
+                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                _stmt_heap.collect()
+                    _stmt_stack.append([])
+                    try:
+                        value_9 = local_t2p_l151_9fc4f6207a_7
+                        value_10 = _Cell(value_9)
+                        _stmt_stack[-1].append(value_10)
+                        value_11 = "map"
+                        value_12 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_11,))
+                        _stmt_stack[-1].append(value_12)
+                        value_13 = _Cell(value_12)
+                        _stmt_stack[-1].append(value_13)
+                        value_14 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_10, value_13)
+                        _stmt_stack[-1].append(value_14)
+                        local_t2p_l152_3241db987f_14 = value_14
+                        _roots.scopes[-1].append(local_t2p_l152_3241db987f_14)
+                    except (_Return, _Thrown) as _stmt_error:
+                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                            _stmt_stack[-2].append(_stmt_error.value)
+                        raise
+                    finally:
+                        _stmt_stack.pop()
+                        if _stmt_heap.tables:
+                            _stmt_heap.work += 1
+                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                _stmt_heap.collect()
+                    _stmt_stack.append([])
+                    try:
+                        value_16 = local_t2p_l151_9fc4f6207a_7
+                        value_17 = _Cell(value_16)
+                        _stmt_stack[-1].append(value_17)
+                        value_18 = local_t2p_l152_3241db987f_14
+                        value_19 = _Cell(value_18)
+                        _stmt_stack[-1].append(value_19)
+                        value_20 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_17, value_19)
+                        _stmt_stack[-1].append(value_20)
+                        local_t2p_l153_32630c5be0_20 = value_20
+                        _roots.scopes[-1].append(local_t2p_l153_32630c5be0_20)
+                    except (_Return, _Thrown) as _stmt_error:
+                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                            _stmt_stack[-2].append(_stmt_error.value)
+                        raise
+                    finally:
+                        _stmt_stack.pop()
+                        if _stmt_heap.tables:
+                            _stmt_heap.work += 1
+                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                _stmt_heap.collect()
+                    value_22 = local_t2p_l153_32630c5be0_20
+                    value_23 = _Cell(value_22)
+                    _stmt_stack[-1].append(value_23)
+                    value_24 = local_t2p_l151_9fc4f6207a_7
+                    value_25 = _Cell(value_24)
+                    _stmt_stack[-1].append(value_25)
+                    value_26 = local_t2p_l152_3241db987f_14
+                    value_27 = _Cell(value_26)
+                    _stmt_stack[-1].append(value_27)
+                    with _roots.heap.scope_context:
+                        _stmt_stack.append([])
+                        try:
+                            value_28 = _Cell("")
+                            _stmt_stack[-1].append(value_28)
+                            value_29 = _Cell(1.0)
+                            _stmt_stack[-1].append(value_29)
+                            value_30 = _Cell("")
+                            _stmt_stack[-1].append(value_30)
+                            value_31 = _Cell(False)
+                            _stmt_stack[-1].append(value_31)
+                            value_32 = _Cell(True)
+                            _stmt_stack[-1].append(value_32)
+                            def value_33():
+                                def invoke(argument0, argument1, argument2, argument3):
+                                    return unit_cfff9b7372dd.fn_packages_client_web_src_boot_client_ts_t_0849b87eff(state, _Cell(argument0), _Cell(argument1), _Cell(argument2), _Cell(argument3))
+                                def clone():
+                                    return value_33()
+                                return _Function(unit_cfff9b7372dd.fn_packages_client_web_src_boot_client_ts_t_0849b87eff, invoke, clone, state._function_code(unit_cfff9b7372dd.fn_packages_client_web_src_boot_client_ts_t_0849b87eff), (state, ))
+                            value_34 = _roots.keep(value_33())
+                            value_35 = _Cell(value_34)
+                            _stmt_stack[-1].append(value_35)
+                            value_36 = unit_4d89f1d7a209.fn_t2p_rt_core_ts_jsSourceCallable_69742____9385e20999(state, value_28, value_29, value_30, value_31, value_32, value_35)
+                            _stmt_stack[-1].append(value_36)
+                            value_37 = _Cell(value_36)
+                            _stmt_stack[-1].append(value_37)
+                            value_38 = _roots.keep(_Vector([value_37], 1))
+                            local_t2p_l154_d6377fcd0c_38 = _roots.bind(_Cell(value_38))
+                        except (_Return, _Thrown) as _stmt_error:
+                            if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                                _stmt_stack[-2].append(_stmt_error.value)
+                            raise
+                        finally:
+                            _stmt_stack.pop()
+                            if _stmt_heap.tables:
+                                _stmt_heap.work += 1
+                                if _stmt_heap.work >= _stmt_heap._poll_at:
+                                    _stmt_heap.collect()
+                        value_40 = _roots.keep(local_t2p_l154_d6377fcd0c_38)
+                        value_41 = value_40
+                    value_42 = _Cell(value_41)
+                    _stmt_stack[-1].append(value_42)
+                    value_43 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_23, value_25, value_27, value_42)
+                    _stmt_stack[-1].append(value_43)
+                    value_44 = value_43
+                value_45 = _Cell(value_44)
+                _stmt_stack[-1].append(value_45)
+                value_46 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncSetValue_8875____c00cfb70de(state, value_3, value_45)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_47 = local_t2p_l150_e87f8ce08f_0.get()
+                _stmt_stack[-1].append(value_47)
+                value_48 = _Cell(value_47)
+                _stmt_stack[-1].append(value_48)
+                def value_49():
+                    def invoke(argument0):
+                        return unit_e5795a3a2abf.fn_packages_client_web_src_boot_client_ts_t_8b25d505ad(state, _Cell(argument0))
+                    def clone():
+                        return value_49()
+                    return _Function(unit_e5795a3a2abf.fn_packages_client_web_src_boot_client_ts_t_8b25d505ad, invoke, clone, state._function_code(unit_e5795a3a2abf.fn_packages_client_web_src_boot_client_ts_t_8b25d505ad), (state, ))
+                value_50 = _roots.keep(value_49())
+                value_51 = _Cell(value_50)
+                _stmt_stack[-1].append(value_51)
+                value_52 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_48, value_51)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            return None
+        except _Return as returned:
+            return returned.value
+
+_linked_fn_packages_client_web_src_boot_client_ts_t_485e6be4b8 = False
+def fn_packages_client_web_src_boot_client_ts_t_485e6be4b8(state, local_t2p_l296_e9b6d1fa5b_0) -> None:
+    "Generated function: fn_packages_client_web_src_boot_client_ts_t_485e6be4b8"
+    global _linked_fn_packages_client_web_src_boot_client_ts_t_485e6be4b8, unit_232313f05355, unit_3d0c4d3b503e, unit_71f191ac0b89, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a28d0c353178, unit_a3f5c78ce292, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_eb829ee37b31, unit_f3e69b8f1871
+    if not _linked_fn_packages_client_web_src_boot_client_ts_t_485e6be4b8:
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
+        from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_1 as unit_71f191ac0b89
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
+        from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
+        from pcc_js.runtime.units.runtime_source import source_async_aa1ed7527a as unit_a28d0c353178
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec import types as unit_d79bc5f7d0bd
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_9 as unit_eb829ee37b31
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
+        _linked_fn_packages_client_web_src_boot_client_ts_t_485e6be4b8 = True
+    with state._heap.frame(state, (local_t2p_l296_e9b6d1fa5b_0,)) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
+        try:
+            _stmt_stack.append([])
+            try:
+                with _roots.heap.scope_context:
+                    _stmt_stack.append([])
+                    try:
+                        value_2 = local_t2p_l296_e9b6d1fa5b_0.get()
+                        _stmt_stack[-1].append(value_2)
+                        value_3 = _Cell(value_2)
+                        _stmt_stack[-1].append(value_3)
+                        value_4 = _Cell("failures_4483")
+                        _stmt_stack[-1].append(value_4)
+                        value_5 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncRead_7238____71252ce387(state, value_3, value_4)
+                        _stmt_stack[-1].append(value_5)
+                        local_t2p_l297_2848b409cc_5 = value_5
+                        _roots.scopes[-1].append(local_t2p_l297_2848b409cc_5)
+                    except (_Return, _Thrown) as _stmt_error:
+                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                            _stmt_stack[-2].append(_stmt_error.value)
+                        raise
+                    finally:
+                        _stmt_stack.pop()
+                        if _stmt_heap.tables:
+                            _stmt_heap.work += 1
+                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                _stmt_heap.collect()
+                    _stmt_stack.append([])
+                    try:
+                        value_7 = local_t2p_l297_2848b409cc_5
+                        value_8 = _Cell(value_7)
+                        _stmt_stack[-1].append(value_8)
+                        value_9 = "push"
+                        value_10 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_9,))
+                        _stmt_stack[-1].append(value_10)
+                        value_11 = _Cell(value_10)
+                        _stmt_stack[-1].append(value_11)
+                        value_12 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsPreparePropertyKey_1261_876b3a4293(state, value_8, value_11)
+                        _stmt_stack[-1].append(value_12)
+                        local_t2p_l298_485020c907_12 = value_12
+                        _roots.scopes[-1].append(local_t2p_l298_485020c907_12)
+                    except (_Return, _Thrown) as _stmt_error:
+                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                            _stmt_stack[-2].append(_stmt_error.value)
+                        raise
+                    finally:
+                        _stmt_stack.pop()
+                        if _stmt_heap.tables:
+                            _stmt_heap.work += 1
+                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                _stmt_heap.collect()
+                    _stmt_stack.append([])
+                    try:
+                        value_14 = local_t2p_l297_2848b409cc_5
+                        value_15 = _Cell(value_14)
+                        _stmt_stack[-1].append(value_15)
+                        value_16 = local_t2p_l298_485020c907_12
+                        value_17 = _Cell(value_16)
+                        _stmt_stack[-1].append(value_17)
+                        value_18 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsGetProperty_39724____29cbcb9504(state, value_15, value_17)
+                        _stmt_stack[-1].append(value_18)
+                        local_t2p_l299_75376850f1_18 = value_18
+                        _roots.scopes[-1].append(local_t2p_l299_75376850f1_18)
+                    except (_Return, _Thrown) as _stmt_error:
+                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                            _stmt_stack[-2].append(_stmt_error.value)
+                        raise
+                    finally:
+                        _stmt_stack.pop()
+                        if _stmt_heap.tables:
+                            _stmt_heap.work += 1
+                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                _stmt_heap.collect()
+                    value_20 = local_t2p_l299_75376850f1_18
+                    value_21 = _Cell(value_20)
+                    _stmt_stack[-1].append(value_21)
+                    value_22 = local_t2p_l297_2848b409cc_5
+                    value_23 = _Cell(value_22)
+                    _stmt_stack[-1].append(value_23)
+                    value_24 = local_t2p_l298_485020c907_12
+                    value_25 = _Cell(value_24)
+                    _stmt_stack[-1].append(value_25)
+                    with _roots.heap.scope_context:
+                        _stmt_stack.append([])
+                        try:
+                            with _roots.heap.scope_context:
+                                _stmt_stack.append([])
+                                try:
+                                    value_26 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsObjectNew_20922____a57459e7b5(state)
+                                    _stmt_stack[-1].append(value_26)
+                                    local_t2p_l300_5837fcac6d_26 = value_26
+                                    _roots.scopes[-1].append(local_t2p_l300_5837fcac6d_26)
+                                except (_Return, _Thrown) as _stmt_error:
+                                    if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                                        _stmt_stack[-2].append(_stmt_error.value)
+                                    raise
+                                finally:
+                                    _stmt_stack.pop()
+                                    if _stmt_heap.tables:
+                                        _stmt_heap.work += 1
+                                        if _stmt_heap.work >= _stmt_heap._poll_at:
+                                            _stmt_heap.collect()
+                                _stmt_stack.append([])
+                                try:
+                                    value_28 = local_t2p_l300_5837fcac6d_26
+                                    value_29 = _Cell(value_28)
+                                    _stmt_stack[-1].append(value_29)
+                                    value_30 = _Cell("name")
+                                    _stmt_stack[-1].append(value_30)
+                                    value_31 = local_t2p_l296_e9b6d1fa5b_0.get()
+                                    _stmt_stack[-1].append(value_31)
+                                    value_32 = _Cell(value_31)
+                                    _stmt_stack[-1].append(value_32)
+                                    value_33 = _Cell("name_4589")
+                                    _stmt_stack[-1].append(value_33)
+                                    value_34 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncRead_7238____71252ce387(state, value_32, value_33)
+                                    _stmt_stack[-1].append(value_34)
+                                    value_35 = _Cell(value_34)
+                                    _stmt_stack[-1].append(value_35)
+                                    value_36 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_29, value_30, value_35)
+                                except (_Return, _Thrown) as _stmt_error:
+                                    if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                                        _stmt_stack[-2].append(_stmt_error.value)
+                                    raise
+                                finally:
+                                    _stmt_stack.pop()
+                                    if _stmt_heap.tables:
+                                        _stmt_heap.work += 1
+                                        if _stmt_heap.work >= _stmt_heap._poll_at:
+                                            _stmt_heap.collect()
+                                _stmt_stack.append([])
+                                try:
+                                    value_37 = local_t2p_l300_5837fcac6d_26
+                                    value_38 = _Cell(value_37)
+                                    _stmt_stack[-1].append(value_38)
+                                    value_39 = _Cell("reason")
+                                    _stmt_stack[-1].append(value_39)
+                                    value_40 = local_t2p_l296_e9b6d1fa5b_0.get()
+                                    _stmt_stack[-1].append(value_40)
+                                    value_41 = _Cell(value_40)
+                                    _stmt_stack[-1].append(value_41)
+                                    value_42 = _Cell("importError_4664")
+                                    _stmt_stack[-1].append(value_42)
+                                    value_43 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncRead_7238____71252ce387(state, value_41, value_42)
+                                    _stmt_stack[-1].append(value_43)
+                                    value_44 = _Cell(value_43)
+                                    _stmt_stack[-1].append(value_44)
+                                    value_45 = _Cell("undefined")
+                                    _stmt_stack[-1].append(value_45)
+                                    value_46 = _Cell(True)
+                                    _stmt_stack[-1].append(value_46)
+                                    value_47 = unit_9cf40e83cb9a.fn_t2p_rt_globals_ts_jsBrowserGlobalRead_36_25037ac184(state, value_45, value_46)
+                                    _stmt_stack[-1].append(value_47)
+                                    value_48 = _Cell(value_47)
+                                    _stmt_stack[-1].append(value_48)
+                                    value_49 = unit_232313f05355.fn_t2p_rt_core_ts_jsStrictEqual_117061____1e7d8e9286(state, value_44, value_48)
+                                    value_50 = value_49
+                                    value_51 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_50,))
+                                    _stmt_stack[-1].append(value_51)
+                                    value_52 = _Cell(value_51)
+                                    _stmt_stack[-1].append(value_52)
+                                    value_53 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsTruthy_133823____cb2a1d217b(state, value_52)
+                                    if value_53:
+                                        value_55 = "import failed (see console for the import error)"
+                                        value_56 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_55,))
+                                        _stmt_stack[-1].append(value_56)
+                                        value_54 = value_56
+                                    else:
+                                        value_57 = "import failed: "
+                                        value_58 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_57,))
+                                        _stmt_stack[-1].append(value_58)
+                                        value_59 = _Cell(value_58)
+                                        _stmt_stack[-1].append(value_59)
+                                        value_60 = local_t2p_l296_e9b6d1fa5b_0.get()
+                                        _stmt_stack[-1].append(value_60)
+                                        value_61 = _Cell(value_60)
+                                        _stmt_stack[-1].append(value_61)
+                                        value_62 = _Cell("importError_4664")
+                                        _stmt_stack[-1].append(value_62)
+                                        value_63 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncRead_7238____71252ce387(state, value_61, value_62)
+                                        _stmt_stack[-1].append(value_63)
+                                        value_64 = _Cell(value_63)
+                                        _stmt_stack[-1].append(value_64)
+                                        value_65 = _Cell("message")
+                                        _stmt_stack[-1].append(value_65)
+                                        value_66 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGet_39507____0a8e9c1472(state, value_64, value_65)
+                                        _stmt_stack[-1].append(value_66)
+                                        value_67 = _Cell(value_66)
+                                        _stmt_stack[-1].append(value_67)
+                                        value_68 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsTemplateText_160023____15d7ae7c61(state, value_67)
+                                        _stmt_stack[-1].append(value_68)
+                                        value_69 = _Cell(value_68)
+                                        _stmt_stack[-1].append(value_69)
+                                        value_70 = ""
+                                        value_71 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(4, (value_70,))
+                                        _stmt_stack[-1].append(value_71)
+                                        value_72 = _Cell(value_71)
+                                        _stmt_stack[-1].append(value_72)
+                                        value_73 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsAdd_365169____4a9a81983c(state, value_69, value_72)
+                                        _stmt_stack[-1].append(value_73)
+                                        value_74 = _Cell(value_73)
+                                        _stmt_stack[-1].append(value_74)
+                                        value_75 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsAdd_365169____4a9a81983c(state, value_59, value_74)
+                                        _stmt_stack[-1].append(value_75)
+                                        value_54 = value_75
+                                    value_76 = _Cell(value_54)
+                                    _stmt_stack[-1].append(value_76)
+                                    value_77 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsDefine_36268____381af3d51e(state, value_38, value_39, value_76)
+                                except (_Return, _Thrown) as _stmt_error:
+                                    if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                                        _stmt_stack[-2].append(_stmt_error.value)
+                                    raise
+                                finally:
+                                    _stmt_stack.pop()
+                                    if _stmt_heap.tables:
+                                        _stmt_heap.work += 1
+                                        if _stmt_heap.work >= _stmt_heap._poll_at:
+                                            _stmt_heap.collect()
+                                value_78 = local_t2p_l300_5837fcac6d_26
+                                value_79 = value_78
+                            value_80 = _Cell(value_79)
+                            _stmt_stack[-1].append(value_80)
+                            value_81 = _roots.keep(_Vector([value_80], 1))
+                            local_t2p_l301_ffbfeb1fe0_81 = _roots.bind(_Cell(value_81))
+                        except (_Return, _Thrown) as _stmt_error:
+                            if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                                _stmt_stack[-2].append(_stmt_error.value)
+                            raise
+                        finally:
+                            _stmt_stack.pop()
+                            if _stmt_heap.tables:
+                                _stmt_heap.work += 1
+                                if _stmt_heap.work >= _stmt_heap._poll_at:
+                                    _stmt_heap.collect()
+                        value_83 = _roots.keep(local_t2p_l301_ffbfeb1fe0_81)
+                        value_84 = value_83
+                    value_85 = _Cell(value_84)
+                    _stmt_stack[-1].append(value_85)
+                    value_86 = unit_eb829ee37b31.fn_t2p_rt_core_ts_jsCallPropertyMember_1301_97e55b6fac(state, value_21, value_23, value_25, value_85)
+                    _stmt_stack[-1].append(value_86)
+                    value_87 = value_86
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_88 = local_t2p_l296_e9b6d1fa5b_0.get()
+                _stmt_stack[-1].append(value_88)
+                value_89 = _Cell(value_88)
+                _stmt_stack[-1].append(value_89)
+                def value_90():
+                    def invoke(argument0):
+                        return unit_71f191ac0b89.fn_packages_client_web_src_boot_client_ts_t_95de4347fc(state, _Cell(argument0))
+                    def clone():
+                        return value_90()
+                    return _Function(unit_71f191ac0b89.fn_packages_client_web_src_boot_client_ts_t_95de4347fc, invoke, clone, state._function_code(unit_71f191ac0b89.fn_packages_client_web_src_boot_client_ts_t_95de4347fc), (state, ))
+                value_91 = _roots.keep(value_90())
+                value_92 = _Cell(value_91)
+                _stmt_stack[-1].append(value_92)
+                value_93 = unit_a28d0c353178.fn_t2p_rt_async_ts_jsAsyncGoto_8974____f201beb606(state, value_89, value_92)
             except (_Return, _Thrown) as _stmt_error:
                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                     _stmt_stack[-2].append(_stmt_error.value)

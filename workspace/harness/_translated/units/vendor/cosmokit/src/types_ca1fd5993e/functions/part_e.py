@@ -8,14 +8,12 @@ from harness._translated import _values as _storage
 _linked_fn_vendor_cosmokit_src_types_ts_is_312____b2b342fed4 = False
 def fn_vendor_cosmokit_src_types_ts_is_312____b2b342fed4(state, local_t2p_l1_135d58562b_0, local_t2p_l2_2f5406a576_1, local_t2p_l3_4724bf89c3_2, local_t2p_l4_683efe3e44_3, local_t2p_l5_b0cb50bf84_4):
     "Generated function: fn_vendor_cosmokit_src_types_ts_is_312____b2b342fed4"
-    global _linked_fn_vendor_cosmokit_src_types_ts_is_312____b2b342fed4, unit_232313f05355, unit_4d89f1d7a209, unit_51791948b70b, unit_51fda80c043a, unit_73e301235121, unit_8bbb157562b1, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a3f5c78ce292, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_e6a74994bc62, unit_eb829ee37b31, unit_f3e69b8f1871, unit_fa6768f26563
+    global _linked_fn_vendor_cosmokit_src_types_ts_is_312____b2b342fed4, unit_232313f05355, unit_4d89f1d7a209, unit_51791948b70b, unit_51fda80c043a, unit_978244ecfe9e, unit_9cf40e83cb9a, unit_a3f5c78ce292, unit_ac73ed8aef22, unit_d79bc5f7d0bd, unit_e6a74994bc62, unit_eb829ee37b31, unit_f3e69b8f1871, unit_fa6768f26563
     if not _linked_fn_vendor_cosmokit_src_types_ts_is_312____b2b342fed4:
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_1 as unit_4d89f1d7a209
         from harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions import part_b as unit_51791948b70b
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_0 as unit_51fda80c043a
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_7 as unit_73e301235121
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_4 as unit_8bbb157562b1
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
         from pcc_node_runtime.runtime.units.runtime_source import globals_ece9a4e60a as unit_9cf40e83cb9a
         from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_c as unit_a3f5c78ce292
@@ -197,7 +195,7 @@ def fn_vendor_cosmokit_src_types_ts_is_312____b2b342fed4(state, local_t2p_l1_135
                                 _stmt_stack[-1].append(value_59)
                                 value_60 = _Cell(value_59)
                                 _stmt_stack[-1].append(value_60)
-                                value_61 = unit_73e301235121.fn_t2p_rt_core_ts_jsIn_394998____501b123f07(state, value_58, value_60)
+                                value_61 = unit_51fda80c043a.fn_t2p_rt_core_ts_jsIn_395481____1ba714026b(state, value_58, value_60)
                                 value_62 = value_61
                                 value_63 = unit_d79bc5f7d0bd.Type_t2p_rt_core_ts_JsValue_977____173020b428(2, (value_62,))
                                 _stmt_stack[-1].append(value_63)
@@ -234,7 +232,7 @@ def fn_vendor_cosmokit_src_types_ts_is_312____b2b342fed4(state, local_t2p_l1_135
                                 _stmt_stack[-1].append(value_75)
                                 value_76 = _Cell(value_75)
                                 _stmt_stack[-1].append(value_76)
-                                value_77 = unit_8bbb157562b1.fn_t2p_rt_core_ts_jsGetKey_354607____529dbf8150(state, value_74, value_76)
+                                value_77 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_jsGetKey_355090____bdef24c7ca(state, value_74, value_76)
                                 _stmt_stack[-1].append(value_77)
                                 value_78 = _Cell(value_77)
                                 _stmt_stack[-1].append(value_78)

@@ -8,10 +8,10 @@ from harness._translated import _values as _storage
 _linked_fn_browser_replay_driver_main____18883fe984 = False
 def fn_browser_replay_driver_main____18883fe984(state) -> None:
     "Generated function: fn_browser_replay_driver_main____18883fe984"
-    global _linked_fn_browser_replay_driver_main____18883fe984, unit_83262983a516, unit_9d63ef9f21e4, unit_b70bec4e12f7
+    global _linked_fn_browser_replay_driver_main____18883fe984, unit_65bc04aba1d0, unit_83262983a516, unit_b70bec4e12f7
     if not _linked_fn_browser_replay_driver_main____18883fe984:
+        from harness._translated.units.apps.web import index_818ec3556e as unit_65bc04aba1d0
         from pcc_electron.runtime.units.runtime_source import browser_replay_beb69462c3 as unit_83262983a516
-        from harness._translated.units.apps.web import index_3dbf19acaf as unit_9d63ef9f21e4
         from harness._translated.units.apps.web.src import main_828841d560 as unit_b70bec4e12f7
         _linked_fn_browser_replay_driver_main____18883fe984 = True
     with state._heap.frame(state, ()) as _roots:
@@ -20,7 +20,7 @@ def fn_browser_replay_driver_main____18883fe984(state) -> None:
         try:
             _stmt_stack.append([])
             try:
-                value_1 = unit_9d63ef9f21e4.fn_html_9494e6dcf55116014016a3c7667bc430245_0621e8f93a(state)
+                value_1 = unit_65bc04aba1d0.fn_html_7a80779715d48f1b234b5d9268a79aadf0d_0c0906bc7e(state)
                 _stmt_stack[-1].append(value_1)
                 value_2 = _Cell(value_1)
                 _stmt_stack[-1].append(value_2)
@@ -32,7 +32,7 @@ def fn_browser_replay_driver_main____18883fe984(state) -> None:
                 _stmt_stack[-1].append(value_5)
                 value_6 = _Cell(True)
                 _stmt_stack[-1].append(value_6)
-                value_7 = unit_83262983a516.fn_t2p_rt_browser_replay_ts_jsBrowserReplay_a04884277c(state, value_2, value_4, value_5, value_6)
+                value_7 = unit_83262983a516.fn_t2p_rt_browser_replay_ts_jsBrowserReplay_7e1304dd06(state, value_2, value_4, value_5, value_6)
             except (_Return, _Thrown) as _stmt_error:
                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                     _stmt_stack[-2].append(_stmt_error.value)
@@ -50,9 +50,9 @@ def fn_browser_replay_driver_main____18883fe984(state) -> None:
 _linked_fn_browser_replay_driver_t2p_session_main___d20d864f0a = False
 def fn_browser_replay_driver_t2p_session_main___d20d864f0a(state) -> None:
     "Generated function: fn_browser_replay_driver_t2p_session_main___d20d864f0a"
-    global _linked_fn_browser_replay_driver_t2p_session_main___d20d864f0a, unit_3d0c4d3b503e
+    global _linked_fn_browser_replay_driver_t2p_session_main___d20d864f0a, unit_ac2a4879f67a
     if not _linked_fn_browser_replay_driver_t2p_session_main___d20d864f0a:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_5 as unit_3d0c4d3b503e
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
         _linked_fn_browser_replay_driver_t2p_session_main___d20d864f0a = True
     with state._heap.frame(state, ()) as _roots:
         _stmt_stack = _roots.operands
@@ -60,7 +60,7 @@ def fn_browser_replay_driver_t2p_session_main___d20d864f0a(state) -> None:
         try:
             _stmt_stack.append([])
             try:
-                value_1 = unit_3d0c4d3b503e.fn_t2p_rt_core_ts_jsFinishJobs_404314____c8f9411828(state)
+                value_1 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsFinishJobs_404797____2bc2d07143(state)
             except (_Return, _Thrown) as _stmt_error:
                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
                     _stmt_stack[-2].append(_stmt_error.value)

@@ -40,6 +40,27 @@ def rpc(method,args):
 
 
 class DesktopPackaging(unittest.TestCase):
+    def test_match_local_runtime_to_parent_version(self):
+        from workspace_host import desktop_resources
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {'HOME':tmp}, clear=True):
+            root = Path(tmp)
+            record = root / 'upstream.json'
+            record.write_text(json.dumps({'hostVersion':'0.4.1-alpha.1'}))
+            base = root / '.local/share/pcc-harness'
+            old = base / 'desktop-host-0.3.0-rc.2'
+            old.mkdir(parents=True)
+            (old / 'desktop-host.json').write_text('{}')
+            self.assertNotEqual(desktop_resources(root), old)
+            target = base / 'desktop-host-0.4.1-alpha.1'
+            target.mkdir()
+            (target / 'desktop-host.json').write_text('{}')
+            self.assertEqual(desktop_resources(root), target)
+            record.write_text(json.dumps({'hostVersion':'../old'}))
+            with self.assertRaises(ValueError):
+                desktop_resources(root)
+            os.environ['PCC_DESKTOP_RESOURCES'] = str(root)
+            self.assertEqual(desktop_resources(root), root)
+
     def test_staged_execution_is_opt_in(self):
         import build_direct_preview as pack
         from workspace_host import configured_host

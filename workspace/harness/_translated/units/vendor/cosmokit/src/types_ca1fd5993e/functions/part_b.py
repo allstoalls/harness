@@ -1982,7 +1982,7 @@ def fn_vendor_cosmokit_src_types_ts_t2p_fn_5409_2d287c041b(state, local_t2p_l473
                                                                                                     _stmt_stack[-1].append(value_686)
                                                                                                     value_687 = _Cell(value_686)
                                                                                                     _stmt_stack[-1].append(value_687)
-                                                                                                    value_688 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsCopyDataProperties_3922_2284866b09(state, value_685, value_687)
+                                                                                                    value_688 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsCopyDataProperties_3927_6916c1250d(state, value_685, value_687)
                                                                                                 with _roots.heap.statement_context:
                                                                                                     value_689 = local_t2p_l520_24a0ed1c81_682
                                                                                                     value_690 = _Cell(value_689)
@@ -1991,7 +1991,7 @@ def fn_vendor_cosmokit_src_types_ts_t2p_fn_5409_2d287c041b(state, local_t2p_l473
                                                                                                     _stmt_stack[-1].append(value_691)
                                                                                                     value_692 = _Cell(value_691)
                                                                                                     _stmt_stack[-1].append(value_692)
-                                                                                                    value_693 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsCopyDataProperties_3922_2284866b09(state, value_690, value_692)
+                                                                                                    value_693 = unit_a3f5c78ce292.fn_t2p_rt_core_ts_jsCopyDataProperties_3927_6916c1250d(state, value_690, value_692)
                                                                                                 value_694 = local_t2p_l520_24a0ed1c81_682
                                                                                                 value_695 = value_694
                                                                                             return value_695

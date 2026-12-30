@@ -8,9 +8,10 @@ from harness._translated import _values as _storage
 _linked_fn_chunk_react_mjs_t2p_module_body____8454c83000 = False
 def fn_chunk_react_mjs_t2p_module_body____8454c83000(state) -> None:
     "Generated function: fn_chunk_react_mjs_t2p_module_body____8454c83000"
-    global _linked_fn_chunk_react_mjs_t2p_module_body____8454c83000, unit_89aeb181ab20
+    global _linked_fn_chunk_react_mjs_t2p_module_body____8454c83000, unit_89aeb181ab20, unit_c6ab4ad0ba78
     if not _linked_fn_chunk_react_mjs_t2p_module_body____8454c83000:
         from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_b as unit_89aeb181ab20
+        from harness._translated.units.apps.web.bootstrap.chunk_react_54f301d2cb.functions import part_9 as unit_c6ab4ad0ba78
         _linked_fn_chunk_react_mjs_t2p_module_body____8454c83000 = True
     with state._heap.frame(state, ()) as _roots:
         _stmt_stack = _roots.operands
@@ -32,7 +33,7 @@ def fn_chunk_react_mjs_t2p_module_body____8454c83000(state) -> None:
                         _stmt_heap.collect()
             _stmt_stack.append([])
             try:
-                value_3 = unit_89aeb181ab20.fn_chunk_react_mjs_t2p_top_14367____3497007d66(state)
+                value_3 = unit_c6ab4ad0ba78.fn_chunk_react_mjs_t2p_top_14359____cb1997ddea(state)
                 local_t2p_l8_73d7c64049_3 = value_3
             except (_Return, _Thrown) as _stmt_error:
                 if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
