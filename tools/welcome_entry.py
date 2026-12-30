@@ -20,3 +20,38 @@ def initial_window(backend):
     startup = backend.read()
     with linked_calls() as calls:
         return 'welcome' if needs_welcome(calls, startup) else 'workspace'
+
+
+# These methods have active parent services. Account login requires a
+# separate account watcher and browser integration.
+PARENT_METHODS = ('analytics', 'analyticsEnabled', 'takeNotice', 'saveApiKey', 'skip')
+
+
+def original_operations(js, backend, enter, argv):
+    """Supply the live service references captured at the upstream window call."""
+    undefined = js.core('jsUndefined')
+
+    def save(value):
+        if js.core('jsTypeof', value) != 'string':
+            raise TypeError('Expected a string for the welcome backend')
+        ok = backend.save(js.core('jsToString', value))
+        return js.object(ok=js.core('jsBoolean', ok is True))
+
+    def enter_workspace(*_):
+        enter()
+        return undefined
+
+    client = undefined if backend is None else js.object(save=js.callback('save', 1, save))
+    process = js.object(argv=js.array(js.core('jsString', item) for item in argv))
+    return js.invoke('harness._translated', 'bindings/window.ts', 'originalWindowOperations',
+                     client, js.object(host=client), js.callback('enterWorkspace', 0, enter_workspace),
+                     undefined, undefined, undefined, undefined, process, role='main')
+
+
+def render(backend, enter, argv):
+    """Run the generated desktop renderer with its original preload and handlers."""
+    from pcc_electron.services import document_services
+    from harness._translated import Program
+
+    with document_services(PARENT_METHODS, lambda js: original_operations(js, backend, enter, argv)) as state:
+        return Program(state).run()
