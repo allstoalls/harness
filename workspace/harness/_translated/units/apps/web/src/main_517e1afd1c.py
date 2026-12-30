@@ -3,74 +3,35 @@ import math
 import struct
 import sys
 
-from harness._translated._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
+from harness._translated._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _leave, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from harness._translated import _values as _storage
 _linked_fn_browser_replay_driver_main____18883fe984 = False
 def fn_browser_replay_driver_main____18883fe984(state) -> None:
     "Generated function: fn_browser_replay_driver_main____18883fe984"
-    global _linked_fn_browser_replay_driver_main____18883fe984, unit_65bc04aba1d0, unit_83262983a516, unit_b70bec4e12f7
+    global _linked_fn_browser_replay_driver_main____18883fe984, unit_b70bec4e12f7, unit_caa59d59ce3c, unit_f6015366f194
     if not _linked_fn_browser_replay_driver_main____18883fe984:
-        from harness._translated.units.apps.web import index_818ec3556e as unit_65bc04aba1d0
-        from pcc_electron.runtime.units.runtime_source import browser_replay_beb69462c3 as unit_83262983a516
         from harness._translated.units.apps.web.src import main_828841d560 as unit_b70bec4e12f7
+        from pcc_electron.runtime.units.runtime_source.browser_replay_beb69462c3.functions import part_c as unit_caa59d59ce3c
+        from harness._translated.units.apps.web import index_0cbdd25689 as unit_f6015366f194
         _linked_fn_browser_replay_driver_main____18883fe984 = True
-    with state._heap.frame(state, ()) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_1 = unit_65bc04aba1d0.fn_html_7a80779715d48f1b234b5d9268a79aadf0d_0c0906bc7e(state)
-                _stmt_stack[-1].append(value_1)
-                value_2 = _Cell(value_1)
-                _stmt_stack[-1].append(value_2)
-                value_3 = state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7.get()
-                _stmt_stack[-1].append(value_3)
-                value_4 = _Cell(value_3)
-                _stmt_stack[-1].append(value_4)
-                value_5 = _Cell(False)
-                _stmt_stack[-1].append(value_5)
-                value_6 = _Cell(True)
-                _stmt_stack[-1].append(value_6)
-                value_7 = unit_83262983a516.fn_t2p_rt_browser_replay_ts_jsBrowserReplay_7e1304dd06(state, value_2, value_4, value_5, value_6)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
+    try:
+        value_1 = unit_f6015366f194.fn_html_7081dcd4defa739bb85810b5e63f5e54e4e_efba51e07e(state)
+        value_2 = state.global_apps_web_src_main_ts_t2p_module_record___0f132388c7
+        value_2 = value_2._value if not value_2._state else value_2.get()
+        value_3 = unit_caa59d59ce3c.fn_t2p_rt_browser_replay_ts_jsBrowserReplay_60397431aa(state, value_1, value_2, False, True, True)
+        return None
+    except _Return as returned:
+        return returned.value
 
 _linked_fn_browser_replay_driver_t2p_session_main___d20d864f0a = False
 def fn_browser_replay_driver_t2p_session_main___d20d864f0a(state) -> None:
     "Generated function: fn_browser_replay_driver_t2p_session_main___d20d864f0a"
-    global _linked_fn_browser_replay_driver_t2p_session_main___d20d864f0a, unit_ac2a4879f67a
+    global _linked_fn_browser_replay_driver_t2p_session_main___d20d864f0a, unit_73e301235121
     if not _linked_fn_browser_replay_driver_t2p_session_main___d20d864f0a:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_7 as unit_73e301235121
         _linked_fn_browser_replay_driver_t2p_session_main___d20d864f0a = True
-    with state._heap.frame(state, ()) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_1 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsFinishJobs_404797____2bc2d07143(state)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
+    try:
+        value_1 = unit_73e301235121.fn_t2p_rt_core_ts_jsFinishJobs_407997____69cfba5161(state)
+        return None
+    except _Return as returned:
+        return returned.value

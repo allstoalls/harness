@@ -1,5 +1,5 @@
 {
-  "abi_sha256": "f2d722fc89988ee27c27558fe65b90a7d12217631a10d3042cbe4d2570644c0b",
+  "abi_sha256": "89189211f6cfc8a378b4bb91fd0e5a566a1bcbb5d1df9c837d85a5c50718aa73",
   "boxed_parameters": true,
   "conditional_roots": true,
   "package": "pcc_npm_immer",
@@ -13308,7 +13308,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1866",
+      "linked_name": "t2p_zero_init_1873",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "t2p_build_define_0::<initializer>",
       "type_arguments": [],
@@ -13329,7 +13329,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1867",
+      "linked_name": "t2p_zero_init_1874",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "NOTHING_24::<initializer>",
       "type_arguments": [],
@@ -13350,7 +13350,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1868",
+      "linked_name": "t2p_zero_init_1875",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "DRAFTABLE_67::<initializer>",
       "type_arguments": [],
@@ -13371,7 +13371,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1869",
+      "linked_name": "t2p_zero_init_1876",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "DRAFT_STATE_114::<initializer>",
       "type_arguments": [],
@@ -13392,7 +13392,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1870",
+      "linked_name": "t2p_zero_init_1877",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "errors_183::<initializer>",
       "type_arguments": [],
@@ -13413,7 +13413,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1871",
+      "linked_name": "t2p_zero_init_1878",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "getPrototypeOf_2243::<initializer>",
       "type_arguments": [],
@@ -13434,7 +13434,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1872",
+      "linked_name": "t2p_zero_init_1879",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "objectCtorString_2566::<initializer>",
       "type_arguments": [],
@@ -13455,7 +13455,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1873",
+      "linked_name": "t2p_zero_init_1880",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "cachedCtorStrings_2630::<initializer>",
       "type_arguments": [],
@@ -13476,7 +13476,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1874",
+      "linked_name": "t2p_zero_init_1881",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "dontMutateMethodOverride_6408::<initializer>",
       "type_arguments": [],
@@ -13497,7 +13497,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1875",
+      "linked_name": "t2p_zero_init_1882",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "plugins_6628::<initializer>",
       "type_arguments": [],
@@ -13518,7 +13518,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1876",
+      "linked_name": "t2p_zero_init_1883",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "currentScope_6919::<initializer>",
       "type_arguments": [],
@@ -13539,7 +13539,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1877",
+      "linked_name": "t2p_zero_init_1884",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "objectTraps_12871::<initializer>",
       "type_arguments": [],
@@ -13560,7 +13560,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1878",
+      "linked_name": "t2p_zero_init_1885",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "arrayTraps_15391::<initializer>",
       "type_arguments": [],
@@ -13581,7 +13581,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1879",
+      "linked_name": "t2p_zero_init_1886",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "Immer2_17107::<initializer>",
       "type_arguments": [],
@@ -13602,7 +13602,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1880",
+      "linked_name": "t2p_zero_init_1887",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "immer_37131::<initializer>",
       "type_arguments": [],
@@ -13623,7 +13623,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1881",
+      "linked_name": "t2p_zero_init_1888",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "produce_37157::<initializer>",
       "type_arguments": [],
@@ -13644,7 +13644,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1882",
+      "linked_name": "t2p_zero_init_1889",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "produceWithPatches_37186::<initializer>",
       "type_arguments": [],
@@ -13665,7 +13665,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1883",
+      "linked_name": "t2p_zero_init_1890",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "setAutoFreeze_37269::<initializer>",
       "type_arguments": [],
@@ -13686,7 +13686,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1884",
+      "linked_name": "t2p_zero_init_1891",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "setUseStrictShallowCopy_37338::<initializer>",
       "type_arguments": [],
@@ -13707,7 +13707,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1885",
+      "linked_name": "t2p_zero_init_1892",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "setUseStrictIteration_37431::<initializer>",
       "type_arguments": [],
@@ -13728,7 +13728,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1886",
+      "linked_name": "t2p_zero_init_1893",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "applyPatches_37520::<initializer>",
       "type_arguments": [],
@@ -13749,7 +13749,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1887",
+      "linked_name": "t2p_zero_init_1894",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "createDraft_37587::<initializer>",
       "type_arguments": [],
@@ -13770,7 +13770,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1888",
+      "linked_name": "t2p_zero_init_1895",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "finishDraft_37652::<initializer>",
       "type_arguments": [],
@@ -13791,7 +13791,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1889",
+      "linked_name": "t2p_zero_init_1896",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -13805,13 +13805,14 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1890",
+      "linked_name": "t2p_zero_init_1897",
       "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
       "unit": "___npm_cache_packages_77ff974cddf37ce0f28ebf3d80cde63ead56357d81f2962cbbb78e462b5dc32036b01b9b9d397795a625064e2c5d8e4551ae6a4d91810cf2480956efab38e56f_package_dist_immer_mjs"
     }
   ],
+  "stack_roots": true,
   "symbols": [
     {
       "python_module": "pcc_npm_immer.units.dist.immer_de4d652390.types",
@@ -28441,7 +28442,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1866",
+        "linked_name": "t2p_zero_init_1873",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "t2p_build_define_0::<initializer>",
         "type_arguments": [],
@@ -28466,7 +28467,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1867",
+        "linked_name": "t2p_zero_init_1874",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "NOTHING_24::<initializer>",
         "type_arguments": [],
@@ -28491,7 +28492,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1868",
+        "linked_name": "t2p_zero_init_1875",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "DRAFTABLE_67::<initializer>",
         "type_arguments": [],
@@ -28516,7 +28517,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1869",
+        "linked_name": "t2p_zero_init_1876",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "DRAFT_STATE_114::<initializer>",
         "type_arguments": [],
@@ -28541,7 +28542,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1870",
+        "linked_name": "t2p_zero_init_1877",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "errors_183::<initializer>",
         "type_arguments": [],
@@ -28566,7 +28567,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1871",
+        "linked_name": "t2p_zero_init_1878",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "getPrototypeOf_2243::<initializer>",
         "type_arguments": [],
@@ -28591,7 +28592,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1872",
+        "linked_name": "t2p_zero_init_1879",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "objectCtorString_2566::<initializer>",
         "type_arguments": [],
@@ -28616,7 +28617,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1873",
+        "linked_name": "t2p_zero_init_1880",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "cachedCtorStrings_2630::<initializer>",
         "type_arguments": [],
@@ -28641,7 +28642,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1874",
+        "linked_name": "t2p_zero_init_1881",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "dontMutateMethodOverride_6408::<initializer>",
         "type_arguments": [],
@@ -28666,7 +28667,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1875",
+        "linked_name": "t2p_zero_init_1882",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "plugins_6628::<initializer>",
         "type_arguments": [],
@@ -28691,7 +28692,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1876",
+        "linked_name": "t2p_zero_init_1883",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "currentScope_6919::<initializer>",
         "type_arguments": [],
@@ -28716,7 +28717,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1877",
+        "linked_name": "t2p_zero_init_1884",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "objectTraps_12871::<initializer>",
         "type_arguments": [],
@@ -28741,7 +28742,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1878",
+        "linked_name": "t2p_zero_init_1885",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "arrayTraps_15391::<initializer>",
         "type_arguments": [],
@@ -28766,7 +28767,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1879",
+        "linked_name": "t2p_zero_init_1886",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "Immer2_17107::<initializer>",
         "type_arguments": [],
@@ -28791,7 +28792,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1880",
+        "linked_name": "t2p_zero_init_1887",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "immer_37131::<initializer>",
         "type_arguments": [],
@@ -28816,7 +28817,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1881",
+        "linked_name": "t2p_zero_init_1888",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "produce_37157::<initializer>",
         "type_arguments": [],
@@ -28841,7 +28842,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1882",
+        "linked_name": "t2p_zero_init_1889",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "produceWithPatches_37186::<initializer>",
         "type_arguments": [],
@@ -28866,7 +28867,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1883",
+        "linked_name": "t2p_zero_init_1890",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "setAutoFreeze_37269::<initializer>",
         "type_arguments": [],
@@ -28891,7 +28892,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1884",
+        "linked_name": "t2p_zero_init_1891",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "setUseStrictShallowCopy_37338::<initializer>",
         "type_arguments": [],
@@ -28916,7 +28917,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1885",
+        "linked_name": "t2p_zero_init_1892",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "setUseStrictIteration_37431::<initializer>",
         "type_arguments": [],
@@ -28941,7 +28942,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1886",
+        "linked_name": "t2p_zero_init_1893",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "applyPatches_37520::<initializer>",
         "type_arguments": [],
@@ -28966,7 +28967,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1887",
+        "linked_name": "t2p_zero_init_1894",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "createDraft_37587::<initializer>",
         "type_arguments": [],
@@ -28991,7 +28992,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1888",
+        "linked_name": "t2p_zero_init_1895",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "finishDraft_37652::<initializer>",
         "type_arguments": [],
@@ -29016,7 +29017,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1889",
+        "linked_name": "t2p_zero_init_1896",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -29034,7 +29035,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1890",
+        "linked_name": "t2p_zero_init_1897",
         "source_file": "/sources/pcc_npm_immer/dist/immer.mjs",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],

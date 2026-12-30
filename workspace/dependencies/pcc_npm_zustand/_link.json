@@ -1,5 +1,5 @@
 {
-  "abi_sha256": "f2d722fc89988ee27c27558fe65b90a7d12217631a10d3042cbe4d2570644c0b",
+  "abi_sha256": "89189211f6cfc8a378b4bb91fd0e5a566a1bcbb5d1df9c837d85a5c50718aa73",
   "boxed_parameters": true,
   "conditional_roots": true,
   "package": "pcc_npm_zustand",
@@ -10483,7 +10483,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1843",
+      "linked_name": "t2p_zero_init_1850",
       "source_file": "/sources/pcc_npm_zustand/esm/vanilla.mjs",
       "symbol": "createStoreImpl_6::<initializer>",
       "type_arguments": [],
@@ -10504,7 +10504,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1844",
+      "linked_name": "t2p_zero_init_1851",
       "source_file": "/sources/pcc_npm_zustand/esm/vanilla.mjs",
       "symbol": "createStore_1266::<initializer>",
       "type_arguments": [],
@@ -10525,7 +10525,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1845",
+      "linked_name": "t2p_zero_init_1852",
       "source_file": "/sources/pcc_npm_zustand/esm/vanilla.mjs",
       "symbol": "vanilla_1363::<initializer>",
       "type_arguments": [],
@@ -10546,7 +10546,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1846",
+      "linked_name": "t2p_zero_init_1853",
       "source_file": "/sources/pcc_npm_zustand/esm/vanilla.mjs",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -10560,7 +10560,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1847",
+      "linked_name": "t2p_zero_init_1854",
       "source_file": "/sources/pcc_npm_zustand/esm/vanilla.mjs",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
@@ -10581,7 +10581,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1848",
+      "linked_name": "t2p_zero_init_1855",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "reduxImpl_6::<initializer>",
       "type_arguments": [],
@@ -10602,7 +10602,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1849",
+      "linked_name": "t2p_zero_init_1856",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "redux_285::<initializer>",
       "type_arguments": [],
@@ -10623,7 +10623,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1850",
+      "linked_name": "t2p_zero_init_1857",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "trackedConnections_311::<initializer>",
       "type_arguments": [],
@@ -10644,7 +10644,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1851",
+      "linked_name": "t2p_zero_init_1858",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "getTrackedConnectionState_365::<initializer>",
       "type_arguments": [],
@@ -10665,7 +10665,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1852",
+      "linked_name": "t2p_zero_init_1859",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "extractConnectionInformation_591::<initializer>",
       "type_arguments": [],
@@ -10686,7 +10686,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1853",
+      "linked_name": "t2p_zero_init_1860",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "devtoolsImpl_1172::<initializer>",
       "type_arguments": [],
@@ -10707,7 +10707,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1854",
+      "linked_name": "t2p_zero_init_1861",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "devtools_7875::<initializer>",
       "type_arguments": [],
@@ -10728,7 +10728,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1855",
+      "linked_name": "t2p_zero_init_1862",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "parseJsonThen_7906::<initializer>",
       "type_arguments": [],
@@ -10749,7 +10749,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1856",
+      "linked_name": "t2p_zero_init_1863",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "subscribeWithSelectorImpl_8177::<initializer>",
       "type_arguments": [],
@@ -10770,7 +10770,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1857",
+      "linked_name": "t2p_zero_init_1864",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "subscribeWithSelector_9015::<initializer>",
       "type_arguments": [],
@@ -10791,7 +10791,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1858",
+      "linked_name": "t2p_zero_init_1865",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "combine_9073::<initializer>",
       "type_arguments": [],
@@ -10812,7 +10812,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1859",
+      "linked_name": "t2p_zero_init_1866",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "toThenable_9957::<initializer>",
       "type_arguments": [],
@@ -10833,7 +10833,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1860",
+      "linked_name": "t2p_zero_init_1867",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "oldImpl_10434::<initializer>",
       "type_arguments": [],
@@ -10854,7 +10854,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1861",
+      "linked_name": "t2p_zero_init_1868",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "newImpl_14411::<initializer>",
       "type_arguments": [],
@@ -10875,7 +10875,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1862",
+      "linked_name": "t2p_zero_init_1869",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "persistImpl_18318::<initializer>",
       "type_arguments": [],
@@ -10896,7 +10896,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1863",
+      "linked_name": "t2p_zero_init_1870",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "persist_18785::<initializer>",
       "type_arguments": [],
@@ -10917,7 +10917,7 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1864",
+      "linked_name": "t2p_zero_init_1871",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "t2p_module_record::<initializer>",
       "type_arguments": [],
@@ -10931,13 +10931,14 @@
         }
       },
       "line": 0,
-      "linked_name": "t2p_zero_init_1865",
+      "linked_name": "t2p_zero_init_1872",
       "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
       "symbol": "<initialization-cell>::<initializer>",
       "type_arguments": [],
       "unit": "___npm_cache_packages_087394cbb9aede56c3ea8e8b24b7e59698e4ce11d7481957f01f7ea8f75d52c21f785e52fd4679ab49260ac9d1a93d541c54197213450c3ccc6d0b2e7ac1d697_package_esm_middleware_mjs"
     }
   ],
+  "stack_roots": true,
   "symbols": [
     {
       "python_module": "pcc_npm_zustand.units.esm.vanilla_70ac10de88",
@@ -22414,7 +22415,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1843",
+        "linked_name": "t2p_zero_init_1850",
         "source_file": "/sources/pcc_npm_zustand/esm/vanilla.mjs",
         "symbol": "createStoreImpl_6::<initializer>",
         "type_arguments": [],
@@ -22439,7 +22440,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1844",
+        "linked_name": "t2p_zero_init_1851",
         "source_file": "/sources/pcc_npm_zustand/esm/vanilla.mjs",
         "symbol": "createStore_1266::<initializer>",
         "type_arguments": [],
@@ -22464,7 +22465,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1845",
+        "linked_name": "t2p_zero_init_1852",
         "source_file": "/sources/pcc_npm_zustand/esm/vanilla.mjs",
         "symbol": "vanilla_1363::<initializer>",
         "type_arguments": [],
@@ -22489,7 +22490,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1846",
+        "linked_name": "t2p_zero_init_1853",
         "source_file": "/sources/pcc_npm_zustand/esm/vanilla.mjs",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -22507,7 +22508,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1847",
+        "linked_name": "t2p_zero_init_1854",
         "source_file": "/sources/pcc_npm_zustand/esm/vanilla.mjs",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],
@@ -22532,7 +22533,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1848",
+        "linked_name": "t2p_zero_init_1855",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "reduxImpl_6::<initializer>",
         "type_arguments": [],
@@ -22557,7 +22558,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1849",
+        "linked_name": "t2p_zero_init_1856",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "redux_285::<initializer>",
         "type_arguments": [],
@@ -22582,7 +22583,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1850",
+        "linked_name": "t2p_zero_init_1857",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "trackedConnections_311::<initializer>",
         "type_arguments": [],
@@ -22607,7 +22608,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1851",
+        "linked_name": "t2p_zero_init_1858",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "getTrackedConnectionState_365::<initializer>",
         "type_arguments": [],
@@ -22632,7 +22633,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1852",
+        "linked_name": "t2p_zero_init_1859",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "extractConnectionInformation_591::<initializer>",
         "type_arguments": [],
@@ -22657,7 +22658,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1853",
+        "linked_name": "t2p_zero_init_1860",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "devtoolsImpl_1172::<initializer>",
         "type_arguments": [],
@@ -22682,7 +22683,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1854",
+        "linked_name": "t2p_zero_init_1861",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "devtools_7875::<initializer>",
         "type_arguments": [],
@@ -22707,7 +22708,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1855",
+        "linked_name": "t2p_zero_init_1862",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "parseJsonThen_7906::<initializer>",
         "type_arguments": [],
@@ -22732,7 +22733,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1856",
+        "linked_name": "t2p_zero_init_1863",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "subscribeWithSelectorImpl_8177::<initializer>",
         "type_arguments": [],
@@ -22757,7 +22758,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1857",
+        "linked_name": "t2p_zero_init_1864",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "subscribeWithSelector_9015::<initializer>",
         "type_arguments": [],
@@ -22782,7 +22783,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1858",
+        "linked_name": "t2p_zero_init_1865",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "combine_9073::<initializer>",
         "type_arguments": [],
@@ -22807,7 +22808,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1859",
+        "linked_name": "t2p_zero_init_1866",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "toThenable_9957::<initializer>",
         "type_arguments": [],
@@ -22832,7 +22833,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1860",
+        "linked_name": "t2p_zero_init_1867",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "oldImpl_10434::<initializer>",
         "type_arguments": [],
@@ -22857,7 +22858,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1861",
+        "linked_name": "t2p_zero_init_1868",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "newImpl_14411::<initializer>",
         "type_arguments": [],
@@ -22882,7 +22883,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1862",
+        "linked_name": "t2p_zero_init_1869",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "persistImpl_18318::<initializer>",
         "type_arguments": [],
@@ -22907,7 +22908,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1863",
+        "linked_name": "t2p_zero_init_1870",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "persist_18785::<initializer>",
         "type_arguments": [],
@@ -22932,7 +22933,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1864",
+        "linked_name": "t2p_zero_init_1871",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "t2p_module_record::<initializer>",
         "type_arguments": [],
@@ -22950,7 +22951,7 @@
           }
         },
         "line": 0,
-        "linked_name": "t2p_zero_init_1865",
+        "linked_name": "t2p_zero_init_1872",
         "source_file": "/sources/pcc_npm_zustand/esm/middleware.mjs",
         "symbol": "<initialization-cell>::<initializer>",
         "type_arguments": [],

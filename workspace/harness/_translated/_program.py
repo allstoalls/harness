@@ -3,7 +3,7 @@ import math
 import struct
 import sys
 
-from harness._translated._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
+from harness._translated._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _leave, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from harness._translated import _values as _storage
 from pcc_js.runtime._support import _Context, _default_context
 from harness._translated.units.apps.web.bootstrap.chunk_react_virtual_5c519111aa.functions import part_1 as unit_010ddc700f9b
@@ -12,7 +12,6 @@ from harness._translated.units.vendor.cordis.src.reflect_63f86ea8d6.functions im
 from harness._translated.units.vendor.loader.src.config.tree_3c01bcbe09.functions import part_7 as unit_0562ff66fac8
 from harness._translated.units.apps.web.bootstrap import boot_3_theme_6afbff5f4e as unit_0657afd1c2b2
 from harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions import part_d as unit_09df672743ae
-from harness._translated.units.packages.client.ui_theme.lib.styles import brand_font_cc0a964bfb as unit_11a5fa985004
 from harness._translated.units.vendor.cordis.src import service_63c5c67b13 as unit_129ce135bd01
 from harness._translated.units.vendor.cordis.src import registry_40afbe69bf as unit_14789ed3641d
 from harness._translated.units.apps.web.bootstrap.chunk_react_dom_client_9b75e67564.functions import part_1 as unit_17b1a78e7b29
@@ -27,8 +26,8 @@ from harness._translated.units.apps.web.src import main_0e30fd41d1 as unit_2937b
 from harness._translated.units.vendor.cosmokit.src import array_0db72910a2 as unit_29f6652d3145
 from harness._translated.units.apps.web.bootstrap.boot_1_script_src_3ee88ba89b.functions import part_7 as unit_2a1fc5025fbf
 from harness._translated.units.vendor.loader.src.config.entry_b2658ad0dc.functions import part_1 as unit_2ba5cc3acfc5
+from harness._translated.units.packages.client.ui_theme.lib.styles import brand_font_a14a902a6d as unit_2f2a7beecd57
 from harness._translated.units.packages.client.store.lib.index_80d77dc70a.functions import part_1 as unit_36328be6458a
-from harness._translated.units.packages.client.web.lib import boot_page_module_3e2316e8b8 as unit_3cd3ae10ebff
 from harness._translated.units.vendor.loader.src.config.entry_b2658ad0dc.functions import part_f as unit_40369aa6799f
 from harness._translated.units.vendor.loader.src.resolve_f377b9ae8f.functions import part_3 as unit_50f65670d49d
 from harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions import part_8 as unit_514c3ba0a3be
@@ -46,8 +45,10 @@ from harness._translated.units.vendor.cordis.src.reflect_63f86ea8d6.functions im
 from harness._translated.units.vendor.loader.src import index_b5ef427193 as unit_67d294ad5d03
 from harness._translated.units.packages.client.web.src import loader_status_0425777b31 as unit_680ca2b4839a
 from harness._translated.units.packages.client.web.src import index_4704cf0ba7 as unit_6848f9fdaa5d
+from harness._translated.units.packages.client.web.lib import base_813401ed90 as unit_6c074d8669d7
 from harness._translated.units.vendor.cosmokit.src import time_f0552954c7 as unit_6c5b35cf2654
 from harness._translated.units.packages.client.web.src.boot_14a7c3d731.functions import part_1 as unit_6dba4ea30aa8
+from harness._translated.units.packages.client.web.lib import boot_page_module_2c58c0e100 as unit_708857095e78
 from harness._translated.units.packages.client.web.src.boot_client_bc70d6baf0.functions import part_1 as unit_71f191ac0b89
 from harness._translated.units.vendor.cordis.src.fiber_fb95c41cd4.functions import part_c as unit_7d0fb497d195
 from harness._translated.units.vendor.cordis.src.reflect_63f86ea8d6.functions import part_7 as unit_7e146a847f0c
@@ -92,7 +93,6 @@ from harness._translated.units.vendor.cosmokit.src.types_ca1fd5993e.functions im
 from harness._translated.units.vendor.cordis.src.events_183e510e64.functions import part_7 as unit_d52fb743b474
 from harness._translated.units.vendor.loader.src.config.isolate_6513197081.functions import part_1 as unit_d991cce2623a
 from harness._translated.units.vendor.loader.src.config.group_07bf516404.functions import part_f as unit_d9c6204afeab
-from harness._translated.units.packages.client.web.lib import base_02f00922f0 as unit_dbb12f236ff4
 from harness._translated.units.vendor.loader.src.config.isolate_6513197081.functions import part_b as unit_dbe011b8fed4
 from harness._translated.units.vendor.cosmokit.src import misc_908289ddfb as unit_dbeee1d3e2c3
 from harness._translated.units.vendor.loader.src.config.isolate_6513197081.functions import part_9 as unit_dde71f1f5d0a
@@ -124,8 +124,8 @@ def _initialize_globals(state):
     with state._heap.frame(state, ()) as _roots:
         pass
         value_1 = _roots.keep(None)
-        state.global_t2p_css_0a157d463ab334e01fbae8f4d59c3cad_ac4d111339 = _Cell(value_1, True)
-        state._global_roots.append(state.global_t2p_css_0a157d463ab334e01fbae8f4d59c3cad_ac4d111339)
+        state.global_t2p_css_0439a89342baa3499ff3c3c1140a4d31_7a8ff1e612 = _Cell(value_1, True)
+        state._global_roots.append(state.global_t2p_css_0439a89342baa3499ff3c3c1140a4d31_7a8ff1e612)
         value_2 = _roots.keep(None)
         state.global_vendor_cosmokit_src_misc_ts_t2p_module_r_efaa747062 = _Cell(value_2, True)
         state._global_roots.append(state.global_vendor_cosmokit_src_misc_ts_t2p_module_r_efaa747062)
@@ -466,8 +466,8 @@ def _initialize_globals(state):
         state.global_packages_client_web_src_boot_client_ts___6b4057fc04 = _Cell(value_114, True)
         state._global_roots.append(state.global_packages_client_web_src_boot_client_ts___6b4057fc04)
         value_115 = _roots.keep(None)
-        state.global_t2p_css_337fda5534217c0a8b6d74a179ba560c_13e11f3953 = _Cell(value_115, True)
-        state._global_roots.append(state.global_t2p_css_337fda5534217c0a8b6d74a179ba560c_13e11f3953)
+        state.global_t2p_css_a8d21e421cdf31f04e8e462c59054d88_5ceff54837 = _Cell(value_115, True)
+        state._global_roots.append(state.global_t2p_css_a8d21e421cdf31f04e8e462c59054d88_5ceff54837)
         value_116 = _roots.keep(None)
         state.global_packages_client_web_src_boot_page_ts_Boo_4c57020885 = _Cell(value_116, True)
         state._global_roots.append(state.global_packages_client_web_src_boot_page_ts_Boo_4c57020885)
@@ -544,8 +544,8 @@ def _initialize_globals(state):
         state.global_packages_client_web_src_window_drag_reca_422f0d600d = _Cell(value_140, True)
         state._global_roots.append(state.global_packages_client_web_src_window_drag_reca_422f0d600d)
         value_141 = _roots.keep(None)
-        state.global_t2p_css_8f4160cd052e2f5db4b743934344fbb6_bff5f4e1b0 = _Cell(value_141, True)
-        state._global_roots.append(state.global_t2p_css_8f4160cd052e2f5db4b743934344fbb6_bff5f4e1b0)
+        state.global_t2p_css_a545fecbb1190187e7f1312ed7fa60bb_e81ca4d834 = _Cell(value_141, True)
+        state._global_roots.append(state.global_t2p_css_a545fecbb1190187e7f1312ed7fa60bb_e81ca4d834)
         value_142 = _roots.keep(None)
         state.global_packages_client_web_src_boot_ts_AppWebEn_b559bfdf3b = _Cell(value_142, True)
         state._global_roots.append(state.global_packages_client_web_src_boot_ts_AppWebEn_b559bfdf3b)
@@ -654,9 +654,9 @@ def _initialize_globals(state):
         value_177 = _roots.keep(None)
         state.global_browser_replay_driver__startup__initiali_d7bb474231 = _Cell(value_177, True)
         state._global_roots.append(state.global_browser_replay_driver__startup__initiali_d7bb474231)
-        value_178 = unit_11a5fa985004.fn_t2p_css_0a157d463ab334e01fbae8f4d59c3cad_26dfd207ad(state)
+        value_178 = unit_2f2a7beecd57.fn_t2p_css_0439a89342baa3499ff3c3c1140a4d31_c8fc473ab9(state)
         _roots.operands[-1].append(value_178)
-        state.global_t2p_css_0a157d463ab334e01fbae8f4d59c3cad_ac4d111339.value = value_178
+        state.global_t2p_css_0439a89342baa3499ff3c3c1140a4d31_7a8ff1e612.value = value_178
         value_179 = unit_dbeee1d3e2c3.fn_vendor_cosmokit_src_misc_ts_t2p_module_r_0c07cd7ae9(state)
         _roots.operands[-1].append(value_179)
         state.global_vendor_cosmokit_src_misc_ts_t2p_module_r_efaa747062.value = value_179
@@ -967,9 +967,9 @@ def _initialize_globals(state):
         state.global_packages_client_web_src_boot_client_ts_t_32a2918cad.value = value_290
         value_291 = unit_e1a6172a35cc.fn_packages_client_web_src_boot_client_ts___c28d82013e(state)
         state.global_packages_client_web_src_boot_client_ts___6b4057fc04.value = value_291
-        value_292 = unit_3cd3ae10ebff.fn_t2p_css_337fda5534217c0a8b6d74a179ba560c_77d58850fa(state)
+        value_292 = unit_708857095e78.fn_t2p_css_a8d21e421cdf31f04e8e462c59054d88_02ef4377dd(state)
         _roots.operands[-1].append(value_292)
-        state.global_t2p_css_337fda5534217c0a8b6d74a179ba560c_13e11f3953.value = value_292
+        state.global_t2p_css_a8d21e421cdf31f04e8e462c59054d88_5ceff54837.value = value_292
         value_293 = unit_570d2b67ab79.fn_packages_client_web_src_boot_page_ts_Boo_d239d7018c(state)
         _roots.operands[-1].append(value_293)
         state.global_packages_client_web_src_boot_page_ts_Boo_4c57020885.value = value_293
@@ -1038,9 +1038,9 @@ def _initialize_globals(state):
         state.global_packages_client_web_src_window_drag_reca_e7ab97e7f0.value = value_316
         value_317 = unit_f7c13dabac4e.fn_packages_client_web_src_window_drag_reca_672a85a65b(state)
         state.global_packages_client_web_src_window_drag_reca_422f0d600d.value = value_317
-        value_318 = unit_dbb12f236ff4.fn_t2p_css_8f4160cd052e2f5db4b743934344fbb6_2a626f1494(state)
+        value_318 = unit_6c074d8669d7.fn_t2p_css_a545fecbb1190187e7f1312ed7fa60bb_382b1cd256(state)
         _roots.operands[-1].append(value_318)
-        state.global_t2p_css_8f4160cd052e2f5db4b743934344fbb6_bff5f4e1b0.value = value_318
+        state.global_t2p_css_a545fecbb1190187e7f1312ed7fa60bb_e81ca4d834.value = value_318
         value_319 = unit_b90ca878708d.fn_packages_client_web_src_boot_ts_AppWebEn_34f25979d5(state)
         _roots.operands[-1].append(value_319)
         state.global_packages_client_web_src_boot_ts_AppWebEn_b559bfdf3b.value = value_319

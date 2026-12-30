@@ -49,7 +49,10 @@ def configured_host(library, parent):
         return nullcontext()
     executable = os.environ.get("PCC_DESKTOP_ELECTRON")
     if not executable:
-        raise RuntimeError("Set PCC_DESKTOP_ELECTRON to an Electron executable with Node mode")
+        installed = Path.home() / ".local/share/pcc-harness/electron-44.7.0/Electron.app/Contents/MacOS/Electron"
+        if not installed.is_file() or not os.access(installed, os.X_OK):
+            raise RuntimeError("Set PCC_DESKTOP_ELECTRON to an Electron executable with Node mode")
+        executable = installed
     resources = desktop_resources(parent)
     credential = None
     if os.environ.get("PCC_USE_STORED_KEY") == "1":

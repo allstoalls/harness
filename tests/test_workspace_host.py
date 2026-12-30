@@ -61,11 +61,49 @@ class DesktopPackaging(unittest.TestCase):
             os.environ['PCC_DESKTOP_RESOURCES'] = str(root)
             self.assertEqual(desktop_resources(root), root)
 
+    def test_launch_settings_are_local_opt_ins_and_can_be_overridden(self):
+        import build_direct_preview as pack
+        import subprocess
+        from workspace_host import configured_host
+        with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {}, clear=True):
+            root = Path(directory).resolve()
+            os.environ['HOME'] = str(root)
+            os.environ['PATH'] = os.defpath
+            python = root/'python'
+            python.write_text('#!/bin/sh\nprintf "%s %s\\n" "${PCC_WORKSPACE_HOST-0}" "${PCC_USE_STORED_KEY-0}"\n')
+            python.chmod(0o700)
+            launch = root/'translated-renderer'
+            pack.write_launcher(root,python)
+            self.assertEqual(subprocess.check_output([launch]),b'0 0\n')
+            pack.write_launcher(root,python,desktop_host=True)
+            self.assertEqual(subprocess.check_output([launch]),b'1 0\n')
+            pack.write_launcher(root,python,desktop_host=True,use_stored_key=True)
+            self.assertEqual(subprocess.check_output([launch]),b'1 1\n')
+            self.assertNotIn(str(root),launch.read_text())
+            self.assertNotIn('.credentials',launch.read_text())
+            self.assertEqual(subprocess.check_output([launch],env=dict(os.environ,PCC_USE_STORED_KEY='0')),b'1 0\n')
+            with self.assertRaises(ValueError):
+                pack.write_launcher(root,python,use_stored_key=True)
+            installed=root/'.local/share/pcc-harness/electron-44.7.0/Electron.app/Contents/MacOS/Electron'
+            installed.parent.mkdir(parents=True)
+            installed.touch(mode=0o700)
+            os.environ.update(PCC_WORKSPACE_HOST='1',PCC_DESKTOP_RESOURCES=str(root))
+            with patch('workspace_host.workspace_host') as connect:
+                configured_host(root,root)
+                connect.assert_called_once_with(installed,root,root,root,credentials=None)
+                os.environ['PCC_USE_STORED_KEY']='1'
+                configured_host(root,root)
+                connect.assert_called_with(installed,root,root,root,credentials=root/'.dsh/.credentials.yaml')
+            self.assertTrue(pack.WORKSPACE_APP['events'])
+            self.assertTrue(pack.WORKSPACE_APP['scroll'])
+            self.assertNotIn('status',pack.WORKSPACE_APP)
+
     def test_staged_execution_is_opt_in(self):
         import build_direct_preview as pack
         from workspace_host import configured_host
         with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {}, clear=True):
             resources = Path(tmp)
+            os.environ['HOME'] = str(resources)
             marker = json.loads((ROOT/'workspace/upstream.json').read_bytes())
             with self.assertRaisesRegex(ValueError, 'different source revisions'):
                 pack.stage_desktop(resources, ROOT, {'upstream': 'different'})

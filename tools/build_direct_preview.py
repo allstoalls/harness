@@ -26,11 +26,14 @@ DOCUMENT_APP = {
 
 
 WORKSPACE_APP = {
-    'name': 'Harness Workspace Preview',
+    'name': 'Harness Workspace',
     'executable': 'HarnessWorkspace',
     'layout': True,
     'opening_label': 'Loading the workspace…',
-    'status': 'Read-only workspace preview',
+    'width': 1280,
+    'height': 820,
+    'scroll': True,
+    'events': True,
     'identifier': 'org.allstoalls.harness-workspace-preview',
 }
 
@@ -52,7 +55,7 @@ def stage_workspace(site, libraries):
         shutil.copytree(packages[name] / name, site / name, ignore=ignore)
     return {'schema': 'direct-workspace-preview-v1', 'upstream': revision,
             'abi_sha256': record['abi_sha256'], 'live_frame': True,
-            'credential_storage_connected': False, 'interactive_application': False}
+            'native_document_events': True, 'interactive_application': True}
 
 
 def stage_browser_fonts(site, assets):
@@ -68,7 +71,7 @@ def stage_browser_fonts(site, assets):
     shutil.copytree(assets / 'licenses', site.parent / 'licenses')
 
 
-def write_launcher(resources, python):
+def write_launcher(resources, python, *, desktop_host=False, use_stored_key=False):
     # Store a home-relative interpreter location for local Python installs.
     # A process launched in an isolated home can also use its Python 3.15 PATH.
     home = Path.home().resolve()
@@ -84,8 +87,17 @@ def write_launcher(resources, python):
                         'sys.path.insert(0, str(Path(__file__).resolve().parent / "packages"))\n'
                         'from harness._translated.__main__ import main\n'
                         'raise SystemExit(main())\n')
+    # Local launch defaults contain switches only. Explicit environment
+    # values (including 0) still override them for one invocation.
+    defaults = ''
+    if desktop_host:
+        defaults += 'export PCC_WORKSPACE_HOST="${PCC_WORKSPACE_HOST-1}"\n'
+    if use_stored_key:
+        if not desktop_host:
+            raise ValueError('Reading a stored credential requires the desktop Host')
+        defaults += 'export PCC_USE_STORED_KEY="${PCC_USE_STORED_KEY-1}"\n'
     launcher = resources / 'translated-renderer'
-    launcher.write_text('#!/bin/sh\nset -eu\n' + f'python={interpreter}\n'
+    launcher.write_text('#!/bin/sh\nset -eu\n' + defaults + f'python={interpreter}\n'
                         'if [ ! -x "$python" ]; then python=python3.15; fi\n'
                         'exec "$python" -I "$(dirname "$0")/renderer.py"\n')
     launcher.chmod(0o755)
@@ -177,9 +189,11 @@ def build(args):
                         'wheels': {w.name: hashlib.sha256(w.read_bytes()).hexdigest() for w in wheels}}
         compile_renderer(site, include_libraries=args.workspace)
         manifest['interpreter'] = 'python3.15'
-        write_launcher(resources, python)
+        write_launcher(resources, python, desktop_host=args.desktop_host, use_stored_key=args.use_stored_key)
         if args.workspace:
             stage_desktop(resources, root, manifest)
+            manifest['desktop_host_default'] = args.desktop_host
+            manifest['use_stored_key_default'] = args.use_stored_key
         (resources / 'direct-preview.json').write_text(json.dumps(manifest, indent=2) + '\n')
         if args.renderer_only:
             resources.rename(output)
@@ -201,11 +215,18 @@ if __name__ == '__main__':
     parser.add_argument('--pcc-gui', type=Path, default=checkout_parent / 'pcc-gui')
     parser.add_argument('--tag', type=Path, help=argparse.SUPPRESS)  # Compatibility with earlier build commands.
     parser.add_argument('--workspace', action='store_true', help='Package the original web workspace instead of welcome')
+    parser.add_argument('--desktop-host', action='store_true', help='Use the installed desktop Host on launch')
+    parser.add_argument('--use-stored-key', action='store_true',
+                        help='Allow the desktop Host to use its existing managed key on launch')
     parser.add_argument('--packages', type=Path, help='Directory of matched workspace libraries')
     parser.add_argument('--wheels', type=Path, help='Use an existing matching wheelhouse')
     parser.add_argument('--renderer-only', action='store_true', help='Build a runnable renderer directory without a desktop host')
     parser.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
+    if args.use_stored_key and not args.desktop_host:
+        parser.error('--use-stored-key requires --desktop-host')
+    if args.desktop_host and not args.workspace:
+        parser.error('--desktop-host requires --workspace')
     if args.workspace and args.wheels:
         parser.error('--wheels is only for the welcome renderer')
     if args.packages and not args.workspace:

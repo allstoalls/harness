@@ -7,6 +7,8 @@ import {join, resolve} from 'node:path'
 import {createHash} from 'node:crypto'
 
 async function run(){
+  if(process.versions.electron!=='44.7.0'||process.versions.node!=='24.21.0')
+    throw Error('Expected Electron 44.7.0 in Node mode')
   const [source, library, resources, reply] = process.argv.slice(2)
   const metadata = join(resources,'desktop-host.json')
   const prepared = existsSync(metadata) ? JSON.parse(readFileSync(metadata)) : null

@@ -1,10 +1,14 @@
 # PCC Harness
 
-The standalone welcome preview renders the sign-in screen of
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).
-It handles navigation, masked sample input, validation and the failure shown
-when the credential service is offline. The preview does not save credentials
-or connect to a model. Use sample values only.
+The macOS workspace runs the generated Python edition of the original
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) web
+application. To chat with a configured provider, build the workspace with
+[the desktop Host](#optional-desktop-host) and the stored-key option.
+
+The separate welcome preview handles sign-in navigation, masked sample
+input, validation and the failure shown when the credential service is
+offline. It does not persist credentials or connect to a model. Use sample
+values only in that preview.
 
 ## Original web workspace
 
@@ -48,12 +52,12 @@ conversation composer, chat renderer, sidebar and workspace picker are
 included in the same application graph. The checked-in source is pinned
 to the revision in the upstream record.
 
-The workspace uses the original components and reads geometry back from
-the live macOS document host. It is a read-only preview. The presence of
-the composer and send button does not establish interactive typing or
-message delivery. The native window runs the generated Python on CPython
-3.15.3. Its first frame can take several minutes even with precompiled
-modules.
+The original Lexical editor receives committed AppKit text and mouse
+events. The renderer reads layout, scroll positions and text ranges from
+the same window that paints the document. The upstream loading screen
+appears before input is ready. Initializing the workspace and processing
+a turn can still take several minutes on a busy machine. This path runs
+on CPython 3.15.3. It has not been qualified with the native compiler.
 
 ### Optional desktop Host
 
@@ -83,6 +87,24 @@ Host use its existing managed credential document, also set
 `PCC_USE_STORED_KEY=1` when starting the process. Keep keys out of the
 command line, the preview and the repository. Temporary session data is
 discarded when the renderer exits.
+
+To launch with the Host and an existing managed key from Finder, build a
+separate local app. The default executable location is
+`~/.local/share/pcc-harness/electron-44.7.0/Electron.app/Contents/MacOS/Electron`.
+For another location set `PCC_DESKTOP_ELECTRON` when launching from a shell.
+Use the matching prepared Host directory described above.
+
+```sh
+python3.15 -I tools/build_direct_preview.py --workspace --desktop-host \
+  --use-stored-key --out "build/Harness Chat.app"
+open "build/Harness Chat.app"
+```
+
+This stores the two launch switches in the bundle. The Host reads the
+managed credential at run time. To disable one of these defaults for a
+single launch, set `PCC_WORKSPACE_HOST=0` or `PCC_USE_STORED_KEY=0` when
+running the app executable. The original conversation shows the user
+message and assistant response. Sending a message can incur provider charges.
 
 ## Agent model routing
 
