@@ -3,6 +3,8 @@ import argparse
 import json
 import os
 from pathlib import Path
+import re
+import stat
 import struct
 import subprocess
 import sys
@@ -28,19 +30,67 @@ def first_difference(actual, expected, path='root'):
     return path + '.children.length'
 
 
-def check(output, reference=None, renderer=None, save_flow=False):
+PHASE = re.compile(r'(?:^|; )--dsh-state-dot-phase: (-?(?:0|[1-9][0-9]*)(?:\.[0-9]+)?)ms;')
+
+
+def clock_sample(root):
+    """Isolate only the numeric delay of the running 1500 ms state dot."""
+    phases = []
+
+    def visit(node):
+        if isinstance(node, str):
+            return node
+        props = node['attributes']
+        if (node['tag'] == 'span' and props.get('data-state') == 'ongoing'
+                and 'welcome-loading' in props.get('class', '').split()):
+            style = props.get('style', '')
+            matches = list(PHASE.finditer(style))
+            if len(matches) != 1 or style.count('--dsh-state-dot-phase') != 1:
+                raise ValueError('Unexpected loader clock declaration')
+            match = matches[0]
+            delay = float(match.group(1))
+            if not -1500 < delay <= 0:
+                raise ValueError('Invalid loader animation phase')
+            phases.append(delay)
+            props = dict(props, style=style[:match.start(1)] + '0' + style[match.end(1):])
+        return dict(node, attributes=props, children=[visit(child) for child in node['children']])
+
+    tree = visit(root)
+    if len(phases) != 1:
+        raise ValueError('Expected one running welcome loader')
+    return tree, phases[0]
+
+
+def compare_frame(actual, expected, generation):
+    left, phase = clock_sample(actual)
+    right, reference_phase = clock_sample(expected)
+    difference = first_difference(left, right)
+    if difference:
+        raise ValueError(f'Original Electron DOM differs in frame {generation} at {difference}')
+    return dict(exact_dom=actual == expected, phase_ms=phase, reference_phase_ms=reference_phase)
+
+
+def check(output, reference=None, renderer=None, save_flow=False, saved_flow=False):
     expected = json.loads(reference.read_bytes()) if reference else None
     pages = ('entry','key','edited','invalid','edited','failed','entry','key') if save_flow else ('entry','key','edited','entry','key')
     actions = [('api-key',None),('key-input','fixture-value-only'),('back-to-login',None),('api-key',None)]
     if save_flow:
         actions[1:2] = [('key-input','SAMPLE=invalid'),('save-key',None),('key-input','fixture-value-only'),('save-key',None)]
+    if saved_flow:
+        if save_flow or not renderer or not reference:
+            raise ValueError('Saving requires the packaged entry and its own reference frames')
+        pages = ('entry', 'key', 'edited', 'saved')
+        actions = actions[:2] + [('save-key', None)]
     if expected is not None and len(expected) != len(pages):
         raise ValueError('Reference frame count differs from the selected exercise')
     command = [str(renderer.resolve())] if renderer else [sys.executable, '-B', '-u', '-m', 'harness._translated']
     states = []
     with tempfile.TemporaryDirectory(prefix='harness-welcome-check-') as home:
-        env = dict(os.environ, HOME=home, DSH_HOME=home, TAGC_PRESENTATION='1',
+        env = dict(os.environ, HOME=home, DSH_HOME=home, TMPDIR=home, TAGC_PRESENTATION='1',
+                   PCC_WORKSPACE_HOST=str(int(saved_flow)), PCC_USE_STORED_KEY=str(int(saved_flow)),
                    TAGC_DOCUMENT_CLICKS='1', TAGC_FRAME_IMAGE_REFS='1', PYTHONUNBUFFERED='1')
+        store = Path(home) / '.dsh/.credentials.yaml'
+        transitions = 0
         with tempfile.TemporaryFile() as errors, subprocess.Popen(
             command, cwd=home, env=env,
             stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=errors,
@@ -52,10 +102,13 @@ def check(output, reference=None, renderer=None, save_flow=False):
                     while True:
                         line = child.stdout.readline(16 * 1024 * 1024 + 1)
                         if not line:
-                            errors.seek(0)
-                            raise RuntimeError('Renderer stopped: ' + errors.read(2000).decode(errors='replace'))
+                            raise RuntimeError(f'Renderer stopped before frame {generation}')
                         if len(line) > 16 * 1024 * 1024:
                             raise ValueError('Oversize document frame')
+                        if line == b'PCC_DOCUMENT_NEXT\n':
+                            if page != 'saved' or transitions:
+                                raise ValueError('Unexpected window transition')
+                            transitions += 1
                         if line.startswith(b'T2_BROWSER_FRAME '):
                             break
                     if b'fixture-value-only' in line or b'SAMPLE=invalid' in line:
@@ -73,6 +126,7 @@ def check(output, reference=None, renderer=None, save_flow=False):
                         raise ValueError('Original form stayed busy after the checkpoint')
                     if ids['key-input']['attributes'].get('value'):
                         raise ValueError('Password must remain redacted')
+                    state = {'frame':generation,'page':page,'nodes':len(nodes)}
                     if expected is not None:
                         def visit(i):
                             n = nodes[i]
@@ -80,10 +134,8 @@ def check(output, reference=None, renderer=None, save_flow=False):
                                 return n['text']
                             return {'tag':n['tag'], 'attributes':n['attributes'],
                                     'children':[visit(k) for k in n['children'] if nodes[k]['tag'] or nodes[k]['name']=='#text']}
-                        difference = first_difference(visit(ids['root']['index']), expected[generation-1])
-                        if difference:
-                            raise ValueError(f'Original Electron DOM differs in frame {generation} at {difference}')
-                    states.append({'frame':generation,'page':page,'nodes':len(nodes)})
+                        state.update(compare_frame(visit(ids['root']['index']), expected[generation-1], generation))
+                    states.append(state)
                     if generation==len(pages):
                         break
                     action, replacement = actions[generation-1]
@@ -96,9 +148,14 @@ def check(output, reference=None, renderer=None, save_flow=False):
                     child.stdin.write(struct.pack('<II',generation,tag)+data)
                     child.stdin.flush()
                 child.stdin.close()
-                child.stdout.read()
-                if child.wait() != 0:
+                for line in child.stdout:
+                    if line == b'PCC_DOCUMENT_NEXT\n' or line.startswith(b'T2_BROWSER_FRAME '):
+                        raise ValueError('Unexpected output after the final checkpoint')
+                if child.wait() != (42 if saved_flow else 0) or transitions != int(saved_flow):
                     raise RuntimeError('Renderer failed during shutdown')
+                if store.exists() != saved_flow or (saved_flow and (
+                        not store.is_file() or store.is_symlink() or stat.S_IMODE(store.stat().st_mode) != 0o600)):
+                    raise RuntimeError('Unexpected isolated credential store state')
             finally:
                 timer.cancel()
                 if child.poll() is None:
@@ -107,7 +164,7 @@ def check(output, reference=None, renderer=None, save_flow=False):
                 timer.join()
     report={'platform':sys.platform,'python':sys.version.split()[0],'states':states,
             'original_dom_compared':expected is not None,'desktop_window_exercised':False,
-            'credentials_persisted':False}
+            'credentials_persisted':saved_flow, 'window_transitions_requested':transitions}
     if output:
         with output.open('x') as dest:
             json.dump(report,dest,indent=2)
@@ -120,6 +177,8 @@ if __name__=='__main__':
     parser.add_argument('--receipt', type=Path)
     parser.add_argument('--electron-dom', type=Path)
     parser.add_argument('--renderer', type=Path, help='Exercise an existing renderer executable')
-    parser.add_argument('--save-flow', action='store_true', help='Exercise original validation and offline save failure')
+    flow = parser.add_mutually_exclusive_group()
+    flow.add_argument('--save-flow', action='store_true', help='Exercise original validation and offline save failure')
+    flow.add_argument('--saved-flow', action='store_true', help='Exercise saving a fixture in a fresh temporary home')
     args=parser.parse_args()
-    check(args.receipt,args.electron_dom,args.renderer,args.save_flow)
+    check(args.receipt,args.electron_dom,args.renderer,args.save_flow,args.saved_flow)
