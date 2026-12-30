@@ -10,6 +10,24 @@ import tempfile
 import threading
 
 
+def first_difference(actual, expected, path='root'):
+    """Identify a divergent node without logging text or attribute values."""
+    if actual == expected:
+        return None
+    if isinstance(actual, str) or isinstance(expected, str):
+        return path + ('.text' if type(actual) is type(expected) else '.kind')
+    if actual['tag'] != expected['tag']:
+        return path + '.tag'
+    a, b = actual['attributes'], expected['attributes']
+    for name in sorted(a.keys() | b.keys()):
+        if name not in a or name not in b or a[name] != b[name]:
+            return path + '.attributes.' + name
+    for i, (left, right) in enumerate(zip(actual['children'], expected['children'])):
+        if difference := first_difference(left, right, f'{path}.children[{i}]'):
+            return difference
+    return path + '.children.length'
+
+
 def check(output, reference=None, renderer=None, save_flow=False):
     expected = json.loads(reference.read_bytes()) if reference else None
     pages = ('entry','key','edited','invalid','edited','failed','entry','key') if save_flow else ('entry','key','edited','entry','key')
@@ -62,8 +80,9 @@ def check(output, reference=None, renderer=None, save_flow=False):
                                 return n['text']
                             return {'tag':n['tag'], 'attributes':n['attributes'],
                                     'children':[visit(k) for k in n['children'] if nodes[k]['tag'] or nodes[k]['name']=='#text']}
-                        if visit(ids['root']['index']) != expected[generation-1]:
-                            raise ValueError(f'Original Electron DOM differs in frame {generation}')
+                        difference = first_difference(visit(ids['root']['index']), expected[generation-1])
+                        if difference:
+                            raise ValueError(f'Original Electron DOM differs in frame {generation} at {difference}')
                     states.append({'frame':generation,'page':page,'nodes':len(nodes)})
                     if generation==len(pages):
                         break
