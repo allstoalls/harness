@@ -71,7 +71,7 @@ def stage_browser_fonts(site, assets):
     shutil.copytree(assets / 'licenses', site.parent / 'licenses')
 
 
-def write_launcher(resources, python, *, desktop_host=False, use_stored_key=False):
+def write_launcher(resources, python, *, desktop_host=False, use_stored_key=False, entry=False):
     # Store a home-relative interpreter location for local Python installs.
     # A process launched in an isolated home can also use its Python 3.15 PATH.
     home = Path.home().resolve()
@@ -96,10 +96,11 @@ def write_launcher(resources, python, *, desktop_host=False, use_stored_key=Fals
         if not desktop_host:
             raise ValueError('Reading a stored credential requires the desktop Host')
         defaults += 'export PCC_USE_STORED_KEY="${PCC_USE_STORED_KEY-1}"\n'
+    flags = '-I -S' if entry else '-I'
     launcher = resources / 'translated-renderer'
     launcher.write_text('#!/bin/sh\nset -eu\n' + defaults + f'python={interpreter}\n'
                         'if [ ! -x "$python" ]; then python=python3.15; fi\n'
-                        'exec "$python" -I "$(dirname "$0")/renderer.py"\n')
+                        f'exec "$python" {flags} "$(dirname "$0")/renderer.py"\n')
     launcher.chmod(0o755)
 
 
@@ -125,6 +126,38 @@ def stage_desktop(resources, root, manifest):
     shutil.copy2(root / "tools/workspace_entry.py", resources / "renderer.py")
     manifest["installed_host_optional"] = True
     manifest["native_box_readback"] = True
+
+
+def stage_welcome_assets(resources, assets):
+    catalog = assets / 'image-catalog.json'
+    for image in json.loads(catalog.read_bytes()):
+        encoded, pixels = (bytes.fromhex(image[key]) for key in ('encoded_hex', 'pixels_hex'))
+        if (len(encoded) != image['bytes'] or len(pixels) != image['width'] * image['height'] * 4
+                or hashlib.sha256(encoded).hexdigest() != image['sha256']
+                or hashlib.sha256(pixels).hexdigest() != image['pixels_sha256']):
+            raise ValueError(f"Invalid packaged image {image['request']}")
+    shutil.copy2(catalog, resources)
+    for font in ('montserrat-light', 'montserrat-regular', 'montserrat-medium'):
+        shutil.copy2(assets / (font + '.woff2'), resources)
+    shutil.copytree(assets / 'licenses', resources / 'licenses')
+
+
+def stage_entry(resources, root, manifest, python, *, use_stored_key):
+    tools = str(root / 'tools')
+    sys.path.insert(0, tools)
+    try:
+        from stage_welcome import stage_packages
+    finally:
+        sys.path.pop(0)
+    directory = resources / 'entry'
+    packages = directory / 'packages'
+    details = stage_packages(root, packages, manifest['upstream'])
+    stage_welcome_assets(directory, root / 'assets/welcome')
+    compile_renderer(packages, include_libraries=True)
+    write_launcher(directory, python, desktop_host=True, use_stored_key=use_stored_key, entry=True)
+    shutil.copy2(root / 'tools/welcome_entry.py', directory / 'renderer.py')
+    manifest['welcome'] = details
+    manifest['credential_storage_connected'] = use_stored_key
 
 
 def compile_renderer(site, *, include_libraries=False):
@@ -168,18 +201,7 @@ def build(args):
             wheels = sorted(wheelhouse.glob('*.whl'))
             if not wheels:
                 raise ValueError('No renderer wheels found')
-            assets = root / 'assets/welcome'
-            catalog = assets / 'image-catalog.json'
-            for image in json.loads(catalog.read_bytes()):
-                encoded, pixels = (bytes.fromhex(image[key]) for key in ('encoded_hex', 'pixels_hex'))
-                if (len(encoded) != image['bytes'] or len(pixels) != image['width'] * image['height'] * 4
-                        or hashlib.sha256(encoded).hexdigest() != image['sha256']
-                        or hashlib.sha256(pixels).hexdigest() != image['pixels_sha256']):
-                    raise ValueError(f"Invalid packaged image {image['request']}")
-            shutil.copy2(catalog, resources)
-            for font in ('montserrat-light', 'montserrat-regular', 'montserrat-medium'):
-                shutil.copy2(assets / (font + '.woff2'), resources)
-            shutil.copytree(assets / 'licenses', resources / 'licenses')
+            stage_welcome_assets(resources, root / 'assets/welcome')
             subprocess.run([str(python), '-m', 'pip', 'install', '--isolated', '--no-index',
                             '--target', str(site), '--find-links', str(wheelhouse),
                             'pcc-harness==0.1.0'], check=True)
@@ -194,12 +216,17 @@ def build(args):
             stage_desktop(resources, root, manifest)
             manifest['desktop_host_default'] = args.desktop_host
             manifest['use_stored_key_default'] = args.use_stored_key
+            if args.with_welcome:
+                stage_entry(resources, root, manifest, python, use_stored_key=args.use_stored_key)
         (resources / 'direct-preview.json').write_text(json.dumps(manifest, indent=2) + '\n')
         if args.renderer_only:
             resources.rename(output)
         else:
             config = Path(work) / 'document-app.json'
-            config.write_text(json.dumps(WORKSPACE_APP if args.workspace else DOCUMENT_APP))
+            settings = dict(WORKSPACE_APP if args.workspace else DOCUMENT_APP)
+            if args.with_welcome:
+                settings['entry'] = manifest['welcome']['controls']
+            config.write_text(json.dumps(settings))
             command = [str(python), str(args.pcc_gui/'tools/package_document_app.py'),
                        '--resources', str(resources), '--config', str(config), '--out', str(output)]
             if args.host_app:
@@ -215,6 +242,8 @@ if __name__ == '__main__':
     parser.add_argument('--pcc-gui', type=Path, default=checkout_parent / 'pcc-gui')
     parser.add_argument('--tag', type=Path, help=argparse.SUPPRESS)  # Compatibility with earlier build commands.
     parser.add_argument('--workspace', action='store_true', help='Package the original web workspace instead of welcome')
+    parser.add_argument('--with-welcome', action='store_true',
+                        help='Run the original desktop welcome decision before the workspace')
     parser.add_argument('--desktop-host', action='store_true', help='Use the installed desktop Host on launch')
     parser.add_argument('--use-stored-key', action='store_true',
                         help='Allow the desktop Host to use its existing managed key on launch')
@@ -223,6 +252,8 @@ if __name__ == '__main__':
     parser.add_argument('--renderer-only', action='store_true', help='Build a runnable renderer directory without a desktop host')
     parser.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
+    if args.with_welcome and not (args.workspace and args.desktop_host):
+        parser.error('--with-welcome requires --workspace and --desktop-host')
     if args.use_stored_key and not args.desktop_host:
         parser.error('--use-stored-key requires --desktop-host')
     if args.desktop_host and not args.workspace:
