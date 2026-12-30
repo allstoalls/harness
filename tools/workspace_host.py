@@ -10,9 +10,48 @@ import os
 from contextlib import nullcontext
 
 
-@contextmanager
 def workspace_host(electron, resources, library, parent, *, credentials=None):
     """Use the installed backend, with optional access to its own managed store."""
+    return _owned_host(electron, resources, library, parent, credentials, welcome=False)
+
+
+class WelcomeBackend:
+    """Narrow interface to the original desktop client's read and save methods."""
+
+    def __init__(self, post):
+        self._post = post
+
+    def _request(self, path, body):
+        status, response = self._post(path, body)
+        if status != 200:
+            raise RuntimeError("Welcome service unavailable")
+        result = json.loads(response)
+        if not isinstance(result, dict):
+            raise RuntimeError("Unexpected welcome response")
+        return result
+
+    def read(self):
+        value = self._request('/read', '')
+        flags = {'loggedIn', 'hasApiKey', 'writable'}
+        if (set(value) != flags | {'themePreference', 'localePreference'}
+                or not all(type(value[key]) is bool for key in flags)
+                or value['themePreference'] not in ('system', 'light', 'dark')
+                or not (value['localePreference'] is None or isinstance(value['localePreference'], str))):
+            raise RuntimeError("Unexpected welcome state")
+        return value
+
+    def save(self, value):
+        result = self._request('/save', value)
+        return set(result) == {'ok'} and result['ok'] is True
+
+
+def welcome_host(electron, resources, library, parent, *, credentials=None):
+    """Open an isolated pre-renderer service with an optional managed file."""
+    return _owned_host(electron, resources, library, parent, credentials, welcome=True)
+
+
+@contextmanager
+def _owned_host(electron, resources, library, parent, credentials, *, welcome):
     library = Path(library).resolve(strict=True)
     resources = Path(resources).resolve(strict=True)
     parent = Path(parent).resolve(strict=True)
@@ -25,9 +64,14 @@ def workspace_host(electron, resources, library, parent, *, credentials=None):
         env = dict(HOME=root, TMPDIR=root, DSH_HOME=str(Path(root) / "home"),
                    ELECTRON_RUN_AS_NODE="1", PATH="/usr/bin:/bin")
         if credentials is not None:
-            env["PCC_CREDENTIAL_DOCUMENT"] = str(Path(credentials).resolve(strict=True))
-        with session.document_session(command, env=env, cwd=root):
-            yield
+            env["PCC_CREDENTIAL_DOCUMENT"] = str(Path(credentials).resolve(strict=not welcome))
+        if welcome:
+            env['PCC_PARENT_SERVICE'] = 'welcome'
+            with session.parent_session(command, env=env, cwd=root) as post:
+                yield WelcomeBackend(post)
+        else:
+            with session.document_session(command, env=env, cwd=root):
+                yield
 
 
 def desktop_resources(parent):

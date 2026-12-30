@@ -6,6 +6,24 @@ import {createReadStream, createWriteStream, existsSync, mkdirSync, readFileSync
 import {join, resolve} from 'node:path'
 import {createHash} from 'node:crypto'
 
+// This adapter runs in a separate parent process. The document never
+// receives a callable for writing credentials or a copy of the handshake.
+function welcomeChannel(backend) {
+  return {
+    async post(route, body) {
+      if (route === '/read' && body === '') {
+        const {loggedIn,hasApiKey,writable,themePreference,localePreference} = await backend.read()
+        return {status:200,body:JSON.stringify({loggedIn,hasApiKey,writable,themePreference,localePreference})}
+      }
+      if (route === '/save') {
+        const {ok} = await backend.save(body)
+        return {status:200,body:JSON.stringify({ok:ok===true})}
+      }
+      return {status:404,body:''}
+    }
+  }
+}
+
 async function run(){
   if(process.versions.electron!=='44.7.0'||process.versions.node!=='24.21.0')
     throw Error('Expected Electron 44.7.0 in Node mode')
@@ -39,15 +57,17 @@ async function run(){
   }})
   const {DesktopHostProcess} = await import(parent+'host-process.js')
   const {createPluginProfile} = await import(parent+'project-manager.js')
+  const {PCC_CREDENTIAL_DOCUMENT, PCC_PARENT_SERVICE, ...environment} = process.env
+  const welcome = PCC_PARENT_SERVICE === 'welcome'
+  const bind = welcome && (await import(parent+'welcome-backend.js')).connectDesktopWelcome
   hooks.deregister()
-  const {withDesktopSession} = await import(pathToFileURL(join(library,'owned-session.mjs')))
+  const {withDesktopSession, withParentService} = await import(pathToFileURL(join(library,'owned-session.mjs')))
   const {serveDocument} = await import(pathToFileURL(join(library,'document-channel.mjs')))
   const WebSocket = createRequire(base)('ws')
   const profile = join(process.env.DSH_HOME,'profiles/desktop')
   mkdirSync(join(process.env.DSH_HOME,'profiles'),{recursive:true,mode:0o700})
   mkdirSync(profile,{mode:0o700})
   createPluginProfile(profile)
-  const {PCC_CREDENTIAL_DOCUMENT, ...environment} = process.env
   const patch=[{id:'workspace-controller',config:{documentsDirectory:join(process.env.DSH_HOME,'documents')}}]
   if(PCC_CREDENTIAL_DOCUMENT)
     patch.push({id:'credentials',config:{path:PCC_CREDENTIAL_DOCUMENT,watch:false}})
@@ -60,11 +80,13 @@ async function run(){
     path.startsWith('/api/') && (!path.startsWith('/api/credentials/') || path==='/api/credentials/describe')
   const input=createReadStream(null,{fd:0,autoClose:false})
   const output=createWriteStream(null,{fd:Number(reply)})
+  async function serve(session) {
+    output.write(Buffer.from([80,67,67,1]))
+    await serveDocument(session,input,output)
+  }
   try{
-    await withDesktopSession(child,allow,async session=>{
-      output.write(Buffer.from([80,67,67,1]))
-      await serveDocument(session,input,output)
-    },WebSocket)
+    if (welcome) await withParentService(child,bind,backend=>serve(welcomeChannel(backend)))
+    else await withDesktopSession(child,allow,serve,WebSocket)
   }finally{
     input.destroy()
     output.end()

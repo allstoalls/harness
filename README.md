@@ -88,6 +88,13 @@ Host use its existing managed credential document, also set
 command line, the preview and the repository. Temporary session data is
 discarded when the renderer exits.
 
+The native parent can call the original welcome backend through
+`tools/workspace_host.py`. The welcome service exposes the startup state
+and a write-only save operation. The workspace document has a separate
+channel with read-only credential metadata. The focused
+`tests/test_workspace_host.py` restart check writes a sample value in a
+temporary directory, then opens a new workspace child on that directory.
+
 To launch with the Host and an existing managed key from Finder, build a
 separate local app. The default executable location is
 `~/.local/share/pcc-harness/electron-44.7.0/Electron.app/Contents/MacOS/Electron`.

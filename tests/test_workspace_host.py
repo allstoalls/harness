@@ -11,7 +11,21 @@ from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
-from workspace_host import workspace_host
+from workspace_host import WelcomeBackend, welcome_host, workspace_host
+
+
+class WelcomeBinding(unittest.TestCase):
+    def test_malformed_state_cannot_select_a_window(self):
+        for bad in [{}, {'hasApiKey': 'true'}, ['unexpected']]:
+            with self.assertRaises(RuntimeError):
+                WelcomeBackend(lambda *_: (200, json.dumps(bad))).read()
+        with self.assertRaises(RuntimeError):
+            WelcomeBackend(lambda *_: (404, '')).read()
+
+    def test_only_a_boolean_success_can_complete_the_form(self):
+        for wrong in ({'ok':1}, {'ok':'true'}, {'ok':False}, {'ok':True,'extra':1}):
+            self.assertFalse(WelcomeBackend(lambda *_: (200, json.dumps(wrong))).save('test'))
+        self.assertTrue(WelcomeBackend(lambda *_: (200, '{"ok":true}')).save('test'))
 
 
 def request(op, channel=0, path='', text=''):
@@ -125,6 +139,31 @@ class DesktopPackaging(unittest.TestCase):
 @unittest.skipUnless(sys.platform=='darwin' and os.environ.get('PCC_DESKTOP_ELECTRON') and
                      os.environ.get('PCC_DESKTOP_RESOURCES'), 'Requires the local desktop installation')
 class DesktopSession(unittest.TestCase):
+    def test_welcome_save_and_restart_in_a_new_profile(self):
+        args = (os.environ['PCC_DESKTOP_ELECTRON'], os.environ['PCC_DESKTOP_RESOURCES'],
+                ROOT.parent/'pcc-electron/desktop', ROOT/'workspace/desktop-parent')
+        with tempfile.TemporaryDirectory() as directory:
+            document = Path(directory)/'.credentials.yaml'
+            with welcome_host(*args, credentials=document) as backend:
+                self.assertNotIn('PCC_DOCUMENT_RX', os.environ)
+                self.assertNotIn('PCC_DOCUMENT_TX', os.environ)
+                state = backend.read()
+                self.assertFalse(state['loggedIn'] or state['hasApiKey'])
+                self.assertTrue(state['writable'])
+                self.assertFalse(backend.save('sample with spaces'))
+                self.assertFalse(backend.read()['hasApiKey'])
+                self.assertTrue(backend.save('fixture-value-only'))
+            with self.assertRaisesRegex(RuntimeError,'closed'):
+                backend.read()
+            self.assertEqual(document.stat().st_mode & 0o777, 0o600)
+            with welcome_host(*args, credentials=document) as restarted:
+                state = restarted.read()
+                self.assertFalse(state['loggedIn'])
+                self.assertTrue(state['hasApiKey'])
+            with workspace_host(*args, credentials=document):
+                state = rpc('credentials/describe', {'refs':['DEEPSEEK_API_KEY']})
+                self.assertTrue(state['DEEPSEEK_API_KEY']['configured'])
+
     def test_fresh_profile(self):
         with workspace_host(os.environ['PCC_DESKTOP_ELECTRON'], os.environ['PCC_DESKTOP_RESOURCES'],
                             ROOT.parent/'pcc-electron/desktop', ROOT/'workspace/desktop-parent'):
