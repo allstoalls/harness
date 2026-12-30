@@ -225,7 +225,9 @@ def build(args):
             config = Path(work) / 'document-app.json'
             settings = dict(WORKSPACE_APP if args.workspace else DOCUMENT_APP)
             if args.with_welcome:
-                settings['entry'] = manifest['welcome']['controls']
+                windows = manifest['welcome']['windows']
+                settings.update(windows['workspace'])
+                settings['entry'] = windows['welcome'] | manifest['welcome']['controls']
             config.write_text(json.dumps(settings))
             command = [str(python), str(args.pcc_gui/'tools/package_document_app.py'),
                        '--resources', str(resources), '--config', str(config), '--out', str(output)]

@@ -36,7 +36,11 @@ class PackageTests(unittest.TestCase):
             root, site = base/'app', base/'entry/packages'
             record = dict(schema='desktop-welcome-v1', commit='c'*40, abi_sha256='a'*64,
                           packages={}, dependencies=dict.fromkeys(VENDORS), entry='renderer',
+                          windows=dict(workspace={'width': 900}, welcome={'width': 500}),
                           controls=dict(buttons=['first'], password_input='second'))
+            adapter = base / 'pcc-electron/desktop/document_window.py'
+            adapter.parent.mkdir(parents=True)
+            adapter.write_text('def darwin_document(options): return options\n')
             for name in ['harness', *LIBRARIES, *VENDORS]:
                 if name == 'harness':
                     parent, module = root, 'harness/_translated'
@@ -65,6 +69,7 @@ class PackageTests(unittest.TestCase):
                 stage_packages(root, site, 'd'*40)
             result = stage_packages(root, site, record['commit'])
             self.assertEqual(result['packages'], 9)
+            self.assertEqual(result['windows'], record['windows'])
             self.assertTrue((site/'pcc_js/linked.py').is_file())
             self.assertTrue((site/'pcc_electron/services.py').is_file())
             self.assertFalse((site/'harness/other.py').exists())

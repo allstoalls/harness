@@ -1,6 +1,7 @@
 """Stage only the recorded desktop application, linked modules and their notices."""
 
 import hashlib
+import importlib.util
 import json
 from pathlib import Path, PurePosixPath
 import re
@@ -11,6 +12,16 @@ LIBRARIES = {'pcc_js': 'pcc-js', 'pcc_node_runtime': 'pcc-node',
              'pcc_web': 'pcc-web', 'pcc_electron': 'pcc-electron'}
 VENDORS = {'pcc_npm_clsx', 'pcc_npm_react', 'pcc_npm_react_dom', 'pcc_npm_scheduler'}
 SERVICES = {'pcc_js': 'linked.py', 'pcc_electron': 'services.py'}
+
+
+def native_options(root, windows):
+    spec = importlib.util.spec_from_file_location(
+        'document_window', root.parent / 'pcc-electron/desktop/document_window.py')
+    bindings = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(bindings)
+    if set(windows) != {'workspace', 'welcome'}:
+        raise ValueError('Expected original workspace and welcome window options')
+    return {key:bindings.darwin_document(value) for key, value in windows.items()}
 
 
 def copy_member(source, site, name, prefix, digest=None):
@@ -72,4 +83,5 @@ def stage_packages(root, site, revision):
                     copy_member(source, site, path.relative_to(source).as_posix(), prefix)
     shutil.copy2(root / 'welcome/upstream.json', site.parent / 'upstream.json')
     return dict(upstream=revision, abi_sha256=record['abi_sha256'],
-                packages=len(record['packages']), entry=record['entry'], controls=record['controls'])
+                packages=len(record['packages']), entry=record['entry'], controls=record['controls'],
+                windows=native_options(root, record['windows']))
